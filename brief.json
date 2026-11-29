@@ -1,34 +1,34 @@
 {
- "updated": "2026-11-27T20:15:00-05:00",
- "updatedLabel": "Fri 8:15pm ET",
- "next": "Mon 7:12am",
- "kicker": "BLACK FRIDAY HALF DAY · CLOSED 1:00PM ET · EVENING BRIEF",
- "headline": "Best week since April 2025 is in; perps ease 0.2% into the weekend.",
- "lede": "The S&P 500 ended Friday at 7,298.34, +1.61%, and +5.6% on the week, its strongest since April 2025 (AP). By 8:14pm the S&P perp was 7,290.95, −0.2% from the 1pm close, with the Nvidia perp −1.7%; futures reopen Sunday 6:00pm after OPEC+ meets.",
+ "updated": "2026-11-29T11:03:00-05:00",
+ "updatedLabel": "Sun 11:03am ET",
+ "next": "Sun 8:12pm",
+ "kicker": "WEEKEND BRIEF · MARKETS CLOSED · FUTURES REOPEN 6:00PM ET",
+ "headline": "Biggest US bank failure since 2024 came after Friday's close; perps hold the week's gains.",
+ "lede": "Regulators closed United Fidelity Bank of Evansville, Indiana, Friday evening: $5.9B in assets, taken over by First Citizens, the 7th US bank failure of 2026 (FDIC, NPR). Markets have not traded since; the S&P perp is 7,336, +0.4% vs Friday's 1pm level.",
  "pills": [
   [
-   "g",
-   "Week: S&P +5.6%, best since Apr 2025"
-  ],
-  [
-   "g",
-   "Fri: S&P +1.61% · Nasdaq +2.31%"
-  ],
-  [
-   "g",
-   "VIX 23.81, −11%"
-  ],
-  [
    "r",
-   "10 year 4.94%"
-  ],
-  [
-   "a",
-   "Nvidia perp −1.7% after hours"
+   "Bank failure: United Fidelity, $5.9B"
   ],
   [
    "b",
-   "OPEC+ Sunday · futures 6pm"
+   "7th US bank failure of 2026"
+  ],
+  [
+   "g",
+   "S&P perp +0.4% vs Fri 1pm"
+  ],
+  [
+   "a",
+   "FDIC fund cost $1.83B, 31% of assets"
+  ],
+  [
+   "b",
+   "OPEC+ set to hold quotas through Q1 2027"
+  ],
+  [
+   "b",
+   "Futures reopen 6:00pm"
   ]
  ],
  "drivers": [
@@ -54,6 +54,30 @@
   ]
  ],
  "picks": [
+  [
+   "Sun 11:03am",
+   "FUT",
+   "up",
+   "Perps since Friday's 1pm close: S&P 7,336 (+0.4%), Nasdaq 100 +0.5%, Micron +1.5%, Sandisk +3.9%. Thin weekend trading; futures reopen 6:00pm."
+  ],
+  [
+   "Sun",
+   "OIL",
+   "",
+   "OPEC+ has an agreement in principle to keep quotas unchanged through Q1 2027, per delegates (Bloomberg). Formal decision pending."
+  ],
+  [
+   "Sat 12:30pm",
+   "BANKS",
+   "dn",
+   "AP: United Fidelity's seizure is the largest US bank failure in more than two years; its 22 branches reopen as First Citizens by Monday (CNBC)."
+  ],
+  [
+   "Fri evening",
+   "BANKS",
+   "dn",
+   "The OCC closed United Fidelity Bank ($5.9B assets) after the 1pm close; First Citizens assumed substantially all deposits and assets. FDIC fund cost $1.83B. The 7th US bank failure of 2026."
+  ],
   [
    "Fri 8:14pm",
    "FUT",
@@ -101,42 +125,6 @@
    "AI",
    "up",
    "Memory led: Sandisk +15.96%, Micron +7.60%, WDC +7.22%, AMD +4.56%, SMH +4.17%. Nvidia +0.80% (Unusual Whales closes)."
-  ],
-  [
-   "Fri 12:55pm",
-   "FUT",
-   "up",
-   "SPY made its session high, 729.15, in the final 5 minute bar."
-  ],
-  [
-   "Fri 11:36am",
-   "MACRO",
-   "up",
-   "Amazon up on strong Black Friday demand (Motley Fool); it closed +3.96%. Vertex fell about 5% after the FDA extended its kidney drug review (Reuters)."
-  ],
-  [
-   "Fri 10:05am",
-   "FUT",
-   "dn",
-   "Session low: SPY 719.62 in the 10:05am bar; S&P day low 7,211.46 (Motley Fool data). Steady climb after."
-  ],
-  [
-   "Fri 9:30am",
-   "AI",
-   "dn",
-   "Nvidia opened about 2% higher, then turned lower (Yahoo). FT reported Thursday it told Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia."
-  ],
-  [
-   "Fri",
-   "FED",
-   "dn",
-   "Reuters: traders almost fully price a Dec 9 hike. CME FedWatch was 98.9% Friday morning (Forbes). Already known."
-  ],
-  [
-   "Fri",
-   "MACRO",
-   "dn",
-   "Yields up: 10 year near 4.93%, 2 year near 4.70% in Reuters' late quotes. Bonds close 2:00pm."
   ]
  ],
  "planTitle": "NEXT SESSION GAME PLAN",
@@ -633,6 +621,30 @@
  "recapLabel": "Fri recap",
  "sources": [
   [
+   "FDIC: Failed bank information, United Fidelity Bank, fsb",
+   "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+  ],
+  [
+   "CNBC/AP: United Fidelity Bank seized in biggest US bank failure since 2024",
+   "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+  ],
+  [
+   "NPR via KPBS: Regulators close United Fidelity",
+   "https://www.kpbs.org/news/national/2026/11/28/federal-regulators-close-united-fidelity-in-biggest-u-s-bank-closure-since-2024"
+  ],
+  [
+   "AskTraders: First Citizens takes over United Fidelity, FDIC cost $1.83B",
+   "https://www.asktraders.com/analysis/first-citizens-takes-over-failed-united-fidelity-bank-with-5-9bn-assets/"
+  ],
+  [
+   "Nacionale: United Fidelity is the seventh failure of 2026",
+   "https://www.nacionale.com/en/articles/are-more-banks-failing-united-fidelity-seventh-bank-failure-2026-fdic-problem-banks"
+  ],
+  [
+   "Bloomberg: OPEC+ to keep oil quotas flat in early 2027, delegates say",
+   "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"
+  ],
+  [
    "USTR: determinations and proposed actions in 14 Section 301 investigations",
    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
   ],
@@ -747,19 +759,23 @@
  ],
  "top3": [
   [
+   "United Fidelity Bank fails",
+   "The OCC closed the $5.9B Indiana lender Friday evening; First Citizens took over its deposits and assets, and the FDIC puts its fund's cost at $1.83B (FDIC, AskTraders). The largest US bank failure since 2024 and the 7th this year (NPR)."
+  ],
+  [
    "Best week since April 2025",
    "S&P 7,298.34 (+1.61% Friday, +5.6% on the week), its strongest week since April 2025 (AP). Nasdaq +6.68% and Dow +5.47% on the week (Glass Desk)."
   ],
   [
    "Memory leads, Nvidia lags",
    "Sandisk +15.96%, Micron +7.60%, WDC +7.22% Friday while Nvidia added 0.80% after opening near +2%. FT reported it halted AI server shipments to four Southeast Asian countries."
-  ],
-  [
-   "VIX down, yields up",
-   "VIX closed at 23.81, −11.2% (Yahoo). The 10 year rose to 4.94% (AP) with a Dec 9 hike almost fully priced (Reuters)."
   ]
  ],
  "risks": [
+  [
+   "Mon 9:30am",
+   "First trade after the United Fidelity failure: regional banks (KRE) and First Citizens. A broad bank selloff would make it more than one lender's loan losses."
+  ],
   [
    "Sun 6:00pm",
    "Futures reopen after OPEC+; a gap under Friday's 7,211 low would undo the rebound."
@@ -775,10 +791,6 @@
   [
    "Jan 5 to 25",
    "USTR's proposed Section 301 tariffs (up to 15% on Korea and Taiwan, up to 20% on China) are open for comment until Jan 5, with a hearing Jan 25 (USTR)."
-  ],
-  [
-   "Export rules",
-   "The US remote access chip rule took effect Nov 19; cloud providers serving Chinese firms have 90 days to get licenses (StockAnalysis)."
   ]
  ],
  "scenarios": [
@@ -807,10 +819,10 @@
  "events7": [
   [
    "2026-11-29",
-   "Sun",
-   "OPEC+ meeting",
+   "6:00pm",
+   "Futures reopen after the bank failure and OPEC+",
    2,
-   "OIL",
+   "FUT",
    "",
    "",
    ""
@@ -831,6 +843,16 @@
    "China NBS PMIs (Nov)",
    2,
    "ASIA",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-01",
+   "TBD",
+   "Huang closed door House committee interview",
+   2,
+   "AI",
    "",
    "",
    ""
@@ -1043,13 +1065,23 @@
     "exp"
    ],
    [
-    "OPEC+ Sunday",
-    "Expected to keep output targets unchanged through at least Q1 2027, per Reuters sources; not yet final (via Eurasia Business News).",
+    "OPEC+",
+    "Agreement in principle to keep quotas flat through Q1 2027 (Bloomberg, Sunday); formal decision pending.",
     "exp"
    ]
   ]
  },
  "qa": [
+  [
+   "What happened with the bank failure?",
+   "Regulators closed United Fidelity Bank of Evansville, Indiana, Friday evening after the market closed. First Citizens took over substantially all deposits and assets, so depositors keep access. It had $5.9B in assets, the biggest US failure since 2024 and the 7th this year; the FDIC fund's cost is estimated at $1.83B.",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist/united%2Dfidelity%2Dbank%2Dfsb"
+  ],
+  [
+   "Is this 2023 again?",
+   "Not on the evidence so far. It is far smaller than 2023's failures, reporting cites loan losses rather than a deposit run, and deposits moved to First Citizens. Monday's regional bank trading is the first real test.",
+   "https://www.nacionale.com/en/articles/are%2Dmore%2Dbanks%2Dfailing%2Dunited%2Dfidelity%2Dseventh%2Dbank%2Dfailure%2D2026%2Dfdic%2Dproblem%2Dbanks"
+  ],
   [
    "Why did stocks rally?",
    "Reuters says investors returning from Thanksgiving flocked to hard hit AI shares, and Harris Financial's Jamie Cox called the market oversold. Volume was thin.",
@@ -1107,6 +1139,21 @@
   ]
  ],
  "stories": [
+  {
+   "t": "Fri evening",
+   "h": "United Fidelity Bank seized",
+   "what": "The OCC closed United Fidelity Bank, Evansville, Indiana, on Friday Nov 27 and named the FDIC receiver; First Citizens assumed substantially all deposits and assets (FDIC). It held about $5.9B in assets and $5.4B in deposits at Sep 30 (Nacionale, from FDIC data).",
+   "why": "The largest US bank failure since 2024 and the 7th of 2026 (NPR). The FDIC's estimated $1.83B cost is about 31% of assets, high for a resolution (AskTraders, citing CNN). Reporting cites loan losses rather than a deposit run (Nacionale).",
+   "assets": "KRE, FCNCA, regional banks",
+   "impl": "bear",
+   "read": "Small next to 2023's failures, and depositors are covered, but a 31% loss rate points at bad loans; watch for others with the same exposure.",
+   "reacted": "No cash trading yet; announced after Friday's 1pm close. The S&P perp is +0.4% since then.",
+   "known": "new",
+   "material": true,
+   "confirm": "Regional banks and First Citizens trade steadily Monday.",
+   "invalid": "Another failure or a sharp regional bank selloff.",
+   "src": "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist/united%2Dfidelity%2Dbank%2Dfsb"
+  },
   {
    "t": "1:15pm",
    "h": "Best week since April 2025",
@@ -1244,58 +1291,58 @@
   "basis": "Close above the final 7,294 gamma flip with chips leading and the VIX down to 23.81; Morgan Stanley IM's Slimmon told Reuters fast money had delevered out of tech. Perps only −0.1% vs the cash close Friday evening."
  },
  "daily": {
-  "asofTs": "2026-11-27T20:14:00-05:00",
-  "happened": "Since the 1:00pm close, perps eased: the S&P perp is 7,290.95 vs 7,305.5 at 1pm (−0.2%), Nasdaq 100 perp −0.3%, Nvidia −1.7%, Micron −1.8% and AMD −0.9%. Cash ended at 7,298.34, +1.61%, and +5.6% on the week; bonds closed with the 10 year near 4.94% (AP).",
-  "cause": "Not established for the after hours drift; no source explains it. For the day, Reuters says investors flocked back to hard hit AI shares, and Trading Economics says haven demand for Treasuries eased as tech rebounded.",
-  "causeSrc": "",
-  "since": "Since the 4:15pm brief: no data was released and no new market moving story was verified. The S&P perp slipped from 7,307.5 to 7,290.95 (−0.2%) and the Nvidia perp −1.1%. Added to risks: USTR's Nov 25 Section 301 tariff proposal, already known. The outlook is confirmed, not changed.",
+  "asofTs": "2026-11-29T11:03:00-05:00",
+  "happened": "Markets are closed. Since Friday's 1pm close the S&P perp rose to 7,336 from 7,305.5 (+0.4%), the Nasdaq 100 perp +0.5%, Micron +1.5% and Sandisk +3.9%; weekend perp trading is thin. After that close the OCC shut United Fidelity Bank ($5.9B assets) and First Citizens took over substantially all its deposits and assets (FDIC).",
+  "cause": "Not established for the weekend perp drift. For the bank, the OCC found it in an unsafe or unsound condition (CNBC); reporting cites loan losses, not a deposit run (Nacionale).",
+  "causeSrc": "https://www.cnbc.com/2026/11/28/united%2Dfidelity%2Dbank%2Dseized%2Din%2Dbiggest%2Dus%2Dbank%2Dfailure%2Dsince%2D2024.html",
+  "since": "Since the Fri 8:15pm brief: the United Fidelity failure, announced Friday evening, was missed by that brief and is added here. OPEC+ reached an agreement in principle to keep quotas flat through Q1 2027 (Bloomberg), the formal decision still pending. The outlook is unchanged.",
   "expected": [],
   "affected": [
    [
-    "Nvidia",
-    "down",
-    "Perp −1.7% vs 1pm at 8:14pm, after a +0.80% cash close."
+    "Regional banks (KRE)",
+    "mixed",
+    "No trading since the failure; Monday 9:30am is the first test. A bank failing on its own loan losses is a different risk from a 2023 style deposit run."
    ],
    [
-    "Memory (MU, SK hynix)",
-    "down",
-    "Micron perp −1.8% and SK hynix perp −1.6% vs 1pm, after Friday's +7.60% Micron cash gain."
+    "First Citizens (FCNCA)",
+    "mixed",
+    "The acquirer; 22 branches in Indiana, Illinois, Florida, Colorado and the Virgin Islands reopen as First Citizens by Monday (CNBC)."
    ],
    [
-    "Chips (SMH)",
-    "down",
-    "SMH perp −0.6% vs 1pm after a +4.17% cash day."
+    "S&P perp",
+    "up",
+    "7,336, +0.4% vs Friday's 1pm perp level, thin weekend trading."
    ],
    [
-    "Treasuries",
-    "down",
-    "10 year 4.94% from 4.85% late Wednesday (AP)."
-   ],
-   [
-    "Volatility",
-    "down",
-    "VIX 23.81, −11.2%, the low close of the week."
+    "Memory perps",
+    "up",
+    "Micron +1.5%, Sandisk +3.9% vs Friday's 1pm levels."
    ]
   ],
-  "priced": "SPXW options price ±1.00% for Monday and ±2.03% through Dec 4. Reuters: a Dec 9 hike is almost fully priced; CME FedWatch was near 99% Friday morning.",
+  "priced": "SPXW options price ±1.00% for Monday and ±2.03% through Dec 4 from Friday's close (Unusual Whales). A Dec 9 hike is almost fully priced (Reuters, Friday).",
   "catalysts": [
    [
-    "Sun",
-    "OPEC+ meeting; futures reopen 6:00pm, Tokyo 7:00pm",
-    "First read on whether the rebound holds; output is expected unchanged."
+    "Sun 6:00pm",
+    "Futures reopen",
+    "First price on the bank failure and the OPEC+ decision."
    ],
    [
-    "Tue 10:00am and after close",
-    "ISM manufacturing (55.2 expected) and Marvell earnings",
-    "First big data and chip print after the rally."
+    "Mon 9:30am",
+    "Regional bank open",
+    "KRE and First Citizens show whether the failure stays a single lender's problem."
+   ],
+   [
+    "Tue Dec 1 10:00am",
+    "ISM manufacturing",
+    "55.2 expected; Marvell earnings after the close."
    ],
    [
     "Fri Dec 4 8:30am",
-    "Jobs report, 90K expected",
-    "Last payrolls before the Dec 9 FOMC."
+    "Jobs report",
+    "The last payrolls before the Dec 8 to 9 FOMC."
    ]
   ],
-  "invalid": "A close back under 7,211, Friday's low, would undo the rebound; 7,183 is a full give back to Wednesday."
+  "invalid": "A sharp regional bank selloff Monday, or news of other banks with similar loan losses, would turn one failure into a credit story and threaten the rebound; a gap under Friday's 7,211 low does the same."
  },
  "gaps": [],
  "internals": [

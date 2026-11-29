@@ -52,6 +52,8 @@ with sync_playwright() as pw:
     ok(not re.search(r"(\d[\d,]{3,}) \1", sim) and "Perps" not in sim, "simulator levels have no repeated numbers or stale perp snapshots")
     pg.click("#tabs [data-p=brief]"); pg.wait_for_timeout(300)
     ok("next update" in pg.inner_text("#footupd"), "footer shows the next scheduled update")
+    bank = pg.evaluate("[catOf('United Fidelity Bank seized in biggest US bank failure since 2024'), scoreNews({h:'United Fidelity Bank seized in biggest US bank failure since 2024', src:'AP', t:[], major:false}), scoreNews({h:'Regional banks slide as deposit outflows spread', src:'Reuters', t:[], major:false})]")
+    ok(bank[0] == "BANKS" and bank[1] >= 3 and bank[2] >= 3, "bank failure and credit headlines are kept and filed under Banks and credit " + str(bank))
     vis = pg.evaluate("[].filter.call(document.querySelectorAll('#p-brief .sec'), s => s.offsetHeight > 0).length")
     hgt = pg.evaluate("document.querySelector('#p-brief') ? document.querySelector('#p-brief').scrollHeight : document.body.scrollHeight")
     print("     2 minute view: %d visible sections, %d px tall (%.1f screens)" % (vis, hgt, hgt / 956))

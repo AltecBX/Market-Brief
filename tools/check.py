@@ -151,7 +151,7 @@ if num(L.get("bull")) and num(L.get("floor")) and L["floor"] >= L["bull"]: err.a
 if len(B.get("drivers", [])) != 4: err.append("drivers must be 4")
 if not 6 <= len(B.get("picks", [])) <= 14: err.append("picks should be 6 to 14")
 for p in B.get("picks", []):
-    if len(p) != 4 or p[1] not in ("FUT","ASIA","AI","OIL","MACRO","FED","EARN") or p[2] not in ("up","dn",""): err.append("bad pick: " + str(p)[:70])
+    if len(p) != 4 or p[1] not in ("FUT","ASIA","AI","OIL","MACRO","FED","EARN","BANKS") or p[2] not in ("up","dn",""): err.append("bad pick: " + str(p)[:70])
 for t in B.get("top3", []):
     if len(t) != 2: err.append("top3 rows must be [title, text]")
 if "top3" in B and len(B["top3"]) != 3: err.append("top3 must have 3 rows")

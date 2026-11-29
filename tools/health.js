@@ -5,7 +5,8 @@
    audit); the rest is listed with the action the next scheduled run must take, and the page shows anything unresolved. */
 const fs = require('fs'), path = require('path'), C = require('../src/core.js');
 const R = path.join(__dirname, '..'), D = path.join(R, 'data'), rd = p => JSON.parse(fs.readFileSync(p));
-const SLOTS = [712, 912, 1312, 1512, 1612, 2012], CUTOVER = Date.parse('2026-11-27T09:12:00-05:00');
+/* slots come from core (weekdays plus weekend runs); weekend runs started Nov 29 2026 */
+const CUTOVER = Date.parse('2026-11-27T09:12:00-05:00'), WCUT = Date.parse('2026-11-29T12:00:00-05:00');
 function etMs(d, hm) { const s = String(d), iso = s.slice(0, 4) + '-' + s.slice(4, 6) + '-' + s.slice(6, 8) + 'T' + String(Math.floor(hm / 100)).padStart(2, '0') + ':' + String(hm % 100).padStart(2, '0') + ':00';
   for (const off of ['-05:00', '-04:00']) { const t = Date.parse(iso + off); const e = C.etParts(t); if (e.d === d && e.hm === hm) return t } return Date.parse(iso + '-05:00') }
 function lastSession(now) { const e = C.etParts(now); let d = e.d; const close = C.isHalfDay(d) ? 1315 : 1615; if (!C.isTradingDay(d) || e.hm < close) d = C.ymdAdd(d, -1); while (!C.isTradingDay(d)) d = C.ymdAdd(d, -1); return d }
@@ -13,16 +14,17 @@ function tdBetween(a, b) { let n = 0; for (let d = C.ymdAdd(a, 1); d <= b; d = C
 function run(now) {
   now = now || Date.now(); const issues = [], items = [], ls = lastSession(now);
   const add = (area, name, ok, detail, action) => { items.push({ area, name, ok, detail: detail || '' }); if (!ok) issues.push({ area, name, detail: detail || '', action: action || '' }) };
-  /* scheduled updates: every weekday slot since the cutover should have an archived brief within an hour */
+  /* scheduled updates: every slot since the cutover should have an archived brief within an hour */
   let idx = []; try { idx = rd(path.join(R, 'archive', 'index.json')) } catch (e) { }
   const briefs = idx.filter(e => e.kind === 'brief').map(e => etMs(+e.date.replace(/-/g, ''), +e.time));
-  const missed = []; for (let k = 0; k < 8; k++) { const d = C.ymdAdd(C.etParts(now).d, -k), w = C.ymdDow(d); if (w > 4) continue;
-    SLOTS.forEach(s => { const t = etMs(d, s); if (t < CUTOVER || t + 75 * 60e3 > now) return; if (!briefs.some(b => b >= t - 5 * 60e3 && b <= t + 60 * 60e3)) missed.push(d + ' ' + s) }) }
+  const missed = []; for (let k = 0; k < 8; k++) { const d = C.ymdAdd(C.etParts(now).d, -k), w = C.ymdDow(d);
+    C.runSlots(d).forEach(s => { const t = etMs(d, s); if (t < CUTOVER || (w > 4 && t < WCUT) || t + 75 * 60e3 > now) return; if (!briefs.some(b => b >= t - 5 * 60e3 && b <= t + 60 * 60e3)) missed.push(d + ' ' + s) }) }
   add('updates', 'Scheduled updates', !missed.length, missed.length ? missed.length + ' missed: ' + missed.slice(0, 4).map(x => { const [d, s] = x.split(' '); return String(d).slice(4, 6) + '/' + String(d).slice(6) + ' ' + (Math.floor(s / 100) % 12 || 12) + ':' + String(s % 100).padStart(2, '0') + (s < 1200 ? 'am' : 'pm') }).join(', ') : 'every slot published',
     'Nothing to backfill for a missed brief; the next run publishes a current one. If several are missed in a row, check the scheduled task in Claude.');
   let B = null; try { B = rd(path.join(R, 'brief.json')) } catch (e) { }
-  const bt = B ? Date.parse(B.updated) : 0, ageH = (now - bt) / 36e5;
-  add('updates', 'Brief freshness', !!B && ageH < 6.5, B ? 'published ' + B.updatedLabel + ', ' + ageH.toFixed(1) + ' hours ago' : 'brief.json unreadable', 'The next scheduled run rewrites it.');
+  /* fresh means published at or after the latest slot that should have run (45 minutes of slack), the same rule as the page */
+  const bt = B ? Date.parse(B.updated) : 0, ageH = (now - bt) / 36e5, due = C.dueRun(now, 45), onTime = !!B && (!due || bt >= due - 20 * 60e3);
+  add('updates', 'Brief freshness', onTime, B ? 'published ' + B.updatedLabel + ', ' + ageH.toFixed(1) + ' hours ago' + (onTime ? '' : ', a scheduled update is missing') : 'brief.json unreadable', 'The next scheduled run rewrites it.');
   (B && B.gaps || []).forEach(g => add('integrations', 'Brief section ' + g[0], false, g[1], 'Fill it in the next run if the source is reachable.'));
   if (B && /unusual whales/i.test(JSON.stringify(B.gaps || []))) add('integrations', 'Unusual Whales tools', false, 'reported unavailable by the last run', 'Check the connector in Claude.');
   /* recaps: every completed session since the first archived recap */

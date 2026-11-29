@@ -253,7 +253,7 @@ const rc = series(cl.map((v, q) => v)); rc.breaks = [rc.d[26]]; rc.sym = 'T'; co
   ok(w && w.outlook.levels && w.outlook.levels.bull === 7201.09 && /quoted/.test(w.outlook.source), 'the Wednesday outlook levels are the ones quoted from the original, labeled as quoted');
   ok(w && Object.values(w.fwd.SPY).every(v => v === null || Number.isFinite(v)), 'later performance is a number or pending, never invented');
   const Hh = require('../tools/health.js'), mon = Hh.run(Date.parse('2026-11-30T23:00:00Z'));
-  ok(!mon.ok && mon.issues.some(i => i.name === 'Scheduled updates') && mon.issues.some(i => i.name === 'Recap tab') && mon.issues.some(i => /^Daily SPY/.test(i.name)), 'health catches missed runs, a missing recap and stale data on a later Monday');
+  ok(!mon.ok && mon.issues.some(i => i.name === 'Scheduled updates') && mon.issues.some(i => i.name === 'Recap tab') && mon.issues.some(i => /^Daily /.test(i.name)), 'health catches missed runs, a missing recap and stale data on a later Monday');
   ok(Hh.lastSession(Date.parse('2026-11-27T17:00:00Z')) === 20261125 && Hh.lastSession(Date.parse('2026-11-27T18:30:00Z')) === 20261127, 'the last completed session respects the 1pm half day close');
   Hh.run();
 }
@@ -267,6 +267,19 @@ const rc = series(cl.map((v, q) => v)); rc.breaks = [rc.d[26]]; rc.sym = 'T'; co
   ok(r2.left === 2 && r2.normal === 2, 'a normal week has two sessions left after Wednesday');
   ok(C.sameNumbers('S&P +1.73% and Nasdaq +2.35% at 5:43am', 'S&P futures +1.73%, Nasdaq 100 +2.35%') === 2, 'repeated figures are detected');
   ok(C.sameNumbers('S&P +1.73%', 'Brent $97.62, WTI $86.05') === 0, 'different figures are not');
+}
+
+/* one schedule for the page, health and the session picker, weekends included */
+{
+  const et = x => C.etParts(x), at = (iso) => Date.parse(iso);
+  ok(C.runSlots(20261130).length === 6 && C.runSlots(20261128).join() === '912' && C.runSlots(20261129).join() === '912,2012', 'six weekday slots, Saturday morning, Sunday morning and evening');
+  ok(et(C.dueRun(at('2026-11-29T15:56:00Z'), 45)).hm === 912 && et(C.dueRun(at('2026-11-29T15:56:00Z'), 45)).d === 20261129, 'Sunday late morning: the Sunday 9:12am run is due');
+  ok(et(C.nextRunAt(at('2026-11-29T15:56:00Z'))).hm === 2012, 'next run on Sunday is 8:12pm after futures reopen');
+  ok(et(C.nextRunAt(at('2026-11-30T01:30:00Z'))).d === 20261130 && et(C.nextRunAt(at('2026-11-30T01:30:00Z'))).hm === 712, 'after Sunday evening the next run is Monday 7:12am');
+  ok(et(C.dueRun(at('2026-07-04T13:00:00Z'), 45)).d === 20260703, 'Saturday before 9:57am: Friday 8:12pm is still the latest due run');
+  ok(C.etAt(20260706, 912) === at('2026-07-06T13:12:00Z') && C.etAt(20261130, 912) === at('2026-11-30T14:12:00Z'), 'ET wall clock converts in summer and winter');
+  const { execFileSync } = require('child_process'), row = iso => JSON.parse(execFileSync('node', [require('path').join(__dirname, '..', 'tools', 'session.js'), iso])).row;
+  ok(row('2026-11-28T14:15:00Z') === 'Weekend' && row('2026-11-28T18:15:00Z') === 'Skip' && row('2026-11-30T01:15:00Z') === 'Sunday evening' && row('2026-11-29T21:15:00Z') === 'Skip', 'weekend rows and skipped weekend starts');
 }
 
 console.log(fails ? fails + ' of ' + n + ' failed' : 'all ' + n + ' passed'); process.exit(fails ? 1 : 0);

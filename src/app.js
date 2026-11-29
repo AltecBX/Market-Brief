@@ -168,11 +168,7 @@ function renderStatus() {
 function lastCloseMs(ms) { for (var i = 0; i < 10; i++) { var p = et(ms - i * 864e5); if (!isTradingDay(p)) continue; var t = etMs(p.y, p.m, p.d, HALF[p.key] ? 13 : 16, 0); if (t <= ms) return t } return null }
 /* Freshness: 'session' means the data must come from the latest completed cash session. A number means hours. */
 /* the most recent scheduled update that should have published by now (45 minutes of slack) */
-function dueRunMs(now) {
-  var e = CORE.etParts(now), d = e.d;
-  for (var k = 0; k < 10; k++, d = CORE.ymdAdd(d, -1)) { if (CORE.ymdDow(d) > 4) continue; for (var i = SLOTS.length - 1; i >= 0; i--) { var t = etMs(Math.floor(d / 1e4), Math.floor(d / 100) % 100, d % 100, Math.floor(SLOTS[i] / 100), SLOTS[i] % 100); if (t + 45 * 60e3 <= now) return t } }
-  return null;
-}
+function dueRunMs(now) { return CORE.dueRun(now, 45) }
 function freshness(ts, rule) {
   var t = ts ? new Date(ts).getTime() : NaN; if (!isFinite(t)) return { ok: false, txt: 'time unknown' };
   if (rule === 'slot') { var due = dueRunMs(Date.now()); return { ok: !due || t >= due - 20 * 60e3, txt: tET(t, true) + (due && t < due - 20 * 60e3 ? ', the ' + tET(due, true) + ' update is missing' : '') } }
@@ -402,12 +398,10 @@ function renderOpt(spx) {
   $('gxrows').innerHTML = (O.gex || []).map(function (g) { var tag = (O.levels || []).filter(function (l) { var best = O.gex.reduce(function (a, x) { return Math.abs(x[0] - l[1]) < Math.abs(a[0] - l[1]) ? x : a }); return best[0] === g[0] && Math.abs(l[1] - g[0]) < 15 }).map(function (l) { return l[0] }).join(', '); return '<div class="gx' + (g[0] === near ? ' near' : '') + '"><span class="num"><b>' + f(g[0], 0) + '</b></span><span class="gb"><i style="width:' + (g[1] / mx * 100) + '%;background:var(--gfill)"></i><i style="width:' + (-g[2] / mx * 100) + '%;background:var(--rfill)"></i></span><span class="lb">' + esc(tag) + '</span></div>' }).join('');
   $('lvchips').innerHTML = (O.levels || []).map(function (l) { return '<span class="pill ' + ({ r: 'r', g: 'g', a: 'a' }[l[2]] || 'b') + '">' + esc(l[0]) + ' ' + f(l[1], 0) + '</span>' }).join('');
 }
-/* the scheduled update times (ET, weekdays), the same list as tools/health.js */
-var SLOTS = [712, 912, 1312, 1512, 1612, 2012];
+/* the next scheduled update, from the shared schedule in core (weekday slots plus weekend runs) */
 function nextRun(now) {
-  var e = CORE.etParts(now || Date.now()), d = e.d, lab = function (hm) { var h = Math.floor(hm / 100), m = hm % 100; return (h % 12 || 12) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? 'am' : 'pm') };
-  if (CORE.ymdDow(d) < 5) for (var i = 0; i < SLOTS.length; i++) if (e.hm < SLOTS[i]) return lab(SLOTS[i]);
-  do { d = CORE.ymdAdd(d, 1) } while (CORE.ymdDow(d) > 4); return CORE.dayName(d) + ' ' + lab(SLOTS[0]);
+  now = now || Date.now(); var t = CORE.nextRunAt(now); if (!t) return ''; var e = CORE.etParts(t), h = Math.floor(e.hm / 100), m = e.hm % 100, lab = (h % 12 || 12) + ':' + (m < 10 ? '0' : '') + m + (h < 12 ? 'am' : 'pm');
+  return (e.d === CORE.etParts(now).d ? '' : CORE.dayName(e.d) + ' ') + lab;
 }
 function allLevels() {
   var O = B.opt, L = [];

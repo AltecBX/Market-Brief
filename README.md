@@ -44,22 +44,26 @@ On iPhone: open the link in Safari, tap Share, then Add to Home Screen. It opens
 |---|---|---|
 | Live prices, chart, breadth, regime, levels | Hyperliquid perps (the feed Liquid uses), websocket stream with a REST refresh | Streaming, REST every 15 seconds |
 | Live wire | Unusual Whales news API, filtered in the page | Every 60 seconds |
-| Headline, top 3, drivers, risks, scenarios, picks, calendar, cash closes | Claude scheduled task, from cited sources | 6 times a weekday |
-| Options map, expected moves, VIX curves | Unusual Whales and Cboe data, via the scheduled task | 6 times a weekday |
+| Headline, top 3, drivers, risks, scenarios, picks, calendar, cash closes | Claude scheduled task, from cited sources | 6 times a weekday, 3 on weekends |
+| Options map, expected moves, VIX curves | Unusual Whales and Cboe data, via the scheduled task | 6 times a weekday (kept from Friday on weekends) |
 | History engine, VIX percentile | Cboe and FRED daily history, Unusual Whales daily bars | After each close |
 
 Rules the page follows: every number shows its comparison basis and time. A price older than 45 seconds is marked stale, never shown as live. If a feed fails, the last good reading stays and is marked stale. Prices that a basis cannot supply show n/a instead of a substitute. Options exposure is an estimate from open interest, not verified dealer positions. A live VIX is not available on this page; it shows the last close.
 
 ## Schedule
-One scheduled task in Claude, **Market Brief updates**, runs weekdays (ET):
-| Starts | Ready about | Leads with |
-|---|---|---|
-| 7:02am | 7:15am | Overnight futures, Asia, Europe, today's data |
-| 9:02am | 9:15am | Futures vs the close, 8:30 data, what to watch at the open |
-| 12:02pm | 12:15pm | What the morning did and why |
-| 3:02pm | 3:15pm | Afternoon moves and setup into the close |
-| 4:02pm | 4:15pm | Close recap, plus the recap tab |
-| 8:02pm | 8:15pm | After hours earnings, futures, Asia open |
+One scheduled task in Claude, **Market Brief updates**, starts at the same six times every day (ET). `tools/session.js` picks the row from the NYSE calendar; on weekends three runs publish and the rest stop at once:
+| Starts | Ready about | Row | Leads with |
+|---|---|---|---|
+| 7:12am | 7:25am | Morning | Overnight futures, Asia, Europe, today's data |
+| 9:12am | 9:25am | Pre open | Futures vs the close, 8:30 data, what to watch at the open |
+| 1:12pm | 1:25pm | Midday (Close on 1pm half days) | What the morning did and why |
+| 3:12pm | 3:25pm | Afternoon | Afternoon moves and setup into the close |
+| 4:12pm | 4:25pm | Close | Close brief and the daily recap |
+| 8:12pm | 8:25pm | Evening | After hours earnings, futures, Asia open |
+| Sat and Sun 9:12am | 9:25am | Weekend | News since the last close: Friday evening regulator actions such as bank closures, policy, geopolitics, deals |
+| Sun 8:12pm | 8:25pm | Sunday evening | Futures reopen at 6pm, Asia open, the week ahead |
+
+Every run checks for bank failures and regulator actions (the FDIC failed bank list) along with the usual news filter. The footer shows the next update from the same schedule (`runSlots` in `src/core.js`), and the Brief pill turns amber when a scheduled update is missing.
 
 An open page picks up a new update within 5 minutes. No phone notifications are sent.
 

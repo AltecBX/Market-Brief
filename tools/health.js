@@ -5,8 +5,8 @@
    audit); the rest is listed with the action the next scheduled run must take, and the page shows anything unresolved. */
 const fs = require('fs'), path = require('path'), C = require('../src/core.js');
 const R = path.join(__dirname, '..'), D = path.join(R, 'data'), rd = p => JSON.parse(fs.readFileSync(p));
-/* slots come from core (weekdays plus weekend runs); weekend runs started Nov 29 2026 */
-const CUTOVER = Date.parse('2026-11-27T09:12:00-05:00'), WCUT = Date.parse('2026-11-29T12:00:00-05:00');
+/* slots come from core (weekdays plus weekend runs); weekend runs were switched on at 10:54pm Nov 29 2026 */
+const CUTOVER = Date.parse('2026-11-27T09:12:00-05:00'), WCUT = Date.parse('2026-11-29T23:00:00-05:00');
 function etMs(d, hm) { const s = String(d), iso = s.slice(0, 4) + '-' + s.slice(4, 6) + '-' + s.slice(6, 8) + 'T' + String(Math.floor(hm / 100)).padStart(2, '0') + ':' + String(hm % 100).padStart(2, '0') + ':00';
   for (const off of ['-05:00', '-04:00']) { const t = Date.parse(iso + off); const e = C.etParts(t); if (e.d === d && e.hm === hm) return t } return Date.parse(iso + '-05:00') }
 function lastSession(now) { const e = C.etParts(now); let d = e.d; const close = C.isHalfDay(d) ? 1315 : 1615; if (!C.isTradingDay(d) || e.hm < close) d = C.ymdAdd(d, -1); while (!C.isTradingDay(d)) d = C.ymdAdd(d, -1); return d }

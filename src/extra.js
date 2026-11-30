@@ -327,24 +327,26 @@ function renderDecision() {
   var miss = function (k) { return '\u0001' + (GP[k] ? esc(GP[k]) : '') };
   /* material moves against the brief's call also invalidate it */
   var fdir = B.forecast && B.forecast.dir; mats.forEach(function (m) { if (fdir && m.z >= 2 && /SPY|SPX|QQQ|NDX/.test(m.lbl || '') && ((fdir === 'up' && m.mv < 0) || (fdir === 'down' && m.mv > 0))) inv.push('Material headline moved ' + esc(m.lbl) + ' ' + sg(m.mv) + ' against the brief\'s ' + fdir + ' call: "' + esc(m.h) + '".') });
-  var hap = D && D.happened ? D.happened : (B.lede || B.headline || ''); row('What happened', lite(hap));
+  /* prose answers read one sentence per line */
+  var lines = function (t) { return CORE.sentences(t).map(function (x) { return '<div class="ln">' + lite(x) + '</div>' }).join('') };
+  var hap = D && D.happened ? D.happened : (B.lede || B.headline || ''); row('What happened', lines(hap));
   /* without a sourced cause, fall back to the top development only when it adds something the first row did not already say */
   var t0 = B.top3 && B.top3[0], dup = t0 && CORE.sameNumbers ? CORE.sameNumbers(hap, t0[1]) >= 2 : false;
-  row('What caused it', D && D.cause ? lite(D.cause) + (D.causeSrc ? ' <a href="' + esc(D.causeSrc) + '" target="_blank" rel="noopener noreferrer">source</a>' : '') : (t0 && !dup ? '<b>' + lite(t0[0]) + '.</b> ' + lite(t0[1]) : miss('daily')));
+  row('What caused it', D && D.cause ? lines(D.cause) + (D.causeSrc ? ' <a href="' + esc(D.causeSrc) + '" target="_blank" rel="noopener noreferrer">source</a>' : '') : (t0 && !dup ? '<b>' + lite(t0[0]) + '.</b> ' + lite(t0[1]) : miss('daily')));
   var chg = s ? 'S&amp;P perp ' + f(s, 0) + ': ' + sg((s / ((B.base.perp && B.base.perp['xyz:SP500']) || B.base.spx) - 1) * 100) + ' vs the ' + esc(B.base.label || 'last close') + (PUB ? ', ' + sg((s / PUB.px - 1) * 100) + ' since this brief' : '') + '.' : 'Live prices unavailable right now.';
-  row('Since this brief', (inv.length ? '<b class="dn">' + inv[0] + '</b> ' : '') + (D && D.since ? lite(D.since) + ' ' : '') + '<span class="k">' + chg + '</span>');
+  row('Since this brief', (inv.length ? '<b class="dn">' + inv[0] + '</b> ' : '') + (D && D.since ? lines(D.since) : '') + '<div class="ln k">' + chg + '</div>');
   if (mats.length) row('Material developments', mats.map(function (m) { return '<b>' + esc(m.t) + '</b> ' + (m.src ? '<a href="' + esc(m.src) + '" target="_blank" rel="noopener noreferrer">' + esc(m.h) + '</a>' : esc(m.h)) + (m.txt ? ' <span class="k">' + (m.brief ? lite(m.txt) : m.txt) + '</span>' : '') }).join('<br>'));
   /* with a daily block, its own list is the answer (empty means nothing was released); the priced table is only a fallback for briefs without one */
   var ex = D ? (D.expected || []) : ((B.priced && B.priced.data) || []).filter(function (r) { return r[4] }).map(function (r) { return [r[0], r[2], r[4], ''] });
   row('Expected vs actual', ex.length ? ex.slice(0, 4).map(function (r) { return esc(r[0]) + ': expected ' + esc(r[1]) + ', actual <b>' + esc(r[2]) + '</b>' }).join('<br>') : (D ? 'Nothing released since the previous brief.' : miss('daily')), 'x2');
   var af = D && D.affected && D.affected.length ? D.affected.map(function (r) { return '<span class="' + (r[1] === 'up' ? 'up' : r[1] === 'down' ? 'dn' : '') + '">' + esc(r[0]) + '</span> ' + lite(r[2]) }) : (B.stories || []).slice(0, 3).map(function (x) { return esc(x.assets) + ': ' + lite(x.h) });
   row('Stocks and sectors affected', af.length ? af.join('<br>') : miss('daily'), 'x2');
-  var pr = D && D.priced ? lite(D.priced) : '', e0 = B.opt.em && B.opt.em[0], emTxt = '';
+  var pr = D && D.priced ? lines(D.priced) : '', e0 = B.opt.em && B.opt.em[0], emTxt = '';
   if (e0) { var u = s && fresh('xyz:SP500') ? CORE.emUsed(B.opt.base, e0[1], s) : null; emTxt = 'Options priced ±' + e0[1].toFixed(2) + '% to ' + esc(e0[2]) + ' from the ' + esc(B.opt.asof || 'last close') + (u ? '; the S&amp;P perp has used <b class="' + (Math.abs(u.used) > 100 ? 'dn' : '') + '">' + Math.abs(u.used).toFixed(0) + '%</b> of the ' + (u.used >= 0 ? 'up' : 'down') + ' move' + (Math.abs(u.used) > 100 ? ', already outside it' : '') : '') + '.' }
-  row('Already priced in', (pr ? pr + (emTxt ? '<div class="k">' + emTxt + '</div>' : '') : emTxt) || miss('priced'), 'x2');
+  row('Already priced in', (pr ? pr + (emTxt ? '<div class="ln k">' + emTxt + '</div>' : '') : emTxt) || miss('priced'), 'x2');
   var cat = D && D.catalysts && D.catalysts.length ? D.catalysts.map(function (c) { return '<b>' + esc(c[0]) + '</b> ' + lite(c[1]) + (c[2] ? ' <span class="k">' + lite(c[2]) + '</span>' : '') }) : (B.events7 || []).filter(function (e) { return e[3] >= 3 }).slice(0, 3).map(function (e) { return '<b>' + esc(CORE.isoDay(e[0]) + ' ' + e[1]) + '</b> ' + esc(e[2]) });
   row('Next catalysts', cat.length ? cat.slice(0, 3).join('<br>') : miss('events7'));
-  var sc = s ? scenarioNow(s) : {}; row('What would invalidate the outlook', D && D.invalid ? lite(D.invalid) : (sc.inval ? lite(sc.inval) : miss('daily')));
+  var sc = s ? scenarioNow(s) : {}; row('What would invalidate the outlook', D && D.invalid ? lines(D.invalid) : (sc.inval ? lines(sc.inval) : miss('daily')));
   var rk = (B.risks || []).slice(0, 2); row('Main risks', rk.length ? rk.map(function (r) { return '<b>' + esc(r[0]) + '</b> ' + lite(r[1]) }).join('<br>') : miss('risks'));
   /* research: only promoted signals */
   var nx = [], ev = [];

@@ -453,6 +453,21 @@ var STUDIES = [
   /* the latest slot that should have published by now (slack in minutes), and the next slot to come */
   function dueRun(now, slack) { var d = etParts(now).d; for (var k = 0; k < 10; k++, d = ymdAdd(d, -1)) { var S = runSlots(d); for (var i = S.length - 1; i >= 0; i--) { var t = etAt(d, S[i]); if (t + (slack == null ? 45 : slack) * 60e3 <= now) return t } } return null }
   function nextRunAt(now) { var d = etParts(now).d; for (var k = 0; k < 10; k++, d = ymdAdd(d, 1)) { var S = runSlots(d); for (var i = 0; i < S.length; i++) { var t = etAt(d, S[i]); if (t > now) return t } } return null }
+  /* split prose into sentences, one per line on the page; a period after an abbreviation (U.S., vs., Inc., Nov.) or inside a number does not end a sentence */
+  var ABBR = /(^|[\s(])(u\.s|u\.k|e\.u|vs|inc|corp|co|ltd|jr|sr|mr|ms|dr|st|no|approx|est|e\.g|i\.e|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|[a-z])$/i;
+  function sentences(s) {
+    s = String(s || '').trim(); var out = [], start = 0;
+    for (var i = 0; i < s.length; i++) {
+      var c = s.charAt(i); if (c !== '.' && c !== '!' && c !== '?') continue;
+      var j = i + 1; while (j < s.length && /["')\]]/.test(s.charAt(j))) j++;
+      if (j >= s.length || !/\s/.test(s.charAt(j))) continue;
+      var k = j; while (k < s.length && /\s/.test(s.charAt(k))) k++;
+      if (k >= s.length || !/[A-Z0-9"(\u201c]/.test(s.charAt(k))) continue;
+      if (c === '.' && ABBR.test(s.slice(start, i))) continue;
+      out.push(s.slice(start, j).trim()); start = k; i = k - 1;
+    }
+    var rest = s.slice(start).trim(); if (rest) out.push(rest); return out;
+  }
   /* how many decimal or percent figures two texts share (used to skip a fallback line that repeats the line above it) */
   function sameNumbers(a, b) { var tok = function (s) { return (String(s || '').replace(/<[^>]+>/g, '').match(/\d[\d,]*\.\d+%?|\d[\d,]*%/g) || []).map(function (x) { return x.replace(/,/g, '') }) }, A = tok(a), n = 0; tok(b).forEach(function (x) { if (A.indexOf(x) >= 0) n++ }); return n }
   var DNAMES = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], MNAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -488,6 +503,6 @@ var STUDIES = [
     return { z: z, material: (s >= 6 && z >= 2) || z >= 3 };
   }
 
-  return { etAt: etAt, runSlots: runSlots, dueRun: dueRun, nextRunAt: nextRunAt, sameNumbers: sameNumbers, isoDay: isoDay, dayName: dayName, restOfWeek: restOfWeek, materiality: materiality, iSession: iSession, isTradingDay: isTradingDay, isHalfDay: isHalfDay, weekDays: weekDays, weekComplete: weekComplete, ymdAdd: ymdAdd, calendarCovered: calendarCovered, etParts: etParts, to30: to30, uwBars: uwBars, OUT2: OUT2, WFEAT: WFEAT, wkey: wkey, weeksOf: weeksOf, wstate: wstate, wctx: wctx, wpred: wpred, iDayCtx: iDayCtx, iCumv: iCumv, ymdDow: ymdDow, recovery2: recovery2, IFEAT: IFEAT, INAMES: INAMES, ifeat: ifeat, iout: iout, mlPredict: mlPredict, qLookup: qLookup, freqKey: freqKey, blockBoot: blockBoot, kaplanMeier: kaplanMeier, sigm: sigm, dayState: dayState, dayOutcome: dayOutcome, IKEYS: IKEYS, OUT: OUT, intradayPredict: intradayPredict, brierSkill: brierSkill, recovery: recovery, optionStrategies: optionStrategies, pickDelta: pickDelta, STUDIES: STUDIES, sg: sg, isNum: isNum, median: median, mean: mean, sd: sd, stats: stats, wilson: wilson, pMean: pMean, pProp: pProp, pearson: pearson, ncdf: ncdf, HZ: HZ, runStudy: runStudy, summarize: summarize, walkForward: walkForward, completed: completed, pivots: pivots, vwap: vwap, swing: swing, structure: structure, classify: classify, exhaustion: exhaustion, emRange: emRange, emUsed: emUsed, impactCalc: impactCalc, scoreForecasts: scoreForecasts, FEAT: FEAT, features: features, neighbors: neighbors, fwdRet: fwdRet };
+  return { sentences: sentences, etAt: etAt, runSlots: runSlots, dueRun: dueRun, nextRunAt: nextRunAt, sameNumbers: sameNumbers, isoDay: isoDay, dayName: dayName, restOfWeek: restOfWeek, materiality: materiality, iSession: iSession, isTradingDay: isTradingDay, isHalfDay: isHalfDay, weekDays: weekDays, weekComplete: weekComplete, ymdAdd: ymdAdd, calendarCovered: calendarCovered, etParts: etParts, to30: to30, uwBars: uwBars, OUT2: OUT2, WFEAT: WFEAT, wkey: wkey, weeksOf: weeksOf, wstate: wstate, wctx: wctx, wpred: wpred, iDayCtx: iDayCtx, iCumv: iCumv, ymdDow: ymdDow, recovery2: recovery2, IFEAT: IFEAT, INAMES: INAMES, ifeat: ifeat, iout: iout, mlPredict: mlPredict, qLookup: qLookup, freqKey: freqKey, blockBoot: blockBoot, kaplanMeier: kaplanMeier, sigm: sigm, dayState: dayState, dayOutcome: dayOutcome, IKEYS: IKEYS, OUT: OUT, intradayPredict: intradayPredict, brierSkill: brierSkill, recovery: recovery, optionStrategies: optionStrategies, pickDelta: pickDelta, STUDIES: STUDIES, sg: sg, isNum: isNum, median: median, mean: mean, sd: sd, stats: stats, wilson: wilson, pMean: pMean, pProp: pProp, pearson: pearson, ncdf: ncdf, HZ: HZ, runStudy: runStudy, summarize: summarize, walkForward: walkForward, completed: completed, pivots: pivots, vwap: vwap, swing: swing, structure: structure, classify: classify, exhaustion: exhaustion, emRange: emRange, emUsed: emUsed, impactCalc: impactCalc, scoreForecasts: scoreForecasts, FEAT: FEAT, features: features, neighbors: neighbors, fwdRet: fwdRet };
 })();
 if (typeof module !== 'undefined') module.exports = CORE;

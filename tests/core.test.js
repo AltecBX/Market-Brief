@@ -282,4 +282,11 @@ const rc = series(cl.map((v, q) => v)); rc.breaks = [rc.d[26]]; rc.sym = 'T'; co
   ok(row('2026-11-28T14:15:00Z') === 'Weekend' && row('2026-11-28T18:15:00Z') === 'Skip' && row('2026-11-30T01:15:00Z') === 'Sunday evening' && row('2026-11-29T21:15:00Z') === 'Skip', 'weekend rows and skipped weekend starts');
 }
 
+/* Briefing prose reads one sentence per line */
+{
+  const s = C.sentences("The perp is +0.5%. Futures were +1.0% at 12:46 GMT; Nvidia fell to 147.1. The U.S. 10 year is 4.9% vs. 4.8% on Nov. 27.");
+  ok(s.length === 3 && s[0] === 'The perp is +0.5%.' && s[2].startsWith('The U.S. 10 year'), 'sentences split at sentence ends, not at decimals or abbreviations');
+  ok(C.sentences('').length === 0 && C.sentences('One line, no period').length === 1, 'empty and single sentence text');
+}
+
 console.log(fails ? fails + ' of ' + n + ' failed' : 'all ' + n + ' passed'); process.exit(fails ? 1 : 0);

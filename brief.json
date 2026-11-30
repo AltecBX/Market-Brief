@@ -1,167 +1,171 @@
 {
- "updated": "2026-11-29T11:03:00-05:00",
- "updatedLabel": "Sun 11:03am ET",
- "next": "Sun 8:12pm",
- "kicker": "WEEKEND BRIEF · MARKETS CLOSED · FUTURES REOPEN 6:00PM ET",
- "headline": "Biggest US bank failure since 2024 came after Friday's close; perps hold the week's gains.",
- "lede": "Regulators closed United Fidelity Bank of Evansville, Indiana, Friday evening: $5.9B in assets, taken over by First Citizens, the 7th US bank failure of 2026 (FDIC, NPR). Markets have not traded since; the S&P perp is 7,336, +0.4% vs Friday's 1pm level.",
+ "updated": "2026-11-30T07:30:00-05:00",
+ "updatedLabel": "Mon 7:30am ET",
+ "next": "9:12am",
+ "kicker": "MORNING BRIEF · MON NOV 30 · MONTH END · CHICAGO PMI 9:45AM",
+ "headline": "Futures extend the rebound as Asia's memory chips soar; Nvidia slips before Huang's hearings.",
+ "lede": "S&P futures +0.5% and Nasdaq 100 futures +0.9% at 5:40am (Newsquawk) after the Kospi closed +6.21% with SK hynix +11.44% and Kioxia +12.38% (TradingKey). Nvidia is down about 1% premarket ahead of Huang's appearances before Congress on Tuesday and Thursday (Forbes).",
  "pills": [
   [
-   "r",
-   "Bank failure: United Fidelity, $5.9B"
-  ],
-  [
-   "b",
-   "7th US bank failure of 2026"
+   "g",
+   "S&P fut +0.5% · NQ +0.9%"
   ],
   [
    "g",
-   "S&P perp +0.4% vs Fri 1pm"
+   "Kospi +6.2% · Nikkei +2.3%"
+  ],
+  [
+   "g",
+   "SK hynix +11% · Kioxia +12%"
+  ],
+  [
+   "r",
+   "Nvidia −1% pre, Huang hearings"
   ],
   [
    "a",
-   "FDIC fund cost $1.83B, 31% of assets"
+   "OPEC+ holds Q1, defers 2027 quotas"
   ],
   [
-   "b",
-   "OPEC+ set to hold quotas through Q1 2027"
-  ],
-  [
-   "b",
-   "Futures reopen 6:00pm"
+   "r",
+   "Dec 9 hike fully priced"
   ]
  ],
  "drivers": [
   [
    "g",
-   "MEMORY LEADS THE BOUNCE",
-   "Cash closes: Sandisk +15.96%, Micron +7.60%, WDC +7.22%, SOXX +4.76%, SMH +4.17%. Reuters: investors flocked back to hard hit AI shares; one strategist called the market oversold."
+   "MEMORY RALLY GOES GLOBAL",
+   "Kospi +6.21% to 5,221.17, SK hynix +11.44%, Samsung +7.04%, Kioxia +12.38% (TradingKey). Premarket: Micron +4.1% to $673.35, Sandisk +6.1% to $90.55 (Forbes)."
   ],
   [
    "a",
-   "NVIDIA LAGS",
-   "Nvidia +0.80% to $150.49 after opening near +2% (Yahoo). FT reported Thursday that Nvidia told server makers to halt AI server shipments to four Southeast Asian countries."
+   "NVIDIA UNDER SCRUTINY",
+   "Nvidia −1% premarket to $149.03 (Forbes). Huang meets three House committees behind closed doors Tuesday and testifies at Senate Banking Thursday (Forbes)."
   ],
   [
    "r",
-   "HIKE STILL PRICED",
-   "Reuters: traders almost fully price a December hike after Q3 GDP was revised to 4.3%. AP: the 10 year rose to 4.94% from 4.85% late Wednesday."
+   "HIKE PRICED, DOLLAR FIRM",
+   "Money markets fully price a Dec 9 hike (Reuters via PiQ). The 10 year is 4.928% and the dollar index +0.3% to 104.31 at 5:40am (Newsquawk)."
   ],
   [
-   "g",
-   "BROAD BUT THIN",
-   "AP: about 4 of every 5 S&P 500 stocks rose and all 11 SPDR sector ETFs gained, led by tech XLK +2.80%. Reuters: volumes were thin after Thanksgiving."
+   "a",
+   "BANKS FACE FIRST TEST",
+   "United Fidelity ($5.9B assets) failed after Friday's close; regional banks and First Citizens trade for the first time at 9:30am. No other failure found in this morning's news."
   ]
  ],
  "picks": [
   [
-   "Sun 11:03am",
+   "7:23am",
    "FUT",
    "up",
-   "Perps since Friday's 1pm close: S&P 7,336 (+0.4%), Nasdaq 100 +0.5%, Micron +1.5%, Sandisk +3.9%. Thin weekend trading; futures reopen 6:00pm."
+   "Perps: S&P 7,327, +0.4% vs Friday's 7,298 cash close; Nasdaq 100 +0.7%; Micron +4.2%, Sandisk +7.2%, Nvidia −2.0% vs Friday's closes."
   ],
   [
-   "Sun",
-   "OIL",
-   "",
-   "OPEC+ has an agreement in principle to keep quotas unchanged through Q1 2027, per delegates (Bloomberg). Formal decision pending."
-  ],
-  [
-   "Sat 12:30pm",
-   "BANKS",
-   "dn",
-   "AP: United Fidelity's seizure is the largest US bank failure in more than two years; its 22 branches reopen as First Citizens by Monday (CNBC)."
-  ],
-  [
-   "Fri evening",
-   "BANKS",
-   "dn",
-   "The OCC closed United Fidelity Bank ($5.9B assets) after the 1pm close; First Citizens assumed substantially all deposits and assets. FDIC fund cost $1.83B. The 7th US bank failure of 2026."
-  ],
-  [
-   "Fri 8:14pm",
-   "FUT",
-   "dn",
-   "Perps since the 1pm close: S&P perp 7,290.95 vs 7,305.5 (−0.2%), Nasdaq 100 perp −0.3%, Nvidia −1.7%, Micron −1.8%, SK hynix −1.6%. No source explains the drift. Futures reopen Sunday 6:00pm."
-  ],
-  [
-   "Fri 4:14pm",
-   "FUT",
-   "",
-   "Perps at 4:14pm: S&P perp 7,307.5, Nvidia perp 149.95. Little changed from the 1pm close."
-  ],
-  [
-   "Fri 2:00pm",
-   "MACRO",
-   "dn",
-   "Bonds closed: AP has the 10 year at 4.94% from 4.85% late Wednesday. Trading Economics: haven demand eased as tech rebounded and a December hike is priced."
-  ],
-  [
-   "Fri 1:15pm",
+   "5:40am",
    "FUT",
    "up",
-   "VIX closed at 23.81, −2.99 (−11.2%) per Yahoo; down about 34% on the week from 35.89 on Nov 20 (Glass Desk)."
+   "Newsquawk: ES +0.5%, NQ +0.9%, Dow futures +0.2%. Stoxx 600 +0.2%, DAX +0.1%; US 10 year 4.928%, dollar index +0.3%."
   ],
   [
-   "Fri 1:00pm",
-   "FUT",
-   "up",
-   "Week: S&P +5.6%, its strongest since April 2025 (AP); Nasdaq +6.68%, Dow +5.47% (Glass Desk)."
-  ],
-  [
-   "Sun",
-   "OIL",
-   "",
-   "OPEC+ meets Sunday; Reuters reported it is expected to keep output targets unchanged through at least Q1 2027, not yet final (via Eurasia Business News). Known."
-  ],
-  [
-   "Fri 1:00pm",
-   "FUT",
-   "up",
-   "Close: S&P 7,298.34 (+1.61%), Nasdaq 24,129.50 (+2.31%), Dow 50,780.64 (+1.19%), per Reuters. All three posted weekly gains."
-  ],
-  [
-   "Fri 1:00pm",
+   "5:22am",
    "AI",
+   "dn",
+   "Nvidia −1% premarket to $149.03 ahead of Huang's Tuesday House meeting and Thursday Senate Banking hearing (Forbes). AMD +2.1%, Micron +4.1%, Sandisk +6.1%."
+  ],
+  [
+   "5:01am",
+   "EARN",
    "up",
-   "Memory led: Sandisk +15.96%, Micron +7.60%, WDC +7.22%, AMD +4.56%, SMH +4.17%. Nvidia +0.80% (Unusual Whales closes)."
+   "Microchip +2.4% premarket after saying it will separate its Data Center Solutions unit and raising its Q3 revenue forecast (PiQ)."
+  ],
+  [
+   "Europe open",
+   "MACRO",
+   "up",
+   "Stoxx 600 +0.5% early with ASML +2.8%, Infineon +3.1%, STMicro +3% (Trading Economics); Spanish banks also rose, Sabadell +2%, Santander +1.1%."
+  ],
+  [
+   "Overnight",
+   "MACRO",
+   "",
+   "Gold rose as much as 1.4% to near $3,700 in early trading (Bloomberg via Yahoo), then traded in a $3,646 to $3,705 range (Newsquawk)."
+  ],
+  [
+   "1:30am",
+   "ASIA",
+   "up",
+   "Kospi closed +6.21% at 5,221.17 and the Nikkei +2.32% at 60,070.75; SK hynix +11.44%, Samsung +7.04%, Kioxia +12.38% (TradingKey). Reports of a larger Korea market stabilization fund (Saxo)."
+  ],
+  [
+   "Sun 8:30pm",
+   "ASIA",
+   "",
+   "China NBS manufacturing PMI 49.4, in line (prior 49.3); non manufacturing 49.7 vs 49.6 expected (Newsquawk). Still in contraction."
+  ],
+  [
+   "Weekend",
+   "AI",
+   "dn",
+   "White House adviser Hassett: chip export controls will be tightened if it is confirmed advanced chips reached China (Newsquawk)."
+  ],
+  [
+   "Sun",
+   "OIL",
+   "",
+   "OPEC+ kept Q1 2027 quotas unchanged but failed to set 2027 levels; the decision moves to June 6 after Iraq disputed its capacity estimate (The Deep Dive). Brent Feb futures +1.2% Monday (Newsquawk)."
+  ],
+  [
+   "Known",
+   "FED",
+   "dn",
+   "Money markets fully price a 25bp Dec 9 hike (Reuters via PiQ); futures put it at 99% (TokenPost)."
+  ],
+  [
+   "Known",
+   "BANKS",
+   "dn",
+   "United Fidelity, closed Friday Nov 27: $5.9B assets, First Citizens took the deposits, FDIC fund cost about $1.83B (CTC News). Its branches reopen as First Citizens; first market test at 9:30am."
   ]
  ],
- "planTitle": "NEXT SESSION GAME PLAN",
+ "planTitle": "TODAY'S GAME PLAN",
  "means": [
-  "S&P closed at <b>7,298</b>, just above the final <b>7,294</b> OI gamma flip and under the <b>7,310</b> flow call wall.",
-  "SPXW options price <b>±1.00%</b> for Monday, about 73 points; the S&P perp at <b>7,291</b> sits inside that range.",
-  "The VIX closed at <b>23.81</b>, its lowest close of the week; a hold under 25 supports the rebound.",
-  "Back under <b>7,211</b>, Friday's low, undoes the rebound; <b>7,183</b> is Wednesday's close."
+  "The S&P perp near <b>7,327</b> sits above Friday's <b>7,294</b> OI gamma flip and the <b>7,310</b> flow call wall.",
+  "Monday's SPXW implied move from Friday is <b>±1.00%</b>, about <b>7,225 to 7,371</b>; the gap uses about 40% of it.",
+  "Memory leads again; whether Micron and Sandisk hold their premarket gains while Nvidia lags decides how broad the chip bid is.",
+  "Back under <b>7,294</b> loses dealer support; under <b>7,211</b>, Friday's low, undoes the rebound."
  ],
- "calTitle": "NEXT WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
+  [
+   "Mon 8:00am",
+   "German CPI prelim (Nov); Bavaria printed 2.6% vs 2.8% prior"
+  ],
   [
    "Mon 9:45am",
    "Chicago PMI (Nov), prior 55.3"
   ],
   [
-   "Tue 10:00am",
-   "ISM manufacturing (Nov) 55.2 consensus, prior 55.5. JOLTS 7.45M vs 7.523M prior. Fed's Bowman testifies"
+   "Mon",
+   "Dallas Fed manufacturing (Nov), prior 13.4"
+  ],
+  [
+   "Tue",
+   "Huang meets three House committees, closed door. ISM manufacturing 10:00am, 55.2 consensus"
   ],
   [
    "Tue after close",
    "Marvell and Credo earnings"
   ],
   [
-   "Wed 8:15am",
-   "ADP (Nov) 80K consensus, prior 86K. Salesforce and Snowflake after close"
-  ],
-  [
-   "Thu 10:00am",
-   "ISM services (Nov) 54.5 consensus, prior 54.5"
+   "Thu",
+   "Huang at Senate Banking, public hearing. ISM services 10:00am, 54.5 consensus"
   ],
   [
    "Fri 8:30am",
    "Jobs (Nov): payrolls 90K consensus vs 165K prior, unemployment 4.1%"
   ]
  ],
- "impNote": "Perps (the xyz market on Liquid) trade 24/7 and can differ from cash. Cash closes are from Friday's 1:00pm close. The VIX curve tiles are from Wednesday, the last full Cboe set found; Friday's VIX close was 23.81 (Yahoo).",
+ "impNote": "Perps (the xyz market on Liquid) trade 24/7 and can differ from premarket quotes: the Nvidia perp is near 147.5 vs a $149.03 premarket quote at 5:22am (Forbes). Options, skew, internals and cash closes are from Friday's 1:00pm close, the last session; options data could not be refreshed this run. Brent quotes differ by contract, so text uses the Feb futures change.",
  "base": {
   "label": "Fri close",
   "spx": 7298.34,
@@ -269,7 +273,7 @@
   "prevChg": -0.25
  },
  "anchor": {
-  "label": "Since 1pm close",
+  "label": "Since Fri 1pm close",
   "ts": "2026-11-27T13:00:00-05:00",
   "prices": {
    "xyz:SP500": 7305.5,
@@ -356,11 +360,6 @@
   "floor": 7211.46,
   "marks": [
    [
-    7182.78,
-    "Wed 7,183",
-    0
-   ],
-   [
     7211.46,
     "Low 7,211",
     1
@@ -371,32 +370,37 @@
     0
    ],
    [
-    7290,
-    "Put wall 7,290",
+    7294.11,
+    "Flip 7,294",
     1
-   ],
-   [
-    7298.34,
-    "Close 7,298",
-    0
    ],
    [
     7310,
     "Call wall 7,310",
+    0
+   ],
+   [
+    7327,
+    "Perp 7,327",
     1
+   ],
+   [
+    7371,
+    "Implied 7,371",
+    0
    ]
   ],
-  "bullText": "Above the 7,310 flow call wall the rebound can extend toward the 7,400 December max pain.",
-  "rangeText": "Between 7,211 and 7,310. The close sits just above the 7,294 OI gamma flip, where dealers turn long gamma.",
+  "bullText": "Above the 7,310 call wall; the perp at 7,327 needs to hold it after 9:30am. 7,371 is the top of today's implied move.",
+  "rangeText": "Between 7,211 and 7,310: the gap fades back into Friday's range around the 7,294 flip.",
   "riskText": "Below Friday's 7,211 low; Wednesday's 7,183 close is next, then 7,000."
  },
  "chart": {
-  "title": "PATH · SINCE FRI 1PM CLOSE",
+  "title": "OVERNIGHT PATH · FRI 1PM CLOSE TO NOW",
   "start": "2026-11-27T13:00:00-05:00",
   "startLabel": "Fri 1pm",
   "marker": [
-   "2026-11-27T13:00:00-05:00",
-   "Cash close"
+   "2026-11-29T18:00:00-05:00",
+   "Futures reopen 6pm"
   ]
  },
  "opt": {
@@ -621,6 +625,62 @@
  "recapLabel": "Fri recap",
  "sources": [
   [
+   "Forbes: Stock futures rise as AI shares extend recovery, Nvidia dips ahead of CEO testimony",
+   "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+  ],
+  [
+   "Newsquawk: Daily US opening news, Nov 30 2026",
+   "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026"
+  ],
+  [
+   "Yahoo Finance live: Stock market today, Nov 30",
+   "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  ],
+  [
+   "PiQ: US index futures rise as AI linked shares steady before payrolls",
+   "https://piqmarkets.com/story/us-index-futures-rise-as-ai-linked-shares-steady-before-payrolls"
+  ],
+  [
+   "TipRanks: Markets brace for Huang's testimony and jobs report",
+   "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+  ],
+  [
+   "TradingKey: Kospi closes up over 6%, SK hynix jumps over 11%, Kioxia over 12%",
+   "https://www.tradingkey.com/analysis/stocks/more/262327193-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+  ],
+  [
+   "TokenPost: Asian stocks rebound as Kospi and Taiwan lead",
+   "https://www.tokenpost.com/news/investing/65036"
+  ],
+  [
+   "Wisevoter: Asian stocks extend AI rally, Korea stabilization fund",
+   "https://wisevoter.com/world/2026/11/30/asian-stocks-extend-ai-rally-korea-stabilization-fund"
+  ],
+  [
+   "Saxo: Asia market quick take, Nov 30 2026",
+   "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-30-november-2026-30112026"
+  ],
+  [
+   "Trading Economics: European stocks higher on Monday",
+   "https://tradingeconomics.com/euro-area/stock-market/news/605396"
+  ],
+  [
+   "The Deep Dive: OPEC+ postpones 2027 production decision to June",
+   "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
+  ],
+  [
+   "PiQ: OPEC+ holds Q1 2027 output targets, fails to agree capacity quotas",
+   "https://piqmarkets.com/story/opec-holds-first-quarter-2027-output-targets-fails-to-agree-capacity-quotas"
+  ],
+  [
+   "Bloomberg via Investing.com: OPEC+ agrees in principle to keep quotas unchanged in Q1 2027",
+   "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498"
+  ],
+  [
+   "CTC News: United Fidelity Bank seized as First Citizens takes over",
+   "https://ctcnews.ca/2026/11/30/united-fidelity-bank-seized-first-citizens-takeover/"
+  ],
+  [
    "FDIC: Failed bank information, United Fidelity Bank, fsb",
    "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
   ],
@@ -641,10 +701,6 @@
    "https://www.nacionale.com/en/articles/are-more-banks-failing-united-fidelity-seventh-bank-failure-2026-fdic-problem-banks"
   ],
   [
-   "Bloomberg: OPEC+ to keep oil quotas flat in early 2027, delegates say",
-   "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say"
-  ],
-  [
    "USTR: determinations and proposed actions in 14 Section 301 investigations",
    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
   ],
@@ -661,28 +717,8 @@
    "https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026"
   ],
   [
-   "Eurasia Business News: U.S. stock market today, Nov 27 2026",
-   "https://eurasiabusinessnews.com/2026/11/27/u-s-stock-market-today-november-27-2026-tech-rebounds-in-shortened-black-friday-session/"
-  ],
-  [
-   "Trading Economics: US 10 year yield rises as haven demand eases",
-   "https://tradingeconomics.com/united-states/government-bond-yield/news/604880"
-  ],
-  [
    "Reuters via Investing.com: Wall Street ends higher as battered AI stocks gain",
    "https://ca.investing.com/news/economy-news/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week-4983613"
-  ],
-  [
-   "Seeking Alpha: U.S. equities close on top on Black Friday",
-   "https://seekingalpha.com/news/4677074-us-equities-close-on-top-on-black-friday"
-  ],
-  [
-   "Motley Fool: Stock market midday, Nov 27",
-   "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/"
-  ],
-  [
-   "Yahoo Finance live: Stock market today, Nov 27",
-   "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
   ],
   [
    "TrendForce: NVIDIA reportedly suspends AI server shipments to four Southeast Asian countries",
@@ -709,16 +745,8 @@
    "https://www.vlsi.kr/en/trendforce-2027-memory-outlook-cut-en/"
   ],
   [
-   "Forbes: Stock futures surge as battered AI shares rebound",
-   "https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/"
-  ],
-  [
    "Gate: CME FedWatch 97.8% December hike",
    "https://www.gate.com/news/detail/cme-fedwatch-978-probability-of-25bp-fed-rate-hike-in-december-2026-25860188"
-  ],
-  [
-   "ActionForex: US goods trade deficit widens to $149.5B",
-   "https://www.actionforex.com/live-comments/662315-us-goods-trade-deficit-widens-to-149-5b-as-capital-goods-imports-surge/"
   ],
   [
    "Finviz economic calendar, Nov 30 week",
@@ -731,18 +759,6 @@
   [
    "StockTitan: earnings calendar, week of Nov 30",
    "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
-  ],
-  [
-   "AP via KSAT: Global shares mostly rise",
-   "https://www.ksat.com/business/2026/11/27/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-thanksgiving/"
-  ],
-  [
-   "TokenPost: U.S. stocks rebound before open",
-   "https://www.tokenpost.com/news/investing/63405"
-  ],
-  [
-   "NERO: Tokyo bought the chips",
-   "https://nerosignal.substack.com/p/tokyo-bought-the-chips-and-ignored"
   ],
   [
    "Cboe SPX daily history",
@@ -759,34 +775,34 @@
  ],
  "top3": [
   [
-   "United Fidelity Bank fails",
-   "The OCC closed the $5.9B Indiana lender Friday evening; First Citizens took over its deposits and assets, and the FDIC puts its fund's cost at $1.83B (FDIC, AskTraders). The largest US bank failure since 2024 and the 7th this year (NPR)."
+   "Memory rally spreads to Asia",
+   "Kospi +6.21% to 5,221.17 with SK hynix +11.44% and Samsung +7.04%; Kioxia +12.38% in Tokyo (TradingKey). Reports of a larger Korea stabilization fund helped (Saxo). Micron +4.1% and Sandisk +6.1% premarket (Forbes)."
   ],
   [
-   "Best week since April 2025",
-   "S&P 7,298.34 (+1.61% Friday, +5.6% on the week), its strongest week since April 2025 (AP). Nasdaq +6.68% and Dow +5.47% on the week (Glass Desk)."
+   "Nvidia lags into Huang's hearings",
+   "Nvidia −1% premarket to $149.03 (Forbes) ahead of a closed door House meeting Tuesday and a Senate Banking hearing Thursday. Hassett said chip export controls will tighten if advanced chips are confirmed to have reached China (Newsquawk)."
   ],
   [
-   "Memory leads, Nvidia lags",
-   "Sandisk +15.96%, Micron +7.60%, WDC +7.22% Friday while Nvidia added 0.80% after opening near +2%. FT reported it halted AI server shipments to four Southeast Asian countries."
+   "Bank failure meets its first open",
+   "United Fidelity ($5.9B assets, FDIC fund cost about $1.83B) failed Friday evening, the 7th US failure of 2026 (NPR). Regional banks and First Citizens trade at 9:30am; no other failure was found in this morning's news."
   ]
  ],
  "risks": [
   [
    "Mon 9:30am",
-   "First trade after the United Fidelity failure: regional banks (KRE) and First Citizens. A broad bank selloff would make it more than one lender's loan losses."
-  ],
-  [
-   "Sun 6:00pm",
-   "Futures reopen after OPEC+; a gap under Friday's 7,211 low would undo the rebound."
+   "First cash trade since the United Fidelity failure: regional banks (KRE) and First Citizens. A broad bank selloff would turn one lender's loan losses into a credit story."
   ],
   [
    "Tue Dec 1",
-   "ISM manufacturing at 10:00am and Marvell earnings after the close, the next chip print."
+   "Huang's closed door House meeting, ISM manufacturing at 10:00am and Marvell after the close."
+  ],
+  [
+   "Thu Dec 3",
+   "Huang's public Senate Banking hearing on export control oversight; Hassett says controls tighten if advanced chips reached China."
   ],
   [
    "Fri Dec 4",
-   "Jobs report, 90K expected, the last payrolls before the Dec 9 FOMC."
+   "Jobs report, 90K expected, the last payrolls before a Dec 9 FOMC with a hike fully priced."
   ],
   [
    "Jan 5 to 25",
@@ -796,33 +812,43 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "S&P holds above the 7,294 gamma flip and clears the 7,310 call wall on Monday.",
-   "confirm": "Memory and equipment hold gains, Nvidia joins, VIX stays under 25.",
-   "risk": "Month end flows Monday and Tuesday's ISM can reverse thin holiday gains.",
+   "cond": "S&P opens above the 7,310 call wall and holds above the 7,294 flip through the first hour.",
+   "confirm": "Memory holds its premarket gains, Nvidia stabilizes, KRE trades steady, VIX under 24.",
+   "risk": "Month end rebalancing after a 5.6% week and Huang's Tuesday meeting.",
    "inval": "A move back under 7,250, the OI gamma magnet."
   },
   {
    "n": "Neutral",
-   "cond": "S&P chops between 7,250 and 7,310 into ISM and Marvell.",
-   "confirm": "Mixed sector moves; Monday's range stays inside the ±1.00% implied move.",
-   "risk": "A slow drift lower if yields keep rising.",
-   "inval": "A close above 7,310 or below 7,211."
+   "cond": "S&P holds between 7,250 and 7,371, inside today's ±1.00% implied move.",
+   "confirm": "Memory up, Nvidia down, banks flat; Chicago PMI near its 55.3 prior.",
+   "risk": "Yields drift toward 5% with the hike priced.",
+   "inval": "A close above 7,371 or below 7,211."
   },
   {
    "n": "Bearish",
-   "cond": "Friday's 7,211 low breaks.",
-   "confirm": "Memory gives back its gains, the 10 year goes above 5%, VIX back over 28.",
-   "risk": "Oversold rebound buying returns fast.",
-   "inval": "A reclaim of 7,290."
+   "cond": "The gap fades under the 7,294 flip and Friday's 7,211 low breaks.",
+   "confirm": "Regional banks sell off, the 10 year goes above 5%, VIX back over 28.",
+   "risk": "Memory momentum and Korea's support fund keep buyers active.",
+   "inval": "A reclaim of 7,310."
   }
  ],
  "events7": [
   [
-   "2026-11-29",
-   "6:00pm",
-   "Futures reopen after the bank failure and OPEC+",
+   "2026-11-30",
+   "Sun 8:30pm",
+   "China NBS PMIs (Nov)",
    2,
-   "FUT",
+   "ASIA",
+   "49.4",
+   "49.3",
+   "49.4"
+  ],
+  [
+   "2026-11-30",
+   "8:00am",
+   "German CPI prelim (Nov)",
+   1,
+   "DATA",
    "",
    "",
    ""
@@ -839,20 +865,20 @@
   ],
   [
    "2026-11-30",
-   "Night",
-   "China NBS PMIs (Nov)",
-   2,
-   "ASIA",
+   "TBD",
+   "Dallas Fed manufacturing (Nov)",
+   1,
+   "DATA",
    "",
-   "",
+   "13.4",
    ""
   ],
   [
-   "2026-12-01",
-   "TBD",
-   "Huang closed door House committee interview",
-   2,
-   "AI",
+   "2026-11-30",
+   "After close",
+   "Rubrik earnings",
+   1,
+   "EARN",
    "",
    "",
    ""
@@ -883,6 +909,16 @@
    "Fed's Bowman testimony",
    2,
    "FED",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-01",
+   "TBD",
+   "Huang closed door House committee interview",
+   2,
+   "AI",
    "",
    "",
    ""
@@ -999,36 +1035,44 @@
   ]
  ],
  "priced": {
-  "asof": "Fri evening",
-  "asofTs": "2026-11-27T15:15:00-05:00",
+  "asof": "Mon premarket",
+  "asofTs": "2026-11-30T05:40:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "98.9% odds of a 25bp hike to 4.00% to 4.25% (CME FedWatch via Forbes, Fri morning). Reuters at the close: traders almost fully price a December hike.",
+    "Money markets fully price a 25bp hike (Reuters via PiQ, Mon); futures put it at 99% (TokenPost, Mon).",
     "exp"
    ],
    [
     "Jan 27 FOMC",
-    "58.4% odds of a cumulative 50bp of hikes by January (CME FedWatch via Gate, Wed).",
+    "58.4% odds of a cumulative 50bp of hikes by January (CME FedWatch via Gate, Wed Nov 25).",
     "exp"
    ]
   ],
   "data": [
    [
-    "Goods trade deficit (Oct)",
-    "Fri 8:30am",
-    "$133.1B",
-    "$135.1B",
-    "$149.5B",
-    "Wider than expected; imports +6.1%."
+    "China NBS manufacturing PMI (Nov)",
+    "Sun 8:30pm",
+    "49.4",
+    "49.3",
+    "49.4",
+    "In line, still in contraction."
    ],
    [
-    "Wholesale inventories (Oct)",
-    "Fri 8:30am",
-    "+0.5%",
-    "+0.8%",
-    "+0.9%",
-    "Above forecast."
+    "China NBS non manufacturing PMI (Nov)",
+    "Sun 8:30pm",
+    "49.6",
+    "49.7",
+    "49.7",
+    "Slightly above forecast."
+   ],
+   [
+    "Chicago PMI (Nov)",
+    "Mon 9:45am",
+    "",
+    "55.3",
+    "",
+    ""
    ],
    [
     "ISM manufacturing (Nov)",
@@ -1061,188 +1105,149 @@
    ],
    [
     "BOJ Dec 18",
-    "73.5% odds of a hike (MogWatch, Fri 1:07pm JST).",
+    "73.5% odds of a hike (MogWatch, Fri 1:07pm JST); Nikkei gains tied to bets on a December hike (Wisevoter).",
     "exp"
    ],
    [
     "OPEC+",
-    "Agreement in principle to keep quotas flat through Q1 2027 (Bloomberg, Sunday); formal decision pending.",
-    "exp"
+    "Q1 2027 quotas held; 2027 production levels deferred to the June 6 meeting (The Deep Dive).",
+    "conf"
    ]
   ]
  },
  "qa": [
   [
-   "What happened with the bank failure?",
-   "Regulators closed United Fidelity Bank of Evansville, Indiana, Friday evening after the market closed. First Citizens took over substantially all deposits and assets, so depositors keep access. It had $5.9B in assets, the biggest US failure since 2024 and the 7th this year; the FDIC fund's cost is estimated at $1.83B.",
-   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist/united%2Dfidelity%2Dbank%2Dfsb"
+   "Why are futures up?",
+   "Yahoo: tech stocks continued to bounce back as AI worries subsided, though those anxieties remain in view. S&P futures were +0.5% and Nasdaq 100 futures +0.9% at 5:40am (Newsquawk).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dmonday%2Dnovember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2Dtech%2D090524515.html"
   ],
   [
-   "Is this 2023 again?",
-   "Not on the evidence so far. It is far smaller than 2023's failures, reporting cites loan losses rather than a deposit run, and deposits moved to First Citizens. Monday's regional bank trading is the first real test.",
-   "https://www.nacionale.com/en/articles/are%2Dmore%2Dbanks%2Dfailing%2Dunited%2Dfidelity%2Dseventh%2Dbank%2Dfailure%2D2026%2Dfdic%2Dproblem%2Dbanks"
+   "Why is Nvidia down?",
+   "Not established. Forbes reports the dip ahead of Huang's Tuesday House meeting and Thursday Senate hearing on his alleged ties to a suspected Chinese agent, but does not tie the move to it.",
+   "https://www.forbes.com/sites/siladityaray/2026/11/30/stock%2Dfutures%2Drise%2Das%2Dai%2Dshares%2Dextend%2Drecovery%2Dbut%2Dnvidia%2Ddips%2Dahead%2Dof%2Dceo%2Dcongressional%2Dtestimony/"
   ],
   [
-   "Why did stocks rally?",
-   "Reuters says investors returning from Thanksgiving flocked to hard hit AI shares, and Harris Financial's Jamie Cox called the market oversold. Volume was thin.",
-   "https://ca.investing.com/news/economy%2Dnews/wall%2Dstreet%2Dends%2Dhigher%2Das%2Dbattered%2Dai%2Dstocks%2Dgain%2Din%2Dvolatile%2Dweek%2D4983613"
+   "Why did Korea jump 6%?",
+   "Saxo cites reports of a possible doubling of Korea's market stabilization fund, and Wisevoter says institutions agreed to expand commitments to the 10.76 trillion won fund. Memory names led: SK hynix +11.44%, Samsung +7.04%.",
+   "https://wisevoter.com/world/2026/11/30/asian%2Dstocks%2Dextend%2Dai%2Drally%2Dkorea%2Dstabilization%2Dfund"
   ],
   [
-   "How big was the move?",
-   "S&P +1.61% to 7,298.34, Nasdaq +2.31% to 24,129.50, Dow +1.19%. Options had priced ±1.17% for the day, so the close ran past it.",
-   "https://ca.investing.com/news/economy%2Dnews/wall%2Dstreet%2Dends%2Dhigher%2Das%2Dbattered%2Dai%2Dstocks%2Dgain%2Din%2Dvolatile%2Dweek%2D4983613"
+   "What did OPEC+ decide?",
+   "It kept Q1 2027 quotas unchanged but did not set 2027 production levels; the decision moved to June 6 after Iraq disputed its capacity estimate. Brent Feb futures were +1.2% Monday morning (Newsquawk).",
+   "https://thedeepdive.ca/opec%2Dpostpones%2D2027%2Dproduction%2Ddecision%2Dto%2Djune%2Das%2Diraq%2Ddisputes%2Dits%2Dcapacity%2Destimate/"
   ],
   [
-   "Why did Nvidia lag?",
-   "Not established. Nvidia opened near +2% and closed +0.80%; FT reported Thursday it halted AI server shipments to four Southeast Asian countries, but no source ties the stock move to it.",
-   "https://stockanalysis.com/news/nvidia%2Dhalts%2Dserver%2Dshipments%2Dsoutheast%2Dasia/"
+   "Any more bank failures?",
+   "None found in this morning's news; United Fidelity, closed Friday Nov 27, is the 7th of 2026. First Citizens took its $5.4B in deposits and the FDIC estimates its fund's cost at about $1.83B.",
+   "https://ctcnews.ca/2026/11/30/united%2Dfidelity%2Dbank%2Dseized%2Dfirst%2Dcitizens%2Dtakeover/"
   ],
   [
    "What about the Fed?",
-   "Reuters: traders almost fully price a December hike after Q3 GDP was revised up to 4.3% and inflation accelerated. CME FedWatch showed 98.9% Friday morning.",
-   "https://ca.investing.com/news/economy%2Dnews/wall%2Dstreet%2Dends%2Dhigher%2Das%2Dbattered%2Dai%2Dstocks%2Dgain%2Din%2Dvolatile%2Dweek%2D4983613"
+   "Money markets fully price a 25bp hike on Dec 9 (Reuters via PiQ). The 10 year yield was 4.928% at 5:40am (Newsquawk).",
+   "https://piqmarkets.com/story/us%2Dindex%2Dfutures%2Drise%2Das%2Dai%2Dlinked%2Dshares%2Dsteady%2Dbefore%2Dpayrolls"
   ],
   [
-   "Where are yields?",
-   "AP: the 10 year rose to 4.94% Friday from 4.85% late Wednesday. Trading Economics says haven demand eased as tech rebounded, with a December hike priced.",
-   "https://www.post%2Dgazette.com/business/personal%2Dfinance/stock%2Dmarkets%2Dtoday%2Dnovember%2D27%2D2026%2D2KMWD23HNN7BAM2FQEDY3KOQKU/"
-  ],
-  [
-   "What are memory prices doing?",
-   "TrendForce sees NAND prices falling in 2027 and flags a risk of DRAM contract price declines in 2028. Memory stocks rallied anyway, led by Sandisk +16%.",
-   "https://www.trendforce.com/presscenter/news/20261127%2D13327.html"
+   "What did China's data show?",
+   "The NBS manufacturing PMI was 49.4, in line and up from 49.3; non manufacturing 49.7 vs 49.6 expected. Both remain below 50.",
+   "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D%2D%2D30th%2Dnovember%2D2026"
   ],
   [
    "What do options imply?",
-   "SPXW options price ±1.00% for Monday and ±2.03% through Dec 4. Put skew eased: Dec 4 25 delta put IV 24.9% vs 31.0% Wednesday.",
+   "SPXW options price ±1.00% for today and ±2.03% through Dec 4 from Friday's close. The perp's 0.4% gap uses about 40% of today's move.",
    "https://unusualwhales.com/"
   ],
   [
-   "How was the week?",
-   "S&P +5.6%, its strongest week since April 2025 (AP). Nasdaq +6.68% and Dow +5.47% (Glass Desk); the S&P is still down about 3.7% in November.",
-   "https://www.post%2Dgazette.com/business/personal%2Dfinance/stock%2Dmarkets%2Dtoday%2Dnovember%2D27%2D2026%2D2KMWD23HNN7BAM2FQEDY3KOQKU/"
+   "What are memory prices doing?",
+   "No new pricing since TrendForce's Nov 27 note, which flagged a risk of DRAM contract price declines in 2028 and NAND declines in 2027. Memory stocks keep rallying regardless.",
+   "https://www.trendforce.com/presscenter/news/20261127%2D13327.html"
   ],
   [
    "What are the biggest risks this week?",
-   "ISM manufacturing and Marvell on Tuesday, then Friday's jobs report with 90K expected. All come before the Dec 9 FOMC.",
-   "https://finviz.com/calendar/economic?dateFrom=2026%2D11%2D30"
+   "Huang's House meeting Tuesday and Senate hearing Thursday, ISM and Marvell Tuesday, then Friday's jobs report with 90K expected, all before the Dec 9 FOMC.",
+   "https://www.forbes.com/sites/siladityaray/2026/11/30/stock%2Dfutures%2Drise%2Das%2Dai%2Dshares%2Dextend%2Drecovery%2Dbut%2Dnvidia%2Ddips%2Dahead%2Dof%2Dceo%2Dcongressional%2Dtestimony/"
   ],
   [
-   "What changed since Wednesday?",
-   "Wednesday's S&P closed −0.25% with chips lagging; Friday added 1.61% with chips leading. The VIX closed Friday at 23.81 from 26.80 Thursday (Yahoo).",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfirday%2Dnovember%2D27%2Ddow%2Dsp%2D500%2Dnasdaq%2Dblack%2Dfriday%2Dholiday%2D091152065.html"
-  ],
-  [
-   "What happens over the weekend?",
-   "OPEC+ meets Sunday and is expected to keep output targets unchanged, per Reuters sources; futures reopen at 6:00pm ET Sunday. Perps eased 0.2% Friday evening and no source explains it.",
-   "https://eurasiabusinessnews.com/2026/11/27/u%2Ds%2Dstock%2Dmarket%2Dtoday%2Dnovember%2D27%2D2026%2Dtech%2Drebounds%2Din%2Dshortened%2Dblack%2Dfriday%2Dsession/"
+   "What changed since yesterday?",
+   "Futures reopened at 6pm with the S&P perp at 7,307; it is 7,327 now. Asia's memory surge, the OPEC+ deferral and Hassett's export control warning are new.",
+   "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D%2D%2D30th%2Dnovember%2D2026"
   ]
  ],
  "stories": [
   {
+   "t": "1:30am",
+   "h": "Kospi +6.2% as memory soars",
+   "what": "Kospi closed +6.21% at 5,221.17, triggering a sidecar intraday; SK hynix +11.44%, Samsung +7.04%. In Tokyo Kioxia +12.38% and the Nikkei +2.32% (TradingKey).",
+   "why": "Saxo cites reports of a possible doubling of Korea's market stabilization fund; institutions agreed to expand commitments to the 10.76 trillion won fund (Wisevoter).",
+   "assets": "SK hynix, Samsung, Kioxia, MU, SNDK, WDC",
+   "impl": "bull",
+   "read": "Policy support plus memory momentum; it carries Friday's US chip rebound into Monday.",
+   "reacted": "SK hynix perp 870 at Sun 6pm to 920 now (+5.7%); Micron perp +2.1% and Sandisk +3.9% over the same span. The move began with the Asian open.",
+   "known": "new",
+   "material": false,
+   "confirm": "Micron and Sandisk hold premarket gains after 9:30am.",
+   "invalid": "SMH back under 440.",
+   "src": "https://www.tradingkey.com/analysis/stocks/more/262327193%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+  },
+  {
+   "t": "5:22am",
+   "h": "Nvidia slips before Huang's hearings",
+   "what": "Nvidia −1% premarket to $149.03 (Forbes). Huang meets three House committees behind closed doors Tuesday and testifies publicly at Senate Banking Thursday over his alleged ties to a suspected Chinese agent (Forbes, TipRanks). Hassett said chip export controls will tighten if advanced chips are confirmed to have reached China (Newsquawk).",
+   "why": "Nvidia rose nearly 20% last week after Huang's reinstatement but is still down more than 26% in November (Forbes). Tighter export rules would hit its demand outlook.",
+   "assets": "NVDA, SMH, AVGO",
+   "impl": "bear",
+   "read": "Headline risk sits on the largest index weight while the rest of chips rally.",
+   "reacted": "Nvidia perp 150.33 at Sun 6pm to 147.5 now (−1.9%).",
+   "known": "known",
+   "material": true,
+   "changes": "Raises export rule risk for Nvidia into Thursday; the chip rebound now depends on memory and equipment more than Nvidia.",
+   "confirm": "Lawmakers or Commerce signal new restrictions.",
+   "invalid": "Hearings pass without new rules and Nvidia reclaims $150.",
+   "src": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock%2Dfutures%2Drise%2Das%2Dai%2Dshares%2Dextend%2Drecovery%2Dbut%2Dnvidia%2Ddips%2Dahead%2Dof%2Dceo%2Dcongressional%2Dtestimony/"
+  },
+  {
+   "t": "Sun",
+   "h": "OPEC+ holds Q1, defers 2027 quotas",
+   "what": "OPEC+ kept Q1 2027 quotas unchanged at a Sunday video meeting but did not set 2027 production levels; the decision moved to June 6 (The Deep Dive). Iraq disputed its capacity estimate and threatened to leave (PiQ).",
+   "why": "Brent settled at $95.44 Friday, about 20% below its late October peak (The Deep Dive); supply policy sets the oil input to inflation and the Fed.",
+   "assets": "Brent, WTI, XLE",
+   "impl": "mixed",
+   "read": "No new supply; the 2027 dispute is a later risk.",
+   "reacted": "Brent Feb futures +1.2% Monday (Newsquawk); the Brent perp 90.67 at Sun 6pm, 91.35 now (+0.7%).",
+   "known": "known",
+   "material": false,
+   "confirm": "Brent holds gains through the US session.",
+   "invalid": "Iraq leaves or members raise output early.",
+   "src": "https://thedeepdive.ca/opec%2Dpostpones%2D2027%2Dproduction%2Ddecision%2Dto%2Djune%2Das%2Diraq%2Ddisputes%2Dits%2Dcapacity%2Destimate/"
+  },
+  {
    "t": "Fri evening",
    "h": "United Fidelity Bank seized",
-   "what": "The OCC closed United Fidelity Bank, Evansville, Indiana, on Friday Nov 27 and named the FDIC receiver; First Citizens assumed substantially all deposits and assets (FDIC). It held about $5.9B in assets and $5.4B in deposits at Sep 30 (Nacionale, from FDIC data).",
-   "why": "The largest US bank failure since 2024 and the 7th of 2026 (NPR). The FDIC's estimated $1.83B cost is about 31% of assets, high for a resolution (AskTraders, citing CNN). Reporting cites loan losses rather than a deposit run (Nacionale).",
+   "what": "The OCC closed United Fidelity Bank, Evansville, Indiana, on Friday Nov 27; First Citizens assumed substantially all deposits and bought substantially all assets. About $5.9B in assets and $5.4B in deposits at Sep 30 (CTC News).",
+   "why": "The largest US bank failure since 2024 and the 7th of 2026 (NPR). The FDIC's estimated $1.83B cost is about 31% of assets; an OCC directive in September had found it critically undercapitalized (CTC News).",
    "assets": "KRE, FCNCA, regional banks",
    "impl": "bear",
-   "read": "Small next to 2023's failures, and depositors are covered, but a 31% loss rate points at bad loans; watch for others with the same exposure.",
-   "reacted": "No cash trading yet; announced after Friday's 1pm close. The S&P perp is +0.4% since then.",
-   "known": "new",
+   "read": "Depositors are covered and the bank was known to be weak, but a high loss rate points at bad loans; watch for others with similar exposure.",
+   "reacted": "No cash trade yet. The S&P perp is +0.4% vs Friday's close; no source reports a premarket move in KRE or First Citizens.",
+   "known": "known",
    "material": true,
-   "confirm": "Regional banks and First Citizens trade steadily Monday.",
+   "changes": "Adds a credit watch item to the open; it does not change the outlook unless other banks follow.",
+   "confirm": "Regional banks and First Citizens trade steadily today.",
    "invalid": "Another failure or a sharp regional bank selloff.",
-   "src": "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist/united%2Dfidelity%2Dbank%2Dfsb"
-  },
-  {
-   "t": "1:15pm",
-   "h": "Best week since April 2025",
-   "what": "S&P +5.6% on the week to 7,298.34, its strongest since April 2025 (AP). VIX closed at 23.81, −11.2% Friday and about −34% on the week.",
-   "why": "The rebound recovered about 60% of the prior week's 8.61% drop (Glass Desk); the Fed still looks set to hike Dec 9.",
-   "assets": "SPX, NDX, VIX",
-   "impl": "bull",
-   "read": "Fear has eased fast, but yields kept rising.",
-   "reacted": "After the close the S&P perp eased to 7,290.95 at 8:14pm from 7,305.5 at 1pm, −0.2%.",
-   "known": "new",
-   "material": false,
-   "confirm": "VIX stays under 25 and S&P holds 7,290 Monday.",
-   "invalid": "VIX back above 28, Wednesday's close.",
-   "src": "https://www.post%2Dgazette.com/business/personal%2Dfinance/stock%2Dmarkets%2Dtoday%2Dnovember%2D27%2D2026%2D2KMWD23HNN7BAM2FQEDY3KOQKU/"
-  },
-  {
-   "t": "1:00pm",
-   "h": "Memory leads half day rally",
-   "what": "S&P +1.61% to 7,298.34. Sandisk +15.96%, Micron +7.60%, WDC +7.22%, SOXX +4.76%, SMH +4.17%.",
-   "why": "Chips led November's drop; Reuters says investors flocked back to hard hit AI shares.",
-   "assets": "SPX, SNDK, MU, WDC, SMH",
-   "impl": "bull",
-   "read": "An oversold bounce led by the hardest hit names, on thin volume.",
-   "reacted": "SPY rose from a 719.62 low at 10:05am to a 729.15 high in the last bar. After hours the Micron perp is −1.8% and Sandisk −0.3% vs 1pm.",
-   "known": "known",
-   "material": false,
-   "confirm": "Memory holds gains Monday and SMH stays above 435.",
-   "invalid": "SMH back under 422.46, Wednesday's close.",
-   "src": "https://ca.investing.com/news/economy%2Dnews/wall%2Dstreet%2Dends%2Dhigher%2Das%2Dbattered%2Dai%2Dstocks%2Dgain%2Din%2Dvolatile%2Dweek%2D4983613"
-  },
-  {
-   "t": "Thu",
-   "h": "Nvidia halts SE Asia server shipments",
-   "what": "FT: Nvidia told server makers including Dell and Supermicro to halt AI server deliveries to Malaysia, Singapore, Thailand and Indonesia. A US rule on remote access to advanced chips took effect Nov 19.",
-   "why": "Nvidia's Singapore unit booked $104B of 2025 revenue (FT via TrendForce). It is unclear if the halt is temporary.",
-   "assets": "NVDA, DELL, SMCI",
-   "impl": "bear",
-   "read": "Export rules now reach regional data center demand, not only China.",
-   "reacted": "First US session Friday: Nvidia opened near +2% and closed +0.80% at $150.49; the perp is −1.7% vs 1pm at 8:14pm. No source ties either move to the report.",
-   "known": "known",
-   "material": true,
-   "changes": "Adds export risk to Nvidia's demand outlook; watch license guidance and Huang's Dec 3 testimony.",
-   "confirm": "Nvidia or Commerce confirms licensing delays.",
-   "invalid": "Shipments resume or licenses are granted quickly.",
-   "src": "https://www.trendforce.com/news/2026/11/26/news%2Dnvidia%2Dreportedly%2Dsuspends%2Dai%2Dserver%2Dshipments%2Dto%2Dfour%2Dsoutheast%2Dasian%2Dcountries%2Das%2Du%2Ds%2Dtargets%2Dchinese%2Dai%2Daccess"
-  },
-  {
-   "t": "Fri",
-   "h": "TrendForce flags 2028 DRAM risk",
-   "what": "TrendForce: limited demand visibility and supply chain caution raise the risk of DRAM contract price declines in 2028; procurement slowed slightly since early 4Q26.",
-   "why": "Memory pricing drives Micron, SK hynix and Samsung earnings.",
-   "assets": "MU, SNDK, WDC, SK hynix",
-   "impl": "bear",
-   "read": "Long range caution, not a near term price cut.",
-   "reacted": "Memory stocks rallied anyway: Micron +7.60%, Sandisk +15.96%.",
-   "known": "known",
-   "material": false,
-   "confirm": "1Q27 contract talks show declines.",
-   "invalid": "Contract prices keep rising through 2027.",
-   "src": "https://www.trendforce.com/presscenter/news/20261127%2D13327.html"
-  },
-  {
-   "t": "11:36am",
-   "h": "Amazon gains on Black Friday demand",
-   "what": "Amazon closed +3.96% at $254.12; Motley Fool cites strong Black Friday demand.",
-   "why": "Consumer spending is a key read for Q4 growth with the Fed hiking.",
-   "assets": "AMZN, XLY",
-   "impl": "bull",
-   "read": "Holiday demand looks solid so far.",
-   "reacted": "XLY +2.11%, second best sector ETF.",
-   "known": "known",
-   "material": false,
-   "confirm": "Cyber Monday sales data.",
-   "invalid": "Weak retail commentary next week.",
-   "src": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/11/27/stock%2Dmarket%2Dmidday%2Dnov%2D27%2Dtech%2Dstocks%2Drecover%2Dand%2Damazon%2Dposts%2Dblack%2Dfriday%2Dgains/"
+   "src": "https://ctcnews.ca/2026/11/30/united%2Dfidelity%2Dbank%2Dseized%2Dfirst%2Dcitizens%2Dtakeover/"
   }
  ],
  "semis": {
-  "asof": "Fri close",
-  "asofTs": "2026-11-27T13:00:00-05:00",
+  "asof": "Mon premarket",
+  "asofTs": "2026-11-30T05:22:00-05:00",
   "memory": [
    [
     "DRAM",
-    "TrendForce Nov 27: risk of DRAM contract price declines in 2028. DDR4 8G spot averaged $43.125 on Nov 26, still easing.",
+    "No new pricing since Nov 27: TrendForce flagged a risk of DRAM contract price declines in 2028; DDR4 8G spot averaged $43.125 on Nov 26, still easing.",
     "https://www.trendforce.com/presscenter/news/20261127%2D13327.html"
    ],
    [
     "NAND",
-    "TrendForce Nov 25: NAND enters a downward pricing cycle; 2027 NAND revenue forecast cut to about $419.3B.",
+    "No new pricing since Nov 25: TrendForce says NAND enters a downward pricing cycle; 2027 NAND revenue forecast cut to about $419.3B.",
     "https://www.trendforce.com/presscenter/news/20261125%2D13321.html"
    ],
    [
@@ -1253,29 +1258,34 @@
   ],
   "notes": [
    [
-    "EXPORT",
-    "FT: Nvidia told Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia; the US remote access rule took effect Nov 19.",
-    "https://www.trendforce.com/news/2026/11/26/news%2Dnvidia%2Dreportedly%2Dsuspends%2Dai%2Dserver%2Dshipments%2Dto%2Dfour%2Dsoutheast%2Dasian%2Dcountries%2Das%2Du%2Ds%2Dtargets%2Dchinese%2Dai%2Daccess"
+    "PRICING",
+    "Premarket: Micron +4.1% to $673.35, Sandisk +6.1% to $90.55, AMD +2.1% to $433.57, Nvidia −1% to $149.03 (Forbes). Europe: ASML +2.8%, Infineon +3.1%, STMicro +3% (Trading Economics).",
+    "https://www.forbes.com/sites/siladityaray/2026/11/30/stock%2Dfutures%2Drise%2Das%2Dai%2Dshares%2Dextend%2Drecovery%2Dbut%2Dnvidia%2Ddips%2Dahead%2Dof%2Dceo%2Dcongressional%2Dtestimony/"
    ],
    [
-    "PRICING",
-    "Cash closes: Sandisk +15.96%, Micron +7.60%, WDC +7.22%, AMD +4.56%, Lam +4.15%, AMAT +3.49%, TSMC +3.21%, ASML +1.75%, Nvidia +0.80%.",
-    "https://unusualwhales.com/"
+    "EXPORT",
+    "Hassett: export controls on advanced chips will be tightened if it is confirmed some reached China (Newsquawk). Huang testifies at Senate Banking Thursday.",
+    "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D%2D%2D30th%2Dnovember%2D2026"
+   ],
+   [
+    "KOREA",
+    "Kospi +6.21% to 5,221.17; SK hynix +11.44% to 1.237 million won, Samsung +7.04% to 191,700 won; a sidecar was triggered as Kospi 200 futures rose 5% (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262327193%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+   ],
+   [
+    "JAPAN",
+    "Kioxia +12.38% to 9,496 yen, SoftBank Group +3.50%; Nikkei +2.32% to 60,070.75 (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262327193%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+   ],
+   [
+    "EXPORT",
+    "FT (Thu): Nvidia told Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia; the US remote access rule took effect Nov 19.",
+    "https://www.trendforce.com/news/2026/11/26/news%2Dnvidia%2Dreportedly%2Dsuspends%2Dai%2Dserver%2Dshipments%2Dto%2Dfour%2Dsoutheast%2Dasian%2Dcountries%2Das%2Du%2Ds%2Dtargets%2Dchinese%2Dai%2Daccess"
    ],
    [
     "DEMAND",
     "TrendForce: cuts to Chinese cloud demand weigh on the 2027 memory price outlook.",
     "https://www.trendforce.com/presscenter/news/20261125%2D13321.html"
-   ],
-   [
-    "KOREA",
-    "Kospi +4.34% to 4,915.68 Friday; SK hynix up over 6% premarket per TokenPost.",
-    "https://www.tokenpost.com/news/investing/63405"
-   ],
-   [
-    "JAPAN",
-    "Lasertec +10%, Kioxia +8.9%, Advantest +7.1%, Tokyo Electron +4.4% at Friday's close.",
-    "https://nerosignal.substack.com/p/tokyo%2Dbought%2Dthe%2Dchips%2Dand%2Dignored"
    ],
    [
     "EARNINGS",
@@ -1288,61 +1298,74 @@
   "dir": "up",
   "date": "2026-11-30",
   "ref": 7298.34,
-  "basis": "Close above the final 7,294 gamma flip with chips leading and the VIX down to 23.81; Morgan Stanley IM's Slimmon told Reuters fast money had delevered out of tech. Perps only −0.1% vs the cash close Friday evening."
+  "basis": "S&P futures +0.5% at 5:40am with memory leading in Asia and Europe; the perp sits above Friday's 7,294 gamma flip. Nvidia and the bank open are the risks."
  },
  "daily": {
-  "asofTs": "2026-11-29T11:03:00-05:00",
-  "happened": "Markets are closed. Since Friday's 1pm close the S&P perp rose to 7,336 from 7,305.5 (+0.4%), the Nasdaq 100 perp +0.5%, Micron +1.5% and Sandisk +3.9%; weekend perp trading is thin. After that close the OCC shut United Fidelity Bank ($5.9B assets) and First Citizens took over substantially all its deposits and assets (FDIC).",
-  "cause": "Not established for the weekend perp drift. For the bank, the OCC found it in an unsafe or unsound condition (CNBC); reporting cites loan losses, not a deposit run (Nacionale).",
-  "causeSrc": "https://www.cnbc.com/2026/11/28/united%2Dfidelity%2Dbank%2Dseized%2Din%2Dbiggest%2Dus%2Dbank%2Dfailure%2Dsince%2D2024.html",
-  "since": "Since the Fri 8:15pm brief: the United Fidelity failure, announced Friday evening, was missed by that brief and is added here. OPEC+ reached an agreement in principle to keep quotas flat through Q1 2027 (Bloomberg), the formal decision still pending. The outlook is unchanged.",
-  "expected": [],
+  "asofTs": "2026-11-30T07:23:00-05:00",
+  "happened": "S&P futures +0.5% and Nasdaq 100 futures +0.9% at 5:40am (Newsquawk); the S&P perp is 7,327, +0.4% vs Friday's 7,298 close. Kospi closed +6.21% and the Nikkei +2.32% (TradingKey); the Stoxx 600 was +0.2% at 5:40am.",
+  "cause": "Yahoo: tech stocks continued to bounce back as AI worries subsided. In Korea, Saxo cites reports of a possible doubling of the market stabilization fund. No source states a cause for Nvidia's dip.",
+  "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dmonday%2Dnovember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2Dtech%2D090524515.html",
+  "since": "Since the Sun 11:03am brief (the Sunday evening update was missed): futures reopened at 6pm with the S&P perp at 7,307, now 7,327. New: Asia's memory surge, OPEC+ deferring 2027 quotas to June, China PMIs in line, and Hassett's export control warning. No new bank failure found in news searches. The outlook is unchanged.",
+  "expected": [
+   [
+    "China NBS manufacturing PMI (Nov)",
+    "49.4",
+    "49.4",
+    "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D%2D%2D30th%2Dnovember%2D2026"
+   ],
+   [
+    "China NBS non manufacturing PMI (Nov)",
+    "49.6",
+    "49.7",
+    "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D%2D%2D30th%2Dnovember%2D2026"
+   ]
+  ],
   "affected": [
+   [
+    "Memory (MU, SNDK, WDC)",
+    "up",
+    "Micron +4.1%, Sandisk +6.1% premarket (Forbes) after SK hynix +11.44% and Kioxia +12.38% in Asia."
+   ],
+   [
+    "Nvidia",
+    "down",
+    "−1% premarket to $149.03 ahead of Huang's hearings (Forbes)."
+   ],
+   [
+    "Equipment (ASML, AMAT, LRCX)",
+    "up",
+    "ASML +2.8% in Europe (Trading Economics); AMAT perp +2.4% and Lam +2.8% vs Friday's closes."
+   ],
    [
     "Regional banks (KRE)",
     "mixed",
-    "No trading since the failure; Monday 9:30am is the first test. A bank failing on its own loan losses is a different risk from a 2023 style deposit run."
+    "First trade since the United Fidelity failure at 9:30am."
    ],
    [
-    "First Citizens (FCNCA)",
-    "mixed",
-    "The acquirer; 22 branches in Indiana, Illinois, Florida, Colorado and the Virgin Islands reopen as First Citizens by Monday (CNBC)."
-   ],
-   [
-    "S&P perp",
+    "Oil",
     "up",
-    "7,336, +0.4% vs Friday's 1pm perp level, thin weekend trading."
-   ],
-   [
-    "Memory perps",
-    "up",
-    "Micron +1.5%, Sandisk +3.9% vs Friday's 1pm levels."
+    "Brent Feb futures +1.2% after OPEC+ held Q1 quotas (Newsquawk)."
    ]
   ],
-  "priced": "SPXW options price ±1.00% for Monday and ±2.03% through Dec 4 from Friday's close (Unusual Whales). A Dec 9 hike is almost fully priced (Reuters, Friday).",
+  "priced": "SPXW options price ±1.00% for today from Friday's close (Unusual Whales). Money markets fully price a 25bp Dec 9 hike (Reuters via PiQ).",
   "catalysts": [
    [
-    "Sun 6:00pm",
-    "Futures reopen",
-    "First price on the bank failure and the OPEC+ decision."
-   ],
-   [
     "Mon 9:30am",
-    "Regional bank open",
-    "KRE and First Citizens show whether the failure stays a single lender's problem."
+    "Cash open",
+    "Regional banks and First Citizens after the failure; whether memory holds its gap."
    ],
    [
-    "Tue Dec 1 10:00am",
-    "ISM manufacturing",
-    "55.2 expected; Marvell earnings after the close."
+    "Tue Dec 1",
+    "Huang at the House, ISM, Marvell",
+    "Export rule risk for Nvidia, a factory read at 55.2 expected, and the next chip print."
    ],
    [
     "Fri Dec 4 8:30am",
     "Jobs report",
-    "The last payrolls before the Dec 8 to 9 FOMC."
+    "90K expected; the last payrolls before the Dec 9 FOMC."
    ]
   ],
-  "invalid": "A sharp regional bank selloff Monday, or news of other banks with similar loan losses, would turn one failure into a credit story and threaten the rebound; a gap under Friday's 7,211 low does the same."
+  "invalid": "A fade back under the 7,294 gamma flip and then Friday's 7,211 low, or a sharp regional bank selloff at the open."
  },
  "gaps": [],
  "internals": [

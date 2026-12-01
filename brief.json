@@ -1,64 +1,94 @@
 {
- "updated": "2026-11-30T16:41:00-05:00",
- "updatedLabel": "Mon 4:41pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE BRIEF · MON NOV 30 · MONTH END · S&P +0.65% · NOVEMBER −3.1% · MEMORY AND ALPHABET LEAD",
- "headline": "The S&P closes November with a second straight gain, +0.65% to 7,344.73, as memory and Alphabet lead, but it still ends the month 3.1% lower.",
- "lede": "The S&P fell about 0.4% in the final five minutes and closed just under its 7,354 200 day line; the Nasdaq rose 1.45% and the Dow 0.10% (Fox Business, FactSet). Seagate +10.6%, Western Digital +10.1%, Alphabet +7.4% and Micron +6.7% led while equal weight RSP fell 0.31% and staples 1.59% (Unusual Whales).",
+ "updated": "2026-11-30T20:26:00-05:00",
+ "updatedLabel": "Mon 8:26pm ET",
+ "next": "Tue 7:12am",
+ "kicker": "EVENING BRIEF · MON NOV 30 · FUTURES +0.3% · KOREA CHIP EXPORTS +265% · KOSPI OPENS +1.0%",
+ "headline": "Korea's November chip exports jump 265% to a record and SK hynix opens 3.5% higher; US futures edge up after the S&P's 7,344.73 close.",
+ "lede": "S&P 500 futures were +0.26% at 6:24pm (Investing.com) and the S&P perp was 7,345 at 8:22pm, +0.15% from 4pm. Korea's exports rose 100.2% to $121.64B vs a 96.8% poll, with chips +264.9% (Reuters); the Kospi opened +1.04% but pared to +0.43% by 9:24am Seoul time while the Nikkei slipped 0.6% (SBS, JBizNews).",
  "pills": [
   [
    "g",
-   "S&P +0.65% · Nasdaq +1.45%"
+   "S&P futures +0.26% · perp +0.15%"
   ],
   [
    "g",
-   "Micron +6.7% · WDC +10.1% · GOOGL +7.4%"
+   "Korea exports +100% · chips +265%"
+  ],
+  [
+   "g",
+   "SK hynix +3.5% at open · perp +4.3%"
   ],
   [
    "r",
-   "November: S&P −3.1%, Nasdaq −3.8%"
-  ],
-  [
-   "r",
-   "RSP −0.31% · staples −1.59%"
-  ],
-  [
-   "a",
-   "VIX 21.72, −8.8% · Dec hike 95.8%"
+   "Nikkei −0.6% early · Kospi pares"
   ],
   [
    "b",
-   "KRE −1.3% · Rubrik −9% after hours"
+   "Rubrik −8.8% after hours"
+  ],
+  [
+   "a",
+   "Tue: ISM 10am · Huang House session"
   ]
  ],
  "drivers": [
   [
    "g",
-   "MEMORY AND ALPHABET LEAD",
-   "Seagate +10.58%, WDC +10.11%, Micron +6.73%, Sandisk +5.24% and Alphabet +7.35% (Unusual Whales). Reuters: Alphabet and other AI stocks extended a recovery from a recent selloff; Broadcom (+3.83%) lifted the chip index."
+   "KOREA CHIP EXPORTS AT A RECORD",
+   "Korea's November exports rose 100.2% to $121.64B vs a 96.8% Reuters poll; chips rose 264.9% to $62.98B, 51.8% of all exports (Reuters, Seoul Economic Daily). It is the 18th straight monthly gain."
+  ],
+  [
+   "g",
+   "FUTURES EXTEND THE REBOUND",
+   "S&P 500 futures +0.26%, Nasdaq 100 +0.34% and Dow +0.17% at 6:24pm (Investing.com), which ties it to a rebound in AI and tech names after November's losses. By 8:22pm the Micron perp was +1.5% and Nvidia flat vs 4pm."
+  ],
+  [
+   "a",
+   "ASIA OPENS MIXED",
+   "The Kospi opened +1.04%, hit +1.98%, then pared to +0.43% at 9:24am Seoul time; SBS cites stabilization fund hopes and some profit taking. The Nikkei was −0.63% at 9:49am Tokyo time (JBizNews)."
   ],
   [
    "r",
-   "THE AVERAGE STOCK LAGS",
-   "RSP −0.31% vs SPY +0.51% and IWM −0.07%; 5 of 11 sector ETFs rose, XLC +1.66% best, staples XLP −1.59% worst. Microsoft −1.15% and Apple −1.27%; software fell after Amodei's comments on replacing outside software (Yahoo Finance)."
-  ],
-  [
-   "a",
-   "A LATE FADE AT THE BELL",
-   "SPY hit its high of 735.74 in the 3:50pm bar, then fell 0.39% in the last five minutes to 732.06 (Unusual Whales). No source explains the drop; the S&P closed 7,344.73, under its 7,354 200 day line."
-  ],
-  [
-   "a",
-   "VOL EASES, HIKE PRICED",
-   "The VIX closed 21.72, −2.09 (Vista Partners). CME FedWatch shows 95.8% for a 25bp hike on Dec 9 (MarketSpeaker). WTI settled $82.40, −0.82% (Newsquawk)."
+   "SOFTWARE STILL SOLD",
+   "Rubrik beat and raised its full year outlook, yet fell 8.75% to $106.52 after hours (TheStreet), after Monday's software selloff on Amodei's comments."
   ]
  ],
  "picks": [
   [
-   "4:13pm",
+   "8:22pm",
+   "FUT",
+   "up",
+   "Perps vs 4pm: S&P 7,345, +0.15%; Nasdaq 100 +0.12%; Micron +1.5%, SK hynix +4.3%, Samsung +1.3%, Broadcom +0.8%, Nvidia −0.1% (Hyperliquid)."
+  ],
+  [
+   "7:49pm",
+   "ASIA",
+   "",
+   "Kospi 5,268.78, +0.91%, and Nikkei 59,691.85, −0.63%, at 9:49am local (JBizNews). The Kospi opened 5,275.40, +1.04%, touched 5,324.42, then pared; foreigners bought for a third session (SBS)."
+  ],
+  [
+   "7:05pm",
+   "ASIA",
+   "up",
+   "SK hynix 1,280,000 won, +3.48%, and Samsung 195,700 won, +2.09%, at 9:05am Seoul time (SBS); Samsung turned −0.16% by 9:24am and SK hynix was +1.13%."
+  ],
+  [
+   "7:00pm",
+   "AI",
+   "up",
+   "Korea November exports $121.64B, +100.2% vs a 96.8% Reuters poll; chip exports $62.98B, +264.9%, a record; trade surplus $48.61B (Reuters). New."
+  ],
+  [
+   "6:24pm",
+   "FUT",
+   "up",
+   "S&P 500 futures +0.26%, Nasdaq 100 +0.34%, Dow +0.17% (Investing.com). Huang faces a closed door House session Tuesday and Senate Banking Thursday."
+  ],
+  [
+   "4:28pm",
    "EARN",
    "",
-   "Rubrik Q3 revenue $461.5M vs $429.6M consensus, adjusted EPS $0.27 vs $0.08; shares −9.1% after hours to $106.27 (Finexus) vs a ±11.3% implied move (Unusual Whales). New."
+   "Rubrik −8.75% after hours to $106.52 after a beat and a raised outlook: full year revenue $1.732B to $1.734B, adjusted EPS $0.70 to $0.72 (TheStreet); ±11.3% was priced."
   ],
   [
    "4:00pm",
@@ -76,7 +106,7 @@
    "4:00pm",
    "BANKS",
    "",
-   "KRE −1.32% to 69.42; First Citizens +2.93% (Unusual Whales). No new bank failure found today; the FDIC failed bank list page did not load."
+   "KRE −1.32% to 69.42; First Citizens +2.93% (Unusual Whales). No new bank failure or regulator action found through the evening; the FDIC failed bank list page did not load."
   ],
   [
    "3:41pm",
@@ -107,35 +137,11 @@
    "AI",
    "dn",
    "Software fell after Amodei wrote Anthropic is working to replace third party dependencies with internally built software (OfficeChai)."
-  ],
-  [
-   "10:17am",
-   "MACRO",
-   "dn",
-   "USTR proposed Section 301 tariffs on 14 economies, up to 35% for Vietnam and up to 15% for Japan, Korea and Taiwan, with semiconductors among targeted sectors (FreightWaves). Proposed last week."
-  ],
-  [
-   "9:45am",
-   "MACRO",
-   "dn",
-   "Chicago PMI 57.4 vs 55.1 consensus; Dallas Fed manufacturing 6.8 vs 10.2. Yields rose at midday: 10 year 4.98%, 2 year 4.78% (Eurasia Business News)."
-  ],
-  [
-   "9:00am",
-   "AI",
-   "",
-   "Nvidia set export compliance steps before Huang's hearings: a chip location tool for non US neoclouds, site checks after shipment and a chief compliance officer role (The Next Web)."
-  ],
-  [
-   "4:00am",
-   "ASIA",
-   "up",
-   "Kospi +6.21% to 5,221.17, SK hynix +11.44%, Samsung +7.04% (IBTimes); Nikkei +2.32%, Kioxia +12.38% (TradingKey)."
   ]
  ],
  "planTitle": "NEXT SESSION GAME PLAN",
  "means": [
-  "The S&P closed at <b>7,344.73</b>, between the OI put wall at <b>7,335</b> and the OI call wall at <b>7,360</b>, with the OI gamma flip at <b>7,341.6</b> (Unusual Whales).",
+  "The S&P closed at <b>7,344.73</b> and the perp is <b>7,345</b> at 8:22pm, between the OI put wall at <b>7,335</b> and the OI call wall at <b>7,360</b> (Unusual Whales).",
   "SPXW prices <b>±0.67%</b> for Tuesday, about 49 points, and <b>±1.45%</b> through Friday's jobs report.",
   "A close above the <b>7,354</b> 200 day line would be the first in ten sessions; Tuesday brings ISM at 10:00am, Huang's closed door House session and Marvell after the close.",
   "Under <b>7,335</b> dealers turn less supportive and Friday's <b>7,297</b> close is the next level."
@@ -143,8 +149,12 @@
  "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
+   "Mon 7:00pm",
+   "Korea Nov exports +100.2% vs +96.8% poll; chips +264.9% (Reuters)"
+  ],
+  [
    "Mon after close",
-   "Rubrik beat: revenue $461.5M vs $429.6M, adjusted EPS $0.27 vs $0.08; −9% after hours"
+   "Rubrik beat and raised; −8.75% after hours"
   ],
   [
    "Tue 10:00am",
@@ -171,7 +181,7 @@
    "Jobs (Nov): payrolls 90K consensus vs 165K prior, unemployment 4.1%"
   ]
  ],
- "impNote": "Cash closes are from Fox Business (FactSet) for the indexes and Unusual Whales daily rows for stocks and ETFs. Options levels, implied moves and skew are from Unusual Whales after the close. The VIX close is from one source (Vista Partners); the VIX9D, VIX and 3M rows are Friday's Cboe closes and the futures are Wednesday's settlements. No closing Treasury yields were found; the 10 year was about 4.92% late in the session. Oil and gold in text are futures; the tiles are perps.",
+ "impNote": "Cash closes are from Fox Business (FactSet) for the indexes and Unusual Whales daily rows for stocks and ETFs. Options levels, implied moves and skew are from Unusual Whales after Monday's close. Evening moves are Hyperliquid perps vs their 4pm prices, futures from Investing.com at 6:24pm and Asia from SBS and JBizNews. VIX9D, VIX and 3M rows are Friday's Cboe closes and the futures Wednesday's settlements. No closing Treasury yield was confirmed; the 10 year was about 4.92% late in the session.",
  "base": {
   "label": "Mon close",
   "spx": 7344.73,
@@ -278,86 +288,86 @@
   "prevChg": 1.6
  },
  "anchor": {
-  "label": "Since 9:30am",
-  "ts": "2026-11-30T09:30:00-05:00",
+  "label": "Since 4pm close",
+  "ts": "2026-11-30T16:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7333.8,
-   "xyz:XYZ100": 26953.0,
-   "xyz:JP225": 59826.0,
-   "xyz:KR200": 803.25,
-   "xyz:NVDA": 147.38,
-   "xyz:AMD": 434.49,
-   "xyz:MU": 675.26,
-   "xyz:SNDK": 90.863,
-   "xyz:WDC": 311.25,
-   "xyz:AVGO": 323.3,
-   "xyz:TSM": 366.01,
-   "xyz:ASML": 1329.8,
-   "xyz:LRCX": 196.78,
-   "xyz:AMAT": 328.46,
-   "xyz:SMH": 446.41,
-   "xyz:SKHX": 921.29,
-   "xyz:SMSN": 142.63,
-   "xyz:KIOXIA": 59.318,
-   "xyz:ORCL": 108.16,
-   "xyz:AAPL": 358.81,
-   "xyz:MSFT": 493.6,
-   "xyz:GOOGL": 278.86,
-   "xyz:AMZN": 256.94,
-   "xyz:META": 630.49,
-   "xyz:TSLA": 414.91,
-   "xyz:GOLD": 3617.6,
-   "xyz:SILVER": 42.814,
-   "xyz:BRENTOIL": 92.263,
-   "xyz:CL": 84.739,
-   "xyz:COPPER": 5.547,
+   "xyz:SP500": 7334.4,
+   "xyz:XYZ100": 27036.0,
+   "xyz:JP225": 59912.0,
+   "xyz:KR200": 812.41,
+   "xyz:NVDA": 152.42,
+   "xyz:AMD": 427.46,
+   "xyz:MU": 690.57,
+   "xyz:SNDK": 89.745,
+   "xyz:WDC": 321.84,
+   "xyz:AVGO": 324.54,
+   "xyz:TSM": 365.25,
+   "xyz:ASML": 1316.0,
+   "xyz:LRCX": 197.7,
+   "xyz:AMAT": 331.22,
+   "xyz:SMH": 449.33,
+   "xyz:SKHX": 933.2,
+   "xyz:SMSN": 144.49,
+   "xyz:KIOXIA": 60.08,
+   "xyz:ORCL": 110.44,
+   "xyz:AAPL": 352.37,
+   "xyz:MSFT": 486.23,
+   "xyz:GOOGL": 294.92,
+   "xyz:AMZN": 258.37,
+   "xyz:META": 632.59,
+   "xyz:TSLA": 413.53,
+   "xyz:GOLD": 3627.2,
+   "xyz:SILVER": 43.006,
+   "xyz:BRENTOIL": 90.7,
+   "xyz:CL": 82.606,
+   "xyz:COPPER": 5.5497,
    "xyz:JPY": 159.52,
-   "xyz:EUR": 1.089,
-   "BTC": 59077.0,
-   "ETH": 1639.6,
-   "SOL": 70.698,
-   "xyz:HOOD": 67.688,
-   "xyz:INTC": 58.132,
-   "xyz:PLTR": 173.4,
-   "xyz:COIN": 105.91,
-   "xyz:MSTR": 77.86,
-   "xyz:CRCL": 48.575,
-   "xyz:NFLX": 60.323,
-   "xyz:COST": 1096.7,
-   "xyz:LLY": 1408.8,
-   "xyz:RIVN": 12.111,
-   "xyz:BABA": 89.529,
-   "xyz:CRWV": 43.19,
-   "xyz:GME": 26.208,
-   "xyz:HIMS": 15.153,
-   "xyz:DKNG": 17.608,
-   "xyz:LITE": 534.39,
-   "xyz:BX": 121.92,
-   "xyz:MRVL": 144.71,
-   "xyz:RKLB": 51.535,
-   "xyz:ZM": 89.158,
-   "xyz:EBAY": 113.52,
-   "xyz:ARM": 175.96,
-   "xyz:DELL": 325.26,
-   "xyz:IBM": 248.16,
-   "xyz:NOW": 92.294,
-   "xyz:NBIS": 89.505,
-   "xyz:NOK": 7.7264,
-   "xyz:BE": 167.94,
-   "xyz:QCOM": 181.02,
-   "xyz:GEV": 756.96,
-   "xyz:IREN": 13.633,
-   "xyz:NET": 310.06,
-   "xyz:CRWD": 222.31,
-   "xyz:RDDT": 93.347,
-   "xyz:AAOI": 41.868,
-   "xyz:MRNA": 238.48,
-   "xyz:CVX": 214.27,
-   "xyz:UMC": 13.807,
-   "xyz:GLW": 107.56,
-   "xyz:TTWO": 230.87,
-   "xyz:ICE": 177.81,
-   "xyz:PANW": 378.86
+   "xyz:EUR": 1.0886,
+   "BTC": 58307.0,
+   "ETH": 1630.3,
+   "SOL": 70.709,
+   "xyz:HOOD": 69.283,
+   "xyz:INTC": 59.122,
+   "xyz:PLTR": 168.4,
+   "xyz:COIN": 103.97,
+   "xyz:MSTR": 79.586,
+   "xyz:CRCL": 48.331,
+   "xyz:NFLX": 61.56,
+   "xyz:COST": 1081.0,
+   "xyz:LLY": 1394.6,
+   "xyz:RIVN": 12.235,
+   "xyz:BABA": 88.185,
+   "xyz:CRWV": 48.021,
+   "xyz:GME": 25.566,
+   "xyz:HIMS": 15.407,
+   "xyz:DKNG": 17.826,
+   "xyz:LITE": 550.15,
+   "xyz:BX": 121.56,
+   "xyz:MRVL": 144.95,
+   "xyz:RKLB": 54.253,
+   "xyz:ZM": 87.959,
+   "xyz:EBAY": 109.55,
+   "xyz:ARM": 171.11,
+   "xyz:DELL": 328.29,
+   "xyz:IBM": 245.08,
+   "xyz:NOW": 90.729,
+   "xyz:NBIS": 95.305,
+   "xyz:NOK": 7.9111,
+   "xyz:BE": 193.52,
+   "xyz:QCOM": 170.54,
+   "xyz:GEV": 776.39,
+   "xyz:IREN": 14.887,
+   "xyz:NET": 331.42,
+   "xyz:CRWD": 235.56,
+   "xyz:RDDT": 95.722,
+   "xyz:AAOI": 42.079,
+   "xyz:MRNA": 243.77,
+   "xyz:CVX": 212.03,
+   "xyz:UMC": 13.93,
+   "xyz:GLW": 108.78,
+   "xyz:TTWO": 237.69,
+   "xyz:ICE": 177.74,
+   "xyz:PANW": 403.45
   }
  },
  "ladder": {
@@ -635,6 +645,50 @@
  "recapLabel": "Mon recap",
  "sources": [
   [
+   "Investing.com via Yahoo: US stock futures rise after deep November losses",
+   "https://sg.finance.yahoo.com/news/u-stock-futures-rise-wall-002633603.html"
+  ],
+  [
+   "Reuters via WHBL: South Korea November exports double to a record on chips",
+   "https://whbl.com/2026/11/30/south-korea-november-exports-double-to-record-on-chip-boom/"
+  ],
+  [
+   "Seoul Economic Daily: Korea November exports hit record $121.6B",
+   "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling"
+  ],
+  [
+   "SBS: Samsung and SK hynix rise in early trading",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008871293"
+  ],
+  [
+   "SBS: Kospi loses steam after rallying near 2%",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008871416"
+  ],
+  [
+   "JBizNews: Kospi +0.9%, Nikkei −0.6% early Tuesday",
+   "https://jbiznews.com/kospi-gains-0-9-nikkei-slips-0-6-in-early-tuesday-trading-after-nasdaqs-1-45-monday-advance/"
+  ],
+  [
+   "Seoul Economic Daily: Kospi opens 1.04% higher",
+   "https://en.sedaily.com/market/2026/12/01/kospi-opens-104-percent-higher-at-527540"
+  ],
+  [
+   "Seoul Economic Daily: Korean chip shares rally in premarket",
+   "https://en.sedaily.com/market/2026/12/01/us-ai-stocks-rebound-korean-chip-shares-rally-in-premarket"
+  ],
+  [
+   "TheStreet: Rubrik Q3 results and after hours move",
+   "https://www.thestreet.com/latest-news/rubrik-rbrk-q3-2027-earnings-call-stock-update"
+  ],
+  [
+   "Newsquawk via StockNow: Asia Pac opening news Dec 1",
+   "https://stocknow.ai/en/breaking-news/cikaxag927vgem35pz2z1ug0/newsquawk-daily-asia-pac-opening-news-1st-december-2026"
+  ],
+  [
+   "FDIC: failed bank list",
+   "https://www.fdic.gov/bank-failures/failed-bank-list"
+  ],
+  [
    "Fox Business: stocks Nov 30 2026 (FactSet closes)",
    "https://www.foxbusiness.com/markets/stocks-11-30-2026"
   ],
@@ -765,22 +819,22 @@
  ],
  "top3": [
   [
-   "Two straight gains end a −3.1% month",
-   "The S&P rose 0.65% to 7,344.73 and the Nasdaq 1.45% (Fox Business). November ends −3.1% for the S&P, −3.8% for the Nasdaq and −1.8% for the Dow (Kiplinger), the S&P's biggest monthly decline since March (Reuters)."
+   "Korea's chip exports jump 265% to a record",
+   "November exports rose 100.2% to $121.64B vs a 96.8% poll and chip exports 264.9% to $62.98B (Reuters). SK hynix opened +3.48% in Seoul (SBS); the Micron perp is +1.5% since 4pm."
   ],
   [
-   "Memory and Alphabet lead, the average stock lags",
-   "Seagate +10.58%, WDC +10.11%, Alphabet +7.35%, Micron +6.73% and Broadcom +3.83% (Unusual Whales); Reuters ties it to AI stocks extending their recovery. RSP fell 0.31% and staples 1.59%."
+   "Futures hold Monday's gain, Asia is mixed",
+   "S&P 500 futures +0.26% at 6:24pm (Investing.com) after a 7,344.73 close, still under the 7,354 200 day line. The Kospi pared a 1.98% opening gain to +0.43%; the Nikkei is −0.6% (SBS, JBizNews)."
   ],
   [
-   "A late fade leaves the S&P under its 200 day line",
-   "SPY lost 0.39% in the last five minutes after its 3:50pm high; no source explains it. The close sits between the 7,335 OI put wall and the 7,360 call wall, just under the 7,354 200 day average."
+   "Tuesday: ISM, Huang and Marvell",
+   "ISM manufacturing at 10:00am (55.0 consensus) after Chicago PMI's 57.4 beat; Huang's closed door House session; Marvell after the close with ±9.1% priced through Friday (Unusual Whales)."
   ]
  ],
  "risks": [
   [
    "Tue Dec 1",
-   "ISM manufacturing at 10:00am (55.0 consensus) and Huang's closed door House session on chip access and smuggling; Marvell reports after the close with ±9.1% priced through Friday."
+   "ISM manufacturing at 10:00am (55.0 consensus) and Huang's closed door House session; Marvell reports after the close with ±9.1% priced through Friday. Memory has run hard into Korea's record exports."
   ],
   [
    "Thu Dec 3",
@@ -1021,6 +1075,14 @@
   ],
   "data": [
    [
+    "Korea exports (Nov)",
+    "Mon 7:00pm ET",
+    "+96.8%",
+    "+93.9%",
+    "+100.2%",
+    "Beat; chips +264.9% to a record (Reuters)."
+   ],
+   [
     "Chicago PMI (Nov)",
     "Mon 9:45am",
     "55.1",
@@ -1111,14 +1173,24 @@
  },
  "qa": [
   [
+   "What are futures doing tonight?",
+   "S&P 500 futures were +0.26% and Nasdaq 100 futures +0.34% at 6:24pm; Investing.com ties it to the rebound in AI and tech names. The S&P perp was +0.15% vs 4pm at 8:22pm.",
+   "https://sg.finance.yahoo.com/news/u%2Dstock%2Dfutures%2Drise%2Dwall%2D002633603.html"
+  ],
+  [
+   "What did Korea's export data show?",
+   "November exports rose 100.2% to $121.64B vs a 96.8% Reuters poll, and chip exports rose 264.9% to a record $62.98B. Chips were 51.8% of all exports.",
+   "https://whbl.com/2026/11/30/south%2Dkorea%2Dnovember%2Dexports%2Ddouble%2Dto%2Drecord%2Don%2Dchip%2Dboom/"
+  ],
+  [
+   "How are Korea and Japan trading?",
+   "The Kospi opened +1.04%, reached +1.98% and was +0.43% at 9:24am Seoul time; SBS cites stabilization fund hopes and some profit taking. The Nikkei was −0.63% at 9:49am Tokyo time.",
+   "https://news.sbs.co.kr/english/article.do?news_id=N1008871416"
+  ],
+  [
    "Why did stocks rise today?",
    "Reuters: Wall Street closed higher as Alphabet and other AI stocks extended a recovery from a recent selloff, with Broadcom lifting the chip index. The S&P rose 0.65% and the Nasdaq 1.45%.",
    "https://www.marketscreener.com/news/wall%2Dstreet%2Dends%2Dup%2Dled%2Dby%2Drebounding%2Dalphabet%2Dother%2Dai%2Dstocks%2Dce7851ded08aff24"
-  ],
-  [
-   "Why did the S&P drop in the last minutes?",
-   "Not established: no source explains it. SPY fell 0.39% in the 3:55pm bar after its 735.74 high in the 3:50pm bar (Unusual Whales).",
-   "https://unusualwhales.com/"
   ],
   [
    "How bad was November?",
@@ -1159,14 +1231,24 @@
    "What is Nvidia facing this week?",
    "Huang has a closed door House session Tuesday and testifies at Senate Banking Thursday on export controls. Nvidia announced chip location tracking for non US neoclouds and a chief compliance officer (The Next Web).",
    "https://thenextweb.com/news/nvidia%2Dexport%2Dcompliance%2Dfleet%2Dintelligence%2Dhuang%2Dcongress"
-  ],
-  [
-   "What did Korea and Japan do?",
-   "The Kospi jumped 6.21% with SK hynix +11.44% and Samsung +7.04% on foreign buying and a larger stabilization fund (IBTimes). The Nikkei rose 2.32% and Kioxia 12.38% (TradingKey).",
-   "https://www.ibtimes.com.au/south%2Dkorea%2Dkospi%2Dsurges%2Dchip%2Dstocks%2Dforeign%2Dbuying%2D1879572"
   ]
  ],
  "stories": [
+  {
+   "t": "7:00pm",
+   "h": "Korea's chip exports hit a record",
+   "what": "November exports $121.64B, +100.2% vs a 96.8% Reuters poll; chip exports $62.98B, +264.9%, 51.8% of the total; exports ex chips +35%; surplus $48.61B (Reuters, Seoul Economic Daily).",
+   "why": "A hard read on memory demand and pricing after November's chip selloff, ahead of Marvell and Huang's hearings.",
+   "assets": "SK hynix, Samsung, MU, SNDK, WDC, SMH",
+   "impl": "bull",
+   "material": false,
+   "read": "It confirms the memory boom in dollars; NAND contract prices still fell 8% in November, so this is volume and DRAM led.",
+   "reacted": "SK hynix was +3.40% in Seoul premarket at 8:09am, before the release (Seoul Economic Daily), and +3.48% at 9:05am (SBS), then +1.13% by 9:24am. The Micron perp is +1.5% vs 4pm.",
+   "known": "new",
+   "confirm": "Micron and SK hynix hold gains through the US open.",
+   "invalid": "Memory gives back Monday's gains despite the data.",
+   "src": "https://whbl.com/2026/11/30/south%2Dkorea%2Dnovember%2Dexports%2Ddouble%2Dto%2Drecord%2Don%2Dchip%2Dboom/"
+  },
   {
    "t": "4:02pm",
    "h": "AI stocks lift Wall Street to a second gain",
@@ -1185,17 +1267,17 @@
   {
    "t": "4:05pm",
    "h": "Rubrik beats, stock drops after hours",
-   "what": "Revenue $461.5M, +32%, vs $429.6M consensus; adjusted EPS $0.27 vs $0.08; subscription ARR $1.78B, +32%; FY27 revenue guidance $1,732M to $1,734M (Business Wire, Finexus).",
+   "what": "Revenue $461.5M, +32%, vs $429.6M consensus; adjusted EPS $0.27 vs $0.08; subscription ARR $1.78B, +32%; full year revenue guidance $1.732B to $1.734B and adjusted EPS $0.70 to $0.72 (Business Wire, TheStreet).",
    "why": "A read on software demand after Monday's selloff in software on Amodei's comments.",
    "assets": "RBRK, IGV",
    "impl": "mixed",
    "material": false,
    "read": "A beat was not enough: shares fell 9.1% to $106.27 after hours, inside the ±11.3% priced move.",
-   "reacted": "−9.1% after hours (Finexus); no index effect seen in perps.",
+   "reacted": "−8.75% to $106.52 at 4:28pm (TheStreet), inside the ±11.3% implied move; it had risen 3.4% in the session.",
    "known": "new",
    "confirm": "Software holds Tuesday despite Rubrik.",
    "invalid": "Rubrik recovers its after hours loss.",
-   "src": "https://www.financialcontent.com/article/bizwire%2D2026%2D11%2D30%2Drubrik%2Dreports%2Dthird%2Dquarter%2Dfiscal%2Dyear%2D2027%2Dfinancial%2Dresults"
+   "src": "https://www.thestreet.com/latest%2Dnews/rubrik%2Drbrk%2Dq3%2D2027%2Dearnings%2Dcall%2Dstock%2Dupdate"
   },
   {
    "t": "11:36am",
@@ -1229,8 +1311,8 @@
   }
  ],
  "semis": {
-  "asof": "Mon close",
-  "asofTs": "2026-11-30T16:00:00-05:00",
+  "asof": "Mon evening",
+  "asofTs": "2026-11-30T20:22:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1249,6 +1331,11 @@
    ]
   ],
   "notes": [
+   [
+    "KOREA",
+    "Korea's November chip exports $62.98B, +264.9%, a record and 51.8% of exports; SK hynix +3.48% and Samsung +2.09% at the Seoul open, then Samsung −0.16% by 9:24am (Reuters, SBS).",
+    "https://whbl.com/2026/11/30/south%2Dkorea%2Dnovember%2Dexports%2Ddouble%2Dto%2Drecord%2Don%2Dchip%2Dboom/"
+   ],
    [
     "PRICING",
     "Close: Seagate +10.58%, WDC +10.11%, Micron +6.73% to $690.46, Sandisk +5.24%, Broadcom +3.83%, TSMC +3.40%, AMAT +2.98%, Lam +2.80%, Nvidia +1.37%, AMD +0.76%, ASML −0.73%; SMH +2.08% (Unusual Whales).",
@@ -1290,15 +1377,21 @@
   "dir": "up",
   "date": "2026-12-01",
   "ref": 7344.73,
-  "basis": "Two straight gains with the VIX down 8.8% and the close between gamma walls; ISM at 10:00am and the late fade are the risks."
+  "basis": "Two straight gains, futures +0.26% Monday evening and Korea's record chip exports; ISM at 10:00am and the 7,354 200 day line are the tests."
  },
  "daily": {
-  "asofTs": "2026-11-30T16:00:00-05:00",
-  "happened": "From the 9:30am open the S&P dipped to its low near 10:30am (SPY 728.83), climbed to a high in the 3:50pm bar (SPY 735.74), then fell about 0.4% in the last five minutes to close at 7,344.73, +0.65% (Fox Business). The Nasdaq rose 1.45% and the Dow 0.10%; RSP −0.31%, IWM −0.07% (Unusual Whales).",
-  "cause": "Reuters: Wall Street closed higher as Alphabet and other AI stocks extended a recovery from a recent selloff, with Broadcom lifting the chip index. The drop in the final minutes is not established; no source explains it.",
-  "causeSrc": "https://www.marketscreener.com/news/wall%2Dstreet%2Dends%2Dup%2Dled%2Dby%2Drebounding%2Dalphabet%2Dother%2Dai%2Dstocks%2Dce7851ded08aff24",
-  "since": "Since the 3:24pm brief: the S&P closed 7,344.73, below the 7,350 perp level then and still under its 7,354 200 day line, after a late fade. New after the bell: Rubrik beat on revenue and EPS but fell 9.1% after hours; the VIX closed 21.72, −8.8%; WTI settled $82.40. Confirmed: memory and Alphabet led and RSP stayed negative. No new bank failure found; the FDIC failed bank list did not load. The outlook is unchanged.",
+  "asofTs": "2026-11-30T20:22:00-05:00",
+  "happened": "Since the 4pm close the S&P perp is 7,345.05 vs 7,334.4 at 4pm (+0.15%) and the Nasdaq 100 perp +0.12%; S&P 500 futures were +0.26% at 6:24pm (Investing.com). Memory leads overnight: Micron perp +1.5%, SK hynix perp +4.3%; Nvidia −0.1%. In Asia the Kospi is +0.4% to +0.9% and the Nikkei −0.6% (SBS, JBizNews).",
+  "cause": "Investing.com says futures rose on a rebound in AI and tech names after November's losses. In Seoul, SBS cites hopes for the stock market stabilization fund and US tech strength, with profit taking trimming the open; Seoul Economic Daily ties chip gains to the US AI rebound.",
+  "causeSrc": "https://sg.finance.yahoo.com/news/u%2Dstock%2Dfutures%2Drise%2Dwall%2D002633603.html",
+  "since": "Since the 4:41pm brief: new are Korea's record November exports (chips +264.9%), the Asia open (Kospi +1.04% at the open then pared, Nikkei −0.6%) and Rubrik's full year outlook; Rubrik's after hours drop held near 9%. Confirmed: memory still leads and perps hold the close. No new bank failure or regulator action found; the FDIC failed bank list did not load. The outlook is unchanged.",
   "expected": [
+   [
+    "Korea exports (Nov), y/y",
+    "+96.8%",
+    "+100.2%",
+    "https://whbl.com/2026/11/30/south%2Dkorea%2Dnovember%2Dexports%2Ddouble%2Dto%2Drecord%2Don%2Dchip%2Dboom/"
+   ],
    [
     "Rubrik Q3 revenue",
     "$429.6M",
@@ -1314,32 +1407,32 @@
   ],
   "affected": [
    [
-    "Memory (STX, WDC, MU, SNDK)",
+    "Memory (MU, SK hynix, Samsung)",
     "up",
-    "Seagate +10.58%, WDC +10.11%, Micron +6.73%, Sandisk +5.24%."
+    "Micron perp +1.5%, SK hynix +3.48% at the Seoul open (SBS) and its perp +4.3%; Samsung +2.09% then −0.16%."
    ],
    [
-    "Chips (AVGO, TSM, NVDA, ASML)",
+    "Korea",
+    "up",
+    "Kospi opened +1.04%, +0.43% at 9:24am; chips 51.8% of exports (Seoul Economic Daily)."
+   ],
+   [
+    "Japan",
+    "down",
+    "Nikkei −0.63% at 9:49am after opening near Monday's 60,070.75 close (JBizNews)."
+   ],
+   [
+    "Nvidia",
     "mixed",
-    "Broadcom +3.83%, TSMC +3.40%, Nvidia +1.37%, ASML −0.73%; SMH +2.08%."
+    "Perp −0.1% vs 4pm ahead of Huang's House session Tuesday."
    ],
    [
-    "Alphabet",
-    "up",
-    "+7.35% to $295.16; XLC +1.66%, the best sector ETF."
-   ],
-   [
-    "Staples and megacap software",
+    "Software (RBRK)",
     "down",
-    "XLP −1.59%, Microsoft −1.15%, Apple −1.27%."
-   ],
-   [
-    "Regional banks",
-    "down",
-    "KRE −1.32%; First Citizens +2.93% after buying United Fidelity."
+    "Rubrik −8.75% after hours despite a beat and raise (TheStreet)."
    ]
   ],
-  "priced": "SPXW prices ±0.67% for Tuesday and ±1.45% through Friday's jobs report (Unusual Whales). CME FedWatch shows 95.8% for a 25bp hike on Dec 9 (MarketSpeaker).",
+  "priced": "SPXW prices ±0.67% for Tuesday and ±1.45% through Friday's jobs report (Unusual Whales, Monday close). CME FedWatch showed 95.8% for a 25bp hike on Dec 9 (MarketSpeaker); futures are +0.26%.",
   "catalysts": [
    [
     "Tue 10:00am",

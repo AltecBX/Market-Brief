@@ -1,142 +1,136 @@
 {
- "updated": "2026-12-02T09:20:00-05:00",
- "updatedLabel": "Wed 9:20am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN BRIEF · WED DEC 2 · ADP 76K · NASDAQ 100 PERP −0.5% · SMH −1.9% · MARVELL −6.6% · BRENT $96",
- "headline": "ADP lands at 76K, near consensus, and leaves chips in charge: the S&P perp is flat at 7,407 while the Nasdaq 100 perp is −0.5% and SMH −1.9% into the open.",
- "lede": "Private payrolls rose 76,000 in November vs 75,000 expected (Dow Jones), with October cut to 67,000 from 86,000; the 10 year held at 5.048% after the release (FXEmpire). AI hardware is still lower premarket after Marvell and Credo, and Nvidia faces scrutiny after Huang's testimony (Trading Economics).",
+ "updated": "2026-12-02T13:26:00-05:00",
+ "updatedLabel": "Wed 1:26pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY BRIEF · WED DEC 2 · S&P +0.25% · DOW +0.84% · NASDAQ 100 −0.15% · NVIDIA −2.5% · 10 YEAR 5.07%",
+ "headline": "Defensives lift the S&P 0.25% to 7,423 while Nvidia lags on a DOJ subpoena report: the Dow is +0.84%, the Nasdaq 100 −0.15%, with the 10 year near 5.07% before the 2pm Beige Book.",
+ "lede": "The S&P opened at 7,390.68, fell to 7,381.75, then climbed to 7,422.52 by 1:21pm as utilities, health care and staples led and advancers beat decliners about 2 to 1 (TipRanks, Unusual Whales, Finexus). ABC reports the Justice Department subpoenaed Nvidia as a witness in a China chip smuggling probe; Nvidia's perp is −2.5%.",
  "pills": [
   [
-   "a",
-   "ADP 76K vs 75K est · Oct revised to 67K"
+   "g",
+   "S&P +0.25% · Dow +0.84% · Russell +0.68%"
   ],
   [
    "r",
-   "Nasdaq 100 perp −0.5% · S&P perp +0.0%"
+   "Nasdaq 100 −0.15% · XLK −0.6%"
   ],
   [
    "r",
-   "SMH −1.9% · Marvell −6.6% · SanDisk −5.3%"
+   "Nvidia perp −2.5% · SanDisk −4.8%"
   ],
   [
-   "r",
-   "MongoDB −12.2% · Credo −9.9% premarket"
-  ],
-  [
-   "a",
-   "10 year 5.05% · Brent $95.8"
+   "g",
+   "XLU +1.7% · XLV +1.6% · XLP +1.4%"
   ],
   [
    "a",
-   "Salesforce, Snowflake after close"
+   "10 year 5.07% · VIX 18.4"
+  ],
+  [
+   "a",
+   "Beige Book 2pm · CRM, SNOW after close"
   ]
  ],
  "drivers": [
   [
-   "a",
-   "ADP NEAR CONSENSUS",
-   "Private payrolls +76K vs 75K (Dow Jones) or 80K (Fox Business); October revised to 67K from 86K; base pay +3.3% y/y. The 10 year was 5.048% after vs 5.046% before (FXEmpire)."
+   "g",
+   "DEFENSIVES AND THE DOW",
+   "Utilities +1.7%, health care +1.6%, staples +1.4% and energy +1.2% vs technology −0.6% at 1:20pm (Unusual Whales). 247 Wall St, citing CNBC: the Dow is up as Nvidia struggles and AI rally pressure weighs on tech."
   ],
   [
    "r",
-   "CHIPS STILL LOWER",
-   "At 9:16am perps vs Tuesday's close: SMH −1.9%, Nvidia −1.3%, Micron −2.3%, AMD −2.6%, Marvell −6.6%, SanDisk −5.3% (Hyperliquid). All are slightly above their 7am levels."
-  ],
-  [
-   "r",
-   "NVIDIA IN WASHINGTON",
-   "Trading Economics says AI uncertainty weighed after Huang's testimony, where lawmakers accused him of willful blindness. Semafor reported Tuesday that the White House is serious about a US stake in Nvidia (StockAnalysis)."
+   "NVIDIA SUBPOENA",
+   "ABC: the Justice Department served Nvidia with subpoenas in recent weeks as a witness, not a subject, in a probe of alleged AI chip smuggling to China. Nvidia perp −2.5% vs Tuesday's close at 1:23pm (Hyperliquid)."
   ],
   [
    "a",
-   "OIL AND YIELDS HIGH",
-   "Brent near $95.8 on Hormuz shipping attack reports (GSM, Dow Jones); the 10 year touched 5.076% overnight, the highest since Nov 19, and a Dec 9 hike is fully priced (LSEG via GSM)."
+   "CHIPS SPLIT",
+   "Micron, AMD and Marvell perps rose 2.7%, 2.7% and 6.6% from the open to flat or higher on the day; SanDisk −4.8%, Applied Materials −2.7%, Lam −2.3% (Hyperliquid). No source states a cause for the rebound."
+  ],
+  [
+   "a",
+   "YIELDS ABOVE 5%",
+   "The 10 year was 5.069% at 12:36pm (Finexus); Trading Economics says derivatives price a 25bp hike next week and two more next year. Beige Book at 2pm."
   ]
  ],
  "picks": [
   [
+   "1:23pm",
+   "AI",
+   "dn",
+   "Perps vs Tuesday's close: Nvidia −2.5%, SMH −1.5%, SanDisk −4.8%, Applied Materials −2.7%, Lam −2.3%; Micron +0.2%, AMD +0.3%, Marvell +0.1% after a 6.6% climb from the open (Hyperliquid). No source states a cause for the rebound. New."
+  ],
+  [
+   "1:21pm",
+   "MACRO",
+   "up",
+   "S&P 500 7,422.52, +0.25%; Dow 51,362.79, +0.84%; Nasdaq 100 27,481, −0.15%; Russell 2000 +0.68%; VIX 18.36, −4.7% (TipRanks). The S&P opened at 7,390.68 and its low is 7,381.75. New."
+  ],
+  [
+   "1:20pm",
+   "MACRO",
+   "",
+   "Sector ETFs vs Tuesday's close: utilities +1.7%, health care +1.6%, staples +1.4%, energy +1.2%, financials +1.0%; technology −0.6%, communication services −0.2% (Unusual Whales). Advancers led decliners about 2.1 to 1 at 12:36pm (Finexus). New."
+  ],
+  [
+   "12:36pm",
+   "FED",
+   "dn",
+   "10 year 5.069% (Finexus); Trading Economics says it holds above 5.05% near a two week high, with a 25bp hike priced for next week and two more next year. Beige Book at 2pm. New."
+  ],
+  [
+   "12:20pm",
+   "EARN",
+   "",
+   "Fool (11:31am): MongoDB −16% despite a beat, Macy's −13% on a weak outlook, Nvidia −3.1% on export scrutiny, Eli Lilly +3.1% after raising full year guidance. Finexus: Alexandria Real Estate −9.4% on 2027 guidance, GitLab +8.8%. New."
+  ],
+  [
+   "10:50am",
+   "AI",
+   "dn",
+   "ABC: the Justice Department subpoenaed Nvidia in recent weeks as a witness, not the subject, in a probe of alleged AI chip smuggling to China. 247 Wall St, citing Reuters and Bloomberg, ties morning losses in SanDisk (−5%) and Micron (−2%) to the report. New."
+  ],
+  [
+   "10:39am",
+   "OIL",
+   "",
+   "EIA: crude stocks +3.3M barrels to 422.2M vs a small draw expected; Brent futures $96.19 (+$1.43) and WTI $87.93 at 10:21am (PiQ). Brent perp $95.01 at 1:23pm. New."
+  ],
+  [
+   "8:50am",
+   "AI",
+   "",
+   "AP: the White House says Commerce Secretary Lutnick will testify at the Senate Banking hearing on Nvidia after Chairman Scott threatened a subpoena. AP dates Huang's Senate hearing Dec 10; earlier reports said Thursday. New."
+  ],
+  [
    "8:15am",
    "MACRO",
    "",
-   "ADP (Nov): +76K private jobs vs 75K Dow Jones consensus (FXEmpire) and 80K per Fox Business; October revised to 67K from 86K. Base pay +3.3% y/y, gross +4.8%. Education and health +40K led; manufacturing −5K. New."
-  ],
-  [
-   "8:15am",
-   "FED",
-   "",
-   "After ADP the 10 year was 5.048% vs 5.046% before and the dollar index 104.75, a limited reaction (FXEmpire). New."
-  ],
-  [
-   "7:45am",
-   "EARN",
-   "dn",
-   "Premarket (Unusual Whales): MongoDB −12.2%, Credo −9.9%, Marvell −6.8%, NetApp −4.8%, Okta −4.6%, CrowdStrike −2.1%, all after results Tuesday. QQQ −0.5%, SPY +0.1%, DIA +0.5%. New."
-  ],
-  [
-   "9:16am",
-   "AI",
-   "dn",
-   "Perps vs Tuesday's close: SMH −1.93%, Nvidia −1.29%, Micron −2.32%, AMD −2.61%, Broadcom −0.95%, SanDisk −5.26%; all up 0.2% to 0.9% since 7am (Hyperliquid). Updated."
-  ],
-  [
-   "6:52am",
-   "AI",
-   "dn",
-   "Trading Economics: Nasdaq 100 futures −1%, S&P −0.4%, Dow −0.1%, as uncertainty followed Huang's testimony; lawmakers accused him of willful blindness and reports say he acknowledged some chips were diverted to China. New."
-  ],
-  [
-   "4:44am",
-   "AI",
-   "",
-   "Semafor reported Tuesday that senior White House officials say Trump is serious about a US stake in Nvidia; no terms, and it has not been raised with Nvidia (StockAnalysis). Known."
-  ],
-  [
-   "6:09am",
-   "FED",
-   "dn",
-   "10 year touched 5.076%, the highest since Nov 19, then about 5.063% (Dow Jones via GSM). LSEG: Dec hike fully priced, about 12% odds of 50bp, about 81bp by June. Known."
-  ],
-  [
-   "6:09am",
-   "OIL",
-   "dn",
-   "Brent +1.1% to $95.85, WTI +1.1% to $87.36 on reports of attacks on shipping in the Strait of Hormuz (GSM). Brent perp $95.79 at 9:16am. Known."
-  ],
-  [
-   "Overnight",
-   "ASIA",
-   "",
-   "Euro at a 20 month low of $1.0851 and the yen weaker than 160; traders alert for Tokyo intervention (GSM). Yen perp 161.2. Known."
+   "ADP +76K vs 75K Dow Jones consensus; October revised to 67K from 86K (FXEmpire). Known."
   ],
   [
    "Today",
-   "BANKS",
-   "",
-   "No new bank failure found; the FDIC list page did not load. House Financial Services held prudential regulator oversight Tuesday; FDIC Chairman Hill said United Fidelity's DIF losses would be significant given very poor asset quality (PYMNTS). Known."
-  ],
-  [
-   "Overnight",
    "MACRO",
    "",
-   "Congress passed a permitting reform bill and sent it to the President (Benzinga). Known."
+   "No new bank failure found. American Banker (updated Nov 30) lists United Fidelity Bank, Evansville, Indiana, closed Nov 27 ($5.9B assets, DIF cost about $1.83B, First Citizens acquirer) as the latest, the 7th of 2026. The FDIC list page did not load. Known."
   ]
  ],
- "planTitle": "TODAY'S GAME PLAN",
+ "planTitle": "REST OF TODAY",
  "means": [
-  "The S&P perp is <b>7,407</b> at 9:16am, flat vs the <b>7,405</b> call wall and gamma magnet; the Nasdaq 100 perp is <b>−0.5%</b> as chips stay lower.",
-  "ADP at <b>76K</b> matched consensus and moved the 10 year by about <b>0.2bp</b>; Friday's payrolls remain the jobs test before the <b>Dec 9</b> hike.",
-  "First support is the <b>7,395</b> flow put wall and the <b>7,386</b> flow gamma flip; SPXW priced <b>±0.56%</b> for today, about <b>7,364 to 7,447</b>.",
-  "Watch whether SMH holds its premarket bounce from <b>457</b>; chips carried Tuesday's gain (SOX <b>+4.71%</b>)."
+  "The S&P is <b>7,423</b> at 1:21pm, above the <b>7,405</b> vol put wall and the <b>7,422</b> vol gamma flip, under the <b>7,430</b> call wall and magnet.",
+  "Breadth is strong (<b>2.1 to 1</b>) but leadership is defensive; the Nasdaq 100 is <b>−0.15%</b> and Nvidia's perp <b>−2.5%</b>.",
+  "SPXW prices only <b>±0.17%</b> for the rest of today and <b>±0.79%</b> through Friday; the <b>7,396</b> OI gamma flip and the <b>7,382</b> low are support.",
+  "The <b>2pm</b> Beige Book and Salesforce and Snowflake after the close are the next tests, with the 10 year near <b>5.07%</b>."
  ],
  "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
-   "Wed 8:15am done",
-   "ADP +76K vs 75K consensus; October revised to 67K"
+   "Wed 10:30am done",
+   "EIA crude +3.3M barrels vs a small draw expected"
   ],
   [
-   "Wed 10:30am",
-   "EIA crude inventories"
+   "Wed 2:00pm",
+   "Fed Beige Book"
   ],
   [
    "Wed after close",
@@ -148,21 +142,21 @@
   ],
   [
    "Thu 10:00am",
-   "ISM services (Nov), 54.6 consensus, prior 54.5; Huang before Senate Banking"
+   "ISM services (Nov), 54.6 consensus, prior 54.5"
   ],
   [
    "Fri 8:30am",
    "Jobs (Nov): payrolls 86K to 92K consensus vs 165K prior, unemployment 4.1%"
   ]
  ],
- "impNote": "Premarket moves are Unusual Whales (7:45am) and Hyperliquid perps (9:16am); futures reads are Trading Economics (6:52am) and FXEmpire (11:03 GMT). ADP and the post release yield are from FXEmpire and Fox Business. Options levels and implied moves are Tuesday's Unusual Whales end of day readings; the VIX rows are Monday's Cboe closes. Oil in text is front month futures; the Brent perp is within 2% of them.",
+ "impNote": "Index levels and VIX are TipRanks at 1:21pm; sector ETFs are Unusual Whales at about 1:20pm; perps are Hyperliquid at 1:23pm. Options levels, implied moves and skew are Unusual Whales intraday readings near 1:20pm, measured from spot. The VIX term structure rows are Monday's Cboe closes. Tuesday's S&P close is 7,404.20 (TipRanks, Saxo), corrected from 7,405.35. Oil in text is front month futures; the Brent perp is within 2% of them.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-01T16:00:00-05:00",
-  "spx": 7405.35,
+  "spx": 7404.2,
   "closes": {
-   "xyz:SP500": 7405.35,
-   "xyz:XYZ100": 27528.65,
+   "xyz:SP500": 7404.2,
+   "xyz:XYZ100": 27523.77,
    "xyz:NVDA": 156.64,
    "xyz:AMD": 463.7,
    "xyz:MU": 731.58,
@@ -255,161 +249,161 @@
    "xyz:TTWO": 240.7,
    "xyz:PANW": 397.76
   },
-  "closesSrc": "S&P 500 7,405.35 and Nasdaq 100 27,528.65 closes from TipRanks (JBizNews has 7,404.61 and 27,523.77). Stock and ETF closes from Unusual Whales daily rows for Dec 1.",
+  "closesSrc": "S&P 500 7,404.20 and Nasdaq 100 27,523.77 closes from TipRanks previous close and Saxo (corrected from 7,405.35 and 27,528.65). Stock and ETF closes from Unusual Whales daily rows for Dec 1.",
   "prevChg": 0.65
  },
  "anchor": {
-  "label": "Since 7:00am",
-  "ts": "2026-12-02T07:00:00-05:00",
+  "label": "Since 9:30am open",
+  "ts": "2026-12-02T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7400.7,
-   "xyz:XYZ100": 27329.0,
-   "xyz:JP225": 60923.0,
-   "xyz:KR200": 825.42,
-   "xyz:NVDA": 153.84,
-   "xyz:AMD": 449.25,
-   "xyz:MU": 710.71,
-   "xyz:SNDK": 87.93,
-   "xyz:WDC": 324.69,
-   "xyz:AVGO": 335.65,
-   "xyz:TSM": 371.82,
-   "xyz:ASML": 1312.5,
-   "xyz:LRCX": 201.17,
-   "xyz:AMAT": 335.64,
-   "xyz:SMH": 456.83,
-   "xyz:SKHX": 964.04,
-   "xyz:SMSN": 146.06,
-   "xyz:KIOXIA": 59.886,
-   "xyz:ORCL": 107.91,
-   "xyz:AAPL": 353.76,
-   "xyz:MSFT": 478.29,
-   "xyz:GOOGL": 298.02,
-   "xyz:AMZN": 265.36,
-   "xyz:META": 645.94,
-   "xyz:TSLA": 420.44,
-   "xyz:GOLD": 3633.4,
-   "xyz:SILVER": 43.87,
-   "xyz:BRENTOIL": 96.274,
-   "xyz:CL": 87.709,
-   "xyz:COPPER": 5.6563,
-   "xyz:JPY": 161.34,
-   "xyz:EUR": 1.0872,
-   "BTC": 60015.0,
-   "ETH": 1681.3,
-   "SOL": 72.523,
-   "xyz:HOOD": 73.058,
-   "xyz:INTC": 60.378,
-   "xyz:PLTR": 179.5,
-   "xyz:COIN": 108.53,
-   "xyz:MSTR": 83.993,
-   "xyz:CRCL": 48.61,
-   "xyz:NFLX": 61.273,
-   "xyz:COST": 1086.3,
-   "xyz:LLY": 1394.3,
-   "xyz:RIVN": 12.334,
-   "xyz:BABA": 88.523,
-   "xyz:CRWV": 48.962,
-   "xyz:GME": 25.65,
-   "xyz:HIMS": 15.348,
-   "xyz:DKNG": 17.744,
-   "xyz:LITE": 543.29,
-   "xyz:BX": 121.29,
-   "xyz:MRVL": 142.78,
-   "xyz:RKLB": 56.313,
-   "xyz:ZM": 89.706,
-   "xyz:EBAY": 109.77,
-   "xyz:ARM": 172.82,
-   "xyz:DELL": 338.18,
-   "xyz:IBM": 247.17,
-   "xyz:NOW": 90.431,
-   "xyz:NBIS": 99.21,
-   "xyz:NOK": 7.9352,
-   "xyz:BE": 214.84,
-   "xyz:QCOM": 167.93,
-   "xyz:GEV": 789.54,
-   "xyz:IREN": 15.187,
-   "xyz:NET": 325.46,
-   "xyz:CRWD": 227.62,
-   "xyz:RDDT": 97.935,
-   "xyz:AAOI": 41.474,
-   "xyz:MRNA": 239.85,
-   "xyz:CVX": 216.59,
-   "xyz:UMC": 13.969,
-   "xyz:GLW": 114.69,
-   "xyz:TTWO": 244.68,
-   "xyz:ICE": 179.96,
-   "xyz:PANW": 391.39
+   "xyz:SP500": 7393.2,
+   "xyz:XYZ100": 27336.0,
+   "xyz:JP225": 61000.0,
+   "xyz:KR200": 829.12,
+   "xyz:NVDA": 153.14,
+   "xyz:AMD": 453.24,
+   "xyz:MU": 714.3,
+   "xyz:SNDK": 89.019,
+   "xyz:WDC": 328.7,
+   "xyz:AVGO": 340.38,
+   "xyz:TSM": 373.2,
+   "xyz:ASML": 1313.2,
+   "xyz:LRCX": 201.52,
+   "xyz:AMAT": 338.78,
+   "xyz:SMH": 458.78,
+   "xyz:SKHX": 971.22,
+   "xyz:SMSN": 146.63,
+   "xyz:KIOXIA": 60.512,
+   "xyz:ORCL": 107.71,
+   "xyz:AAPL": 351.95,
+   "xyz:MSFT": 476.05,
+   "xyz:GOOGL": 298.68,
+   "xyz:AMZN": 264.92,
+   "xyz:META": 651.25,
+   "xyz:TSLA": 420.02,
+   "xyz:GOLD": 3646.4,
+   "xyz:SILVER": 44.331,
+   "xyz:BRENTOIL": 95.787,
+   "xyz:CL": 87.429,
+   "xyz:COPPER": 5.6594,
+   "xyz:JPY": 161.02,
+   "xyz:EUR": 1.086,
+   "BTC": 59452.0,
+   "ETH": 1664.2,
+   "SOL": 72.0,
+   "xyz:HOOD": 72.721,
+   "xyz:INTC": 60.938,
+   "xyz:PLTR": 180.41,
+   "xyz:COIN": 107.58,
+   "xyz:MSTR": 83.523,
+   "xyz:CRCL": 48.359,
+   "xyz:NFLX": 60.942,
+   "xyz:COST": 1083.9,
+   "xyz:LLY": 1392.5,
+   "xyz:RIVN": 12.24,
+   "xyz:BABA": 88.047,
+   "xyz:CRWV": 49.051,
+   "xyz:GME": 25.522,
+   "xyz:HIMS": 15.241,
+   "xyz:DKNG": 17.497,
+   "xyz:LITE": 549.19,
+   "xyz:BX": 121.76,
+   "xyz:MRVL": 144.49,
+   "xyz:RKLB": 56.938,
+   "xyz:ZM": 90.471,
+   "xyz:EBAY": 109.57,
+   "xyz:ARM": 173.53,
+   "xyz:DELL": 342.05,
+   "xyz:IBM": 247.91,
+   "xyz:NOW": 90.879,
+   "xyz:NBIS": 99.384,
+   "xyz:NOK": 7.9951,
+   "xyz:BE": 219.24,
+   "xyz:QCOM": 168.0,
+   "xyz:GEV": 789.47,
+   "xyz:IREN": 15.22,
+   "xyz:NET": 330.52,
+   "xyz:CRWD": 229.91,
+   "xyz:RDDT": 98.997,
+   "xyz:AAOI": 41.366,
+   "xyz:MRNA": 239.16,
+   "xyz:CVX": 215.9,
+   "xyz:UMC": 14.032,
+   "xyz:GLW": 116.01,
+   "xyz:TTWO": 243.19,
+   "xyz:ICE": 179.44,
+   "xyz:PANW": 392.33
   }
  },
  "ladder": {
-  "bull": 7405,
-  "floor": 7385.59,
+  "bull": 7430,
+  "floor": 7405,
   "marks": [
    [
-    7354.92,
-    "OI gamma flip 7,355",
-    1
-   ],
-   [
-    7375,
-    "OI put wall 7,375",
+    7381.75,
+    "Day low 7,382",
     0
    ],
    [
-    7385.59,
-    "Flow flip 7,386",
+    7395.54,
+    "OI gamma flip 7,396",
     1
-   ],
-   [
-    7395,
-    "Flow put wall 7,395",
-    0
    ],
    [
     7405,
-    "Call wall, magnet 7,405",
+    "Vol put wall 7,405",
+    0
+   ],
+   [
+    7410,
+    "OI put wall 7,410",
     1
    ],
    [
-    7447,
-    "Wed implied high 7,447",
+    7421.63,
+    "Vol flip 7,422",
     0
+   ],
+   [
+    7430,
+    "Call wall, magnet 7,430",
+    1
    ]
   ],
-  "bullText": "Above the 7,405 call wall and magnet the index can work toward today's implied high near 7,447, if chips recover their premarket losses.",
-  "rangeText": "Between the 7,386 flow flip and the 7,405 call wall dealer hedging tends to pin the index, with the 7,395 flow put wall as first support.",
-  "riskText": "Under 7,386 positive gamma thins; under the 7,355 OI gamma flip hedging adds to moves and Monday's 7,345 close is next."
+  "bullText": "Above the 7,430 call wall and magnet the S&P would be at its high of the day and the top of today's remaining implied range.",
+  "rangeText": "Between the 7,405 vol put wall and the 7,430 call wall dealer hedging tends to pin the index; the 7,410 OI put wall is first support.",
+  "riskText": "Under 7,405 support thins; under the 7,396 OI gamma flip hedging adds to moves and the 7,382 day low is next."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
   "start": "2026-12-01T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-02T08:15:00-05:00",
-   "ADP 76K"
+   "2026-12-02T10:50:00-05:00",
+   "DOJ subpoena report"
   ]
  },
  "opt": {
-  "asof": "Tue end of day",
-  "base": 7405.35,
+  "asof": "Wed 1:20pm",
+  "base": 7420.9,
   "em": [
    [
-    "Wednesday",
-    0.562,
+    "Rest of today",
+    0.166,
     "Dec 2 expiry",
     "SPXW",
     "2026-12-02"
    ],
    [
     "Through Friday",
-    1.035,
+    0.786,
     "Dec 4 expiry",
     "SPXW",
     "2026-12-04"
    ],
    [
     "December monthly",
-    2.321,
+    2.096,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -475,18 +469,28 @@
   },
   "levels": [
    [
-    "Call wall (OI and flow)",
-    7405,
+    "OI call wall",
+    7600,
     "g"
    ],
    [
-    "Gamma magnet",
-    7405,
+    "Vol call wall, magnet",
+    7430,
+    "g"
+   ],
+   [
+    "Vol gamma flip",
+    7421.63,
     "b"
    ],
    [
-    "Flow put wall",
-    7395,
+    "OI put wall",
+    7410,
+    "r"
+   ],
+   [
+    "Vol put wall",
+    7405,
     "r"
    ],
    [
@@ -495,352 +499,361 @@
     "b"
    ],
    [
-    "Flow gamma flip",
-    7385.59,
-    "b"
-   ],
-   [
-    "OI put wall",
-    7375,
-    "r"
-   ],
-   [
     "OI gamma flip",
-    7354.92,
+    7395.54,
     "b"
    ]
   ],
   "gex": [
    [
     7200,
-    6093,
-    -9965
+    5778,
+    -9925
    ],
    [
     7250,
-    4196,
-    -11903
+    4187,
+    -12086
    ],
    [
     7300,
-    5724,
-    -13874
+    5562,
+    -14859
    ],
    [
     7350,
-    6730,
-    -11566
+    7376,
+    -12708
    ],
    [
     7400,
-    33688,
-    -18417
-   ],
-   [
-    7405,
-    17048,
-    -1582
+    21473,
+    -21219
    ],
    [
     7450,
-    8938,
-    -8155
+    12593,
+    -9440
    ],
    [
     7500,
-    18099,
-    -15835
+    20004,
+    -17166
    ],
    [
     7600,
-    16554,
-    -13575
+    18656,
+    -14544
+   ],
+   [
+    7650,
+    9272,
+    -7330
    ],
    [
     7700,
-    14383,
-    -12061
+    15442,
+    -12382
    ]
   ],
   "emSpy": [
    [
-    "Wednesday",
-    0.567,
+    "Rest of today",
+    0.187,
     "Dec 2 expiry"
    ],
    [
     "Through Friday",
-    1.04,
+    0.779,
     "Dec 4 expiry"
    ],
    [
     "December monthly",
-    2.418,
+    2.175,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 739.13,
-  "emSrc": "Unusual Whales implied moves, end of day Tue Dec 1, from the 7,405.35 S&P close and the 739.13 SPY close. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options. Levels are the final 5pm end of day readings.",
-  "asofTs": "2026-12-01T17:00:00-05:00",
+  "spyBase": 740.7,
+  "emSrc": "Unusual Whales implied moves at about 1:20pm Wed Dec 2, measured from spot. SPX base 7,420.9 is SPY 740.7 scaled by Tuesday's SPX to SPY close ratio. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options.",
+  "asofTs": "2026-12-02T13:20:00-05:00",
   "skew": {
-   "asof": "Tue 4:25pm",
-   "asofTs": "2026-12-01T16:25:00-05:00",
+   "asof": "Wed 1:21pm",
+   "asofTs": "2026-12-02T13:21:00-05:00",
    "rows": [
     [
      "Dec 4 weekly",
-     18.95,
-     16.65,
-     15.37
+     17.01,
+     15.04,
+     13.91
     ],
     [
      "Dec 18 monthly",
-     19.09,
-     15.88,
-     14.32
+     17.36,
+     14.63,
+     13.12
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 4 weekly ATM",
-    16.65,
-    16.86
+    15.04,
+    16.65
    ],
    [
     "Dec 18 monthly ATM",
-    15.88,
-    15.99
+    14.63,
+    15.88
    ]
-  ]
+  ],
+  "zero": {
+   "asof": "Wed 1:20pm",
+   "expiry": "2026-12-02",
+   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 1:20pm). Largest at 7,450 calls and 7,400, then 7,425; call gamma leads at every strike near spot.",
+   "rows": [
+    [
+     7400,
+     2416,
+     -2221
+    ],
+    [
+     7405,
+     1530,
+     -783
+    ],
+    [
+     7410,
+     1621,
+     -1135
+    ],
+    [
+     7415,
+     1665,
+     -1018
+    ],
+    [
+     7420,
+     1574,
+     -814
+    ],
+    [
+     7425,
+     2386,
+     -979
+    ],
+    [
+     7430,
+     1604,
+     -402
+    ],
+    [
+     7450,
+     3117,
+     -616
+    ]
+   ]
+  }
  },
  "recapLabel": "Tue recap",
  "sources": [
   [
-   "FXEmpire: ADP private payrolls rise 76,000",
-   "https://www.fxempire.com/forecasts/article/adp-jobs-report-private-payrolls-rise-76000-as-october-gain-revised-lower-1649197"
+   "Motley Fool: Dow surges while Nasdaq slides (Dec 2)",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/02/stock%2Dmarket%2Dtoday%2Ddec%2D2%2Ddow%2Dsurges%2Dwhile%2Dnasdaq%2Dslides%2Das%2Dinvestors%2Dflee%2Dtech%2Dstocks/"
   ],
   [
-   "Fox Business: private sector added 76,000 jobs",
-   "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says"
+   "ABC News: Nvidia subpoenaed by Justice Department",
+   "https://abcnews.com/Politics/nvidia%2Dsubpoenaed%2Djustice%2Ddepartment%2Dpart%2Dinvestigation%2Dalleged%2Dchina/story?id=138602407"
   ],
   [
-   "Unusual Whales: premarket brief Dec 2",
-   "https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02"
+   "24/7 Wall St: SanDisk, Micron fall on DOJ Nvidia subpoena",
+   "https://247wallst.com/investing/2026/12/02/sandisk%2Dfalls%2D5%2Dmicron%2Ddips%2D2%2Das%2Ddojs%2Dnvidia%2Dsubpoena%2Din%2Dchina%2Dsmuggling%2Dprobes%2Dhits%2Dai%2Dchip%2Dstocks%2Dseagate%2Dslides%2D3/"
   ],
   [
-   "Trading Economics: US futures drop after Huang testimony",
-   "https://tradingeconomics.com/united-states/stock-market/news/606174"
+   "24/7 Wall St: S&P flat at midday, Dow and Nasdaq diverge",
+   "https://247wallst.com/cards/a%2Dflat%2Dbenchmark%2Dis%2Dhiding%2Da%2D1%2D3%2Dpoint%2Dgap%2Dbetween%2Dthe%2Ddow%2Da%2Dgspc%2Dmarket%2Dbell%2D01m8vv9k9gf6k22aw1vpr7wqnf"
   ],
   [
-   "FXEmpire: E-mini futures slip before ADP",
-   "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-e-mini-futures-slip-as-traders-await-adp-jobs-report-1649094"
+   "Finexus: Dow rallies as 10 year hits 5.06%",
+   "https://api.finexus.net/api/news/earnings/131466/html"
   ],
   [
-   "StockAnalysis: Trump weighs a US stake in Nvidia",
-   "https://stockanalysis.com/news/trump-weighs-us-government-stake-nvidia/"
+   "PiQ: EIA crude stocks rose 3.3M barrels",
+   "https://piqmarkets.com/story/us%2Dcrude%2Dstocks%2Drose%2D3%2D3%2Dmillion%2Dbarrels%2Deia%2Dsays%2Dbrent%2Dtrades%2Dat%2D96%2D19"
   ],
   [
-   "GSM Global News: 10 year above 5%, dollar near 21 month high",
-   "https://gsmglobalnews.com/article/d20261202-gap0257-yields1.html"
+   "Trading Economics: US 10 year holds above 5%",
+   "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
   ],
   [
-   "Morningbeat: 10 year holds above 5%",
-   "https://morningbeat.net/article/finance/4658143/10-year-treasury-yield-holds-above-5-as-traders-look-ahead-to-jobs-data"
+   "AP via Spectrum: Lutnick to testify on Nvidia",
+   "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
   ],
   [
-   "PYMNTS: lawmakers grill regulators over United Fidelity",
-   "https://www.pymnts.com/legal/bank-regulation/2026/lawmakers-grill-bank-regulators-over-united-fidelity-failure/"
+   "American Banker: 15 most recent bank failures",
+   "https://www.americanbanker.com/list/15%2Dmost%2Drecent%2Dbank%2Dfailures"
   ],
   [
-   "TECHi: AI hardware stocks fall before Wednesday's open",
-   "https://www.techi.com/premarket-ai-hardware-stocks-wednesday-marvell-results-credo-mongodb-nvidia/"
+   "Saxo: Options brief Dec 2",
+   "https://www.home.saxo/en%2Dmena/content/articles/options/stocks%2Dstop%2Dmoving%2Das%2Done%2D%2D%2Doptions%2Dbrief%2D%2D%2D2%2Ddecember%2D2026%2D02122026"
   ],
   [
-   "PreMarket Daily: Marvell's soft outlook and $95 oil",
-   "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+   "ad hoc news: S&P near flat at midday",
+   "https://www.ad-hoc-news.de/boerse/news/marktberichte/s%2Dund%2Dp%2D500%2Dholds%2Dnear%2Dflat%2Dat%2Dmidday%2Das%2Dai%2Drally%2Dcools/70586473"
   ],
   [
-   "Stocktwits via TradingView: futures turn mixed as AI stocks retreat",
-   "https://www.tradingview.com/news/stocktwits:e45a75b55094b:0-stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/"
+   "The Library: mid morning update Dec 2",
+   "https://thelibraryestate.com/united%2Dstates%2Dmarkets%2Dmid%2Dmorning%2Dupdate%2Dsp%2D500%2Dand%2Dnasdaq%2Dopen%2Dlower%2Das%2Dai%2Drebound%2Dfizzles%2Ddec%2D2%2D2026/"
   ],
   [
-   "Benzinga via TradingView: futures mixed, permitting reform bill",
-   "https://www.tradingview.com/news/benzinga:241b7ec97094b:0-stock-market-today-dow-jones-s-p-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus/"
+   "TipRanks index quotes",
+   "https://www.tipranks.com/"
   ],
   [
-   "TradingKey: Japan and Korea stocks pare gains",
-   "https://www.tradingkey.com/analysis/stocks/more/262330727-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-  ],
-  [
-   "Binance Square: Asia market close Dec 2",
-   "https://www.binance.com/en/square/post/12-02-2026-asia-market-close-nikkei-extends-gains-to-fifth-day-kospi-rises-1-22-taiex-reverses-lower-394482391437173"
-  ],
-  [
-   "Saxo: Market Quick Take Dec 2",
-   "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
-  ],
-  [
-   "AP via BNN Bloomberg: world stocks mixed",
-   "https://www.bnnbloomberg.ca/markets/2026/12/02/world-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
-  ],
-  [
-   "TrendForce: 3Q26 DRAM revenue",
-   "https://www.trendforce.com/presscenter/news/20261201-13333.html"
-  ],
-  [
-   "XTB: economic calendar week of Nov 30",
-   "https://xtb.com/int/market-analysis/news-and-research/economic-calendar-what-to-expect-this-week-30-11-2026"
-  ],
-  [
-   "CoinAlertNews: FDIC chair on stablecoin bank failures",
-   "https://coinalertnews.com/news/2026/12/02/fdic-deposit-fund-stablecoin-failures"
-  ],
-  [
-   "CNN via Yahoo Finance: United Fidelity closed",
-   "https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html"
-  ],
-  [
-   "American Banker: recent bank failures",
-   "https://www.americanbanker.com/list/15-most-recent-bank-failures"
-  ],
-  [
-   "FDIC: failed bank list",
-   "https://www.fdic.gov/bank-failures/failed-bank-list"
-  ],
-  [
-   "Hyperliquid: perp prices",
-   "https://app.hyperliquid.xyz/trade"
-  ],
-  [
-   "Unusual Whales: options end of day Dec 1",
+   "Unusual Whales sector ETFs, GEX, chains, implied moves",
    "https://unusualwhales.com/"
   ],
   [
-   "Trading Economics: US futures steady after upbeat session",
-   "https://tradingeconomics.com/united-states/stock-market/news/606089"
+   "Hyperliquid perps",
+   "https://app.hyperliquid.xyz/trade"
   ],
   [
-   "Investing.com: Marvell earnings call transcript",
-   "https://www.investing.com/news/transcripts/earnings-call-transcript-marvell-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-5059943"
+   "FXEmpire: ADP private payrolls rise 76,000",
+   "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
   ],
   [
-   "Motley Fool: why Marvell is falling after a record quarter",
-   "https://www.fool.com/investing/2026/12/01/why-marvell-stock-is-falling-after-a-record-quarter-and-is-the-stock-a-buy/"
+   "Fox Business: private sector added 76,000 jobs",
+   "https://www.foxbusiness.com/economy/private%2Dsector%2Dadded%2D76000%2Djobs%2Dnovember%2Dbelow%2Dexpectations%2Dadp%2Dsays"
   ],
   [
-   "Berkshire Hathaway: passing of Warren E. Buffett",
-   "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+   "Unusual Whales: premarket brief Dec 2",
+   "https://unusualwhales.com/news/premarket%2Dbrief%2Dstocks%2Dmongodb%2Dcredo%2Dmarvell%2D2026%2D12%2D02"
   ],
   [
-   "JBizNews: closing levels and the chip index",
-   "https://jbiznews.com/nasdaq-composite-climbs-1-31-as-chip-stocks-soar-4-71-oil-jumps-4-68-dow-jones-industrial-average-up-0-22-to-50935-33/"
+   "Trading Economics: US futures drop after Huang testimony",
+   "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174"
   ],
   [
-   "Reuters via Euronext: oil rises nearly 5%",
-   "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted"
+   "FXEmpire: E-mini futures slip before ADP",
+   "https://www.fxempire.com/forecasts/article/nasdaq%2D100%2Dand%2Dsp500%2De%2Dmini%2Dfutures%2Dslip%2Das%2Dtraders%2Dawait%2Dadp%2Djobs%2Dreport%2D1649094"
   ],
   [
-   "Reuters via Lufkin Daily News: AI stocks continue to recover",
-   "https://lufkindailynews.com/news_reuters/business/wall-st-kicks-off-december-on-upbeat-note-as-ai-stocks-continue-to-recover/article_7cc1943b-0a25-5aea-b829-8e89ce70f659.html"
+   "StockAnalysis: Trump weighs a US stake in Nvidia",
+   "https://stockanalysis.com/news/trump%2Dweighs%2Dus%2Dgovernment%2Dstake%2Dnvidia/"
   ],
   [
-   "WiseVoter: HBM prices forecast +122%",
-   "https://wisevoter.com/world/2026/12/01/hbm-prices-forecast-rise-122-percent-ai-demand"
+   "GSM Global News: 10 year above 5%, dollar near 21 month high",
+   "https://gsmglobalnews.com/article/d20261202%2Dgap0257%2Dyields1.html"
   ],
   [
-   "investingLive: ISM manufacturing 55.4",
-   "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+   "Morningbeat: 10 year holds above 5%",
+   "https://morningbeat.net/article/finance/4658143/10%2Dyear%2Dtreasury%2Dyield%2Dholds%2Dabove%2D5%2Das%2Dtraders%2Dlook%2Dahead%2Dto%2Djobs%2Ddata"
   ],
   [
-   "StockAnalysis: JOLTS Oct 7.74M",
-   "https://stockanalysis.com/news/jolts-job-openings-october-2026/"
+   "PYMNTS: lawmakers grill regulators over United Fidelity",
+   "https://www.pymnts.com/legal/bank%2Dregulation/2026/lawmakers%2Dgrill%2Dbank%2Dregulators%2Dover%2Dunited%2Dfidelity%2Dfailure/"
   ],
   [
-   "ZeroHedge: Key events this week",
-   "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+   "TECHi: AI hardware stocks fall before Wednesday's open",
+   "https://www.techi.com/premarket%2Dai%2Dhardware%2Dstocks%2Dwednesday%2Dmarvell%2Dresults%2Dcredo%2Dmongodb%2Dnvidia/"
   ],
   [
-   "Windows Latest: RAM price outlook",
-   "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/"
+   "PreMarket Daily: Marvell's soft outlook and $95 oil",
+   "https://premarketdaily.com/2026/12/02/marvells%2Dsoft%2Doutlook%2Dand%2D95%2Doil%2Dput%2Dnasdaq%2Dfutures%2Don%2Dthe%2Ddefensive/"
   ],
   [
-   "StartupFortune: NAND benchmark fell 8%",
-   "https://startupfortune.com/a-nand-price-benchmark-fell-8-but-cheaper-ram-and-ssds-arent-here-yet/"
+   "Stocktwits via TradingView: futures turn mixed as AI stocks retreat",
+   "https://www.tradingview.com/news/stocktwits:e45a75b55094b:0%2Dstock%2Dfutures%2Dturn%2Dmixed%2Das%2Dai%2Dstocks%2Dretreat%2Dmu%2Dmrvl%2Dnvda%2Damd%2Din%2Dfocus/"
   ],
   [
-   "Treasury: Q4 2026 tentative auction schedule",
-   "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf"
+   "Benzinga via TradingView: futures mixed, permitting reform bill",
+   "https://www.tradingview.com/news/benzinga:241b7ec97094b:0%2Dstock%2Dmarket%2Dtoday%2Ddow%2Djones%2Ds%2Dp%2D500%2Dfutures%2Dtrade%2Dmixed%2Das%2Dtrump%2Dhails%2Dmost%2Dsignificant%2Dbipartisan%2Dvictory%2Dafter%2Dpermitting%2Dreform%2Dbill%2Dmrvl%2Dokta%2Dcrdo%2Din%2Dfocus/"
   ],
   [
-   "Broadcom Q4 results date",
-   "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"
+   "TradingKey: Japan and Korea stocks pare gains",
+   "https://www.tradingkey.com/analysis/stocks/more/262330727%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
   ],
   [
-   "Lululemon Q3 results date",
-   "https://www.stocktitan.net/news/LULU/lululemon-athletica-inc-announces-third-quarter-fiscal-2026-earnings-hc53fgnejxja.html"
+   "Binance Square: Asia market close Dec 2",
+   "https://www.binance.com/en/square/post/12%2D02%2D2026%2Dasia%2Dmarket%2Dclose%2Dnikkei%2Dextends%2Dgains%2Dto%2Dfifth%2Dday%2Dkospi%2Drises%2D1%2D22%2Dtaiex%2Dreverses%2Dlower%2D394482391437173"
   ],
   [
-   "Chartrow: S&P 500 breadth",
-   "https://chartrow.com/sp500/market-breadth"
+   "Saxo: Market Quick Take Dec 2",
+   "https://www.home.saxo/en%2Dmena/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Dchipmakers%2Dextend%2Dthe%2Drally%2Das%2Dtanker%2Dattacks%2Dlift%2Doil%2D%2D%2D2%2Ddecember%2D2026%2D02122026"
+  ],
+  [
+   "AP via BNN Bloomberg: world stocks mixed",
+   "https://www.bnnbloomberg.ca/markets/2026/12/02/world%2Dstocks%2Dare%2Dmixed%2Dafter%2Da%2Dtech%2Dled%2Drebound%2Don%2Dwall%2Dstreet/"
+  ],
+  [
+   "TrendForce: 3Q26 DRAM revenue",
+   "https://www.trendforce.com/presscenter/news/20261201%2D13333.html"
+  ],
+  [
+   "XTB: economic calendar week of Nov 30",
+   "https://xtb.com/int/market%2Danalysis/news%2Dand%2Dresearch/economic%2Dcalendar%2Dwhat%2Dto%2Dexpect%2Dthis%2Dweek%2D30%2D11%2D2026"
+  ],
+  [
+   "CoinAlertNews: FDIC chair on stablecoin bank failures",
+   "https://coinalertnews.com/news/2026/12/02/fdic%2Ddeposit%2Dfund%2Dstablecoin%2Dfailures"
   ]
  ],
  "top3": [
   [
-   "ADP in line, yields steady",
-   "Private payrolls +76K vs 75K expected (Dow Jones), October cut to 67K; the 10 year was 5.048% after vs 5.046% before (FXEmpire)."
+   "Defensives lift the S&P, tech lags",
+   "S&P +0.25% to 7,422.52, Dow +0.84%, Nasdaq 100 −0.15% at 1:21pm (TipRanks); utilities, health care and staples +1.4% to +1.7%, technology −0.6% (Unusual Whales); breadth about 2.1 to 1 (Finexus)."
   ],
   [
-   "Chips still lower into the open",
-   "SMH perp −1.9%, Nvidia −1.3%, Micron −2.3%, AMD −2.6%, Marvell −6.6% vs Tuesday's close at 9:16am, off their 7am lows (Hyperliquid); MongoDB −12.2%, Credo −9.9% (Unusual Whales)."
+   "Nvidia subpoenaed as a witness",
+   "ABC: the Justice Department subpoenaed Nvidia in a China chip smuggling probe; Nvidia is not the subject. Lutnick will testify at Senate Banking (AP). Nvidia perp −2.5%, SanDisk −4.8%."
   ],
   [
-   "Nvidia under Washington scrutiny",
-   "Trading Economics ties early futures losses to AI uncertainty after Huang's testimony; Semafor says the White House is serious about a US stake (StockAnalysis). Huang is before Senate Banking Thursday."
+   "10 year near 5.07% before the Beige Book",
+   "The 10 year was 5.069% at 12:36pm (Finexus) with a 25bp hike priced next week (Trading Economics); the Beige Book is at 2pm, payrolls Friday."
   ]
  ],
  "risks": [
   [
-   "AI hardware at the open",
-   "SMH perp −1.9% from Tuesday's close after chips carried Tuesday's gain; MongoDB and Credo −10% or more premarket (Unusual Whales)."
+   "2:00pm",
+   "Beige Book with the 10 year near 5.07% (Finexus) and a Dec 9 hike priced; a firm read on wages or prices could push yields higher."
   ],
   [
-   "S&P 7,386",
-   "The flow gamma flip; under it dealer support thins, and under the 7,355 OI flip hedging adds to moves."
+   "S&P 7,405",
+   "The vol put wall; under it and the 7,396 OI gamma flip dealer support thins, and the 7,382 day low is next."
   ],
   [
-   "10 year 5.05%, Brent $96",
-   "The 10 year touched 5.076% overnight (GSM) with a Dec 9 hike fully priced; Brent near $96 on Hormuz reports."
+   "Nvidia headlines",
+   "DOJ subpoena (as witness), Lutnick's testimony and Huang's Senate hearing keep export risk live; Nvidia perp −2.5% vs Tuesday's close."
   ],
   [
-   "Yen 161, euro 20 month low",
-   "Traders are alert for Tokyo intervention (GSM); a sharp yen move can hit carry and risk assets."
+   "After close",
+   "Salesforce and Snowflake, implied ±8.6% and ±11.5% (Unusual Whales), after MongoDB fell about 16% on a beat (Fool)."
   ],
   [
    "Fri 8:30am",
-   "Payrolls, 86K to 92K consensus, the last jobs report before the FOMC; SPXW priced ±1.03% through Friday."
+   "Payrolls, 86K to 92K consensus, the last jobs report before the Dec 9 FOMC; SPXW prices ±0.79% through Friday."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Chips extend their premarket bounce and the S&P closes above the 7,405 call wall.",
-   "confirm": "SMH back above 467, Nvidia above $156, 10 year under 5.04%.",
-   "risk": "Further Nvidia headlines from Washington.",
-   "inval": "A close under 7,386."
+   "cond": "The S&P closes above the 7,430 call wall as breadth holds and chips recover.",
+   "confirm": "Nvidia perp back above $155, SMH above 465, VIX under 18, 10 year under 5.05%.",
+   "risk": "A hawkish Beige Book or new Nvidia headlines.",
+   "inval": "A close under 7,405."
   },
   {
    "n": "Neutral",
-   "cond": "The index pins between the 7,386 flow flip and the 7,405 call wall as chip losses are offset by Dow names.",
-   "confirm": "VIX near 19, 10 year near 5.05%, DIA up and QQQ down.",
-   "risk": "Iran headlines move oil.",
-   "inval": "A close above 7,405 or below 7,386."
+   "cond": "The S&P pins between the 7,405 vol put wall and the 7,430 call wall as defensives offset tech.",
+   "confirm": "Dow up, Nasdaq 100 near flat, VIX near 18.5, 10 year near 5.07%.",
+   "risk": "Oil headlines from Hormuz.",
+   "inval": "A close above 7,430 or below 7,405."
   },
   {
    "n": "Bearish",
-   "cond": "Chip losses deepen after the open and yields extend; the S&P closes under the 7,355 OI gamma flip.",
-   "confirm": "SMH under 455, Nvidia under $152, 10 year above 5.08%, Brent above $97.",
-   "risk": "Positive gamma around 7,400 has absorbed dips.",
-   "inval": "A close above 7,405."
+   "cond": "Yields extend after the Beige Book and chips lose the midday bounce; the S&P closes under the 7,396 OI gamma flip.",
+   "confirm": "10 year above 5.10%, SMH under 455, Nvidia under $150, VIX above 20.",
+   "risk": "Strong breadth and call gamma near spot have absorbed dips today.",
+   "inval": "A close above 7,430."
   }
  ],
  "events7": [
@@ -853,6 +866,26 @@
    "75K",
    "86K (rev 67K)",
    "76K"
+  ],
+  [
+   "2026-12-02",
+   "10:30am",
+   "EIA crude inventories",
+   1,
+   "OIL",
+   "small draw",
+   "",
+   "+3.3M bbl"
+  ],
+  [
+   "2026-12-02",
+   "2:00pm",
+   "Fed Beige Book",
+   2,
+   "FED",
+   "",
+   "",
+   ""
   ],
   [
    "2026-12-02",
@@ -897,7 +930,7 @@
   [
    "2026-12-03",
    "TBD",
-   "Huang testifies before Senate Banking",
+   "Huang at Senate Banking per earlier reports (AP dates it Dec 10)",
    3,
    "AI",
    "",
@@ -983,47 +1016,49 @@
    "",
    "",
    ""
+  ],
+  [
+   "2026-12-10",
+   "TBD",
+   "Senate Banking Nvidia hearing per AP: Huang, and Lutnick to testify",
+   3,
+   "AI",
+   "",
+   "",
+   ""
   ]
  ],
  "priced": {
-  "asof": "Wed 9:16am",
-  "asofTs": "2026-12-02T09:16:00-05:00",
+  "asof": "Wed 1:21pm",
+  "asofTs": "2026-12-02T13:21:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Money markets fully price a 25bp hike with about 12% odds of 50bp (LSEG via GSM); FedWatch showed a hike fully priced before ADP (FXEmpire).",
+    "Trading Economics: derivatives price a 25bp hike next week and two more next year; LSEG earlier showed a hike fully priced with about 12% odds of 50bp (GSM).",
     "exp"
    ],
    [
     "Through June 2027",
-    "About 81bp of tightening priced by June (LSEG via GSM).",
+    "About 81bp of tightening priced by June (LSEG via GSM, this morning).",
     "exp"
    ]
   ],
   "data": [
-   [
-    "ISM manufacturing (Nov)",
-    "Tue 10:00am",
-    "55.0",
-    "55.5",
-    "55.4",
-    "Beat; prices paid 70.2 vs 72.0 (investingLive)."
-   ],
-   [
-    "JOLTS (Oct)",
-    "Tue 10:00am",
-    "7.4M",
-    "7.53M rev",
-    "7.74M",
-    "Beat, highest since May 2024 (StockAnalysis)."
-   ],
    [
     "ADP employment (Nov)",
     "Wed 8:15am",
     "75K",
     "86K (rev 67K)",
     "76K",
-    "In line with Dow Jones consensus; Fox Business had 80K. 10 year 5.048% after vs 5.046% before (FXEmpire)."
+    "In line with Dow Jones consensus (FXEmpire)."
+   ],
+   [
+    "EIA crude stocks",
+    "Wed 10:30am",
+    "small draw",
+    "",
+    "+3.3M bbl",
+    "Build vs an expected draw; Brent still +$1.43 at 10:21am (PiQ)."
    ],
    [
     "ISM services (Nov)",
@@ -1044,173 +1079,173 @@
   ],
   "earn": [
    [
-    "MRVL",
-    "Reported Tue",
-    8.1,
-    "−6.8% premarket at 7:45am vs ±8.1% priced (Unusual Whales); perp −6.6% at 9:16am."
-   ],
-   [
     "MDB",
     "Reported Tue",
     12.1,
-    "−12.2% premarket vs ±12.1% priced after a beat and raised outlook (Unusual Whales)."
+    "About −16% at 11:31am (Fool) vs ±12.1% priced, despite a beat."
+   ],
+   [
+    "MRVL",
+    "Reported Tue",
+    8.1,
+    "Perp flat vs Tuesday's close at 1:23pm after −6.6% at 9:16am (Hyperliquid)."
    ],
    [
     "CRM",
     "Wed after close",
     8.6,
-    "Implied move about 8.6% (Unusual Whales premarket brief); Snowflake about 11.5%, Zscaler about 4.0%."
+    "Implied move about 8.6% (Unusual Whales); Snowflake about 11.5%, Zscaler about 4.0%."
    ]
   ],
   "other": [
    [
-    "Today",
-    "SPXW priced ±0.56% for Dec 2 from the 7,405.35 close, about 7,364 to 7,447 (Unusual Whales, Tuesday end of day).",
+    "Rest of today",
+    "SPXW ±0.17% for the Dec 2 expiry from 7,421 (Unusual Whales, 1:20pm).",
     "exp"
    ],
    [
     "Through Friday",
-    "SPXW ±1.03% through Dec 4 and the Dec 18 SPX monthly ±2.32% (Unusual Whales).",
+    "SPXW ±0.79% through Dec 4 and the Dec 18 SPX monthly ±2.10% (Unusual Whales).",
     "exp"
    ],
    [
-    "ETFs premarket",
-    "SPY +0.1%, QQQ −0.5%, DIA +0.5%, IWM −0.1% at 7:45am (Unusual Whales).",
+    "VIX",
+    "18.36, −4.7%, at 1:21pm (TipRanks).",
     "conf"
    ],
    [
     "10 year",
-    "5.048% after ADP (FXEmpire); 2 year 4.841% earlier (Morningbeat).",
+    "5.069% at 12:36pm (Finexus).",
     "conf"
    ],
    [
     "Brent",
-    "$95.85, +1.1% (GSM); perp $95.79 at 9:16am.",
+    "$96.19 futures at 10:21am (PiQ); perp $95.01 at 1:23pm.",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "What did ADP show?",
-   "Private payrolls rose 76,000 in November vs 75,000 expected by Dow Jones economists, and October was revised to 67,000 from 86,000. Base pay rose 3.3% y/y and gross pay 4.8% (FXEmpire).",
-   "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
+   "Why is the Dow up while the Nasdaq lags?",
+   "247 Wall St, citing CNBC, says the Dow is up as Nvidia struggles and AI rally pressure weighs on tech; ad hoc news says AI weakness was balanced by industrial and defensive gains. Utilities, health care and staples are +1.4% to +1.7% and technology −0.6% (Unusual Whales).",
+   "https://247wallst.com/cards/a%2Dflat%2Dbenchmark%2Dis%2Dhiding%2Da%2D1%2D3%2Dpoint%2Dgap%2Dbetween%2Dthe%2Ddow%2Da%2Dgspc%2Dmarket%2Dbell%2D01m8vv9k9gf6k22aw1vpr7wqnf"
   ],
   [
-   "How did markets react to ADP?",
-   "FXEmpire calls the initial reaction limited: the 10 year was 5.048% vs 5.046% before and the dollar index 104.75. The S&P perp was flat vs Tuesday's close at 9:16am.",
-   "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
+   "Why did the S&P reverse from its low?",
+   "Not established: no source explains the climb from the 7,381.75 low to 7,422.52. Breadth was about 2.1 to 1 at 12:36pm and VIX fell to 18.36 (Finexus, TipRanks).",
+   "https://api.finexus.net/api/news/earnings/131466/html"
   ],
   [
-   "Why are chips lower?",
-   "Trading Economics says AI uncertainty weighed after Huang's testimony, where lawmakers accused him of willful blindness; Marvell fell on a sales outlook that missed expectations. No source gives a separate cause for Micron or AMD.",
-   "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174"
+   "What is the Nvidia subpoena story?",
+   "ABC says the Justice Department served Nvidia with subpoenas in recent weeks as a witness, not the subject, in a probe of alleged AI chip smuggling to China. Fool ties Nvidia's 3.1% drop at 11:31am to renewed export scrutiny.",
+   "https://abcnews.com/Politics/nvidia%2Dsubpoenaed%2Djustice%2Ddepartment%2Dpart%2Dinvestigation%2Dalleged%2Dchina/story?id=138602407"
   ],
   [
-   "Which stocks are moving most?",
-   "At 7:45am MongoDB was −12.2%, Credo −9.9%, Marvell −6.8%, NetApp −4.8%, Okta −4.6% and CrowdStrike −2.1%, all after results (Unusual Whales). MongoDB's fall matched its ±12.1% implied move.",
-   "https://unusualwhales.com/news/premarket%2Dbrief%2Dstocks%2Dmongodb%2Dcredo%2Dmarvell%2D2026%2D12%2D02"
+   "Is Huang testifying again?",
+   "AP says Lutnick will testify at the Senate Banking hearing on Nvidia after Chairman Scott threatened a subpoena, and dates Huang's Senate hearing Dec 10; earlier reports said Thursday. Huang testified for hours behind closed doors Tuesday.",
+   "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
   ],
   [
-   "What is the Nvidia stake story?",
-   "Semafor reported Tuesday that senior White House officials say Trump is serious about a US government stake in Nvidia; no size or terms, and it has not been raised with Nvidia (StockAnalysis). Nvidia closed +2.5% Tuesday.",
-   "https://stockanalysis.com/news/trump%2Dweighs%2Dus%2Dgovernment%2Dstake%2Dnvidia/"
+   "What are yields and the Fed doing?",
+   "The 10 year was 5.069% at 12:36pm (Finexus); Trading Economics says derivatives price a 25bp hike next week and two more next year. The Beige Book is at 2pm.",
+   "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
   ],
   [
-   "What does the Fed market price?",
-   "Money markets fully price a 25bp hike on Dec 9, with about 12% odds of 50bp and about 81bp of tightening by June (LSEG via GSM). The 10 year touched 5.076% overnight, the highest since Nov 19.",
-   "https://gsmglobalnews.com/article/d20261202%2Dgap0257%2Dyields1.html"
+   "What did EIA show?",
+   "Crude stocks rose 3.3 million barrels to 422.2 million vs a small draw expected; Brent futures were still +$1.43 at $96.19 at 10:21am (PiQ). The Brent perp was $95.01 at 1:23pm.",
+   "https://piqmarkets.com/story/us%2Dcrude%2Dstocks%2Drose%2D3%2D3%2Dmillion%2Dbarrels%2Deia%2Dsays%2Dbrent%2Dtrades%2Dat%2D96%2D19"
   ],
   [
-   "What is moving oil?",
-   "GSM cites reports of attacks on shipping in the Strait of Hormuz; Brent was +1.1% at $95.85. Saxo says Iran's Revolutionary Guards claim three tankers hit mines, not independently verified.",
-   "https://gsmglobalnews.com/article/d20261202%2Dgap0257%2Dyields1.html"
+   "Which stocks moved most?",
+   "At 11:31am MongoDB was about −16% despite a beat, Macy's −13% on its outlook and Eli Lilly +3.1% after raising guidance (Fool). Finexus has Alexandria Real Estate −9.4% and GitLab +8.8%.",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/02/stock%2Dmarket%2Dtoday%2Ddec%2D2%2Ddow%2Dsurges%2Dwhile%2Dnasdaq%2Dslides%2Das%2Dinvestors%2Dflee%2Dtech%2Dstocks/"
   ],
   [
-   "What do options price for today?",
-   "SPXW priced ±0.56%, about 7,364 to 7,447, and ±1.03% through Friday (Unusual Whales, Tuesday end of day). The call wall and gamma magnet sit at 7,405 and the flow gamma flip at 7,386.",
+   "What do options price now?",
+   "SPXW prices ±0.17% for the rest of today and ±0.79% through Friday from about 7,421 (Unusual Whales, 1:20pm). The vol call wall and magnet are 7,430, the vol put wall 7,405 and the OI gamma flip 7,396.",
    "https://unusualwhales.com/"
   ],
   [
-   "What is the memory pricing picture?",
-   "TrendForce says DRAM revenue rose 24.5% q/q to over $192.6B in 3Q26 and sees conventional contract prices +10% to 15% in 4Q26. No new memory pricing this morning.",
-   "https://www.trendforce.com/presscenter/news/20261201%2D13333.html"
+   "What changed since the pre open brief?",
+   "The S&P turned positive after a 7,381.75 low and is above the 7,405 call wall from Tuesday, so the down call for today is reversed to up. Micron, AMD and Marvell recovered while Nvidia fell further.",
+   "https://www.tipranks.com/"
   ],
   [
    "Any new bank failures?",
-   "None found; the FDIC list page did not load. At Tuesday's House hearing FDIC Chairman Hill said United Fidelity's DIF losses would be significant because asset quality was very poor (PYMNTS).",
-   "https://www.pymnts.com/legal/bank%2Dregulation/2026/lawmakers%2Dgrill%2Dbank%2Dregulators%2Dover%2Dunited%2Dfidelity%2Dfailure/"
+   "None found; the FDIC list did not load. American Banker, updated Nov 30, lists United Fidelity Bank (closed Nov 27, $5.9B assets, DIF cost about $1.83B) as the latest, the 7th of 2026.",
+   "https://www.americanbanker.com/list/15%2Dmost%2Drecent%2Dbank%2Dfailures"
   ]
  ],
  "stories": [
   {
-   "t": "8:15am",
-   "h": "ADP +76K, in line, October cut",
-   "what": "Private payrolls +76K in November vs 75K Dow Jones consensus; October revised to 67K from 86K; base pay +3.3% y/y (FXEmpire). Fox Business had 80K expected.",
-   "why": "A near consensus print leaves the Dec 9 hike priced and puts the weight on Friday's payrolls.",
-   "assets": "10 year, dollar, S&P 500",
+   "t": "10:50am",
+   "h": "DOJ subpoenas Nvidia as a witness",
+   "what": "ABC: the Justice Department served Nvidia with subpoenas in recent weeks in a probe of alleged AI chip smuggling to China; Nvidia is a witness, not the subject. 247 Wall St, citing Reuters and Bloomberg, says one probe concerns Singapore's Megaspeed.",
+   "why": "Export questions hang over the largest index weight, with Lutnick now set to testify at Senate Banking (AP).",
+   "assets": "NVDA, SMH, SNDK, Nasdaq 100",
+   "impl": "bear",
+   "material": false,
+   "changes": "Adds headline risk for chips; no change to earnings or rates, and Nvidia is not the subject.",
+   "read": "Fool ties Nvidia's 3.1% drop at 11:31am to renewed export scrutiny.",
+   "reacted": "Nvidia perp 153.14 at 9:30am, 152.69 at 1:23pm, −2.5% vs Tuesday's close; the decline began before the ABC report (−1.3% at 9:16am).",
+   "known": "new",
+   "confirm": "Nvidia under $150.",
+   "invalid": "Nvidia back above $156.",
+   "src": "https://abcnews.com/Politics/nvidia%2Dsubpoenaed%2Djustice%2Ddepartment%2Dpart%2Dinvestigation%2Dalleged%2Dchina/story?id=138602407"
+  },
+  {
+   "t": "1:21pm",
+   "h": "Defensive rotation lifts the S&P",
+   "what": "S&P +0.25% to 7,422.52, Dow +0.84%, Nasdaq 100 −0.15% (TipRanks); utilities +1.7%, health care +1.6%, staples +1.4%, technology −0.6% (Unusual Whales); advancers about 2.1 to 1 (Finexus).",
+   "why": "Broad participation without tech leadership: the equal side of the market is doing the work.",
+   "assets": "S&P 500, Dow, XLU, XLV, XLP, XLK",
    "impl": "mixed",
    "material": false,
-   "changes": "No change: the 10 year moved about 0.2bp and a Dec 9 hike stays fully priced.",
-   "read": "FXEmpire calls the initial dollar and yield reaction limited.",
-   "reacted": "10 year 5.048% after vs 5.046% before (FXEmpire); S&P perp 7,401 at 7am and 7,407 at 9:16am (Hyperliquid).",
+   "changes": "Reverses the morning down call for today; the index outlook stays range bound between 7,405 and 7,430.",
+   "read": "247 Wall St, citing CNBC: the Dow is up as Nvidia struggles and AI rally pressure weighs on tech.",
+   "reacted": "S&P open 7,390.68, low 7,381.75, 7,422.52 at 1:21pm (TipRanks).",
    "known": "new",
-   "confirm": "10 year under 5.04% after the open.",
-   "invalid": "10 year above 5.08%.",
-   "src": "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
+   "confirm": "A close above 7,430.",
+   "invalid": "A close under 7,405.",
+   "src": "https://247wallst.com/cards/a%2Dflat%2Dbenchmark%2Dis%2Dhiding%2Da%2D1%2D3%2Dpoint%2Dgap%2Dbetween%2Dthe%2Ddow%2Da%2Dgspc%2Dmarket%2Dbell%2D01m8vv9k9gf6k22aw1vpr7wqnf"
   },
   {
-   "t": "7:45am",
-   "h": "Earnings losers lead premarket",
-   "what": "MongoDB −12.2%, Credo −9.9%, Marvell −6.8%, NetApp −4.8%, Okta −4.6%, CrowdStrike −2.1% after Tuesday results (Unusual Whales).",
-   "why": "AI hardware and software names fall together after chips led Tuesday's gain (SOX +4.71%).",
-   "assets": "MDB, CRDO, MRVL, NTAP, OKTA, CRWD, SMH",
+   "t": "12:36pm",
+   "h": "10 year holds near 5.07% before the Beige Book",
+   "what": "The 10 year was 5.069% at 12:36pm (Finexus); Trading Economics says it holds above 5.05% near a two week high, with derivatives pricing a 25bp hike next week and two more next year.",
+   "why": "Rates above 5% with a hike priced cap valuations, especially for long duration tech.",
+   "assets": "10 year, dollar, Nasdaq 100",
    "impl": "bear",
    "material": false,
-   "changes": "Does not change the index outlook unless SMH breaks under 455.",
-   "read": "Trading Economics says Marvell's sales outlook missed expectations; MongoDB beat and raised its outlook.",
-   "reacted": "Marvell −8.3% premarket at 5:30am (TECHi), −6.8% at 7:45am (Unusual Whales); Marvell perp −6.6% at 9:16am. SMH perp 456.8 at 7am and 458.8 at 9:16am vs 467.8 at 4pm (Hyperliquid).",
+   "changes": "No change: the Dec 9 hike was already priced.",
+   "read": "Trading Economics cites ADP, a two year high in job openings and strong ISM orders.",
+   "reacted": "10 year 5.048% after ADP at 8:15am (FXEmpire), 5.069% at 12:36pm (Finexus).",
    "known": "known",
-   "confirm": "SMH under 455 after the open.",
-   "invalid": "SMH back above 467.",
-   "src": "https://unusualwhales.com/news/premarket%2Dbrief%2Dstocks%2Dmongodb%2Dcredo%2Dmarvell%2D2026%2D12%2D02"
-  },
-  {
-   "t": "6:52am",
-   "h": "Nvidia scrutiny after Huang testimony",
-   "what": "Trading Economics: Nasdaq 100 futures −1% as AI uncertainty followed Huang's testimony, where lawmakers accused him of willful blindness; reports say he acknowledged some chips were diverted to China. Semafor: the White House is serious about a US stake.",
-   "why": "Export control and ownership questions hang over the largest index weight before Thursday's Senate Banking appearance.",
-   "assets": "NVDA, SMH, Nasdaq 100",
-   "impl": "bear",
-   "material": false,
-   "changes": "Adds headline risk for chips through Thursday; no change to earnings or rates.",
-   "read": "FXEmpire says Nvidia was −2.4% premarket after the appearance, following a three day rally.",
-   "reacted": "Nvidia perp 153.84 at 7am, 154.49 at 9:16am, −1.3% vs 156.50 at 4pm.",
-   "known": "known",
-   "confirm": "Nvidia under $152.",
-   "invalid": "Nvidia back above $156.",
-   "src": "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174"
-  },
-  {
-   "t": "6:09am",
-   "h": "10 year touches 5.076%, Brent near $96",
-   "what": "The 10 year touched 5.076%, the highest since Nov 19, then 5.063% (Dow Jones via GSM); Brent +1.1% to $95.85 on Hormuz shipping attack reports.",
-   "why": "Oil and rates stay high with a Dec 9 hike fully priced and about 81bp by June (LSEG).",
-   "assets": "10 year, Brent, dollar, yen",
-   "impl": "bear",
-   "material": false,
-   "changes": "Adds to rate pressure; no change unless the 10 year breaks above 5.08%.",
-   "read": "GSM says rallying equities and rate hike expectations pushed yields higher.",
-   "reacted": "Brent perp 96.27 at 7am, 95.79 at 9:16am; 10 year 5.048% after ADP (FXEmpire).",
-   "known": "known",
-   "confirm": "10 year above 5.08%, Brent above $97.",
+   "confirm": "10 year above 5.10% after the Beige Book.",
    "invalid": "10 year back under 5%.",
-   "src": "https://gsmglobalnews.com/article/d20261202%2Dgap0257%2Dyields1.html"
+   "src": "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
+  },
+  {
+   "t": "10:39am",
+   "h": "EIA crude build, oil still higher",
+   "what": "Crude stocks +3.3M barrels to 422.2M vs a small draw expected; Brent futures $96.19 (+$1.43) and WTI $87.93 at 10:21am (PiQ).",
+   "why": "Oil stays near $96 on Hormuz shipping attacks despite the build, keeping inflation pressure on the Fed.",
+   "assets": "Brent, WTI, XLE",
+   "impl": "mixed",
+   "material": false,
+   "changes": "No change; energy +1.2% (XLE).",
+   "read": "FinScans says the market looked past the build to tight distillate stocks and robust demand.",
+   "reacted": "Brent perp 95.79 at 9:30am, 95.01 at 1:23pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Brent above $97.",
+   "invalid": "Brent under $93.",
+   "src": "https://piqmarkets.com/story/us%2Dcrude%2Dstocks%2Drose%2D3%2D3%2Dmillion%2Dbarrels%2Deia%2Dsays%2Dbrent%2Dtrades%2Dat%2D96%2D19"
   }
  ],
  "semis": {
-  "asof": "Wed 9:16am",
-  "asofTs": "2026-12-02T09:16:00-05:00",
+  "asof": "Wed 1:23pm",
+  "asofTs": "2026-12-02T13:23:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1231,18 +1266,18 @@
   "notes": [
    [
     "EARNINGS",
-    "Perps at 9:16am vs Tuesday's close: SMH −1.93%, Nvidia −1.29%, Micron −2.32%, AMD −2.61%, Broadcom −0.95%, SanDisk −5.26%, Marvell −6.64% (Hyperliquid); Credo −9.9% at 7:45am (Unusual Whales).",
+    "Perps at 1:23pm vs Tuesday's close: SMH −1.45%, Nvidia −2.52%, SanDisk −4.83%, Applied Materials −2.71%, Lam −2.27%, TSMC −1.05%; Micron +0.24%, AMD +0.34%, Broadcom +0.30%, Marvell +0.10% (Hyperliquid). No source states a cause for the midday rebound.",
     "https://app.hyperliquid.xyz/trade"
    ],
    [
     "EXPORT",
-    "Trading Economics: lawmakers accused Huang of willful blindness on chip security, and reports say he acknowledged some chips were diverted to China; Huang is before Senate Banking Thursday.",
-    "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174"
+    "ABC: the Justice Department subpoenaed Nvidia as a witness, not the subject, in a probe of alleged AI chip smuggling to China; 247 Wall St, citing Reuters, ties SanDisk −5% and Micron −2% in morning trade to the report.",
+    "https://abcnews.com/Politics/nvidia%2Dsubpoenaed%2Djustice%2Ddepartment%2Dpart%2Dinvestigation%2Dalleged%2Dchina/story?id=138602407"
    ],
    [
-    "DEMAND",
-    "Semafor: senior White House officials say Trump is serious about a US government stake in Nvidia; no terms yet (StockAnalysis).",
-    "https://stockanalysis.com/news/trump%2Dweighs%2Dus%2Dgovernment%2Dstake%2Dnvidia/"
+    "EXPORT",
+    "AP: Lutnick will testify at the Senate Banking Nvidia hearing after a subpoena threat; AP says Commerce approved sales of more than 850,000 Nvidia and AMD chips to Chinese companies, and dates Huang's hearing Dec 10.",
+    "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
    ],
    [
     "KOREA",
@@ -1263,78 +1298,73 @@
     "PRICING",
     "TrendForce: SK hynix 3Q DRAM revenue +43.4% q/q to $55.34B, share 28.7%; Samsung +19.4% to $72.8B, 37.8%; Micron +10.4% to $39.75B, 20.6%.",
     "https://www.trendforce.com/presscenter/news/20261201%2D13333.html"
-   ],
-   [
-    "EXPORT",
-    "Huang testifies alone before Senate Banking Thursday at 10am; Nvidia's general counsel is interviewed by House committees today (TECHi). Saxo says lawmakers accused Huang of willful blindness.",
-    "https://www.techi.com/premarket%2Dai%2Dhardware%2Dstocks%2Dwednesday%2Dmarvell%2Dresults%2Dcredo%2Dmongodb%2Dnvidia/"
    ]
   ]
  },
  "forecast": {
-  "dir": "down",
+  "dir": "up",
   "date": "2026-12-02",
-  "ref": 7405.35,
-  "basis": "Chips stay lower into the open (SMH perp −1.9%) and the 10 year sits above 5%; the S&P perp is flat at the 7,405 call wall, which caps upside. A chip recovery after the open is the risk to this call."
+  "ref": 7404.2,
+  "basis": "The S&P is 7,422.52 at 1:21pm, above Tuesday's 7,404.20 close and the 7,405 and 7,410 put walls, with breadth about 2.1 to 1 and VIX down 4.7%; a hawkish Beige Book is the risk to this call."
  },
  "daily": {
-  "asofTs": "2026-12-02T09:16:00-05:00",
-  "happened": "Since 7am the S&P perp rose 0.08% to 7,407 and the Nasdaq 100 perp 0.2% to 27,385, flat and −0.5% vs Tuesday's close; SMH is −1.9% and Marvell −6.6% from the close (Hyperliquid, 9:16am). ADP showed +76K private jobs vs 75K expected; the 10 year was 5.048% after (FXEmpire).",
-  "cause": "Trading Economics: renewed uncertainty around AI weighed on sentiment after Huang's testimony, and Marvell fell on a sales outlook that missed expectations. FXEmpire calls the reaction to ADP limited.",
-  "causeSrc": "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174",
-  "since": "Since the 7:28am morning brief: ADP came in at 76K, close to the 75K Dow Jones consensus (the morning brief cited 80K from XTB), with October cut to 67K. Chip perps recovered part of their losses (SMH from −2.3% to −1.9%, Marvell from −8.3% premarket to −6.6%) and the Nasdaq 100 perp from −0.63% to −0.52%; Brent eased to $95.8. New: Huang testimony cited as a cause of early futures losses. The down call for today is kept. No new bank failure found; the FDIC list did not load.",
+  "asofTs": "2026-12-02T13:23:00-05:00",
+  "happened": "Since the 9:30am open the S&P rose from 7,390.68 to 7,422.52 at 1:21pm (+0.25% on the day) after a 7,381.75 low; the Dow is +0.84%, the Nasdaq 100 −0.15%, the Russell 2000 +0.68% and VIX 18.36 (TipRanks). Nvidia's perp is −2.5% while Micron, AMD and Marvell are flat to higher (Hyperliquid).",
+  "cause": "247 Wall St, citing CNBC: the Dow is up as Nvidia struggles and the Nasdaq falls, with AI rally pressure weighing on tech; Fool ties Nvidia's drop to renewed export scrutiny. No source explains the climb from the low.",
+  "causeSrc": "https://247wallst.com/cards/a%2Dflat%2Dbenchmark%2Dis%2Dhiding%2Da%2D1%2D3%2Dpoint%2Dgap%2Dbetween%2Dthe%2Ddow%2Da%2Dgspc%2Dmarket%2Dbell%2D01m8vv9k9gf6k22aw1vpr7wqnf",
+  "since": "Since the 9:20am pre open brief the S&P turned from flat to +0.25% and is above Tuesday's 7,405 call wall, so the down call for today is reversed to up. New: ABC reports a DOJ subpoena of Nvidia as a witness, AP says Lutnick will testify, EIA showed a crude build, and Lilly raised guidance (Fool). Confirmed: Nvidia weaker (perp −2.5% from −1.3%) and the 10 year above 5% (5.069%). Reversed: Micron, AMD and Marvell recovered to flat or higher. Tuesday's S&P close is corrected to 7,404.20. No new bank failure found; the FDIC list did not load.",
   "expected": [
    [
-    "ADP employment (Nov)",
-    "75K (Dow Jones); 80K (Fox Business)",
-    "76K; Oct revised to 67K from 86K",
-    "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
+    "EIA crude stocks (week to Nov 27)",
+    "Small draw",
+    "+3.3M barrels to 422.2M",
+    "https://piqmarkets.com/story/us%2Dcrude%2Dstocks%2Drose%2D3%2D3%2Dmillion%2Dbarrels%2Deia%2Dsays%2Dbrent%2Dtrades%2Dat%2D96%2D19"
    ],
    [
-    "MongoDB Q3 revenue",
-    "$756M to $761M company guide",
-    "$781.7M, +24%; stock −12.2% premarket",
-    "https://unusualwhales.com/news/premarket%2Dbrief%2Dstocks%2Dmongodb%2Dcredo%2Dmarvell%2D2026%2D12%2D02"
+    "MongoDB Q3 reaction",
+    "±12.1% implied move",
+    "About −16% at 11:31am despite a beat",
+    "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/02/stock%2Dmarket%2Dtoday%2Ddec%2D2%2Ddow%2Dsurges%2Dwhile%2Dnasdaq%2Dslides%2Das%2Dinvestors%2Dflee%2Dtech%2Dstocks/"
    ]
   ],
   "affected": [
    [
-    "AI hardware (MRVL, CRDO, SNDK)",
+    "Nvidia and chip equipment (NVDA, AMAT, LRCX, SNDK)",
     "down",
-    "Marvell perp −6.6%, SanDisk −5.3% vs close; Credo −9.9% after results (Hyperliquid, Unusual Whales)."
+    "Perps −2.5%, −2.7%, −2.3%, −4.8% vs Tuesday's close; Fool cites export scrutiny for Nvidia."
    ],
    [
-    "Megacap chips (NVDA, MU, AMD)",
-    "down",
-    "Perps −1.3%, −2.3%, −2.6%; Trading Economics cites AI uncertainty after Huang's testimony."
+    "Micron, AMD, Marvell",
+    "mixed",
+    "Down early, now +0.2%, +0.3% and +0.1% vs the close after gains of 2.7% to 6.6% from the open (Hyperliquid); cause not established."
    ],
    [
-    "Software (MDB, OKTA, CRWD)",
-    "down",
-    "−12.2%, −4.6%, −2.1% after results (Unusual Whales)."
-   ],
-   [
-    "Dow names (DIA)",
+    "Defensives (XLU, XLV, XLP)",
     "up",
-    "DIA +0.5% premarket at 7:45am (Unusual Whales); no source states a cause."
+    "+1.7%, +1.6%, +1.4% (Unusual Whales); Lilly +3.1% after raising guidance (Fool)."
    ],
    [
-    "Energy (Brent)",
+    "Retail and REITs (M, ARE)",
+    "down",
+    "Macy's −13% to −15% on its outlook, Alexandria −9.4% on 2027 guidance (Fool, Finexus)."
+   ],
+   [
+    "Energy (XLE)",
     "up",
-    "Brent +1.1% to $95.85 on Hormuz shipping attack reports (GSM)."
+    "+1.2% with Brent near $96 on Hormuz attacks despite an EIA build."
    ]
   ],
-  "priced": "SPXW priced ±0.56% for today, about 7,364 to 7,447, and ±1.03% through Friday (Unusual Whales, Tuesday end of day). Money markets fully price a Dec 9 hike, about 12% odds of 50bp (LSEG via GSM).",
+  "priced": "SPXW prices ±0.17% for the rest of today and ±0.79% through Friday from about 7,421 (Unusual Whales, 1:20pm). Trading Economics says derivatives price a 25bp hike on Dec 9 and two more next year.",
   "catalysts": [
    [
-    "Wed 9:30am",
-    "The open in chips",
-    "Whether SMH holds above 455 after Tuesday's 4.7% SOX gain."
+    "Wed 2:00pm",
+    "Fed Beige Book",
+    "A read on wages and prices with the 10 year near 5.07% and a hike priced."
    ],
    [
     "Wed after close",
     "Salesforce and Snowflake",
-    "Software sentiment after MongoDB and Okta; implied moves ±8.6% and ±11.5% (Unusual Whales)."
+    "Software sentiment after MongoDB's 16% drop; implied ±8.6% and ±11.5%."
    ],
    [
     "Fri 8:30am",
@@ -1342,51 +1372,51 @@
     "The last jobs report before the Dec 9 FOMC."
    ]
   ],
-  "invalid": "A close above the 7,405 call wall with SMH back above 467 invalidates the down call; a close under the 7,355 OI gamma flip would extend it."
+  "invalid": "A close under the 7,405 vol put wall invalidates the up call; a close under the 7,396 OI gamma flip would point to a down day."
  },
  "gaps": [],
  "internals": [
   [
-   "SPDR sector ETFs up",
-   "6 of 11; XLK +2.28%, XLI +1.84% best, XLV −1.37% worst",
-   "Unusual Whales",
-   "2026-12-01T16:25:00-05:00"
+   "NYSE advancers vs decliners",
+   "About 2.09 to 1, 67.6% of stocks up",
+   "Finexus",
+   "2026-12-02T12:36:00-05:00"
   ],
   [
-   "Equal weight vs cap weight",
-   "RSP +0.41% vs SPY +0.85%",
+   "SPDR sector ETFs up",
+   "9 of 11; XLU +1.66%, XLV +1.56% best, XLK −0.62% worst",
    "Unusual Whales",
-   "2026-12-01T16:00:00-05:00"
+   "2026-12-02T13:20:00-05:00"
+  ],
+  [
+   "Dow vs Nasdaq 100",
+   "+0.84% vs −0.15%",
+   "TipRanks",
+   "2026-12-02T13:21:00-05:00"
   ],
   [
    "Russell 2000",
-   "+0.54%; IWM +0.70%",
-   "TipRanks, Unusual Whales",
-   "2026-12-01T16:00:00-05:00"
-  ],
-  [
-   "Philadelphia chip index",
-   "+4.71% to 9,883.25",
-   "JBizNews",
-   "2026-12-01T16:05:00-05:00"
-  ],
-  [
-   "Regional banks (KRE)",
-   "68.89 close, from 69.47 open",
-   "Unusual Whales",
-   "2026-12-01T16:00:00-05:00"
+   "+0.68% to 2,784.89",
+   "TipRanks",
+   "2026-12-02T13:21:00-05:00"
   ],
   [
    "VIX",
-   "19.26, −12.3%, high 21.41",
+   "18.36, −4.7%, high 19.93",
    "TipRanks",
-   "2026-12-01T16:00:00-05:00"
+   "2026-12-02T13:21:00-05:00"
   ],
   [
-   "NYSE advancers vs decliners",
-   "About 1.5 to 1 at midday; no close reading found",
-   "Reuters",
-   "2026-12-01T11:47:00-05:00"
+   "S&P 500 range",
+   "7,381.75 to 7,427.36, open 7,390.68",
+   "TipRanks",
+   "2026-12-02T13:21:00-05:00"
+  ],
+  [
+   "Philadelphia chip index",
+   "+4.71% to 9,883.25 Tuesday",
+   "JBizNews",
+   "2026-12-01T16:05:00-05:00"
   ],
   [
    "S&P stocks above 50 and 200 day",

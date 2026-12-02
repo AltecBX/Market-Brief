@@ -1,118 +1,112 @@
 {
- "updated": "2026-12-02T15:26:00-05:00",
- "updatedLabel": "Wed 3:26pm ET",
- "next": "4:12pm",
- "kicker": "AFTERNOON BRIEF · WED DEC 2 · S&P +0.25% · DOW +0.86% · NASDAQ 100 −0.12% · NVIDIA −2.6% · VIX 18.3",
- "headline": "The S&P holds +0.25% at 7,422 into the last hour as health care and utilities offset Nvidia's 2.6% slide; the Dow is +0.86%, the Nasdaq 100 −0.12%.",
- "lede": "The S&P dipped to 7,412.55 at 2:04pm and was back at 7,422.34 at 3:14pm, with the Russell 2000 +0.83% near its high and VIX 18.34 (STL News, TipRanks). Benzinga says investors moved into health care and other defensives as Nvidia's legal troubles weighed on chipmakers; the midday brief's 2pm Beige Book was an error, it came out Nov 25.",
+ "updated": "2026-12-02T16:40:00-05:00",
+ "updatedLabel": "Wed 4:40pm ET",
+ "next": "8:12pm",
+ "kicker": "CLOSE BRIEF · WED DEC 2 · S&P −0.02% · DOW +0.63% · NASDAQ 100 −0.57% · NVIDIA −3.1% · SALESFORCE −9.5% AFTER HOURS",
+ "headline": "The S&P gives back a 0.25% gain in the last hour to close flat at 7,402.51 as Nvidia falls 3.1%; Salesforce drops 9.5% after hours while Snowflake jumps 10.4%.",
+ "lede": "Health care +1.69% and utilities +1.39% lifted the Dow 0.63% and the equal weight S&P 0.46%, while chips (SMH −2.59%) pulled the Nasdaq 100 down 0.57% (TipRanks, Unusual Whales). Reuters says Nvidia fell ahead of Huang's Senate Banking testimony Thursday; no source explains the S&P's slide from 7,422 at 3:14pm to the close.",
  "pills": [
   [
-   "g",
-   "S&P +0.25% · Dow +0.86% · Russell +0.83%"
+   "a",
+   "S&P −0.02% to 7,402.51 · Dow +0.63%"
   ],
   [
    "r",
-   "Nasdaq 100 −0.12% · XLK −0.34%"
+   "Nasdaq 100 −0.57% · SMH −2.59%"
   ],
   [
    "r",
-   "Nvidia perp −2.6% · Alphabet −2.6%"
+   "Nvidia −3.09% · Alphabet −2.78%"
   ],
   [
    "g",
-   "XLV +1.75% · XLU +1.65% · XLP +1.27%"
+   "XLV +1.69% · XLU +1.39% · RSP +0.46%"
+  ],
+  [
+   "r",
+   "Salesforce −9.5% after hours; Snowflake +10.4%"
   ],
   [
    "a",
-   "VIX 18.34 · 10 year near 5.06%"
-  ],
-  [
-   "a",
-   "CRM, SNOW after close · payrolls Fri"
+   "VIX 18.33 · Brent $95.33 · 10 year above 5%"
   ]
  ],
  "drivers": [
   [
    "g",
    "DEFENSIVE ROTATION",
-   "Health care +1.75%, utilities +1.65%, staples +1.27%, financials +0.89% vs technology −0.34% at 3:14pm (Unusual Whales). Benzinga: investors moved into health care and other defensive sectors, and the rotation lifted the Dow."
+   "Health care +1.69%, utilities +1.39%, staples +1.27%, energy +0.87% vs technology −0.89% (Unusual Whales closes). Seven of 11 sector ETFs rose and the equal weight RSP gained 0.46% while SPY slipped 0.03%."
   ],
   [
    "r",
-   "NVIDIA SUBPOENAS",
-   "Benzinga: Nvidia −3.3% to $151.51 at midday, about $125B of value, after Reuters reported Justice Department subpoenas seeking help in chip smuggling probes; ABC says Nvidia is a witness, not the subject. Perp −2.6% at 3:22pm."
+   "NVIDIA AND CHIPS",
+   "Nvidia −3.09% to $151.83, SanDisk −4.10%, Western Digital −4.16%, Applied Materials −4.15%, Lam −3.88%, SMH −2.59% (Unusual Whales). Reuters: Nvidia declined ahead of Huang's Senate Banking testimony Thursday; Yahoo Finance also cites the DOJ subpoena report."
+  ],
+  [
+   "r",
+   "SOFTWARE AFTER HOURS",
+   "Salesforce −9.5% to $173.80 at 4:28pm (TipRanks) after guiding Q4 revenue to $12.14B to $12.29B, up 8% to 10% (SEC filing). Snowflake +10.4% after raising its full year product revenue guide to $6.232B from $6.07B."
   ],
   [
    "a",
-   "CHIPS SPLIT",
-   "Since noon AMD +1.3%, Broadcom +1.3% and SanDisk +3.6%, while Western Digital −1.7% (Hyperliquid). Vs Tuesday's close Applied Materials −3.2%, Lam −2.7%, SMH −1.6%. No source states a cause for the afternoon bounce."
-  ],
-  [
-   "a",
-   "YIELDS ABOVE 5%",
-   "Benzinga had the 10 year at 5.06% and the 2 year at 4.86% at midday; Trading Economics says derivatives price a 25bp hike on Dec 9 and two more next year. No Fed release today."
+   "YIELDS AND OIL",
+   "Reuters: the 10 year sat above 5% for a second session and a 25bp hike next week is nearly fully priced (FedWatch). Brent settled $95.33, +0.6%, and WTI $86.99, +0.7%, on Hormuz tanker attacks (Bloomberg via Rigzone)."
   ]
  ],
  "picks": [
   [
-   "3:22pm",
-   "AI",
+   "4:28pm",
+   "EARN",
    "dn",
-   "Perps vs Tuesday's close: Nvidia −2.6%, Applied Materials −3.2%, SanDisk −2.9%, Western Digital −2.9%, Lam −2.7%, SMH −1.6%, Alphabet −2.6%; AMD +0.2%, Broadcom +0.4%, Micron −0.1% (Hyperliquid). Since noon AMD +1.3%, SanDisk +3.6%. New."
+   "Salesforce −9.5% to $173.80 after hours (TipRanks). Q3 revenue $11.63B, +13%; non GAAP EPS $4.14; Q4 revenue guide $12.14B to $12.29B, +8% to 10%; full year guide raised to $46.25B to $46.40B (SEC filing). New."
   ],
   [
-   "3:14pm",
-   "MACRO",
+   "4:28pm",
+   "EARN",
    "up",
-   "S&P 500 7,422.34, +0.25%; Dow 51,375.48, +0.86%; Nasdaq 100 27,492.02, −0.12%; Russell 2000 2,789.08, +0.83%; VIX 18.34, −4.8% (TipRanks). The S&P was 7,412.55 at 2:04pm (STL News). New."
+   "Snowflake +10.4% to $329.70 after hours (TipRanks). Q3 product revenue $1.68B, +45%; Q4 product revenue guide $1.719B to $1.724B, +40% to 41%; full year guide $6.232B, up from $6.07B (SEC filing). New."
   ],
   [
-   "3:14pm",
-   "MACRO",
-   "",
-   "Sector ETFs vs Tuesday's close: health care +1.75%, utilities +1.65%, staples +1.27%, financials +0.89%, energy +0.80%; technology −0.34%, communication services −0.31%, materials −0.06% (Unusual Whales). New."
-  ],
-  [
-   "2:06pm",
-   "AI",
-   "",
-   "TheFly, citing Bloomberg: Meta is near a deal with Google Cloud and a chip lease with Crux AI, backed by Blackstone and Alphabet, worth tens of billions. Alphabet perp −0.3% since noon and −2.6% on the day; Meta flat since noon. New."
-  ],
-  [
-   "Midday",
+   "4:28pm",
    "EARN",
    "",
-   "Benzinga: Amgen +3.9% to a record on a Wells Fargo upgrade; MongoDB −17.2% despite a beat; Macy's −14.9% on guidance; Astera Labs −11.8% after a share sale by its chairman; Skyworks −7.9% on reports iPhone 18 production slipped. New."
+   "After hours: Five Below +7.5%, American Eagle −9.4% (TipRanks). New."
   ],
   [
-   "Midday",
+   "4:00pm",
+   "MACRO",
+   "",
+   "Close: S&P 500 7,402.51, −0.02%; Dow 51,257.32, +0.63%; Nasdaq 100 27,367.31, −0.57%; Nasdaq 24,691.54, −0.44%; Russell 2000 2,781.24, +0.55%; VIX 18.33, −4.8% (TipRanks). The S&P was 7,422.34 at 3:14pm; no source explains the late slide. New."
+  ],
+  [
+   "4:00pm",
    "AI",
    "dn",
-   "Benzinga: Nvidia −3.3% to $151.51, erasing about $125B, after Reuters reported Justice Department subpoenas seeking help in chip smuggling probes; it is nearly 37% below its Oct 6 record close. Known, update."
+   "Closes vs Tuesday: Nvidia −3.09%, Western Digital −4.16%, Applied Materials −4.15%, SanDisk −4.10%, Lam −3.88%, Alphabet −2.78%, SMH −2.59%, TSMC −2.04%, Micron −1.58%, AMD −1.26%, Broadcom −0.44% (Unusual Whales). Reuters: Nvidia fell ahead of Huang's Senate testimony Thursday. New."
   ],
   [
-   "Midday",
+   "4:00pm",
+   "MACRO",
+   "",
+   "Sector ETF closes: health care +1.69%, utilities +1.39%, staples +1.27%, energy +0.87%, financials +0.65%; technology −0.89%, communication services −0.29%, materials −0.27% (Unusual Whales). New."
+  ],
+  [
+   "3:41pm",
+   "OIL",
+   "up",
+   "Brent settled $95.33, +0.6%, and WTI $86.99, +0.7%, as tanker attacks near Hormuz and Houthi targeting of Saudi Arabia raised supply risk (Bloomberg via Rigzone). New."
+  ],
+  [
+   "Afternoon",
    "FED",
    "dn",
-   "Benzinga: 10 year little changed at 5.06%, 2 year 4.86%, 30 year 5.42%. Trading Economics says derivatives price a 25bp hike next week and two more next year. Known."
+   "Reuters: the 10 year held above 5% for a second session with yields up across the curve; traders nearly fully price a 25bp hike next week (CME FedWatch). Trading Economics had the 10 year above 5.05%. Known."
   ],
   [
    "10:50am",
    "AI",
    "dn",
-   "ABC: the Justice Department subpoenaed Nvidia in recent weeks as a witness, not the subject, in a probe of alleged AI chip smuggling to China. Known."
-  ],
-  [
-   "10:39am",
-   "OIL",
-   "",
-   "EIA: crude stocks +3.3M barrels vs a small draw expected; Benzinga had Brent $95.00 (+0.2%) at midday and the Brent perp is $95.33 at 3:22pm. Known."
-  ],
-  [
-   "8:50am",
-   "AI",
-   "",
-   "AP: Lutnick will testify at the Senate Banking hearing on Nvidia after Chairman Scott threatened a subpoena; AP dates Huang's Senate hearing Dec 10. Known."
+   "ABC: the Justice Department subpoenaed Nvidia as a witness, not the subject, in a probe of alleged AI chip smuggling to China. Known."
   ],
   [
    "8:15am",
@@ -122,30 +116,20 @@
   ],
   [
    "Today",
-   "FED",
-   "",
-   "Correction: there was no Beige Book today. The Fed released it Nov 25 (TipRanks calendar, Briefs); it said 8 of 12 districts grew slightly to moderately and wages rose moderately. Known."
-  ],
-  [
-   "Today",
    "BANKS",
    "",
-   "No new bank failure found. American Banker lists United Fidelity Bank, Evansville, Indiana, closed Nov 27 ($5.9B assets, First Citizens acquirer) as the latest, the 7th of 2026. The FDIC list did not load. Known."
+   "No new bank failure found in news searches; the FDIC list did not load. American Banker lists United Fidelity Bank (closed Nov 27, $5.9B assets) as the latest, the 7th of 2026. Known."
   ]
  ],
- "planTitle": "INTO THE CLOSE",
+ "planTitle": "TOMORROW'S GAME PLAN",
  "means": [
-  "The S&P is <b>7,422</b> at 3:14pm, between the <b>7,415</b> vol put wall and magnet and the <b>7,430</b> call wall; the day high is <b>7,427</b>.",
-  "Leadership is defensive: health care <b>+1.75%</b>, utilities <b>+1.65%</b>, while Nvidia's perp is <b>−2.6%</b> and the Nasdaq 100 <b>−0.12%</b>.",
-  "SPXW prices only <b>±0.09%</b> for the rest of today and <b>±0.76%</b> through Friday; <b>7,410</b> and <b>7,400</b> (Dec max pain) are support.",
-  "Next tests: Salesforce and Snowflake after the close, ISM services Thursday and payrolls Friday, with the 10 year near <b>5.06%</b>."
+  "The S&P closed at <b>7,402.51</b>, between the <b>7,393</b> OI gamma flip and the <b>7,405</b> OI call wall, after failing to hold <b>7,422</b>.",
+  "Leadership stayed defensive: health care <b>+1.69%</b>, utilities <b>+1.39%</b>, while Nvidia fell <b>3.09%</b> and SMH <b>2.59%</b>.",
+  "SPXW prices <b>±0.53%</b> for Thursday (about 7,363 to 7,442) and <b>±0.78%</b> through Friday's jobs report.",
+  "Thursday: Huang before Senate Banking at <b>10am</b>, ISM services at 10am, and Salesforce's <b>−9.5%</b> after hours test for software."
  ],
- "calTitle": "TODAY AND THIS WEEK · ET",
+ "calTitle": "THIS WEEK · ET",
  "calendar": [
-  [
-   "Wed after close",
-   "Salesforce (implied ±8.6% earlier), Snowflake (±11.5%), Five Below, American Eagle"
-  ],
   [
    "Thu 8:30am",
    "Initial jobless claims, 195K consensus, prior 189K"
@@ -153,6 +137,10 @@
   [
    "Thu 10:00am",
    "ISM services (Nov), 54.5 consensus, prior 54.5"
+  ],
+  [
+   "Thu 10:00am",
+   "Huang testifies before Senate Banking (Reuters, AP)"
   ],
   [
    "Fri 8:30am",
@@ -164,264 +152,266 @@
   ],
   [
    "Wed Dec 9",
-   "FOMC decision, a 25bp hike priced"
+   "FOMC decision, a 25bp hike nearly fully priced"
   ]
  ],
- "impNote": "Index levels and VIX are TipRanks at 3:13pm; sector ETFs are Unusual Whales at about 3:14pm; perps are Hyperliquid at 3:22pm. Options levels, implied moves and skew are Unusual Whales intraday readings near 3:14pm, measured from spot. The VIX term structure rows are Monday's Cboe closes. Yields and Brent futures are Benzinga midday readings. The 2pm Beige Book in the midday brief was an error; it was released Nov 25. Oil in text is front month futures; the Brent perp is within 2% of them.",
+ "impNote": "Index closes and VIX are TipRanks; stock, ETF and sector closes are Unusual Whales; after hours quotes are TipRanks at 4:28pm. Options levels, implied moves and skew are Unusual Whales end of day readings at about 4:21pm. The VIX term structure index rows are Tuesday's Cboe closes and the futures rows are from an earlier update. Oil is front month futures settlements; the Brent perp is within 2% of them.",
  "base": {
-  "label": "Tue close",
-  "ts": "2026-12-01T16:00:00-05:00",
-  "spx": 7404.2,
+  "label": "Wed close",
+  "ts": "2026-12-02T16:00:00-05:00",
+  "spx": 7402.51,
   "closes": {
-   "xyz:SP500": 7404.2,
-   "xyz:XYZ100": 27523.77,
-   "xyz:NVDA": 156.64,
-   "xyz:AMD": 463.7,
-   "xyz:MU": 731.58,
-   "xyz:SMH": 467.13,
-   "xyz:AVGO": 341.86,
-   "xyz:TSM": 378.32,
-   "xyz:LRCX": 207.14,
-   "xyz:SNDK": 93.87,
-   "xyz:WDC": 337.22,
-   "xyz:ASML": 1332.5,
-   "xyz:AMAT": 345.56,
-   "xyz:ORCL": 109.23,
-   "xyz:AAPL": 351.19,
-   "xyz:MSFT": 475.46,
-   "xyz:GOOGL": 299.98,
-   "xyz:AMZN": 262.48,
-   "xyz:META": 647.97,
-   "xyz:TSLA": 424.46
+   "xyz:SP500": 7402.51,
+   "xyz:XYZ100": 27367.31,
+   "xyz:NVDA": 151.83,
+   "xyz:AMD": 457.84,
+   "xyz:MU": 720.0,
+   "xyz:SMH": 455.05,
+   "xyz:AVGO": 340.36,
+   "xyz:TSM": 370.61,
+   "xyz:LRCX": 199.11,
+   "xyz:SNDK": 90.025,
+   "xyz:WDC": 323.2,
+   "xyz:ASML": 1311.45,
+   "xyz:AMAT": 331.23,
+   "xyz:ORCL": 107.19,
+   "xyz:AAPL": 350.95,
+   "xyz:MSFT": 476.54,
+   "xyz:GOOGL": 291.63,
+   "xyz:AMZN": 262.47,
+   "xyz:META": 646.3,
+   "xyz:TSLA": 424.59
   },
   "perp": {
-   "xyz:SP500": 7405.6,
-   "xyz:XYZ100": 27527.0,
-   "xyz:JP225": 61223.0,
-   "xyz:KR200": 838.46,
-   "xyz:NVDA": 156.5,
-   "xyz:AMD": 463.81,
-   "xyz:MU": 731.89,
-   "xyz:SNDK": 93.838,
-   "xyz:WDC": 337.28,
-   "xyz:AVGO": 342.41,
-   "xyz:TSM": 378.26,
-   "xyz:ASML": 1334.3,
-   "xyz:LRCX": 207.36,
-   "xyz:AMAT": 345.84,
-   "xyz:SMH": 467.83,
-   "xyz:SKHX": 977.48,
-   "xyz:SMSN": 150.0,
-   "xyz:KIOXIA": 62.25,
-   "xyz:ORCL": 109.27,
-   "xyz:AAPL": 351.14,
-   "xyz:MSFT": 475.56,
-   "xyz:GOOGL": 300.12,
-   "xyz:AMZN": 262.38,
-   "xyz:META": 648.43,
-   "xyz:TSLA": 424.63,
-   "xyz:GOLD": 3614.0,
-   "xyz:SILVER": 43.245,
-   "xyz:BRENTOIL": 94.619,
-   "xyz:CL": 86.269,
-   "xyz:COPPER": 5.586,
-   "xyz:JPY": 160.83,
-   "xyz:EUR": 1.0866,
-   "BTC": 60465.0,
-   "ETH": 1685.1,
-   "SOL": 73.594,
-   "xyz:HOOD": 73.862,
-   "xyz:INTC": 62.554,
-   "xyz:PLTR": 180.57,
-   "xyz:COIN": 109.69,
-   "xyz:MSTR": 85.367,
-   "xyz:CRCL": 49.537,
-   "xyz:NFLX": 61.022,
-   "xyz:COST": 1077.8,
-   "xyz:LLY": 1377.7,
-   "xyz:RIVN": 12.441,
-   "xyz:BABA": 88.6,
-   "xyz:CRWV": 51.051,
-   "xyz:GME": 25.638,
-   "xyz:HIMS": 15.523,
-   "xyz:LITE": 580.67,
-   "xyz:BX": 120.82,
-   "xyz:MRVL": 153.91,
-   "xyz:RKLB": 58.173,
-   "xyz:ZM": 90.281,
-   "xyz:ARM": 179.51,
-   "xyz:DELL": 352.66,
-   "xyz:IBM": 246.31,
-   "xyz:NOW": 90.589,
-   "xyz:NBIS": 103.74,
-   "xyz:NOK": 8.1382,
-   "xyz:BE": 226.91,
-   "xyz:QCOM": 170.67,
-   "xyz:IREN": 15.803,
-   "xyz:NET": 333.49,
-   "xyz:CRWD": 233.16,
-   "xyz:RDDT": 98.782,
-   "xyz:AAOI": 43.851,
-   "xyz:MRNA": 238.79,
-   "xyz:GLW": 118.24,
-   "xyz:TTWO": 240.7,
-   "xyz:PANW": 397.76
+   "xyz:SP500": 7401.1,
+   "xyz:XYZ100": 27366.0,
+   "xyz:JP225": 61110.0,
+   "xyz:KR200": 833.14,
+   "xyz:NVDA": 151.82,
+   "xyz:AMD": 457.54,
+   "xyz:MU": 718.68,
+   "xyz:SNDK": 89.99,
+   "xyz:WDC": 323.45,
+   "xyz:AVGO": 340.35,
+   "xyz:TSM": 371.0,
+   "xyz:ASML": 1312.1,
+   "xyz:LRCX": 200.44,
+   "xyz:AMAT": 330.72,
+   "xyz:SMH": 455.43,
+   "xyz:SKHX": 971.5,
+   "xyz:SMSN": 147.02,
+   "xyz:KIOXIA": 60.614,
+   "xyz:ORCL": 107.2,
+   "xyz:AAPL": 351.09,
+   "xyz:MSFT": 476.66,
+   "xyz:GOOGL": 291.75,
+   "xyz:AMZN": 262.55,
+   "xyz:META": 646.68,
+   "xyz:TSLA": 424.51,
+   "xyz:GOLD": 3664.0,
+   "xyz:SILVER": 44.625,
+   "xyz:BRENTOIL": 95.681,
+   "xyz:CL": 87.425,
+   "xyz:COPPER": 5.6664,
+   "xyz:JPY": 160.79,
+   "xyz:EUR": 1.0843,
+   "BTC": 59630.0,
+   "ETH": 1673.1,
+   "SOL": 72.499,
+   "xyz:HOOD": 75.372,
+   "xyz:INTC": 60.551,
+   "xyz:PLTR": 183.89,
+   "xyz:COIN": 108.1,
+   "xyz:MSTR": 83.898,
+   "xyz:CRCL": 50.35,
+   "xyz:NFLX": 60.196,
+   "xyz:COST": 1090.4,
+   "xyz:LLY": 1411.8,
+   "xyz:RIVN": 12.302,
+   "xyz:BABA": 88.352,
+   "xyz:CRWV": 52.073,
+   "xyz:GME": 25.695,
+   "xyz:HIMS": 15.169,
+   "xyz:LITE": 587.2,
+   "xyz:MRVL": 153.95,
+   "xyz:RKLB": 58.39,
+   "xyz:ZM": 89.38,
+   "xyz:EBAY": 109.07,
+   "xyz:ARM": 173.88,
+   "xyz:DELL": 357.37,
+   "xyz:IBM": 252.66,
+   "xyz:NOW": 89.805,
+   "xyz:NBIS": 102.33,
+   "xyz:NOK": 7.9928,
+   "xyz:BE": 225.62,
+   "xyz:QCOM": 165.93,
+   "xyz:GEV": 820.31,
+   "xyz:IREN": 16.253,
+   "xyz:NET": 328.69,
+   "xyz:CRWD": 238.25,
+   "xyz:RDDT": 97.034,
+   "xyz:AAOI": 42.859,
+   "xyz:MRNA": 252.65,
+   "xyz:CVX": 215.57,
+   "xyz:GLW": 115.68,
+   "xyz:TTWO": 240.37,
+   "xyz:PANW": 404.04
   },
-  "closesSrc": "S&P 500 7,404.20 and Nasdaq 100 27,523.77 closes from TipRanks previous close and Saxo (corrected from 7,405.35 and 27,528.65). Stock and ETF closes from Unusual Whales daily rows for Dec 1.",
-  "prevChg": 0.65
+  "closesSrc": "S&P 500 and Nasdaq 100 closes from TipRanks; stock and ETF closes from Unusual Whales daily rows for Dec 2.",
+  "prevChg": 0.81
  },
  "anchor": {
-  "label": "Since 12:00pm",
-  "ts": "2026-12-02T12:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-02T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7403.9,
-   "xyz:XYZ100": 27361.0,
-   "xyz:JP225": 61048.0,
-   "xyz:KR200": 830.57,
-   "xyz:NVDA": 151.66,
-   "xyz:AMD": 458.51,
-   "xyz:MU": 730.17,
-   "xyz:SNDK": 87.974,
-   "xyz:WDC": 333.36,
-   "xyz:AVGO": 339.07,
-   "xyz:TSM": 370.0,
-   "xyz:ASML": 1312.8,
-   "xyz:LRCX": 200.29,
-   "xyz:AMAT": 334.13,
-   "xyz:SMH": 456.28,
-   "xyz:SKHX": 972.95,
-   "xyz:SMSN": 146.87,
-   "xyz:KIOXIA": 59.97,
-   "xyz:ORCL": 106.92,
-   "xyz:AAPL": 351.36,
-   "xyz:MSFT": 472.13,
-   "xyz:GOOGL": 293.11,
-   "xyz:AMZN": 263.07,
-   "xyz:META": 644.62,
-   "xyz:TSLA": 423.19,
-   "xyz:GOLD": 3647.4,
-   "xyz:SILVER": 44.282,
-   "xyz:BRENTOIL": 95.089,
-   "xyz:CL": 86.665,
-   "xyz:COPPER": 5.6453,
-   "xyz:JPY": 160.87,
-   "xyz:EUR": 1.0838,
-   "BTC": 59736.0,
-   "ETH": 1671.9,
-   "SOL": 72.477,
-   "xyz:HOOD": 75.312,
-   "xyz:INTC": 60.122,
-   "xyz:PLTR": 182.86,
-   "xyz:COIN": 109.12,
-   "xyz:MSTR": 84.457,
-   "xyz:CRCL": 50.636,
-   "xyz:NFLX": 60.301,
-   "xyz:COST": 1089.9,
-   "xyz:LLY": 1415.6,
-   "xyz:RIVN": 12.413,
-   "xyz:BABA": 87.845,
-   "xyz:CRWV": 52.097,
-   "xyz:GME": 25.601,
-   "xyz:HIMS": 14.994,
-   "xyz:DKNG": 17.434,
-   "xyz:LITE": 574.7,
-   "xyz:BX": 123.34,
-   "xyz:MRVL": 151.05,
-   "xyz:RKLB": 58.078,
-   "xyz:ZM": 90.753,
-   "xyz:EBAY": 110.1,
-   "xyz:ARM": 175.01,
-   "xyz:DELL": 352.6,
-   "xyz:IBM": 249.67,
-   "xyz:NOW": 89.779,
-   "xyz:NBIS": 101.64,
-   "xyz:NOK": 7.9337,
-   "xyz:BE": 224.92,
-   "xyz:QCOM": 167.56,
-   "xyz:GEV": 806.75,
-   "xyz:IREN": 16.137,
-   "xyz:NET": 325.32,
-   "xyz:CRWD": 230.13,
-   "xyz:RDDT": 97.068,
-   "xyz:AAOI": 41.605,
-   "xyz:MRNA": 253.09,
-   "xyz:CVX": 216.74,
-   "xyz:UMC": 13.9,
-   "xyz:GLW": 115.47,
-   "xyz:TTWO": 240.97,
-   "xyz:ICE": 180.43,
-   "xyz:PANW": 397.34
+   "xyz:SP500": 7393.2,
+   "xyz:XYZ100": 27336.0,
+   "xyz:JP225": 61000.0,
+   "xyz:KR200": 829.12,
+   "xyz:NVDA": 153.14,
+   "xyz:AMD": 453.24,
+   "xyz:MU": 714.3,
+   "xyz:SNDK": 89.019,
+   "xyz:WDC": 328.7,
+   "xyz:AVGO": 340.38,
+   "xyz:TSM": 373.2,
+   "xyz:ASML": 1313.2,
+   "xyz:LRCX": 201.52,
+   "xyz:AMAT": 338.78,
+   "xyz:SMH": 458.78,
+   "xyz:SKHX": 971.22,
+   "xyz:SMSN": 146.63,
+   "xyz:KIOXIA": 60.512,
+   "xyz:ORCL": 107.71,
+   "xyz:AAPL": 351.95,
+   "xyz:MSFT": 476.05,
+   "xyz:GOOGL": 298.68,
+   "xyz:AMZN": 264.92,
+   "xyz:META": 651.25,
+   "xyz:TSLA": 420.02,
+   "xyz:GOLD": 3646.4,
+   "xyz:SILVER": 44.331,
+   "xyz:BRENTOIL": 95.787,
+   "xyz:CL": 87.429,
+   "xyz:COPPER": 5.6594,
+   "xyz:JPY": 161.02,
+   "xyz:EUR": 1.086,
+   "BTC": 59452.0,
+   "ETH": 1664.2,
+   "SOL": 72.0,
+   "xyz:HOOD": 72.721,
+   "xyz:INTC": 60.938,
+   "xyz:PLTR": 180.41,
+   "xyz:COIN": 107.58,
+   "xyz:MSTR": 83.523,
+   "xyz:CRCL": 48.359,
+   "xyz:NFLX": 60.942,
+   "xyz:COST": 1083.9,
+   "xyz:LLY": 1392.5,
+   "xyz:RIVN": 12.24,
+   "xyz:BABA": 88.047,
+   "xyz:CRWV": 49.051,
+   "xyz:GME": 25.522,
+   "xyz:HIMS": 15.241,
+   "xyz:DKNG": 17.497,
+   "xyz:LITE": 549.19,
+   "xyz:BX": 121.76,
+   "xyz:MRVL": 144.49,
+   "xyz:RKLB": 56.938,
+   "xyz:ZM": 90.471,
+   "xyz:EBAY": 109.57,
+   "xyz:ARM": 173.53,
+   "xyz:DELL": 342.05,
+   "xyz:IBM": 247.91,
+   "xyz:NOW": 90.879,
+   "xyz:NBIS": 99.384,
+   "xyz:NOK": 7.9951,
+   "xyz:BE": 219.24,
+   "xyz:QCOM": 168.0,
+   "xyz:GEV": 789.47,
+   "xyz:IREN": 15.22,
+   "xyz:NET": 330.52,
+   "xyz:CRWD": 229.91,
+   "xyz:RDDT": 98.997,
+   "xyz:AAOI": 41.366,
+   "xyz:MRNA": 239.16,
+   "xyz:CVX": 215.9,
+   "xyz:UMC": 14.032,
+   "xyz:GLW": 116.01,
+   "xyz:TTWO": 243.19,
+   "xyz:ICE": 179.44,
+   "xyz:PANW": 392.33
   }
  },
  "ladder": {
-  "bull": 7430,
-  "floor": 7410,
+  "bull": 7405,
+  "floor": 7375,
   "marks": [
    [
-    7381.75,
-    "Day low 7,382",
+    7350,
+    "Vol put wall 7,350",
     0
    ],
    [
-    7382.38,
-    "OI gamma flip 7,382",
+    7375,
+    "OI put wall 7,375",
     1
    ],
    [
-    7400,
-    "Dec max pain 7,400",
+    7393.27,
+    "OI gamma flip 7,393",
     0
    ],
    [
-    7410,
-    "OI put wall 7,410",
+    7405,
+    "OI call wall 7,405",
     1
    ],
    [
-    7415,
-    "Vol put wall, magnet 7,415",
+    7427.36,
+    "Day high 7,427",
     0
    ],
    [
-    7430,
-    "Call wall 7,430",
+    7441.9,
+    "Thu implied high 7,442",
     1
    ]
   ],
-  "bullText": "Above the 7,430 call wall the S&P would close at a new high of the day, past the 7,427 high, with only ±0.09% priced for the rest of today.",
-  "rangeText": "Between the 7,410 OI put wall and the 7,430 call wall dealer hedging tends to pin the index; 7,415 is the vol put wall and magnet.",
-  "riskText": "Under 7,410 the 7,400 Dec max pain is next; under the 7,382 OI gamma flip and day low hedging adds to moves."
+  "bullText": "Above the 7,405 OI call wall the S&P would retake ground lost in the last hour; the 7,427 day high and the 7,442 Thursday implied high are next.",
+  "rangeText": "Between the 7,375 OI put wall and the 7,405 call wall dealer hedging tends to damp moves; 7,400 is the vol magnet and December max pain.",
+  "riskText": "Under the 7,393 OI gamma flip and the 7,375 put wall, the 7,374 vol flip and 7,350 vol put wall are next and hedging can add to declines."
  },
  "chart": {
-  "title": "PATH · TUE 4PM CLOSE TO NOW",
-  "start": "2026-12-01T16:00:00-05:00",
-  "startLabel": "Tue 4pm",
+  "title": "PATH · WED 9:30AM TO THE CLOSE",
+  "start": "2026-12-02T09:30:00-05:00",
+  "startLabel": "Wed 9:30am",
   "marker": [
-   "2026-12-02T10:50:00-05:00",
-   "DOJ subpoena report"
+   "2026-12-02T15:45:00-05:00",
+   "Last 15 minute slide"
   ]
  },
  "opt": {
-  "asof": "Wed 3:14pm",
-  "base": 7422.34,
+  "asof": "Wed close",
+  "base": 7402.51,
   "em": [
    [
-    "Rest of today",
-    0.089,
-    "Dec 2 expiry",
+    "Thursday",
+    0.532,
+    "Dec 3 expiry",
     "SPXW",
-    "2026-12-02"
+    "2026-12-03"
    ],
    [
     "Through Friday",
-    0.759,
+    0.779,
     "Dec 4 expiry",
     "SPXW",
     "2026-12-04"
    ],
    [
     "December monthly",
-    2.082,
+    2.105,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -432,17 +422,17 @@
     [
      "9D",
      9,
-     22.89
+     19.41
     ],
     [
      "VIX",
      30,
-     21.96
+     19.26
     ],
     [
      "3M",
      91,
-     22.63
+     20.78
     ]
    ],
    "fut": [
@@ -482,34 +472,19 @@
      23.1
     ]
    ],
-   "asof": "Mon close (futures Wed)",
-   "asofTs": "2026-11-30T16:15:00-05:00"
+   "asof": "Tue Cboe close (futures earlier)",
+   "asofTs": "2026-12-01T16:15:00-05:00"
   },
   "levels": [
    [
     "OI call wall",
-    7600,
+    7405,
     "g"
    ],
    [
-    "Vol gamma flip",
-    7528.53,
-    "b"
-   ],
-   [
-    "Vol call wall",
-    7430,
+    "Vol call wall, magnet",
+    7400,
     "g"
-   ],
-   [
-    "Vol put wall, magnet",
-    7415,
-    "r"
-   ],
-   [
-    "OI put wall",
-    7410,
-    "r"
    ],
    [
     "Dec max pain",
@@ -518,435 +493,244 @@
    ],
    [
     "OI gamma flip",
-    7382.38,
+    7393.27,
+    "b"
+   ],
+   [
+    "OI put wall",
+    7375,
+    "r"
+   ],
+   [
+    "Vol gamma flip",
+    7374.19,
+    "b"
+   ],
+   [
+    "Vol put wall",
+    7350,
+    "r"
+   ],
+   [
+    "OI magnet",
+    7300,
     "b"
    ]
   ],
   "gex": [
    [
     7200,
-    5782,
-    -9901
+    6209,
+    -10638
    ],
    [
     7250,
-    4192,
-    -12050
+    4506,
+    -12889
    ],
    [
     7300,
-    5577,
-    -14935
+    6065,
+    -15827
    ],
    [
     7350,
-    7410,
-    -12761
+    7786,
+    -13216
    ],
    [
     7400,
-    20891,
-    -20673
+    49248,
+    -46752
+   ],
+   [
+    7405,
+    10167,
+    -5482
    ],
    [
     7450,
-    11640,
-    -9310
+    9169,
+    -8688
    ],
    [
     7500,
-    19980,
-    -17221
+    18408,
+    -16464
    ],
    [
     7600,
-    18544,
-    -14543
+    16938,
+    -13418
    ],
    [
     7650,
-    9203,
-    -7313
-   ],
-   [
-    7700,
-    15315,
-    -12292
+    8250,
+    -6539
    ]
   ],
   "emSpy": [
    [
-    "Rest of today",
-    0.117,
-    "Dec 2 expiry"
+    "Thursday",
+    0.53,
+    "Dec 3 expiry"
    ],
    [
     "Through Friday",
-    0.752,
+    0.77,
     "Dec 4 expiry"
    ],
    [
     "December monthly",
-    2.163,
+    2.184,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 740.78,
-  "emSrc": "Unusual Whales implied moves at about 3:14pm Wed Dec 2, measured from spot. SPX base 7,422.34 is the TipRanks S&P quote at 3:13pm; SPY 740.78 is the Unusual Whales last at about 3:14pm. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options.",
-  "asofTs": "2026-12-02T15:14:00-05:00",
+  "spyBase": 738.82,
+  "emSrc": "Unusual Whales implied moves at the Dec 2 close. SPX base 7,402.51 is the TipRanks close; SPY 738.82 is the Unusual Whales close. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options.",
+  "asofTs": "2026-12-02T16:21:00-05:00",
   "skew": {
-   "asof": "Wed 3:14pm",
-   "asofTs": "2026-12-02T15:14:00-05:00",
+   "asof": "Wed close",
+   "asofTs": "2026-12-02T16:21:00-05:00",
    "rows": [
     [
      "Dec 4 weekly",
-     16.81,
-     14.97,
-     13.73
+     17.54,
+     15.57,
+     14.48
     ],
     [
      "Dec 18 monthly",
-     17.29,
-     14.78,
-     13.2
+     17.72,
+     14.97,
+     13.31
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 4 weekly ATM",
-    14.97,
-    15.04
+    15.57,
+    14.97
    ],
    [
     "Dec 18 monthly ATM",
-    14.78,
-    14.63
+    14.97,
+    14.78
    ]
-  ],
-  "zero": {
-   "asof": "Wed 3:14pm",
-   "expiry": "2026-12-02",
-   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 3:14pm). Largest at 7,425, then 7,420 and 7,415; call gamma leads at every strike near spot.",
-   "rows": [
-    [
-     7400,
-     1620,
-     -1489
-    ],
-    [
-     7405,
-     1245,
-     -637
-    ],
-    [
-     7410,
-     1858,
-     -1301
-    ],
-    [
-     7415,
-     2623,
-     -1604
-    ],
-    [
-     7420,
-     2909,
-     -1503
-    ],
-    [
-     7425,
-     4143,
-     -1700
-    ],
-    [
-     7430,
-     2237,
-     -561
-    ],
-    [
-     7450,
-     2052,
-     -406
-    ]
-   ]
-  }
+  ]
  },
- "recapLabel": "Tue recap",
+ "recapLabel": "Wed recap",
  "sources": [
   [
-   "Benzinga via TradingView: Nvidia slides 3% on subpoenas, health care rallies",
-   "https://www.tradingview.com/news/benzinga:0d711b369094b:0-nvidia-slides-3-on-subpoenas-health-care-rallies-stock-market-today/"
+   "Reuters via GV Wire: Wall Street ends mixed; Nvidia weighs on Nasdaq",
+   "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"
   ],
   [
-   "TheFly via TipRanks: Meta near deal with Google Cloud, Crux",
-   "https://www.tipranks.com/news/the-fly/meta-near-capacity-deal-with-google-worth-tens-of-billions-bloomberg-says-thefly-news"
+   "Yahoo Finance via NewsBeep: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink",
+   "https://www.newsbeep.com/us/937039/"
   ],
   [
-   "STL News: stock market update 2:30pm Dec 2",
-   "https://www.stl.news/stock-market-update-december-2-2026-230-pm-et/"
-  ],
-  [
-   "The Library: mid afternoon update Dec 2",
-   "https://thelibraryestate.com/united-states-markets-mid-afternoon-update-dow-holds-gain-as-nvidia-drag-weighs-on-nasdaq-dec-2-2026/"
-  ],
-  [
-   "StockTitan: stock market today live Dec 2",
-   "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
-  ],
-  [
-   "Briefs: Fed Beige Book (released Nov 25)",
-   "https://www.briefs.co/news/fed-s-beige-book-says-growth-is-mostly-modest-while-cost-pre/"
-  ],
-  [
-   "TipRanks economic calendar",
-   "https://www.tipranks.com/calendars/economic-calendar"
-  ],
-  [
-   "AP via BNN Bloomberg: much of Wall Street rises, Nvidia drops",
-   "https://bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress"
-  ],
-  [
-   "Motley Fool: Dow surges while Nasdaq slides (Dec 2)",
-   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/02/stock%2Dmarket%2Dtoday%2Ddec%2D2%2Ddow%2Dsurges%2Dwhile%2Dnasdaq%2Dslides%2Das%2Dinvestors%2Dflee%2Dtech%2Dstocks/"
-  ],
-  [
-   "ABC News: Nvidia subpoenaed by Justice Department",
-   "https://abcnews.com/Politics/nvidia%2Dsubpoenaed%2Djustice%2Ddepartment%2Dpart%2Dinvestigation%2Dalleged%2Dchina/story?id=138602407"
-  ],
-  [
-   "24/7 Wall St: SanDisk, Micron fall on DOJ Nvidia subpoena",
-   "https://247wallst.com/investing/2026/12/02/sandisk%2Dfalls%2D5%2Dmicron%2Ddips%2D2%2Das%2Ddojs%2Dnvidia%2Dsubpoena%2Din%2Dchina%2Dsmuggling%2Dprobes%2Dhits%2Dai%2Dchip%2Dstocks%2Dseagate%2Dslides%2D3/"
-  ],
-  [
-   "24/7 Wall St: S&P flat at midday, Dow and Nasdaq diverge",
-   "https://247wallst.com/cards/a%2Dflat%2Dbenchmark%2Dis%2Dhiding%2Da%2D1%2D3%2Dpoint%2Dgap%2Dbetween%2Dthe%2Ddow%2Da%2Dgspc%2Dmarket%2Dbell%2D01m8vv9k9gf6k22aw1vpr7wqnf"
-  ],
-  [
-   "Finexus: Dow rallies as 10 year hits 5.06%",
-   "https://api.finexus.net/api/news/earnings/131466/html"
-  ],
-  [
-   "PiQ: EIA crude stocks rose 3.3M barrels",
-   "https://piqmarkets.com/story/us%2Dcrude%2Dstocks%2Drose%2D3%2D3%2Dmillion%2Dbarrels%2Deia%2Dsays%2Dbrent%2Dtrades%2Dat%2D96%2D19"
-  ],
-  [
-   "Trading Economics: US 10 year holds above 5%",
-   "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
-  ],
-  [
-   "AP via Spectrum: Lutnick to testify on Nvidia",
-   "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
-  ],
-  [
-   "American Banker: 15 most recent bank failures",
-   "https://www.americanbanker.com/list/15%2Dmost%2Drecent%2Dbank%2Dfailures"
-  ],
-  [
-   "Saxo: Options brief Dec 2",
-   "https://www.home.saxo/en%2Dmena/content/articles/options/stocks%2Dstop%2Dmoving%2Das%2Done%2D%2D%2Doptions%2Dbrief%2D%2D%2D2%2Ddecember%2D2026%2D02122026"
-  ],
-  [
-   "ad hoc news: S&P near flat at midday",
-   "https://www.ad-hoc-news.de/boerse/news/marktberichte/s%2Dund%2Dp%2D500%2Dholds%2Dnear%2Dflat%2Dat%2Dmidday%2Das%2Dai%2Drally%2Dcools/70586473"
-  ],
-  [
-   "The Library: mid morning update Dec 2",
-   "https://thelibraryestate.com/united%2Dstates%2Dmarkets%2Dmid%2Dmorning%2Dupdate%2Dsp%2D500%2Dand%2Dnasdaq%2Dopen%2Dlower%2Das%2Dai%2Drebound%2Dfizzles%2Ddec%2D2%2D2026/"
-  ],
-  [
-   "TipRanks index quotes",
+   "TipRanks: index closes, VIX and after hours quotes",
    "https://www.tipranks.com/"
   ],
   [
-   "Unusual Whales sector ETFs, GEX, chains, implied moves",
+   "Unusual Whales: stock, ETF and sector closes, options levels and implied moves",
    "https://unusualwhales.com/"
+  ],
+  [
+   "Salesforce Q3 FY27 results (SEC exhibit 99.1)",
+   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+  ],
+  [
+   "Snowflake Q3 FY27 results (SEC 8-K)",
+   "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
+  ],
+  [
+   "Bloomberg via Rigzone: oil climbs as supply risks intensify",
+   "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article"
+  ],
+  [
+   "Trading Economics: US 10 year yield holds above 5%",
+   "https://tradingeconomics.com/united-states/government-bond-yield/news/606320"
+  ],
+  [
+   "AP via BNN Bloomberg: Nvidia's drop keeps the market mixed",
+   "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+  ],
+  [
+   "Stock Titan: stock market today live Dec 2",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+  ],
+  [
+   "American Banker: most recent bank failures",
+   "https://www.americanbanker.com/list/15-most-recent-bank-failures"
   ],
   [
    "Hyperliquid perps",
    "https://app.hyperliquid.xyz/trade"
-  ],
-  [
-   "FXEmpire: ADP private payrolls rise 76,000",
-   "https://www.fxempire.com/forecasts/article/adp%2Djobs%2Dreport%2Dprivate%2Dpayrolls%2Drise%2D76000%2Das%2Doctober%2Dgain%2Drevised%2Dlower%2D1649197"
-  ],
-  [
-   "Fox Business: private sector added 76,000 jobs",
-   "https://www.foxbusiness.com/economy/private%2Dsector%2Dadded%2D76000%2Djobs%2Dnovember%2Dbelow%2Dexpectations%2Dadp%2Dsays"
-  ],
-  [
-   "Unusual Whales: premarket brief Dec 2",
-   "https://unusualwhales.com/news/premarket%2Dbrief%2Dstocks%2Dmongodb%2Dcredo%2Dmarvell%2D2026%2D12%2D02"
-  ],
-  [
-   "Trading Economics: US futures drop after Huang testimony",
-   "https://tradingeconomics.com/united%2Dstates/stock%2Dmarket/news/606174"
-  ],
-  [
-   "FXEmpire: E-mini futures slip before ADP",
-   "https://www.fxempire.com/forecasts/article/nasdaq%2D100%2Dand%2Dsp500%2De%2Dmini%2Dfutures%2Dslip%2Das%2Dtraders%2Dawait%2Dadp%2Djobs%2Dreport%2D1649094"
-  ],
-  [
-   "StockAnalysis: Trump weighs a US stake in Nvidia",
-   "https://stockanalysis.com/news/trump%2Dweighs%2Dus%2Dgovernment%2Dstake%2Dnvidia/"
-  ],
-  [
-   "GSM Global News: 10 year above 5%, dollar near 21 month high",
-   "https://gsmglobalnews.com/article/d20261202%2Dgap0257%2Dyields1.html"
-  ],
-  [
-   "Morningbeat: 10 year holds above 5%",
-   "https://morningbeat.net/article/finance/4658143/10%2Dyear%2Dtreasury%2Dyield%2Dholds%2Dabove%2D5%2Das%2Dtraders%2Dlook%2Dahead%2Dto%2Djobs%2Ddata"
-  ],
-  [
-   "PYMNTS: lawmakers grill regulators over United Fidelity",
-   "https://www.pymnts.com/legal/bank%2Dregulation/2026/lawmakers%2Dgrill%2Dbank%2Dregulators%2Dover%2Dunited%2Dfidelity%2Dfailure/"
-  ],
-  [
-   "TECHi: AI hardware stocks fall before Wednesday's open",
-   "https://www.techi.com/premarket%2Dai%2Dhardware%2Dstocks%2Dwednesday%2Dmarvell%2Dresults%2Dcredo%2Dmongodb%2Dnvidia/"
-  ],
-  [
-   "PreMarket Daily: Marvell's soft outlook and $95 oil",
-   "https://premarketdaily.com/2026/12/02/marvells%2Dsoft%2Doutlook%2Dand%2D95%2Doil%2Dput%2Dnasdaq%2Dfutures%2Don%2Dthe%2Ddefensive/"
-  ],
-  [
-   "Stocktwits via TradingView: futures turn mixed as AI stocks retreat",
-   "https://www.tradingview.com/news/stocktwits:e45a75b55094b:0%2Dstock%2Dfutures%2Dturn%2Dmixed%2Das%2Dai%2Dstocks%2Dretreat%2Dmu%2Dmrvl%2Dnvda%2Damd%2Din%2Dfocus/"
-  ],
-  [
-   "Benzinga via TradingView: futures mixed, permitting reform bill",
-   "https://www.tradingview.com/news/benzinga:241b7ec97094b:0%2Dstock%2Dmarket%2Dtoday%2Ddow%2Djones%2Ds%2Dp%2D500%2Dfutures%2Dtrade%2Dmixed%2Das%2Dtrump%2Dhails%2Dmost%2Dsignificant%2Dbipartisan%2Dvictory%2Dafter%2Dpermitting%2Dreform%2Dbill%2Dmrvl%2Dokta%2Dcrdo%2Din%2Dfocus/"
-  ],
-  [
-   "TradingKey: Japan and Korea stocks pare gains",
-   "https://www.tradingkey.com/analysis/stocks/more/262330727%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-  ],
-  [
-   "Binance Square: Asia market close Dec 2",
-   "https://www.binance.com/en/square/post/12%2D02%2D2026%2Dasia%2Dmarket%2Dclose%2Dnikkei%2Dextends%2Dgains%2Dto%2Dfifth%2Dday%2Dkospi%2Drises%2D1%2D22%2Dtaiex%2Dreverses%2Dlower%2D394482391437173"
-  ],
-  [
-   "Saxo: Market Quick Take Dec 2",
-   "https://www.home.saxo/en%2Dmena/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Dchipmakers%2Dextend%2Dthe%2Drally%2Das%2Dtanker%2Dattacks%2Dlift%2Doil%2D%2D%2D2%2Ddecember%2D2026%2D02122026"
-  ],
-  [
-   "AP via BNN Bloomberg: world stocks mixed",
-   "https://www.bnnbloomberg.ca/markets/2026/12/02/world%2Dstocks%2Dare%2Dmixed%2Dafter%2Da%2Dtech%2Dled%2Drebound%2Don%2Dwall%2Dstreet/"
-  ],
-  [
-   "TrendForce: 3Q26 DRAM revenue",
-   "https://www.trendforce.com/presscenter/news/20261201%2D13333.html"
-  ],
-  [
-   "XTB: economic calendar week of Nov 30",
-   "https://xtb.com/int/market%2Danalysis/news%2Dand%2Dresearch/economic%2Dcalendar%2Dwhat%2Dto%2Dexpect%2Dthis%2Dweek%2D30%2D11%2D2026"
-  ],
-  [
-   "CoinAlertNews: FDIC chair on stablecoin bank failures",
-   "https://coinalertnews.com/news/2026/12/02/fdic%2Ddeposit%2Dfund%2Dstablecoin%2Dfailures"
   ]
  ],
  "top3": [
   [
-   "Defensives hold the S&P up into the last hour",
-   "S&P +0.25% to 7,422.34, Dow +0.86%, Russell 2000 +0.83%, Nasdaq 100 −0.12% at 3:14pm (TipRanks); health care +1.75% and utilities +1.65%, technology −0.34% (Unusual Whales). Benzinga: investors moved into defensive sectors as Nvidia weighed on chips."
+   "S&P flat after a late slide; defensives lead",
+   "The S&P closed 7,402.51, −0.02%, after 7,422.34 at 3:14pm; Dow +0.63%, Russell 2000 +0.55%, Nasdaq 100 −0.57% (TipRanks). Health care +1.69% and utilities +1.39%, technology −0.89% (Unusual Whales). No source explains the last hour."
   ],
   [
-   "Nvidia −2.6% on the DOJ subpoenas",
-   "Benzinga: Nvidia fell 3.3% to $151.51 at midday, about $125B of value, after Reuters reported Justice Department subpoenas in chip smuggling probes; ABC says it is a witness. The perp is $152.57 at 3:22pm, −2.6%."
+   "Nvidia −3.1% before Huang's Senate testimony",
+   "Nvidia closed $151.83, −3.09%, with SMH −2.59% and equipment and storage names down about 4% (Unusual Whales). Reuters ties the drop to Thursday's Senate Banking testimony; ABC reported DOJ subpoenas naming Nvidia as a witness."
   ],
   [
-   "No Beige Book today; payrolls Friday, Fed Dec 9",
-   "The Fed released the Beige Book Nov 25, not today as the midday brief said. The 10 year is near 5.06% (Benzinga) with a 25bp hike priced (Trading Economics); payrolls Friday, 90K consensus (TipRanks)."
+   "Salesforce −9.5% after hours, Snowflake +10.4%",
+   "Salesforce guided Q4 revenue up 8% to 10% and fell to $173.80; Snowflake raised its full year product revenue guide to $6.232B and rose to $329.70 (SEC filings, TipRanks). Software sets the tone into ISM services and Friday's payrolls."
   ]
  ],
  "risks": [
   [
-   "4:00pm close",
-   "The S&P is 7 points above the 7,415 vol put wall; under it the 7,410 OI put wall and 7,400 Dec max pain, then the 7,382 OI gamma flip and day low."
+   "Thu 10am",
+   "Huang before Senate Banking (Reuters, AP) and ISM services at the same time; Nvidia already fell 3.09% Wednesday."
   ],
   [
-   "After close",
-   "Salesforce and Snowflake, implied ±8.6% and ±11.5% earlier today (Unusual Whales), after MongoDB fell 17.2% on a beat (Benzinga)."
+   "Software open",
+   "Salesforce −9.5% after hours after MongoDB fell about 17% Wednesday (Stock Titan); a weak software open would weigh on the Nasdaq 100."
   ],
   [
-   "Nvidia headlines",
-   "DOJ subpoenas, Lutnick's testimony and Huang's Senate hearing (AP: Dec 10) keep export risk live; Nvidia perp −2.6% vs Tuesday's close."
+   "7,393 / 7,375",
+   "The close is 9 points above the 7,393 OI gamma flip; under the 7,375 OI put wall dealer hedging can add to declines."
   ],
   [
    "Fri 8:30am",
-   "Payrolls, 90K consensus vs 165K (TipRanks), the last jobs report before the Dec 9 FOMC; SPXW prices ±0.76% through Friday."
+   "Payrolls, 90K consensus vs 165K, the last jobs report before the Dec 9 FOMC; SPXW prices ±0.78% through Friday."
   ],
   [
    "10 year 5.10%",
-   "The 10 year is near 5.06% (Benzinga) with a hike priced; a move above 5.10% would pressure long duration tech."
+   "Reuters: the 10 year held above 5% for a second session with a hike nearly fully priced; a move above 5.10% would pressure long duration tech."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P closes above the 7,430 call wall and the 7,427 day high as breadth holds and chips extend the afternoon bounce.",
-   "confirm": "Nvidia perp above $155, SMH above 465, VIX under 18, Salesforce up after hours.",
-   "risk": "New Nvidia headlines or a weak Salesforce outlook.",
-   "inval": "A close under 7,410."
+   "cond": "The S&P retakes the 7,405 OI call wall and Wednesday's 7,427 high as Huang's testimony passes without new export curbs and ISM services eases.",
+   "confirm": "Nvidia above $155, SMH above 462, VIX under 18, the 10 year under 5%.",
+   "risk": "Salesforce drags software and the Nasdaq 100.",
+   "inval": "A close under 7,375."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P pins between the 7,410 OI put wall and the 7,430 call wall into the close, with 7,415 as the magnet.",
-   "confirm": "Dow up, Nasdaq 100 near flat, VIX near 18.3, 10 year near 5.06%.",
-   "risk": "After hours software results move futures.",
-   "inval": "A close above 7,430 or below 7,410."
+   "cond": "The S&P holds between the 7,375 OI put wall and the 7,405 call wall, pinned near the 7,400 magnet into Friday's payrolls.",
+   "confirm": "Defensives firm, Nasdaq 100 within ±0.5%, VIX 18 to 19.5.",
+   "risk": "A surprise in ISM services prices moves yields.",
+   "inval": "A close above 7,427 or below 7,375."
   },
   {
    "n": "Bearish",
-   "cond": "Chips lose the afternoon bounce and the S&P closes under 7,400 Dec max pain, toward the 7,382 OI gamma flip.",
-   "confirm": "Nvidia under $150, SMH under 455, VIX above 19.5, 10 year above 5.10%.",
-   "risk": "Health care and utilities have absorbed dips all day.",
-   "inval": "A close above 7,430."
+   "cond": "Software follows Salesforce lower and chips extend Wednesday's losses; the S&P closes under the 7,375 OI put wall toward the 7,350 vol put wall.",
+   "confirm": "Nvidia under $149, SMH under 450, VIX above 19.5, 10 year above 5.10%.",
+   "risk": "Health care and utilities have absorbed dips for two sessions.",
+   "inval": "A close above 7,405."
   }
  ],
  "events7": [
-  [
-   "2026-12-02",
-   "8:15am",
-   "ADP employment (Nov)",
-   2,
-   "DATA",
-   "75K",
-   "86K (rev 67K)",
-   "76K"
-  ],
-  [
-   "2026-12-02",
-   "10:30am",
-   "EIA crude inventories",
-   1,
-   "OIL",
-   "small draw",
-   "",
-   "+3.3M bbl"
-  ],
-  [
-   "2026-12-02",
-   "TBD",
-   "Nvidia general counsel House interview",
-   1,
-   "AI",
-   "",
-   "",
-   ""
-  ],
-  [
-   "2026-12-02",
-   "After close",
-   "Salesforce, Snowflake, Five Below and American Eagle earnings",
-   2,
-   "EARN",
-   "",
-   "",
-   ""
-  ],
   [
    "2026-12-03",
    "8:30am",
@@ -969,8 +753,8 @@
   ],
   [
    "2026-12-03",
-   "TBD",
-   "Huang at Senate Banking per earlier reports (AP dates it Dec 10)",
+   "10:00am",
+   "Huang testifies before Senate Banking",
    3,
    "AI",
    "",
@@ -1056,30 +840,20 @@
    "",
    "",
    ""
-  ],
-  [
-   "2026-12-10",
-   "TBD",
-   "Senate Banking Nvidia hearing per AP: Huang, and Lutnick to testify",
-   3,
-   "AI",
-   "",
-   "",
-   ""
   ]
  ],
  "priced": {
-  "asof": "Wed 3:14pm",
-  "asofTs": "2026-12-02T15:14:00-05:00",
+  "asof": "Wed close",
+  "asofTs": "2026-12-02T16:21:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Trading Economics: derivatives price a 25bp hike next week and two more next year; LSEG earlier showed a hike fully priced with about 12% odds of 50bp (GSM).",
+    "Reuters: traders nearly fully price a 25bp hike next week (CME FedWatch); Trading Economics says derivatives also price two more hikes next year.",
     "exp"
    ],
    [
     "Through June 2027",
-    "About 81bp of tightening priced by June (LSEG via GSM, this morning).",
+    "About 81bp of tightening priced by June (LSEG via GSM, Wednesday morning).",
     "exp"
    ]
   ],
@@ -1098,7 +872,15 @@
     "small draw",
     "",
     "+3.3M bbl",
-    "Build vs an expected draw; Brent still +$1.43 at 10:21am (PiQ)."
+    "Build vs an expected draw; Brent still settled +0.6% (Rigzone)."
+   ],
+   [
+    "Jobless claims",
+    "Thu 8:30am",
+    "195K",
+    "189K",
+    "",
+    ""
    ],
    [
     "ISM services (Nov)",
@@ -1119,173 +901,184 @@
   ],
   "earn": [
    [
+    "CRM",
+    "Reported Wed after close",
+    8.6,
+    "−9.5% after hours at 4:28pm (TipRanks) vs about ±8.6% priced; Q4 revenue guide +8% to 10% (SEC filing)."
+   ],
+   [
+    "SNOW",
+    "Reported Wed after close",
+    11.5,
+    "+10.4% after hours at 4:28pm (TipRanks) vs about ±11.5% priced; full year product revenue guide raised to $6.232B."
+   ],
+   [
     "MDB",
     "Reported Tue",
     12.1,
-    "−17.2% at midday (Benzinga) vs ±12.1% priced, despite a beat and a raised outlook."
-   ],
-   [
-    "MRVL",
-    "Reported Tue",
-    8.1,
-    "−0.9% at midday after −2.5% (Benzinga); perp +0.1% vs Tuesday's close at 3:22pm (Hyperliquid)."
-   ],
-   [
-    "CRM",
-    "Wed after close",
-    8.6,
-    "Implied move about 8.6% (Unusual Whales, earlier today); Snowflake about 11.5%, Zscaler about 4.0%."
+    "About −17% Wednesday (Stock Titan) vs ±12.1% priced, despite a beat and a raised outlook."
    ]
   ],
   "other": [
    [
-    "Rest of today",
-    "SPXW ±0.09% for the Dec 2 expiry from 7,422 (Unusual Whales, 3:14pm).",
+    "Thursday",
+    "SPXW ±0.53% for the Dec 3 expiry from 7,402.51 (Unusual Whales close).",
     "exp"
    ],
    [
     "Through Friday",
-    "SPXW ±0.76% through Dec 4 and the Dec 18 SPX monthly ±2.08% (Unusual Whales).",
+    "SPXW ±0.78% through Dec 4 and the Dec 18 SPX monthly ±2.11% (Unusual Whales).",
     "exp"
    ],
    [
     "VIX",
-    "18.34, −4.8%, at 3:13pm (TipRanks).",
+    "18.33, −4.8%, at the close (TipRanks).",
     "conf"
    ],
    [
     "10 year",
-    "5.06% at midday, 2 year 4.86% (Benzinga).",
+    "Above 5% for a second session (Reuters); above 5.05% in the afternoon (Trading Economics).",
     "conf"
    ],
    [
     "Brent",
-    "$95.00 futures at midday (Benzinga); perp $95.33 at 3:22pm.",
+    "Settled $95.33, +0.6%; WTI $86.99, +0.7% (Bloomberg via Rigzone).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why is the Dow up while the Nasdaq lags?",
-   "Benzinga says Wall Street split as Nvidia's legal troubles weighed on chipmakers and investors moved into health care and other defensive sectors, a rotation that lifted the Dow. At 3:14pm health care was +1.75% and technology −0.34% (Unusual Whales).",
-   "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
+   "Why did the S&P give up its gain late?",
+   "Not established: no source explains the slide from 7,422.34 at 3:14pm (TipRanks) to the 7,402.51 close. SPY fell from 740.12 at 3:45pm to 738.82 in the last 15 minutes (Unusual Whales bars).",
+   "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/"
   ],
   [
-   "Did the Beige Book move markets today?",
-   "No: there was no Beige Book today; the Fed released it Nov 25 and the midday brief listed it in error. That report said 8 of 12 districts grew slightly to moderately and wages rose moderately (Briefs).",
-   "https://www.briefs.co/news/fed%2Ds%2Dbeige%2Dbook%2Dsays%2Dgrowth%2Dis%2Dmostly%2Dmodest%2Dwhile%2Dcost%2Dpre/"
+   "Why is the Dow up while the Nasdaq fell?",
+   "Investors moved into health care and other defensive sectors as Nvidia weighed on chips (Reuters, Yahoo Finance). Health care +1.69% and utilities +1.39%; technology −0.89% (Unusual Whales).",
+   "https://www.newsbeep.com/us/937039/"
   ],
   [
-   "What is the Nvidia subpoena story?",
-   "Benzinga, citing Reuters, says the Justice Department sent Nvidia subpoenas seeking help in chip smuggling investigations; ABC says Nvidia is a witness, not the subject. The stock fell 3.3% to $151.51 at midday.",
-   "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
+   "Why did Nvidia fall?",
+   "Reuters says Nvidia declined ahead of Huang's Senate Banking testimony Thursday; Yahoo Finance also cites a DOJ subpoena naming Nvidia as a witness in a chip smuggling probe. It closed $151.83, −3.09%.",
+   "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/"
   ],
   [
-   "Is Huang testifying again?",
-   "AP says Lutnick will testify at the Senate Banking hearing on Nvidia and dates Huang's Senate hearing Dec 10. Huang answered lawmakers' questions behind closed doors Tuesday.",
-   "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
+   "Why did Salesforce drop after hours?",
+   "Not established by a source; Salesforce guided Q4 revenue up 8% to 10% after 13% growth in Q3 and raised its full year range slightly (SEC filing). The stock was −9.5% at 4:28pm (TipRanks).",
+   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm%2Dq3fy27xexhibit991.htm"
+  ],
+  [
+   "What did Snowflake report?",
+   "Q3 product revenue $1.68B, +45%, and a full year product revenue guide of $6.232B, up from $6.07B (SEC filing). Shares were +10.4% at 4:28pm (TipRanks).",
+   "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
   ],
   [
    "What are yields and the Fed doing?",
-   "Benzinga had the 10 year at 5.06% and the 2 year at 4.86% at midday. Trading Economics says derivatives price a 25bp hike on Dec 9 and two more next year.",
+   "Reuters says the 10 year sat above 5% for a second straight session and traders nearly fully price a 25bp hike next week (CME FedWatch). Trading Economics had it above 5.05%.",
    "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
   ],
   [
-   "What is the Meta and Google report?",
-   "TheFly, citing Bloomberg, says Meta is near a deal with Google Cloud and a chip lease from Crux AI worth tens of billions. Alphabet's perp was little changed after the 2:06pm report and is −2.6% on the day.",
-   "https://www.tipranks.com/news/the%2Dfly/meta%2Dnear%2Dcapacity%2Ddeal%2Dwith%2Dgoogle%2Dworth%2Dtens%2Dof%2Dbillions%2Dbloomberg%2Dsays%2Dthefly%2Dnews"
+   "What happened to oil?",
+   "Brent settled $95.33, +0.6%, and WTI $86.99, +0.7%, on tanker attacks near Hormuz and Houthi targeting of Saudi Arabia, despite a 3.3M barrel US crude build (Bloomberg via Rigzone).",
+   "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify%2D02%2Ddec%2D2026%2D185224%2Darticle"
   ],
   [
-   "Which stocks moved most?",
-   "Benzinga: MongoDB −17.2% despite a beat, Macy's −14.9% on guidance, Astera Labs −11.8% after a chairman share sale; Amgen +3.9% to a record on an upgrade and GitLab +8.8%.",
-   "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
-  ],
-  [
-   "Why did the S&P recover after 2pm?",
-   "Not established: no source explains the move from 7,412.55 at 2:04pm (STL News) to 7,422.34 at 3:14pm (TipRanks). Chip perps rose from noon, AMD +1.3% and SanDisk +3.6%.",
-   "https://www.stl.news/stock%2Dmarket%2Dupdate%2Ddecember%2D2%2D2026%2D230%2Dpm%2Det/"
-  ],
-  [
-   "What do options price now?",
-   "SPXW prices ±0.09% for the rest of today and ±0.76% through Friday from 7,422 (Unusual Whales, 3:14pm). The vol call wall is 7,430, the vol put wall and magnet 7,415, the OI put wall 7,410 and the OI gamma flip 7,382.",
+   "What do options price for Thursday?",
+   "SPXW prices ±0.53% for Thursday and ±0.78% through Friday from 7,402.51. The OI call wall is 7,405, the OI gamma flip 7,393 and the OI put wall 7,375 (Unusual Whales close).",
    "https://unusualwhales.com/"
   ],
   [
    "Any new bank failures?",
-   "None found; the FDIC list did not load. American Banker lists United Fidelity Bank (closed Nov 27, $5.9B assets, First Citizens acquirer) as the latest, the 7th of 2026.",
+   "None found in news searches; the FDIC list did not load. American Banker lists United Fidelity Bank (closed Nov 27, $5.9B assets) as the latest, the 7th of 2026.",
    "https://www.americanbanker.com/list/15%2Dmost%2Drecent%2Dbank%2Dfailures"
   ]
  ],
  "stories": [
   {
-   "t": "Midday",
-   "h": "Nvidia slides on DOJ subpoenas",
-   "what": "Benzinga: Nvidia −3.3% to $151.51, about $125B of value, after Reuters reported Justice Department subpoenas seeking help in chip smuggling probes, a day after Huang answered lawmakers' questions. ABC says Nvidia is a witness, not the subject.",
-   "why": "Export questions hang over the largest index weight, and Benzinga says the scrutiny spilled over to chipmakers.",
-   "assets": "NVDA, SMH, AMAT, LRCX, Nasdaq 100",
+   "t": "4:28pm",
+   "h": "Salesforce falls 9.5% after hours",
+   "what": "Q3 revenue $11.63B, +13%; non GAAP EPS $4.14; cRPO $33.6B, +14%. Q4 revenue guide $12.14B to $12.29B, +8% to 10%; full year guide $46.25B to $46.40B, midpoint raised $75M (SEC filing). Shares $173.80, −9.5%, at 4:28pm (TipRanks).",
+   "why": "Salesforce is a bellwether for enterprise software and AI agent spending; a slowing Q4 guide follows MongoDB's drop.",
+   "assets": "CRM, IGV, Nasdaq 100",
    "impl": "bear",
    "material": false,
-   "changes": "Adds headline risk for chips; no change to earnings or rates.",
-   "read": "Benzinga ties Nvidia's drop to the subpoenas; Nvidia is nearly 37% below its Oct 6 record close.",
-   "reacted": "Nvidia perp 153.14 at 9:30am, 151.66 at noon, 152.57 at 3:22pm, −2.6% vs Tuesday's close; the decline began before the 10:50am ABC report.",
+   "changes": "Weighs on software sentiment; no change to the index outlook unless it spreads.",
+   "read": "No source verified for consensus; the guide implies slower growth than Q3.",
+   "reacted": "−9.5% after hours vs about ±8.6% priced; the S&P perp was 7,394 at 4:31pm vs 7,401 at 4pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "CRM opens under $175 and software lags.",
+   "invalid": "CRM recovers above $185.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm%2Dq3fy27xexhibit991.htm"
+  },
+  {
+   "t": "4:28pm",
+   "h": "Snowflake jumps 10.4% on a raised guide",
+   "what": "Q3 product revenue $1.68B, +45%; Q4 product revenue guide $1.719B to $1.724B, +40% to 41%; full year guide $6.232B, +39%, up from $6.07B (SEC filing). Shares $329.70, +10.4% at 4:28pm (TipRanks).",
+   "why": "Data and AI usage demand stays strong, offsetting some of the Salesforce read.",
+   "assets": "SNOW, data infrastructure, AI software",
+   "impl": "bull",
+   "material": false,
+   "changes": "Supports AI demand; no change to the index outlook.",
+   "read": "A raise of about $162M to the full year product revenue guide.",
+   "reacted": "+10.4% after hours vs about ±11.5% priced.",
+   "known": "new",
+   "confirm": "SNOW holds above $320 at the open.",
+   "invalid": "SNOW back under $300.",
+   "src": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
+  },
+  {
+   "t": "4:00pm",
+   "h": "Nvidia −3.1% ahead of Huang's Senate testimony",
+   "what": "Nvidia closed $151.83, −3.09%; SanDisk −4.10%, Western Digital −4.16%, Applied Materials −4.15%, Lam −3.88%, SMH −2.59% (Unusual Whales). Reuters says Nvidia declined ahead of Huang's Senate Banking testimony Thursday.",
+   "why": "Export scrutiny hangs over the largest index weight and spilled over to equipment and storage.",
+   "assets": "NVDA, SMH, AMAT, LRCX, WDC, SNDK",
+   "impl": "bear",
+   "material": false,
+   "changes": "Adds headline risk for chips into Thursday; no change to earnings or rates.",
+   "read": "ABC reported DOJ subpoenas naming Nvidia as a witness, not the subject; Nvidia says it cooperates with government requests (Yahoo Finance).",
+   "reacted": "Nvidia perp 153.14 at 9:30am and 151.82 at 4pm; the drop began before the 10:50am ABC report.",
    "known": "known",
-   "confirm": "Nvidia under $150.",
+   "confirm": "Nvidia under $149.",
    "invalid": "Nvidia back above $156.",
-   "src": "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
+   "src": "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/"
   },
   {
-   "t": "3:14pm",
-   "h": "Defensive rotation holds the S&P up",
-   "what": "S&P +0.25% to 7,422.34, Dow +0.86%, Russell 2000 +0.83%, Nasdaq 100 −0.12% (TipRanks); health care +1.75%, utilities +1.65%, staples +1.27%, technology −0.34% (Unusual Whales).",
-   "why": "Broad participation without tech leadership: Benzinga says investors moved into health care and other defensives as Nvidia weighed on chips.",
-   "assets": "S&P 500, Dow, Russell 2000, XLV, XLU, XLK",
+   "t": "4:00pm",
+   "h": "Defensives lift the Dow; S&P slips in the last hour",
+   "what": "S&P 7,402.51, −0.02%; Dow 51,257.32, +0.63%; Russell 2000 +0.55%; Nasdaq 100 −0.57% (TipRanks). Health care +1.69%, utilities +1.39%, staples +1.27%; technology −0.89% (Unusual Whales).",
+   "why": "Broad participation without tech: RSP +0.46% vs SPY −0.03%.",
+   "assets": "XLV, XLU, XLP, RSP, Dow",
    "impl": "mixed",
    "material": false,
-   "changes": "No change: the up call for today holds while the S&P stays above 7,410.",
-   "read": "Amgen +3.9% to a record on a Wells Fargo upgrade led health care (Benzinga).",
-   "reacted": "S&P 7,422.52 at 1:21pm, 7,412.55 at 2:04pm (STL News), 7,422.34 at 3:14pm (TipRanks).",
+   "changes": "No change: a rotation day, not a trend break.",
+   "read": "No source explains the last hour drop from 7,422.",
+   "reacted": "SPY 740.12 at 3:45pm, 738.82 at the close (Unusual Whales).",
    "known": "new",
-   "confirm": "A close above 7,430.",
-   "invalid": "A close under 7,410.",
-   "src": "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
+   "confirm": "Defensives lead again Thursday.",
+   "invalid": "Chips lead a rebound.",
+   "src": "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/"
   },
   {
-   "t": "2:06pm",
-   "h": "Meta near Google Cloud and Crux AI deals",
-   "what": "TheFly, citing Bloomberg: Meta is nearing a deal with Google Cloud and a lease of AI chips from Crux AI, backed by Blackstone and Alphabet, worth tens of billions of dollars.",
-   "why": "More hyperscaler compute spending, with some of it going to Google's capacity rather than direct GPU purchases.",
-   "assets": "META, GOOGL, NVDA, AVGO",
-   "impl": "mixed",
-   "material": false,
-   "changes": "No change to the outlook until a deal is signed; it adds to the AI capex picture.",
-   "read": "Not yet confirmed by the companies.",
-   "reacted": "Alphabet perp 293.11 at noon, 292.23 at 3:22pm; its −2.6% day began before the report (Benzinga had −2.5% at midday). Meta perp flat since noon.",
-   "known": "new",
-   "confirm": "A signed deal or company statement.",
-   "invalid": "Denial by either company.",
-   "src": "https://www.tipranks.com/news/the%2Dfly/meta%2Dnear%2Dcapacity%2Ddeal%2Dwith%2Dgoogle%2Dworth%2Dtens%2Dof%2Dbillions%2Dbloomberg%2Dsays%2Dthefly%2Dnews"
-  },
-  {
-   "t": "Midday",
-   "h": "10 year holds near 5.06%",
-   "what": "Benzinga: the 10 year was little changed at 5.06%, the 2 year 4.86% and the 30 year 5.42%. Trading Economics says derivatives price a 25bp hike next week and two more next year.",
-   "why": "Rates above 5% with a hike priced cap valuations, especially for long duration tech.",
-   "assets": "10 year, dollar, Nasdaq 100",
+   "t": "3:41pm",
+   "h": "Brent settles $95.33 on Hormuz attacks",
+   "what": "Brent +0.6% to $95.33 and WTI +0.7% to $86.99 as tanker attacks near Hormuz and Houthi targeting of Saudi Arabia raised supply risk, with US emergency reserves at a record low (Bloomberg via Rigzone).",
+   "why": "Oil near $95 keeps inflation risk and the Fed hike case alive with the 10 year above 5%.",
+   "assets": "Brent, WTI, XLE, 10 year",
    "impl": "bear",
    "material": false,
-   "changes": "No change: the Dec 9 hike was already priced.",
-   "read": "There was no Fed release today; the Beige Book came out Nov 25.",
-   "reacted": "10 year 5.048% after ADP at 8:15am (FXEmpire), 5.069% at 12:36pm (Finexus), 5.06% at midday (Benzinga).",
+   "changes": "No change: extends Tuesday's 4.8% jump.",
+   "read": "Energy +0.87% on the day.",
+   "reacted": "Brent perp 94.62 at Tuesday 4pm, 95.68 at Wednesday 4pm (Hyperliquid).",
    "known": "known",
-   "confirm": "10 year above 5.10%.",
-   "invalid": "10 year back under 5%.",
-   "src": "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield/news/606320"
+   "confirm": "Brent above $100.",
+   "invalid": "Brent back under $90.",
+   "src": "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify%2D02%2Ddec%2D2026%2D185224%2Darticle"
   }
  ],
  "semis": {
-  "asof": "Wed 3:22pm",
-  "asofTs": "2026-12-02T15:22:00-05:00",
+  "asof": "Wed close",
+  "asofTs": "2026-12-02T16:00:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1306,28 +1099,23 @@
   "notes": [
    [
     "EARNINGS",
-    "Perps at 3:22pm vs Tuesday's close: SMH −1.63%, Nvidia −2.60%, Applied Materials −3.15%, SanDisk −2.87%, Western Digital −2.85%, Lam −2.67%, TSMC −1.12%; Broadcom +0.42%, AMD +0.19%, Micron −0.12% (Hyperliquid). No source states a cause for the afternoon bounce.",
-    "https://app.hyperliquid.xyz/trade"
+    "Closes vs Tuesday: Nvidia −3.09%, Western Digital −4.16%, Applied Materials −4.15%, SanDisk −4.10%, Lam −3.88%, SMH −2.59%, TSMC −2.04%, Micron −1.58%, ASML −1.58%, AMD −1.26%, Broadcom −0.44% (Unusual Whales). Lam went ex dividend $0.33.",
+    "https://unusualwhales.com/"
+   ],
+   [
+    "EXPORT",
+    "Reuters: Nvidia declined ahead of Huang's Senate Banking testimony Thursday; ABC reported DOJ subpoenas naming Nvidia as a witness in chip smuggling probes.",
+    "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/"
+   ],
+   [
+    "DEMAND",
+    "Snowflake raised its full year product revenue guide to $6.232B from $6.07B on 45% product growth; Salesforce guided Q4 revenue up 8% to 10% (SEC filings).",
+    "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
    ],
    [
     "CAPEX",
     "TheFly, citing Bloomberg: Meta is near a Google Cloud deal and a chip lease from Crux AI, backed by Blackstone and Alphabet, worth tens of billions.",
     "https://www.tipranks.com/news/the%2Dfly/meta%2Dnear%2Dcapacity%2Ddeal%2Dwith%2Dgoogle%2Dworth%2Dtens%2Dof%2Dbillions%2Dbloomberg%2Dsays%2Dthefly%2Dnews"
-   ],
-   [
-    "EXPORT",
-    "Benzinga: Nvidia −3.3% at midday after Reuters reported Justice Department subpoenas seeking help in chip smuggling probes; the scrutiny spilled over to chipmakers and SMH was −2.3%.",
-    "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
-   ],
-   [
-    "GUIDANCE",
-    "Benzinga: Astera Labs −11.8% after a share sale by its chairman; Skyworks −7.9% on supply chain reports that iPhone 18 mass production slipped; Marvell −0.9% after price target cuts.",
-    "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/"
-   ],
-   [
-    "EXPORT",
-    "AP: Lutnick will testify at the Senate Banking Nvidia hearing after a subpoena threat; AP says Commerce approved sales of more than 850,000 Nvidia and AMD chips to Chinese companies, and dates Huang's hearing Dec 10.",
-    "https://spectrumlocalnews.com/us/snplus/politics/2026/12/02/howard%2Dlutnick%2Dtestify%2Dsenate%2Dbanking%2Dcommittee%2Dnvidia"
    ],
    [
     "KOREA",
@@ -1347,56 +1135,81 @@
   ]
  },
  "forecast": {
-  "dir": "up",
-  "date": "2026-12-02",
-  "ref": 7404.2,
-  "basis": "The S&P is 7,422.34 at 3:14pm, 0.25% above Tuesday's 7,404.20 close, with only ±0.09% priced for the rest of the day and the 7,410 and 7,415 put walls below; a late drop of 0.25% would be needed to turn it."
+  "dir": "down",
+  "date": "2026-12-03",
+  "ref": 7402.51,
+  "basis": "The S&P lost 20 points in the last hour, the S&P perp was 7,394 at 4:31pm, Salesforce was −9.5% after hours and Huang testifies at 10am; the 7,393 OI flip is close below. Positive gamma near 7,400 and Snowflake's jump are the case against."
  },
  "daily": {
-  "asofTs": "2026-12-02T15:22:00-05:00",
-  "happened": "Since noon the S&P perp rose 0.19% from 7,403.9 to 7,418 at 3:22pm and the Nasdaq 100 perp 0.39% (Hyperliquid); the S&P cash index was 7,412.55 at 2:04pm (STL News) and 7,422.34 at 3:14pm, +0.25% on the day, with the Dow +0.86%, Nasdaq 100 −0.12%, Russell 2000 +0.83% and VIX 18.34 (TipRanks).",
-  "cause": "Benzinga: Wall Street split as Nvidia's legal troubles weighed on chipmakers and investors moved into health care and other defensive sectors; the rotation lifted the Dow. No source explains the recovery after 2pm.",
-  "causeSrc": "https://www.tradingview.com/news/benzinga:0d711b369094b:0%2Dnvidia%2Dslides%2D3%2Don%2Dsubpoenas%2Dhealth%2Dcare%2Drallies%2Dstock%2Dmarket%2Dtoday/",
-  "since": "Correction first: the midday brief listed a 2pm Beige Book, but the Fed released it Nov 25 (TipRanks calendar, Briefs), so there was no Fed release today. Since the 1:26pm brief the S&P dipped to 7,412.55 and recovered to 7,422; confirmed: Nvidia weaker (perp −2.6%) and health care leading (+1.75%). New: Bloomberg says Meta is near a Google Cloud deal and a Crux AI chip lease (TheFly, 2:06pm). No data was released since the midday brief. No new bank failure found; the FDIC list did not load.",
-  "expected": [],
-  "affected": [
+  "asofTs": "2026-12-02T16:31:00-05:00",
+  "happened": "From the 9:30am open at 7,390.68 the S&P rose to 7,427.36 and closed at 7,402.51, −0.02% on the day, with the Dow +0.63%, Russell 2000 +0.55%, Nasdaq 100 −0.57% and VIX 18.33 (TipRanks). After hours Salesforce was −9.5% and Snowflake +10.4% (TipRanks).",
+  "cause": "Reuters: Nvidia weighed on the Nasdaq, declining ahead of Huang's Senate Banking testimony Thursday, while health care and defensives rose (Yahoo Finance). No source explains the last hour slide from 7,422.",
+  "causeSrc": "https://gvwire.com/2026/12/02/wall%2Dstreet%2Dends%2Dmixed%2Dnvidia%2Dweighs%2Don%2Dnasdaq/",
+  "since": "Since the 3:26pm brief the S&P fell from 7,422 to a 7,402.51 close, so the up call for today is wrong by 1.69 points. Confirmed: Nvidia (−3.09%) and chips weak, health care leading (+1.69%). New: Salesforce −9.5% and Snowflake +10.4% after hours, Brent settled $95.33, and Reuters dates Huang's Senate testimony Thursday, replacing AP's earlier Dec 10. No new bank failure found; the FDIC list did not load.",
+  "expected": [
    [
-    "Nvidia and chip equipment (NVDA, AMAT, LRCX, WDC)",
-    "down",
-    "Perps −2.6%, −3.2%, −2.7%, −2.9% vs Tuesday's close at 3:22pm (Hyperliquid); Benzinga ties Nvidia's drop to the DOJ subpoenas Reuters reported."
+    "Salesforce Q4 revenue guide",
+    "no verified consensus",
+    "$12.14B to $12.29B, +8% to 10%",
+    "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm%2Dq3fy27xexhibit991.htm"
    ],
    [
-    "AMD, Broadcom, SanDisk",
+    "Snowflake FY27 product revenue guide",
+    "$6.07B prior guide",
+    "$6.232B, +39%",
+    "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
+   ],
+   [
+    "Salesforce after hours vs implied",
+    "±8.6%",
+    "−9.5%",
+    "https://www.tipranks.com/stocks/crm"
+   ],
+   [
+    "Snowflake after hours vs implied",
+    "±11.5%",
+    "+10.4%",
+    "https://www.tipranks.com/stocks/snow"
+   ]
+  ],
+  "affected": [
+   [
+    "Nvidia and chip equipment (NVDA, AMAT, LRCX)",
+    "down",
+    "Closes −3.09%, −4.15%, −3.88% (Unusual Whales); Reuters ties Nvidia to Thursday's Senate testimony."
+   ],
+   [
+    "Storage (WDC, SNDK)",
+    "down",
+    "−4.16% and −4.10% (Unusual Whales); no source states a cause."
+   ],
+   [
+    "Software (CRM, SNOW)",
     "mixed",
-    "+1.3%, +1.3% and +3.6% since noon; vs the close +0.2%, +0.4% and −2.9% (Hyperliquid); cause not established."
+    "Salesforce −9.5% and Snowflake +10.4% after hours on guidance (TipRanks, SEC filings)."
    ],
    [
     "Health care and utilities (XLV, XLU)",
     "up",
-    "+1.75% and +1.65% at 3:14pm (Unusual Whales); Amgen +3.9% to a record on a Wells Fargo upgrade (Benzinga)."
+    "+1.69% and +1.39%; investors moved into defensive sectors (Yahoo Finance)."
    ],
    [
-    "Alphabet",
+    "Alphabet (GOOGL)",
     "down",
-    "Perp −2.6% vs the close; Benzinga gives no reason. Bloomberg reports Meta near a Google Cloud deal (TheFly, 2:06pm)."
-   ],
-   [
-    "Software (MDB, CRM, SNOW)",
-    "down",
-    "MongoDB −17.2% at midday despite a beat (Benzinga); Salesforce and Snowflake report after the close."
+    "−2.78% (Unusual Whales); no source states a cause."
    ]
   ],
-  "priced": "SPXW prices ±0.09% for the rest of today and ±0.76% through Friday from 7,422 (Unusual Whales, 3:14pm). Trading Economics says derivatives price a 25bp hike on Dec 9 and two more next year.",
+  "priced": "SPXW prices ±0.53% for Thursday and ±0.78% through Friday's payrolls from 7,402.51 (Unusual Whales close). Reuters says traders nearly fully price a 25bp hike on Dec 9 (CME FedWatch).",
   "catalysts": [
    [
-    "Wed after close",
-    "Salesforce and Snowflake",
-    "Software sentiment after MongoDB's 17% drop; implied ±8.6% and ±11.5% earlier today."
+    "Thu 10:00am",
+    "Huang before Senate Banking; ISM services, 54.5 consensus",
+    "Export risk for the largest index weight and a read on services prices with the 10 year above 5%."
    ],
    [
-    "Thu 10:00am",
-    "ISM services (Nov), 54.5 consensus",
-    "A read on services prices with the 10 year near 5.06% and a hike priced."
+    "Thu open",
+    "Salesforce and Snowflake reactions",
+    "Whether software follows Salesforce's −9.5% or Snowflake's +10.4%."
    ],
    [
     "Fri 8:30am",
@@ -1404,51 +1217,57 @@
     "The last jobs report before the Dec 9 FOMC."
    ]
   ],
-  "invalid": "A close under the 7,410 OI put wall weakens the up case; a close under 7,404.20 turns today's call wrong, and under the 7,382 OI gamma flip dealer hedging would add to declines."
+  "invalid": "A close above the 7,405 OI call wall and Wednesday's 7,427 high would turn the down call wrong; under the 7,393 OI flip and the 7,375 put wall dealer hedging would add to declines."
  },
  "gaps": [],
  "internals": [
+  [
+   "SPDR sector ETFs up",
+   "7 of 11; XLV +1.69%, XLU +1.39% best, XLK −0.89% worst",
+   "Unusual Whales",
+   "2026-12-02T16:00:00-05:00"
+  ],
+  [
+   "Equal weight vs cap weight",
+   "RSP +0.46% vs SPY −0.03%",
+   "Unusual Whales",
+   "2026-12-02T16:00:00-05:00"
+  ],
+  [
+   "Dow vs Nasdaq 100",
+   "+0.63% vs −0.57%",
+   "TipRanks",
+   "2026-12-02T16:00:00-05:00"
+  ],
+  [
+   "Russell 2000",
+   "+0.55% to 2,781.24; IWM +0.52%",
+   "TipRanks",
+   "2026-12-02T16:04:00-05:00"
+  ],
+  [
+   "VIX",
+   "18.33, −4.8%, range 18.19 to 19.93",
+   "TipRanks",
+   "2026-12-02T16:00:00-05:00"
+  ],
+  [
+   "S&P 500 range",
+   "7,381.75 to 7,427.36, open 7,390.68, close 7,402.51",
+   "TipRanks",
+   "2026-12-02T16:00:00-05:00"
+  ],
+  [
+   "Semis ETF",
+   "SMH −2.59% to 455.05",
+   "Unusual Whales",
+   "2026-12-02T16:00:00-05:00"
+  ],
   [
    "NYSE advancers vs decliners",
    "About 2.09 to 1, 67.6% of stocks up",
    "Finexus",
    "2026-12-02T12:36:00-05:00"
-  ],
-  [
-   "SPDR sector ETFs up",
-   "8 of 11; XLV +1.75%, XLU +1.65% best, XLK −0.34% worst",
-   "Unusual Whales",
-   "2026-12-02T15:14:00-05:00"
-  ],
-  [
-   "Dow vs Nasdaq 100",
-   "+0.86% vs −0.12%",
-   "TipRanks",
-   "2026-12-02T15:13:00-05:00"
-  ],
-  [
-   "Russell 2000",
-   "+0.83% to 2,789.08, near its 2,789.15 high",
-   "TipRanks",
-   "2026-12-02T15:13:00-05:00"
-  ],
-  [
-   "VIX",
-   "18.34, −4.8%, range 18.29 to 19.93",
-   "TipRanks",
-   "2026-12-02T15:13:00-05:00"
-  ],
-  [
-   "S&P 500 range",
-   "7,381.75 to 7,427.36, open 7,390.68",
-   "TipRanks",
-   "2026-12-02T15:13:00-05:00"
-  ],
-  [
-   "Philadelphia chip index",
-   "+4.71% to 9,883.25 Tuesday",
-   "JBizNews",
-   "2026-12-01T16:05:00-05:00"
   ],
   [
    "S&P stocks above 50 and 200 day",

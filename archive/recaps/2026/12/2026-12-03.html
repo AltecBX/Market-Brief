@@ -1,0 +1,385 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thu Recap 2026-12-03</title><style>
+:root{--bg:#f2f2f7;--card:#fff;--card2:#f2f2f7;--fill:rgba(118,118,128,.12);--fill2:rgba(118,118,128,.2);--ink:#000;--ink2:rgba(60,60,67,.62);--ink3:rgba(60,60,67,.3);--sep:rgba(60,60,67,.18);
+--green:#248a3d;--red:#d70015;--orange:#c93400;--blue:#007aff;--gfill:#34c759;--rfill:#ff3b30;--ofill:#ff9500;--bfill:#007aff;
+--gtint:rgba(52,199,89,.14);--rtint:rgba(255,59,48,.12);--otint:rgba(255,149,0,.15);--btint:rgba(0,122,255,.11);--bar:rgba(242,242,247,.8);--segon:#fff;color-scheme:light}
+html[data-theme=dark]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill2:rgba(118,118,128,.36);--ink:#fff;--ink2:rgba(235,235,245,.6);--ink3:rgba(235,235,245,.3);--sep:rgba(84,84,88,.6);--green:#30d158;--red:#ff453a;--orange:#ff9f0a;--blue:#0a84ff;--gfill:#30d158;--rfill:#ff453a;--ofill:#ff9f0a;--bfill:#0a84ff;--gtint:rgba(48,209,88,.16);--rtint:rgba(255,69,58,.16);--otint:rgba(255,159,10,.16);--btint:rgba(10,132,255,.18);--bar:rgba(0,0,0,.74);--segon:#636366;color-scheme:dark}
+@media (prefers-color-scheme:dark){html:not([data-theme=light]){--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill2:rgba(118,118,128,.36);--ink:#fff;--ink2:rgba(235,235,245,.6);--ink3:rgba(235,235,245,.3);--sep:rgba(84,84,88,.6);--green:#30d158;--red:#ff453a;--orange:#ff9f0a;--blue:#0a84ff;--gfill:#30d158;--rfill:#ff453a;--ofill:#ff9f0a;--bfill:#0a84ff;--gtint:rgba(48,209,88,.16);--rtint:rgba(255,69,58,.16);--otint:rgba(255,159,10,.16);--btint:rgba(10,132,255,.18);--bar:rgba(0,0,0,.74);--segon:#636366;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.38 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+button,input{font:inherit;color:inherit;touch-action:manipulation}
+a{color:var(--blue);text-decoration:none}
+b{font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.up{color:var(--green)}.dn{color:var(--red)}.am{color:var(--orange)}.bl{color:var(--blue)}.mut{color:var(--ink2)}
+.nav{position:sticky;top:0;z-index:20;background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep);padding-top:env(safe-area-inset-top)}
+.navin{max-width:1100px;margin:0 auto;padding:6px max(14px,env(safe-area-inset-left)) 0}
+.row1{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+.ttl{font-size:17px;font-weight:600;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.st{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;color:var(--ink2);white-space:nowrap}
+.st i{width:7px;height:7px;border-radius:50%;background:var(--ink3);flex:none}
+.st.on i{background:var(--gfill)}.st.warn i{background:var(--ofill)}.st.bad i{background:var(--rfill)}
+.btns{display:flex;gap:6px}
+.iconbtn{width:34px;height:34px;border-radius:50%;border:0;background:var(--fill);display:grid;place-items:center;cursor:pointer}
+.iconbtn svg{width:17px;height:17px;stroke:var(--blue);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.iconbtn.spin svg{animation:sp .7s linear}@keyframes sp{to{transform:rotate(360deg)}}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:4px -14px 0;padding:0 14px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;background:none;padding:9px 11px 10px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;border-bottom:2px solid transparent}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--ink)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left)) 40px max(14px,env(safe-area-inset-right))}
+.panel{display:none}.panel.on{display:block}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--fill);border-radius:9px;padding:2px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:7px;padding:5px 6px;font-size:13px;font-weight:600;cursor:pointer;min-height:30px;white-space:nowrap}
+.seg button.on{background:var(--segon);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.sec{margin:18px 0 0}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 6px}
+.sh h2{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--ink2);margin:0}
+.sh span{font-size:12px;color:var(--ink2);text-align:right}
+.grp{background:var(--card);border-radius:12px;overflow:hidden}
+.grp>.r{padding:10px 14px;position:relative}
+.grp>.r+.r::before{content:"";position:absolute;top:0;left:14px;right:0;border-top:.5px solid var(--sep)}
+.pad{padding:12px 14px}
+.note{font-size:12px;color:var(--ink2);margin:6px 2px 0;line-height:1.35}
+.k{font-size:12px;color:var(--ink2)}
+h1{font-size:22px;line-height:1.18;font-weight:700;letter-spacing:-.02em;margin:4px 0 4px;text-wrap:balance}
+.lede{color:var(--ink2);margin:0;text-wrap:pretty}
+.kick{font-size:12px;font-weight:600;color:var(--orange);margin-top:12px}
+.regime{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--fill);white-space:nowrap;display:inline-block}
+.pill.g{background:var(--gtint);color:var(--green)}.pill.r{background:var(--rtint);color:var(--red)}.pill.a{background:var(--otint);color:var(--orange)}.pill.b{background:var(--btint);color:var(--blue)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chg{display:inline-block;min-width:66px;text-align:right;padding:3px 7px;border-radius:6px;font-size:14px;font-weight:600;color:var(--ink2);background:var(--fill);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chg.u{background:var(--gfill);color:#fff}.chg.d{background:var(--rfill);color:#fff}
+.chg.sm{min-width:0;font-size:12px;padding:1px 6px;border-radius:5px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media (max-width:600px){.strip{grid-template-columns:repeat(4,1fr)}}
+.tile{background:var(--card);border-radius:12px;padding:8px 9px;cursor:pointer}
+.tile .l{font-size:11px;font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .v{font-size:16px;font-weight:700;letter-spacing:-.02em;margin:1px 0 3px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .chg{font-size:11px;min-width:0;padding:1px 5px;border-radius:5px}
+.tile.stale .v{color:var(--ink2)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px}
+.imp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.imp .big{font-size:30px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.05}
+.lad{position:relative;height:50px;margin:10px 6px 0}
+.lad .rail{position:absolute;left:0;right:0;top:21px;height:4px;border-radius:2px;background:var(--fill2)}
+.lad .tk{position:absolute;top:17px;width:1.5px;height:12px;background:var(--ink3)}
+.lad .tl{position:absolute;top:34px;font-size:10px;color:var(--ink2);transform:translateX(-50%);white-space:nowrap}
+.lad .tl.u{top:2px}
+.lad .dot{position:absolute;top:16px;width:14px;height:14px;border-radius:50%;background:var(--bfill);border:2.5px solid var(--card);box-shadow:0 0 0 1px var(--bfill);transform:translateX(-50%);transition:left .5s}
+.zone{margin-top:8px;font-size:14px;padding:8px 10px;border-radius:9px;background:var(--fill)}
+.since .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px}
+.since .r.full{display:block}
+.since .from{color:var(--ink2);font-variant-numeric:tabular-nums}
+.top3 .r{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;font-size:14px}
+.top3 .r b.n{color:var(--ink2);font-variant-numeric:tabular-nums}
+.drv .r p{margin:2px 0 0;font-size:14px}
+.drv h4{margin:0;font-size:12px;font-weight:700;letter-spacing:.01em;display:flex;align-items:center;gap:6px}
+.drv h4::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.scen .r h4{margin:0 0 3px;font-size:14px}
+.scen dl{margin:0;display:grid;grid-template-columns:74px minmax(0,1fr);gap:2px 8px;font-size:13px}
+.scen dt{color:var(--ink2)}.scen dd{margin:0}
+.lvl .r{display:grid;grid-template-columns:minmax(0,1fr) 66px 70px;gap:8px;font-size:13px;align-items:baseline;padding-top:7px;padding-bottom:7px}
+.lvl .r .num{text-align:right}
+.lvl .r.now{background:var(--btint);font-weight:600}
+.ev .r{font-size:13px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.board .r{display:grid;grid-template-columns:minmax(0,1fr) 56px auto;gap:10px;align-items:center;padding-top:8px;padding-bottom:8px;cursor:pointer}
+.board .n{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board .t{font-size:11px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board .t.old{color:var(--orange)}
+.board .rr{text-align:right}
+.board .p{font-size:15px;font-weight:500;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.board .stale .p{color:var(--ink2)}
+.board .det{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:4px 12px;font-size:12px;color:var(--ink2);padding-top:4px}
+.board .det b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.spark{width:56px;height:24px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 8px;padding:0 14px}
+.chips::-webkit-scrollbar{display:none}
+.chipb{flex:none;border:0;background:var(--fill);font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.chipb.on{background:var(--ink);color:var(--bg)}
+.btn{border:0;background:var(--fill);color:var(--blue);font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;cursor:pointer;min-height:34px}
+.btn.on{background:var(--blue);color:#fff}
+.fig{position:relative;height:190px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif}
+.em .r{font-size:13px}
+.em .h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bar2{position:relative;height:22px;margin:4px 0 0}
+.bar2 .rail{position:absolute;left:0;right:0;top:9px;height:4px;border-radius:2px;background:var(--fill)}
+.bar2 .rng{position:absolute;top:6px;height:10px;border-radius:5px;background:var(--btint);box-shadow:inset 0 0 0 1.5px var(--bfill)}
+.bar2 .ctr{position:absolute;top:3px;width:1.5px;height:16px;background:var(--ink3)}
+.bar2 .ld{position:absolute;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bfill);border:2px solid var(--card);transform:translateX(-50%)}
+.ends{display:flex;justify-content:space-between;font-size:11px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.gx{display:grid;grid-template-columns:52px 1fr 104px;gap:8px;align-items:center;font-size:13px;padding:5px 14px}
+.gx.near{background:var(--btint)}
+.gx .gb{height:8px;display:flex;border-radius:4px;overflow:hidden;background:var(--fill)}
+.gx .lb{font-size:11px;color:var(--ink2);text-align:right}
+.sim input[type=range]{width:100%;accent-color:var(--blue);height:30px}
+.feed .r{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;font-size:14px;line-height:1.35}
+.feed .r.fresh{background:var(--otint)}
+.feed .tm{color:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums;padding-top:1px}
+.cat{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.03em;padding:1px 5px;border-radius:4px;margin-right:5px;background:var(--fill);color:var(--ink2);vertical-align:1px}
+.cat.new{background:var(--btint);color:var(--blue)}
+.ich{display:inline-block;font-size:11px;font-weight:600;padding:1px 5px;border-radius:5px;margin:3px 4px 0 0;white-space:nowrap;background:var(--fill);color:var(--ink2);font-variant-numeric:tabular-nums}
+.ich.u{color:var(--green);background:var(--gtint)}.ich.d{color:var(--red);background:var(--rtint)}
+.wsrc{font-size:11px;color:var(--ink2)}
+.bk{background:var(--rtint);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+.keyp{background:var(--card2);border-radius:10px;padding:12px;margin:8px 0}
+.keyp input,.search{width:100%;font-size:16px;padding:9px 11px;border-radius:9px;border:0;background:var(--card);margin:6px 0;outline:none;box-shadow:inset 0 0 0 1px var(--sep)}
+.search{background:var(--card)}
+.cal .r{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;font-size:14px}
+.cal .r span:first-child{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:13px}
+.vtag{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink2);margin:6px 14px 10px}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.mem .r{cursor:pointer;font-size:14px}
+.mem .r .k{display:block}
+details.d>summary{list-style:none;cursor:pointer}
+details.d>summary::-webkit-details-marker{display:none}
+details.d>summary .sh h2::after{content:" \203A";color:var(--ink3)}
+details.d[open]>summary .sh h2::after{content:" \2039"}
+.foot{font-size:11px;color:var(--ink2);margin:22px 2px 0;line-height:1.6}
+.foot a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--ink3)}
+html.m30 .x2,html.m30 .xd,html.m2 .xd{display:none!important}
+#rcal .cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0}#rcal .cal span{font-size:11px;color:var(--ink2);text-align:center}#rcal .cal button{border:0;border-radius:9px;padding:8px 0 6px;background:var(--fill);color:var(--ink3);font:inherit;font-size:14px;font-variant-numeric:tabular-nums}#rcal .cal button.has{background:var(--card2);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--blue,#0a84ff)}#rcal .cal button.off{opacity:.35}#rcal .cal button i{display:block;height:4px;margin:3px auto 0;width:4px;border-radius:2px;background:var(--orange,#ff9f0a)}#rcal .cal button:not(.has) i{visibility:hidden}#rcal .rl{padding:8px 2px;border-top:.5px solid var(--sep);cursor:pointer}#rcal .rl .tg{font-size:11px;color:var(--ink2)}
+#p-hist .sec.fold>.sh{cursor:pointer}#p-hist .sec.fold>.sh h2::after{content:' \25BE';opacity:.5}#p-hist .sec.fold.closed>.sh h2::after{content:' \25B8'}#p-hist .sec.fold.closed>:not(.sh){display:none!important}
+html.m30 .x30h{display:none!important}
+.hist .hrow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 70px;gap:8px;font-size:13px;align-items:baseline}
+.hist .hrow span:nth-child(n+2),.hist .hrow b:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+.hist .head{font-size:11px;color:var(--ink2)}
+.hist .hev{display:grid;grid-template-columns:minmax(0,1fr) 60px 60px 60px;gap:6px;font-size:13px;cursor:pointer;align-items:baseline}
+.hist .hev>.num,.hist .hev>b{text-align:right}
+.hist .hdet{grid-column:1/-1}
+.hp{display:grid;grid-template-columns:minmax(0,1fr) 92px 22px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.hp input,.hp select{font-size:16px;padding:5px 8px;border-radius:8px;border:0;background:var(--fill);width:100%;text-align:right}
+.hauto{cursor:pointer;font-size:13px}
+.uhide{display:none!important}
+#outlook .r:not(.full){display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;align-items:baseline}#outlook .r:not(.full)>span:first-child{color:var(--ink2);font-size:13px}#outlook .r:not(.full)>b{font-weight:500;text-align:left}
+.sbar{display:inline-block;height:7px;border-radius:2px;margin-right:2px;vertical-align:1px;min-width:1px}
+.sdl{margin:6px 0 4px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:3px 8px;font-size:13px}.sdl dt{color:var(--ink2)}.sdl dd{margin:0}
+#askout .r{font-size:14px}
+.ev .r.full{display:block}
+/* Briefing: 1pt larger than other lists, one sentence per line */
+#dec .r{font-size:calc(13px + 1pt)}#dec .k{font-size:calc(12px + 1pt)}#dec .ln+.ln{margin-top:4px}
+#cross .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}
+/* recap legacy */
+.recap .hero h1{font-size:22px}.recap .kicker{font-size:12px;font-weight:600;color:var(--orange);margin-top:12px}
+.recap .three,.recap .qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.recap .k,.recap .q,.recap .card,.recap .idx,.recap .cell{background:var(--card);border-radius:12px;padding:12px 14px;color:var(--ink);font-size:14px}
+.recap .k h4{margin:0 0 4px;font-size:12px}.recap .k p{margin:0}
+.recap h2{font-size:13px;text-transform:uppercase;letter-spacing:.02em;color:var(--ink2);margin:20px 2px 6px}.recap h2 b{display:none}
+.recap .grid,.recap .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.recap .idx .n{font-size:12px;color:var(--ink2);display:flex;justify-content:space-between}.recap .idx .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.recap .idx .s,.recap .cell .s,.recap .cell .l{font-size:11px;color:var(--ink2)}.recap .cell .v{font-size:17px;font-weight:700}
+.recap .bar{position:relative;height:5px;background:var(--fill);border-radius:3px;margin:8px 0 5px;overflow:hidden}.recap .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--gfill)}
+.recap .two{gap:10px}.recap .tag{font-size:10px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:5px}
+.recap .tag.c{color:var(--green);background:var(--gtint)}.recap .tag.l{color:var(--blue);background:var(--btint)}.recap .tag.p{color:var(--orange);background:var(--otint)}.recap .tag.x{color:var(--red);background:var(--rtint)}
+.recap .why ul{margin:0;padding:0}.recap .why li{list-style:none;margin:6px 0}
+.recap .hb{display:grid;grid-template-columns:104px 1fr 56px;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.recap .hb .t{height:8px;background:var(--fill);border-radius:4px;position:relative}.recap .hb .t i{position:absolute;top:0;bottom:0;border-radius:4px}.recap .hb .p{text-align:right;font-weight:600}
+.recap .mv{display:grid;grid-template-columns:60px 66px minmax(0,1fr);gap:8px;font-size:13px;padding:6px 0;border-top:.5px solid var(--sep)}
+.recap table{width:100%;border-collapse:collapse;font-size:14px}.recap td{padding:8px 6px;border-top:.5px solid var(--sep);vertical-align:top}.recap td:first-child{color:var(--ink2);width:96px;font-size:12px}
+.recap .q b{display:block;margin-bottom:3px}.recap .q span{color:var(--ink2)}
+.recap .pills{margin:8px 0}.recap .lede{margin-bottom:6px}.recap .chartnote{font-size:12px;color:var(--ink2)}
+.recap .ladder .r{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:8px;padding:7px 8px;border-radius:8px;font-size:13px}.recap .ladder .hi{background:var(--otint)}
+@media (min-width:760px){h1{font-size:28px}.strip{grid-template-columns:repeat(8,1fr)}}
+@media (max-width:380px){.tile .v{font-size:14px}.gx{grid-template-columns:48px 1fr 84px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body{padding:12px 14px 40px;max-width:980px;margin:0 auto}</style><script>try{var t=(location.hash||'').slice(1);if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body><div class="k" style="font-size:12px;color:var(--ink2);margin-bottom:6px">Thu Recap for Thu Dec 3 2026. Published Dec 3 2026, 4:39pm ET. Original, never edited.</div><div class="recap"><section class="hero" data-session="2026-12-03">
+<div class="kicker">THURSDAY DEC 3 · CLOSE 4:00PM ET</div>
+<h1>The S&amp;P erases an early 0.8% drop to close up 0.06% as chips jump 3% and cybersecurity soars, while bitcoin sinks 12% on an encryption warning.</h1>
+<p class="lede">The S&amp;P 500 closed at 7,405.98, up 4.72 points, after swinging between an early loss of 0.8% and a midday gain of 0.3% (AP). SMH rose 3.02% and AMD 7.14% while Nvidia slipped 0.76% through Huang's Senate hearing. Palo Alto and CrowdStrike rose about 14% after an NSA warning on encryption, which also sent the bitcoin perp down 11.9%.</p>
+<div class="pills">
+<span class="pill g">S&amp;P +0.06% · Nasdaq +0.34%</span>
+<span class="pill r">Dow −0.20% · Russell −0.09%</span>
+<span class="pill g">SMH +3.02% · SanDisk +12.27%</span>
+<span class="pill r">Nvidia −0.76% · Meta −2.91%</span>
+<span class="pill g">Palo Alto +14.17% · CrowdStrike +13.53%</span>
+<span class="pill r">Bitcoin perp −11.9%</span>
+</div>
+<div class="three">
+<div class="k"><h4>WHAT HAPPENED</h4><p>Stocks opened 0.6% lower, made the low in the first five minutes, recovered by midday and held near flat into a close just above Wednesday. S&amp;P +0.06%, Nasdaq +0.34%, Dow −0.20%, Russell 2000 −0.09%.</p></div>
+<div class="k"><h4>WHY</h4><p>AP: the market swung as Nvidia zigzagged while senators questioned Huang, and bitcoin fell after a US warning of an AI threat to encryption. Reuters: chips lifted the Nasdaq. Stock Titan: security and quantum stocks rose on the NSA advisory.</p></div>
+<div class="k"><h4>WHAT IT MEANS</h4><p>A narrow, chip led day: 6 of 11 sectors rose and megacaps fell. The close sits on the 7,400 gamma magnet with payrolls Friday pricing ±0.60%.</p></div>
+</div>
+</section>
+
+<h2 id="score"><b>01</b> SCOREBOARD <span style="font-weight:500;letter-spacing:0">· Thursday close vs Wednesday</span></h2>
+<div class="grid">
+<div class="idx"><div class="n"><span>S&amp;P 500</span><span class="mono">SPX</span></div><div class="v num">7,405.98</div><div class="c up num">+0.06%</div><div class="s num">+4.72 pts</div></div>
+<div class="idx"><div class="n"><span>Nasdaq 100 ETF</span><span class="mono">QQQ</span></div><div class="v num">$672.16</div><div class="c up num">+0.89%</div><div class="s num">Index close not sourced</div></div>
+<div class="idx"><div class="n"><span>Nasdaq Comp</span><span class="mono">IXIC</span></div><div class="v num">24,773.02</div><div class="c up num">+0.34%</div><div class="s num">+84.01 pts</div></div>
+<div class="idx"><div class="n"><span>Dow</span><span class="mono">DJI</span></div><div class="v num">51,156.87</div><div class="c dn num">−0.20%</div><div class="s num">−100.45 pts</div></div>
+<div class="idx"><div class="n"><span>Semis</span><span class="mono">SMH</span></div><div class="v num">$469.17</div><div class="c up num">+3.02%</div><div class="s num" style="margin-top:8px">Nvidia −0.76%</div></div>
+<div class="idx"><div class="n"><span>Small caps</span><span class="mono">IWM</span></div><div class="v num">$276.71</div><div class="c dn num">−0.09%</div><div class="s" style="margin-top:8px">Russell 2000 2,778.70, −0.09%</div></div>
+<div class="idx"><div class="n"><span>Equal weight S&amp;P</span><span class="mono">RSP</span></div><div class="v num">+0.15%</div><div class="c num">vs SPY +0.04%</div><div class="s" style="margin-top:8px">Slightly ahead of the cap weight</div></div>
+<div class="idx"><div class="n"><span>VIX</span><span class="mono">VIX</span></div><div class="v num">18.73</div><div class="c dn num">+1.9%</div><div class="s num" style="margin-top:8px">At 3:37pm; Wed 18.38</div></div>
+</div>
+
+<h2 id="day"><b>02</b> HOW THE DAY UNFOLDED <span style="font-weight:500;letter-spacing:0">· SPY 5 minute bars, ET</span></h2>
+<div class="two">
+<div class="card">
+<svg viewBox="0 0 560 275" width="100%" role="img" aria-label="SPY 5 minute closes on Dec 3 2026">
+<line x1="44" x2="545" y1="88.4" y2="88.4" stroke="var(--mute)" stroke-dasharray="4 4" opacity=".6"/>
+<text x="545" y="82.4" text-anchor="end" font-size="10.5" fill="var(--mute)">Wed close 738.86</text>
+<g font-size="10" fill="var(--mute)"><text x="2" y="199.8">734</text><text x="2" y="155.6">736</text><text x="2" y="111.4">738</text><text x="2" y="67.2">740</text></g>
+<g stroke="var(--mute)" opacity=".25"><line x1="44" x2="545" y1="195.8" y2="195.8"/><line x1="44" x2="545" y1="151.6" y2="151.6"/><line x1="44" x2="545" y1="107.4" y2="107.4"/><line x1="44" x2="545" y1="63.2" y2="63.2"/></g>
+<path d="M44.0,215.7 L44.0,201.5 L50.5,180.1 L57.0,187.1 L63.5,187.9 L70.0,166.5 L76.5,157.5 L83.0,156.4 L89.5,155.3 L96.1,179.4 L102.6,149.8 L109.1,163.5 L115.6,146.1 L122.1,133.7 L128.6,159.3 L135.1,154.2 L141.6,158.9 L148.1,137.7 L154.6,133.9 L161.1,92.4 L167.6,85.5 L174.1,111.2 L180.6,111.6 L187.1,88.8 L193.6,95.7 L200.2,93.4 L206.7,90.9 L213.2,75.8 L219.7,77.3 L226.2,80.4 L232.7,82.3 L239.2,70.9 L245.7,69.3 L252.2,71.8 L258.7,80.8 L265.2,67.2 L271.7,72.2 L278.2,70.2 L284.7,72.8 L291.2,62.9 L297.8,52.5 L304.3,61.8 L310.8,71.3 L317.3,58.3 L323.8,72.9 L330.3,73.3 L336.8,101.5 L343.3,94.5 L349.8,97.9 L356.3,97.9 L362.8,101.2 L369.3,109.0 L375.8,95.4 L382.3,95.2 L388.8,109.6 L395.4,97.9 L401.9,97.5 L408.4,102.5 L414.9,92.3 L421.4,91.2 L427.9,112.2 L434.4,112.2 L440.9,103.6 L447.4,103.4 L453.9,122.6 L460.4,111.5 L466.9,118.2 L473.4,106.5 L479.9,98.5 L486.4,91.0 L492.9,95.7 L499.5,90.8 L506.0,97.9 L512.5,94.8 L519.0,91.5 L525.5,96.3 L532.0,106.3 L538.5,101.4 L545.0,83.5" fill="none" stroke="var(--blue)" stroke-width="2.2"/>
+<circle cx="44.0" cy="215.7" r="4.5" fill="var(--green)"/><text x="52.0" y="205.7" font-size="11" fill="var(--ink)">Open 733.10</text>
+<circle cx="44.0" cy="218.3" r="5" fill="var(--red)"/><text x="52.0" y="234.3" font-size="11" fill="var(--red)" font-weight="700">Low 732.98 · 9:30</text>
+<circle cx="304.3" cy="46.9" r="5" fill="var(--green)"/><text x="296.3" y="38.9" text-anchor="end" font-size="11" fill="var(--green)" font-weight="700">High 740.735 · 12:50</text>
+<circle cx="545.0" cy="83.5" r="4" fill="var(--amber)"/><text x="537.0" y="101.5" text-anchor="end" font-size="11" fill="var(--amber)" font-weight="700">Close 739.08</text>
+<g font-size="10" fill="var(--mute)"><text x="44.0" y="268">9:30</text><text x="122.1" y="268">10:30</text><text x="200.2" y="268">11:30</text><text x="278.2" y="268">12:30</text><text x="356.3" y="268">1:30</text><text x="434.4" y="268">2:30</text><text x="512.5" y="268">3:30</text></g>
+</svg>
+<div class="chartnote">SPY 5 minute closes from Unusual Whales, 78 bars, 9:30am to 4:00pm. High and low are bar extremes; times are bar starts. SPY tracks the S&amp;P 500.</div>
+</div>
+<div class="card" style="padding:6px 14px">
+<table>
+<tr><td>Premarket</td><td>Jobless claims <b>181K</b> vs 195K expected, the lowest since May 1969 (CNBC via Chip Dispatch). Bitcoin slid after Wednesday's NSA warning on encryption (AP).</td></tr>
+<tr><td class="num">9:30am</td><td>Open 7,356.76, −0.60% (Reuters). <b class="dn">Low</b> in the first bar: SPY 732.98, −0.80% vs Wednesday; AP has an early S&amp;P loss of 0.8%.</td></tr>
+<tr><td class="num">10:00am</td><td>ISM services <b>55.8</b> vs 54.5 expected, prices 68.5 from 73.0 (ISM). Huang's Senate Banking hearing begins.</td></tr>
+<tr class="detail"><td class="num">11:44am</td><td>Bitcoin below $51,000, a two year low (Yahoo).</td></tr>
+<tr><td class="num">12:00pm</td><td>AP: S&amp;P +0.1% after its early loss; Nasdaq +0.5%; Nvidia −0.4% after falling as much as 3.7%.</td></tr>
+<tr><td class="num">12:50pm</td><td><b class="up">High.</b> SPY 740.735; AP has a midday S&amp;P gain of 0.3%.</td></tr>
+<tr><td class="num">1:36pm</td><td>Yahoo: Huang said computers are being smuggled with Nvidia chips in them and he should have been more careful.</td></tr>
+<tr class="detail"><td class="num">3:00pm</td><td>S&amp;P perp low of the afternoon at 7,386 (Hyperliquid), just under the 7,390 put wall.</td></tr>
+<tr><td class="num">4:00pm</td><td>S&amp;P closes <b>7,405.98</b>, 4.72 points above Wednesday and 6 points above the 7,400 magnet.</td></tr>
+<tr><td class="num">4:13pm</td><td>SentinelOne +11.82% after hours on a raised FY2027 outlook (Stock Titan).</td></tr>
+</table>
+</div>
+</div>
+
+<h2 id="why"><b>03</b> WHAT MOVED IT <span style="font-weight:500;letter-spacing:0">· evidence graded</span></h2>
+<div class="two why">
+<div class="card"><div class="sub up">THE GAINS</div><ul>
+<li><span class="tag c">CONFIRMED</span><b>Chips.</b> Reuters: chips lifted the Nasdaq. Chip Dispatch ties the rally to the US call for faster quantum resistant encryption; Motley Fool cites a Goldman upgrade of Micron. AMD +7.14%, SanDisk +12.27%, Lam +5.94%, Micron +5.78%.</li>
+<li><span class="tag c">CONFIRMED</span><b>Cybersecurity and quantum.</b> Stock Titan: security and quantum stocks ended higher on the NSA advisory; Palo Alto +14.17%, Zscaler +14.27%, CrowdStrike +13.53%. AP: Palo Alto was one of the strongest forces lifting the S&amp;P.</li>
+<li><span class="tag c">CONFIRMED</span><b>Strong data.</b> Claims at 181K and ISM services at 55.8 beat forecasts (AP says the data were stronger than expected).</li>
+<li class="detail"><span class="tag l">LIKELY</span><b>Options pin.</b> The 7,400 strike held by far the most gamma and the index closed 6 points above it. No source states this as a cause.</li>
+</ul></div>
+<div class="card"><div class="sub dn">THE DRAGS</div><ul>
+<li><span class="tag c">CONFIRMED</span><b>Crypto.</b> AP: bitcoin fell after a US government warning of a significant threat from AI to encryption. Strategy −15.49%, Coinbase −9.92% (Stock Titan); CoinShares ties the selling to cryptographic security fears.</li>
+<li><span class="tag c">CONFIRMED</span><b>Nvidia.</b> −0.76% to $150.57. Rallies: it dipped after senators questioned Huang about whether its chips reached China.</li>
+<li><span class="tag c">CONFIRMED</span><b>Earnings losers.</b> Salesforce −8.1% at noon on its forecast and Hormel −14.3% on a weak outlook (AP).</li>
+<li class="detail"><span class="tag p">NOT ESTABLISHED</span><b>Megacaps and banks.</b> Meta −2.91%, Microsoft −1.98%, Amazon −1.41%, XLF −1.07%; Chip Dispatch links bank weakness to encryption concerns, but no source explains the megacap drop.</li>
+</ul></div>
+</div>
+
+<h2 id="assets"><b>04</b> CROSS ASSET <span style="font-weight:500;letter-spacing:0">· late quotes where no settlement was found</span></h2>
+<div class="strip">
+<div class="cell"><div class="l">10Y TREASURY</div><div class="v num">5.08%</div><div class="s num">Yahoo 3:37pm · AP 5.09% at noon</div></div>
+<div class="cell"><div class="l">VIX</div><div class="v num dn">18.73</div><div class="s num">+1.9% at 3:37pm</div></div>
+<div class="cell"><div class="l">WTI / BRENT</div><div class="v num">$84.27</div><div class="s num">WTI −3.13% · Brent perp −3.1%</div></div>
+<div class="cell"><div class="l">GOLD</div><div class="v num">$3,774</div><div class="s num">Futures +2.58% at 3:37pm</div></div>
+<div class="cell"><div class="l">BITCOIN</div><div class="v num">$52,542</div><div class="s num">Perp at 4:00pm, −11.9%</div></div>
+<div class="cell"><div class="l">USD / JPY</div><div class="v num">160.76</div><div class="s num">Perp at 4:00pm, flat</div></div>
+<div class="cell"><div class="l">FED DEC 9 HIKE</div><div class="v num am">Largely priced</div><div class="s">Rallies; XTB about 91%</div></div>
+<div class="cell"><div class="l">JOBLESS CLAIMS</div><div class="v num">181K</div><div class="s num">vs 195K expected</div></div>
+</div>
+<p class="detail" style="color:var(--mute);font-size:13px;margin:8px 2px 0">No oil settlements or VIX close were found; WTI, gold, the 10 year and the VIX are Yahoo quotes at 3:37pm. Brent, bitcoin and the yen are Hyperliquid perps at 4:00pm vs Wednesday 4:00pm.</p>
+
+<h2 id="rotation"><b>05</b> ROTATION · SECTORS AND MOVERS</h2>
+<div class="two">
+<div class="card">
+<div class="sub">11 SECTOR ETFS</div>
+<div id="sectors" data-sectors='[["Technology", 1.84], ["Materials", 1.24], ["Industrials", 0.83], ["Utilities", 0.34], ["Real Estate", 0.23], ["Staples", 0.03], ["Discretionary", -0.49], ["Health Care", -0.72], ["Financials", -1.07], ["Energy", -1.27], ["Comm Services", -1.75]]'></div>
+<div class="chartnote">SPDR sector ETFs vs Wednesday, closing quotes (Unusual Whales). 6 of 11 up; technology led, communication services lagged.</div>
+</div>
+<div class="card">
+<div class="sub">MOVERS AND WHY</div>
+<div class="mv"><span class="mono">SNDK · AMD</span><span class="num up">+12.27 · +7.14</span><span class="why2">Chip rally; Chip Dispatch cites the encryption call</span></div>
+<div class="mv"><span class="mono">MU · LRCX</span><span class="num up">+5.78 · +5.94</span><span class="why2">Goldman upgrade of Micron (Motley Fool)</span></div>
+<div class="mv detail"><span class="mono">ASML · AMAT</span><span class="num up">+4.33 · +3.88</span><span class="why2">Equipment rose with chips</span></div>
+<div class="mv"><span class="mono">PANW · CRWD</span><span class="num up">+14.17 · +13.53</span><span class="why2">NSA advisory on post quantum cryptography (Stock Titan)</span></div>
+<div class="mv"><span class="mono">BIIB</span><span class="num up">+18.71%</span><span class="why2">Phase 3 lupus study met its primary endpoint (Stock Titan)</span></div>
+<div class="mv"><span class="mono">NVDA</span><span class="num dn">−0.76%</span><span class="why2">Dipped as senators questioned Huang (Rallies)</span></div>
+<div class="mv"><span class="mono">META · MSFT</span><span class="num dn">−2.91 · −1.98</span><span class="why2">No stated cause</span></div>
+<div class="mv"><span class="mono">MSTR · COIN</span><span class="num dn">−15.49 · −9.92</span><span class="why2">Bitcoin slide on encryption fears</span></div>
+<div class="mv"><span class="mono">CRM · HRL</span><span class="num dn">−8.1 · −14.3</span><span class="why2">Weak forecasts; AP figures at noon</span></div>
+<div class="mv"><span class="mono">S</span><span class="num up">+11.8% AH</span><span class="why2">Q3 revenue $314.7M, +22%, outlook raised</span></div>
+</div>
+</div>
+
+<h2 id="options"><b>06</b> OPTIONS INTELLIGENCE</h2>
+<div class="two">
+<div class="card">
+<div class="sub">IMPLIED VS REALIZED</div>
+<table>
+<tr><td>Priced</td><td>SPXW options priced <b>±0.53%</b> for Thursday from Wednesday's close, about 7,362 to 7,440.</td></tr>
+<tr><td>Realized</td><td>Close <b>+0.06%</b>, well inside; the early low, about 0.8% down on AP and SPY, broke below the implied range before the recovery.</td></tr>
+<tr><td>Levels hit</td><td>Wednesday's 7,400 magnet held the close; the 3pm perp low of 7,386 tested the 7,390 put wall. New OI levels: put wall 7,390, gamma flip 7,407.82, call wall 7,600.</td></tr>
+<tr><td>Next</td><td>SPXW prices <b>±0.60%</b> for Friday's payrolls, <b>±1.21%</b> through the Dec 9 FOMC; the Dec 18 monthly ±2.04%.</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="sub">GAMMA, SKEW, VIX</div>
+<table>
+<tr><td>Gamma</td><td>OI: call wall 7,600, put wall 7,390, flip 7,407.82, magnet 7,300. Flow: call wall 7,410, put wall and magnet 7,400, flip 7,443.91. The 7,400 strike holds by far the most gamma.</td></tr>
+<tr><td>Skew</td><td>Dec 4: 25 delta put 18.7%, ATM 16.9%, call 15.6%, from 17.5 / 15.6 / 14.5 Wednesday. Dec 18: 18.1 / 14.9 / 13.1, from 17.7 / 15.0 / 13.3. Payrolls day vol rose and put skew steepened.</td></tr>
+<tr><td>0DTE</td><td>At 3:13pm today's SPXW expiry priced ±0.12% with its gamma largest at 7,400; the index settled at 7,405.98, inside that range.</td></tr>
+<tr><td>VIX</td><td>18.73, +1.9% at 3:37pm (Yahoo). Wednesday's Cboe curve: 9D 17.76, VIX 18.38, 3M 20.25, in contango.</td></tr>
+</table>
+</div>
+</div>
+
+<h2 id="ask"><b>07</b> KEY QUESTIONS</h2>
+<div class="qa">
+<div class="q"><b>How did the S&amp;P recover from a 0.8% loss?</b><span>AP says the market swung as Nvidia zigzagged during Huang's hearing; Reuters says chips lifted the Nasdaq. No source credits a single cause for the index recovery.</span></div>
+<div class="q"><b>Why did bitcoin fall 12%?</b><span>AP: after the NSA said AI discoveries pose a significant threat to cryptography when combined with quantum advances. The agencies added it is not an immediate and widespread threat.</span></div>
+<div class="q"><b>What did Huang say?</b><span>Yahoo: computers are being smuggled with Nvidia chips in them, he learned of it from media reports and should have been more careful. AP: Nvidia never intentionally diverted technology.</span></div>
+<div class="q"><b>Why did cybersecurity soar?</b><span>Stock Titan ties it to the NSA advisory urging an immediate move to post quantum cryptography, backed by Amazon, Apple, Google, Microsoft and others.</span></div>
+<div class="q"><b>Where are the Fed and yields?</b><span>Rallies says traders largely priced a quarter point hike next week. The 10 year was 5.08% at 3:37pm (Yahoo), above 5% before payrolls.</span></div>
+<div class="q detail"><b>Any bank failures?</b><span>None. The FDIC failed bank list, checked at 4:32pm, shows United Fidelity Bank, closed Nov 27, as the latest of seven in 2026.</span></div>
+</div>
+
+<h2 id="next" data-outlook='{"bull": 7451, "bear": 7361, "call": "Base"}'><b>08</b> WHAT'S NEXT AND THE OUTLOOK</h2>
+<div class="two">
+<div class="card">
+<div class="sub">S&amp;P LEVELS</div>
+<div class="ladder">
+<div class="r"><span class="num">7,451</span><span>Friday implied high from the close. Above it = bullish</span><span class="tag c">BULL</span></div>
+<div class="r"><span class="num">7,410.00</span><span>Flow call wall</span><span class="tag c">BULL</span></div>
+<div class="r hi"><span class="num">7,407.82</span><span>OI gamma flip</span><span class="tag p">RANGE</span></div>
+<div class="r hi"><span class="num">7,405.98</span><span>Thursday close; 7,400 magnet and Dec max pain just below</span><span class="tag p">RANGE</span></div>
+<div class="r hi"><span class="num">7,390.00</span><span>OI put wall</span><span class="tag p">RANGE</span></div>
+<div class="r"><span class="num">7,361</span><span>Friday implied low; Thursday open 7,356.76 below. Break = bearish</span><span class="tag x">BEAR</span></div>
+</div>
+<div class="chartnote">Gamma levels are Unusual Whales end of day readings at about 4:13pm; the Friday implied range is the close ±0.60% from SPXW Dec 4 options.</div>
+</div>
+<div class="card">
+<div class="sub">CALENDAR</div>
+<div class="cal">
+<div class="r"><span class="num">Fri 8:30am</span><span>Jobs report, 90K expected vs 165K, unemployment 4.1%</span></div>
+<div class="r"><span class="num">Fri 10:00am</span><span>UMich sentiment prelim, 53.0 expected</span></div>
+<div class="r"><span class="num">Fri open</span><span>SentinelOne reaction; bitcoin near a two year low</span></div>
+<div class="r"><span class="num">Mon, Tue</span><span>3 year and 10 year note auctions</span></div>
+<div class="r"><span class="num">Dec 9</span><span>FOMC, a hike largely priced; Broadcom earnings</span></div>
+</div>
+</div>
+</div>
+<div class="sc" style="margin-top:10px">
+<div class="k" style="border-top-color:var(--green)"><h4 class="up">BULL · ABOVE 7,451</h4><p>Payrolls near consensus with tame wages, chips extend and bitcoin stabilizes; the S&amp;P breaks the payrolls range higher.</p></div>
+<div class="k" style="border-top-color:var(--amber)"><h4 class="am">BASE · 7,361 TO 7,451</h4><p>The call: the 7,400 magnet and the OI put wall at 7,390 keep Friday inside the implied range, with a slight up lean after Thursday's recovery.</p></div>
+<div class="k" style="border-top-color:var(--red)"><h4 class="dn">BEAR · BELOW 7,361</h4><p>A hot wage print lifts yields and January hike odds, or a miss revives growth fears; under Thursday's open the 7,300 OI magnet is next.</p></div>
+</div>
+<p class="detail" style="color:var(--mute);font-size:13px;margin:10px 2px 0">What would invalidate the base call: a Friday close above 7,451 or below 7,361, for example on a payrolls surprise far from 90K.</p>
+
+<h2 id="sources"><b>09</b> SOURCES</h2>
+<div class="card" style="padding:8px 14px">
+<ul>
+<li><a href="https://krmg.com/2026/12/03/how-major-us-stock-indexes-fared-thursday-12-3-2026/">AP via KRMG: how major US stock indexes fared Thursday</a></li>
+<li><a href="https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves">AP via PBS: bitcoin falls sharply while US stocks swing with Nvidia</a></li>
+<li><a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html">Yahoo Finance live: Nvidia hearing, bitcoin crash in focus</a></li>
+<li><a href="https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026">Stock Titan: stock market today live, Dec 3</a></li>
+<li><a href="https://rallies.ai/news/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo-42b79256b5acc67a">Rallies: Wall Street ends mixed after senators grill Nvidia CEO</a></li>
+<li><a href="https://mecktimes.com/news/2026/12/03/chips-lift-nasdaq-in-choppy-trade-nvidia-ceo-huangs-testimony-in-focus/">Reuters via Mecklenburg Times: chips lift Nasdaq in choppy trade</a></li>
+<li><a href="https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks">Chip Dispatch: chip stocks rally on encryption warnings</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/">Motley Fool: why Micron is up</a></li>
+<li><a href="https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html">ISM services PMI, November</a></li>
+<li><a href="https://www.fdic.gov/bank-failures/failed-bank-list">FDIC failed bank list</a></li>
+<li><a href="https://unusualwhales.com/">Unusual Whales: cash closes, sector ETFs, SPX options, SPY bars</a></li>
+<li><a href="https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv">Cboe VIX daily history</a></li>
+</ul>
+</div>
+</div><script>function $(i){return document.getElementById(i)}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}function sg(v){return (v>=0?'+':'\u2212')+Math.abs(v).toFixed(2)+'%'}function sectors() { var el = $('sectors'); if (!el) return; var a = null, raw = el.getAttribute('data-sectors'); if (raw) { try { a = JSON.parse(raw) } catch (e) { } } if (!a || !a.length) { el.innerHTML = '<div class="k">Sector data is not in this recap.</div>'; return } var m = Math.max.apply(0, a.map(function (r) { return Math.abs(r[1]) })) * 1.05 || 1; el.innerHTML = a.map(function (r) { var v = +r[1], w = Math.abs(v) / m * 50, p = v >= 0; return '<div class="hb"><span>' + esc(r[0]) + '</span><span class="t"><i style="' + (p ? 'left:50%;width:' + w + '%;background:var(--gfill)' : 'right:50%;width:' + w + '%;background:var(--rfill)') + '"></i></span><span class="p ' + (p ? 'up' : 'dn') + '">' + sg(v) + '</span></div>' }).join('') };sectors();function tell(){try{parent.postMessage({recapHeight:document.documentElement.scrollHeight},'*')}catch(e){}}window.addEventListener('load',tell);setTimeout(tell,300)</script></body></html>

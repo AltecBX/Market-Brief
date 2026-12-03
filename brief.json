@@ -1,164 +1,144 @@
 {
- "updated": "2026-12-03T13:20:00-05:00",
- "updatedLabel": "Thu 1:20pm ET",
- "next": "3:12pm",
- "kicker": "MIDDAY BRIEF · THU DEC 3 · S&P FLAT AFTER −0.6% OPEN · CHIP INDEX +3.8% · NASDAQ 100 +1% · ISM SERVICES 55.8 · BITCOIN −13%",
- "headline": "Chips pull the S&P back to flat from a 0.6% opening loss: the chip index is up 3.8% with Micron, SanDisk and AMD 6% to 13% higher, while Nvidia trims its drop to about 1% during Huang's Senate hearing.",
- "lede": "Reuters had the S&P 500 down 0.60% at 7,356.76 at the open; at 1:13pm the S&P perp was 7,404, +0.04% vs Wednesday's 7,401.26 close and +0.85% since 9:30am, with the Nasdaq 100 perp +0.97% (Hyperliquid). ISM services rose to 55.8 vs 54.5 expected with prices paid down to 68.5, and bitcoin is still about 13% below 4pm.",
+ "updated": "2026-12-03T15:20:00-05:00",
+ "updatedLabel": "Thu 3:20pm ET",
+ "next": "4:12pm",
+ "kicker": "AFTERNOON BRIEF · THU DEC 3 · S&P −0.07% · PINNED AT 7,400 · CHIPS +2.8% · NVIDIA −1.5% · BITCOIN −11% · PAYROLLS FRIDAY",
+ "headline": "The S&P is pinned at the 7,400 strike into the close, just under Wednesday's 7,401 close: chips still hold near +3% while Nvidia, megacaps, banks and crypto keep the index flat.",
+ "lede": "At 3:17pm the S&P perp was 7,396, −0.07% vs Wednesday's close and −0.07% since noon after a 7,386 low at 3pm, while the Nasdaq 100 perp held +0.86% (Hyperliquid). Options now put the call wall at 7,400 and the put wall at 7,390, with today's expiry pricing only ±0.12% more (Unusual Whales, 3:13pm).",
  "pills": [
   [
-   "g",
-   "S&P perp 7,404 · +0.85% since the open"
-  ],
-  [
-   "g",
-   "Chip index +3.84% · SMH perp +2.8%"
-  ],
-  [
-   "g",
-   "Micron +6.2% · SanDisk +12.9% · AMD +6.2%"
-  ],
-  [
    "a",
-   "Nvidia −1.1%, from −3.3% at 9:33am"
+   "S&P perp 7,396 · −0.07% vs close"
   ],
   [
    "g",
-   "ISM services 55.8 vs 54.5 · prices 68.5"
+   "SMH perp +2.8% · AMD +7.6% · SanDisk +13.6%"
   ],
   [
    "r",
-   "Bitcoin −12.9% · Strategy −15.7%"
+   "Nvidia −1.45% · −1.1% since noon"
+  ],
+  [
+   "b",
+   "Call wall 7,400 · put wall 7,390"
+  ],
+  [
+   "r",
+   "Bitcoin −11.5% · XLF −1.27%"
+  ],
+  [
+   "a",
+   "Payrolls Fri 8:30am · 90K consensus"
   ]
  ],
  "drivers": [
   [
    "g",
-   "CHIPS LEAD THE REBOUND",
-   "The Philadelphia chip index was +3.84% at 12:26pm (The Library). On perps vs the close SanDisk is +12.9%, Micron +6.2%, AMD +6.2%, Lam +5.7%, ASML and Applied +4.1% to 4.2% (Hyperliquid, 1:13pm). Motley Fool says Micron rose after a Goldman Sachs upgrade to Buy and as chip stocks rallied."
-  ],
-  [
-   "g",
-   "ISM SERVICES BEATS, PRICES COOL",
-   "ISM services 55.8 vs 54.5 expected and 54.5 in October; new orders 61.9, business activity 59.4, employment 48.9, prices 68.5 from 73.0 (ISM, Kitco). The S&P barely moved in the five minutes after the release (FatTail)."
+   "CHIPS HOLD THEIR GAINS",
+   "SMH perp +2.83%, AMD +7.6%, Micron +6.3%, SanDisk +13.6%, Lam +5.2% vs Wednesday's close at 3:17pm (Hyperliquid). Chip Dispatch says the catalyst was a call by US security agencies for a faster move to quantum resistant encryption; Motley Fool cites a Goldman upgrade of Micron."
   ],
   [
    "a",
-   "NVIDIA TRIMS LOSS DURING HEARING",
-   "Nvidia was −3.27% at $146.76 at 9:33am (Yahoo Finance); its perp is 150.23, −1.06% vs the close at 1:13pm (Hyperliquid). Cryptonews says it turned positive and added $80 billion in value after Huang began testifying; he denied knowingly selling restricted chips to buyers who might divert them to China."
+   "INDEX PINNED AT 7,400",
+   "The S&P perp fell from 7,405 at 1:15pm to 7,386 at 3pm and was 7,396 at 3:17pm. Unusual Whales now puts the vol call wall and magnet at 7,400, the put wall at 7,390 and the OI gamma flip at 7,391; today's expiry gamma is largest at 7,400."
   ],
   [
    "r",
-   "CRYPTO, MEGACAPS, FINANCIALS LAG",
-   "Bitcoin perp 51,965, −12.9% from 4pm; Strategy −15.7%, Coinbase −9.8% perps; Meta −2.2%, Microsoft −1.8%, Apple −1.4% (Hyperliquid). Communication services −1.53% and financials −1.23% lead sector losses; only 4 of 11 sector ETFs are up (Unusual Whales)."
+   "NVIDIA AND MEGACAPS LAG",
+   "Nvidia perp −1.45%, Meta −2.7%, Microsoft −1.9%, Amazon −1.5%, Apple −1.4% vs the close (Hyperliquid). Yahoo says Huang acknowledged Nvidia chips have been smuggled into China and committed to stopping it, per his prepared statement."
+  ],
+  [
+   "r",
+   "CRYPTO, BANKS, COMMUNICATION SERVICES",
+   "Bitcoin perp −11.5% from 4pm, Strategy −15.7%, Coinbase −9.8% (Hyperliquid). XLC −1.84%, XLF −1.27%, XLE −1.04% lead sector losses; XLK +1.82% leads gains (Unusual Whales, 3:13pm)."
   ]
  ],
  "picks": [
   [
-   "1:13pm",
+   "3:17pm",
    "FUT",
-   "up",
-   "S&P perp 7,404, +0.04% vs the close and +0.85% since 9:30am; Nasdaq 100 perp +0.97%, SMH +2.84%, Nvidia −1.06% (Hyperliquid). The opening loss is erased. New."
+   "",
+   "S&P perp 7,396, −0.07% vs Wednesday's close and −0.07% since noon after 7,386 at 3pm; Nasdaq 100 perp +0.86%, SMH +2.83%, Nvidia −1.45% (Hyperliquid). The midday gain has faded to flat. New."
+  ],
+  [
+   "3:13pm",
+   "FUT",
+   "",
+   "Unusual Whales: SPY 738.52 (−0.05%), QQQ +0.91%, RSP +0.07%, IWM −0.16%; 4 of 11 sector ETFs up, XLK +1.82% best, XLC −1.84% worst. New."
+  ],
+  [
+   "3:13pm",
+   "FUT",
+   "",
+   "Options map shifted lower: the vol call wall moved to 7,400 from 7,430 at 1:15pm, the put wall is 7,390 and the OI gamma flip 7,391; SPXW prices ±0.12% for the rest of today (Unusual Whales). New."
+  ],
+  [
+   "1:36pm",
+   "AI",
+   "dn",
+   "Yahoo: Nvidia $149.34, −1.57%. Huang acknowledged Nvidia chips have been smuggled into China and committed to stopping smuggling, per his prepared statement to Senate Banking. New."
   ],
   [
    "1:01pm",
    "EARN",
    "dn",
-   "Salesforce −6.89% at $179.13 after a Q4 revenue guide of $12.14B to $12.29B vs $12.34B consensus; Snowflake −4.18%, reversing its premarket gain (The Library). Known."
+   "Salesforce −6.89% at $179.13 after a Q4 revenue guide of $12.14B to $12.29B vs $12.34B consensus; Snowflake −4.18% (The Library). Known."
   ],
   [
-   "12:28pm",
-   "FUT",
+   "12:41pm",
+   "AI",
    "up",
-   "TipRanks: Nasdaq 100 (QQQ) +1.12%, SPY +0.12%, Dow (DIA) −0.30%; stocks recovered from earlier losses as Wall Street assessed Nvidia. New."
+   "Chip Dispatch: the catalyst for the chip rally was a call by US security agencies for a faster move to quantum resistant encryption; in Europe ASML +4.65% and STMicro +5.50% while UniCredit and Deutsche Bank fell about 2.5%. New."
   ],
   [
    "12:26pm",
    "AI",
    "up",
-   "Philadelphia chip index +3.84% (The Library). Motley Fool: Micron +6.63%, AMD +6.33%, Marvell +5.97% at 12:05pm after a Goldman Sachs upgrade of Micron and a chip rally. New."
+   "Philadelphia chip index +3.84% (The Library). Motley Fool: Micron +6.63%, AMD +6.33%, Marvell +5.97% at 12:05pm after a Goldman Sachs upgrade of Micron. Known."
   ],
   [
-   "11:47am",
-   "FUT",
-   "",
-   "The Library: S&P 500 7,408.48 (+0.10%), Dow 51,116.14 (−0.28%), Nasdaq 24,822.01 (+0.54%). New."
-  ],
-  [
-   "11:27am",
-   "MACRO",
-   "",
-   "FatTail: 10 year 5.086%, VIX 18.76 (+2.1%), S&P 7,401.87. New."
-  ],
-  [
-   "10:14am",
-   "MACRO",
-   "",
-   "Kitco: gold rose to $3,765, +2.9%, after the ISM services beat. TipRanks has Brent futures −1.94% to $90.86 and WTI −1.93% to $85.31. New."
+   "11:44am",
+   "AI",
+   "dn",
+   "Yahoo: bitcoin fell below $51,000, a two year low, with about $170B lost across crypto (CoinMarketCap); the perp is 52,799, −11.5% from 4pm (Hyperliquid). Known."
   ],
   [
    "10:00am",
    "MACRO",
    "up",
-   "ISM services 55.8 vs 54.5 expected; new orders 61.9, business activity 59.4, employment 48.9, prices 68.5 from 73.0 (ISM via PR Newswire, Kitco). New."
-  ],
-  [
-   "10:00am",
-   "AI",
-   "up",
-   "Huang before Senate Banking: Cryptonews says he denied knowingly selling restricted chips to buyers who might divert them to China, and Nvidia turned positive and added $80B after he began. Its perp is −1.06% at 1:13pm. New."
-  ],
-  [
-   "9:50am",
-   "AI",
-   "up",
-   "Cybersecurity at the open: Cloudflare +13.5%, Palo Alto +13.0%, Zscaler +12.3%, CrowdStrike +11.9% (24/7 Wall St.); TipRanks cites expectations of more security spending. New."
+   "ISM services 55.8 vs 54.5 expected; new orders 61.9, employment 48.9, prices 68.5 from 73.0 (ISM via PR Newswire). Known."
   ],
   [
    "9:35am",
    "FUT",
    "dn",
-   "Reuters: S&P 500 opened −0.60% at 7,356.76, Dow −0.79%, Nasdaq −0.49%, with tech weaker as focus was on Huang's hearing and crypto stocks falling. New."
-  ],
-  [
-   "9:30am",
-   "AI",
-   "dn",
-   "TipRanks: bitcoin hit a two year low near $50,800 on encryption security fears; the perp is 51,965, −12.9% from 4pm (Hyperliquid). Known."
+   "Reuters: S&P 500 opened −0.60% at 7,356.76 as focus was on Huang's hearing and crypto stocks fell; Yahoo ties the crypto and tech drop to fears AI could weaken encryption. Known."
   ],
   [
    "Today",
    "BANKS",
    "",
-   "FDIC failed bank list checked at 1:20pm: no closing since United Fidelity Bank (Evansville, Indiana, Nov 27, acquired by First Citizens); seven failures in 2026. No new regulator action found. Known."
+   "FDIC failed bank list checked at 3:15pm: no closing since United Fidelity Bank (Evansville, Indiana, Nov 27, acquired by First Citizens); seven failures in 2026. No new regulator action found. Known."
   ],
   [
    "8:30am",
    "MACRO",
    "up",
-   "Initial claims 181K vs 195K expected; TipRanks calls it the lowest since 1969. Known."
+   "Initial claims 181K vs 195K expected, the lowest since May 1969 per CNBC via Chip Dispatch. Known."
   ]
  ],
  "planTitle": "TODAY'S GAME PLAN",
  "means": [
-  "The S&P at about <b>7,408</b> sits right on the <b>7,406</b> OI and <b>7,408</b> vol gamma flips, above the <b>7,400</b> vol put wall and Dec max pain.",
-  "The vol call wall and magnet is <b>7,430</b>; today's 0DTE gamma is largest at <b>7,400</b>, so pinning near 7,400 to 7,430 into the close fits the options map.",
-  "The rally is narrow: chips <b>+3.8%</b> while only 4 of 11 sector ETFs rise and equal weight matches cap weight.",
-  "Payrolls at <b>8:30am Friday</b> (90K consensus) are next; ISM prices at <b>68.5</b> cooled while activity and new orders jumped."
+  "The S&P near <b>7,396</b> sits between the <b>7,390</b> put wall and the <b>7,400</b> call wall and magnet, just under Wednesday's <b>7,401.26</b> close.",
+  "Today's expiry gamma is concentrated at <b>7,400</b>, and SPXW prices only <b>±0.12%</b> more today, so a close within a few points of 7,400 fits the options map.",
+  "Leadership is still narrow: chips near <b>+3%</b> and XLK <b>+1.8%</b> while equal weight is flat and 7 of 11 sectors are down or flat.",
+  "Payrolls at <b>8:30am Friday</b> (90K consensus) price <b>±0.61%</b> through Friday; the FOMC follows on <b>Dec 9</b>."
  ],
  "calTitle": "TODAY AND NEXT · ET",
  "calendar": [
   [
-   "Thu 8:30am",
-   "Initial jobless claims: 181K vs 195K consensus, prior 191K revised"
-  ],
-  [
-   "Thu 10:00am",
-   "ISM services (Nov): 55.8 vs 54.5 consensus, prior 54.5; prices 68.5 from 73.0"
-  ],
-  [
-   "Thu 10:00am",
-   "Huang before Senate Banking"
+   "Thu 4:00pm",
+   "Cash close vs 7,401.26 Wednesday; 7,400 call wall and 7,390 put wall"
   ],
   [
    "Thu after close",
@@ -173,11 +153,19 @@
    "UMich sentiment prelim (Dec), 53.0 consensus, prior 51.5"
   ],
   [
+   "Mon 1:00pm",
+   "3 year note auction"
+  ],
+  [
+   "Tue 1:00pm",
+   "10 year note reopening"
+  ],
+  [
    "Wed Dec 9",
    "FOMC decision, a 25bp hike about 91% priced; Broadcom earnings"
   ]
  ],
- "impNote": "Index levels are from the Reuters open, The Library at 11:47am and TipRanks at 12:28pm; perp moves are Hyperliquid at 1:13pm vs Wednesday's close and vs 9:30am. ISM figures are from the ISM release via PR Newswire. Options levels, GEX, implied moves, skew and today's 0DTE gamma are Unusual Whales readings at about 1:15pm; the SPX options base is SPY 739.51 scaled by Wednesday's SPX to SPY close ratio. VIX 18.76 is FatTail at 11:27am; VIX term structure rows are Tuesday's Cboe closes. Brent in text is the futures quote; the Brent perp (93.40) follows a later contract and sits about 3% higher.",
+ "impNote": "Perp moves are Hyperliquid at 3:17pm vs Wednesday's close and vs noon. Options levels, GEX, implied moves, skew, today's expiry gamma and sector ETFs are Unusual Whales readings at about 3:13pm; the SPX options base is SPY 738.52 scaled by Wednesday's SPX to SPY close ratio. VIX 18.73 is Yahoo's quote at about 1:36pm; the VIX term structure rows are Tuesday's Cboe closes. Brent in text is the futures quote (about $90, Yahoo); the Brent perp (92.80) follows a later contract and sits about 3% higher.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-02T16:00:00-05:00",
@@ -283,93 +271,94 @@
   "prevChg": 0.81
  },
  "anchor": {
-  "label": "Since 9:30am open",
-  "ts": "2026-12-03T09:30:00-05:00",
+  "label": "Since 12:00pm",
+  "ts": "2026-12-03T12:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7341.7,
-   "xyz:XYZ100": 27252.0,
-   "xyz:JP225": 60967.0,
-   "xyz:KR200": 851.1,
-   "xyz:NVDA": 146.34,
-   "xyz:AMD": 465.06,
-   "xyz:MU": 738.38,
-   "xyz:SNDK": 93.805,
-   "xyz:WDC": 326.99,
-   "xyz:AVGO": 343.26,
-   "xyz:TSM": 373.15,
-   "xyz:ASML": 1332.8,
-   "xyz:LRCX": 201.5,
-   "xyz:AMAT": 335.6,
-   "xyz:SMH": 455.03,
-   "xyz:SKHX": 1008.5,
-   "xyz:SMSN": 151.11,
-   "xyz:KIOXIA": 64.535,
-   "xyz:ORCL": 105.85,
-   "xyz:AAPL": 349.28,
-   "xyz:MSFT": 469.66,
-   "xyz:GOOGL": 290.11,
-   "xyz:AMZN": 258.31,
-   "xyz:META": 636.75,
-   "xyz:TSLA": 420.29,
-   "xyz:GOLD": 3752.4,
-   "xyz:SILVER": 46.132,
-   "xyz:BRENTOIL": 93.274,
-   "xyz:CL": 84.997,
-   "xyz:COPPER": 5.6538,
-   "xyz:JPY": 160.44,
-   "xyz:EUR": 1.0816,
-   "BTC": 52869.0,
-   "ETH": 1567.0,
-   "SOL": 66.109,
-   "xyz:HOOD": 70.524,
-   "xyz:INTC": 60.93,
-   "xyz:PLTR": 183.42,
-   "xyz:COIN": 97.996,
-   "xyz:MSTR": 73.172,
-   "xyz:CRCL": 46.672,
-   "xyz:NFLX": 59.369,
-   "xyz:COST": 1087.3,
-   "xyz:LLY": 1413.9,
-   "xyz:RIVN": 12.046,
-   "xyz:BABA": 87.236,
-   "xyz:CRWV": 52.63,
-   "xyz:GME": 25.187,
-   "xyz:HIMS": 15.01,
-   "xyz:DKNG": 16.917,
-   "xyz:LITE": 596.26,
-   "xyz:BX": 119.98,
-   "xyz:MRVL": 156.24,
-   "xyz:RKLB": 58.919,
-   "xyz:ZM": 88.553,
-   "xyz:EBAY": 106.77,
-   "xyz:ARM": 174.75,
-   "xyz:DELL": 367.14,
-   "xyz:IBM": 265.31,
-   "xyz:NOW": 87.0,
-   "xyz:NBIS": 102.76,
-   "xyz:NOK": 8.1109,
-   "xyz:BE": 231.66,
-   "xyz:QCOM": 165.29,
-   "xyz:GEV": 832.69,
-   "xyz:IREN": 15.999,
-   "xyz:NET": 364.68,
-   "xyz:CRWD": 260.73,
-   "xyz:RDDT": 95.605,
-   "xyz:AAOI": 43.114,
-   "xyz:MRNA": 247.59,
-   "xyz:CVX": 212.19,
-   "xyz:UMC": 14.016,
-   "xyz:GLW": 117.44,
-   "xyz:TTWO": 236.05,
-   "xyz:ICE": 176.18,
-   "xyz:PANW": 447.19,
-   "xyz:SMCI": 26.211,
-   "xyz:SNOW": 302.75
+   "xyz:SP500": 7401.3,
+   "xyz:XYZ100": 27657.0,
+   "xyz:JP225": 61804.0,
+   "xyz:KR200": 871.77,
+   "xyz:NVDA": 151.23,
+   "xyz:AMD": 490.56,
+   "xyz:MU": 769.47,
+   "xyz:SNDK": 100.49,
+   "xyz:WDC": 336.16,
+   "xyz:AVGO": 343.58,
+   "xyz:TSM": 378.52,
+   "xyz:ASML": 1369.7,
+   "xyz:LRCX": 212.71,
+   "xyz:AMAT": 347.91,
+   "xyz:SMH": 470.69,
+   "xyz:SKHX": 1044.8,
+   "xyz:SMSN": 155.58,
+   "xyz:KIOXIA": 68.069,
+   "xyz:ORCL": 109.39,
+   "xyz:AAPL": 345.05,
+   "xyz:MSFT": 468.34,
+   "xyz:GOOGL": 290.98,
+   "xyz:AMZN": 259.34,
+   "xyz:META": 631.97,
+   "xyz:TSLA": 428.8,
+   "xyz:GOLD": 3739.1,
+   "xyz:SILVER": 46.175,
+   "xyz:BRENTOIL": 94.398,
+   "xyz:CL": 86.007,
+   "xyz:COPPER": 5.6718,
+   "xyz:JPY": 160.82,
+   "xyz:EUR": 1.0824,
+   "BTC": 54055.0,
+   "ETH": 1614.5,
+   "SOL": 68.463,
+   "xyz:HOOD": 73.601,
+   "xyz:INTC": 63.434,
+   "xyz:PLTR": 184.48,
+   "xyz:COIN": 99.449,
+   "xyz:MSTR": 73.125,
+   "xyz:CRCL": 46.152,
+   "xyz:NFLX": 59.086,
+   "xyz:COST": 1096.8,
+   "xyz:LLY": 1381.8,
+   "xyz:RIVN": 12.324,
+   "xyz:BABA": 86.955,
+   "xyz:CRWV": 56.713,
+   "xyz:GME": 25.208,
+   "xyz:HIMS": 15.172,
+   "xyz:DKNG": 17.301,
+   "xyz:LITE": 630.43,
+   "xyz:BX": 121.98,
+   "xyz:MRVL": 163.96,
+   "xyz:RKLB": 60.963,
+   "xyz:ZM": 90.681,
+   "xyz:EBAY": 105.83,
+   "xyz:ARM": 183.94,
+   "xyz:DELL": 385.59,
+   "xyz:IBM": 271.47,
+   "xyz:NOW": 87.199,
+   "xyz:NBIS": 116.41,
+   "xyz:NOK": 8.31,
+   "xyz:BE": 231.68,
+   "xyz:QCOM": 168.21,
+   "xyz:GEV": 861.86,
+   "xyz:IREN": 17.076,
+   "xyz:NET": 386.68,
+   "xyz:CRWD": 276.47,
+   "xyz:RDDT": 96.248,
+   "xyz:AAOI": 45.536,
+   "xyz:MRNA": 236.52,
+   "xyz:CVX": 213.56,
+   "xyz:UMC": 14.525,
+   "xyz:GLW": 121.35,
+   "xyz:TTWO": 229.21,
+   "xyz:ICE": 176.87,
+   "xyz:PANW": 473.65,
+   "xyz:SMCI": 26.524,
+   "xyz:RBLX": 57.959,
+   "xyz:SNOW": 287.5
   }
  },
  "ladder": {
-  "bull": 7430,
-  "floor": 7400,
+  "bull": 7410,
+  "floor": 7390,
   "marks": [
    [
     7300,
@@ -382,29 +371,29 @@
     0
    ],
    [
-    7400,
-    "Vol put wall 7,400",
+    7385.8,
+    "3pm low 7,386",
     1
    ],
    [
-    7406.4,
-    "OI gamma flip 7,406",
+    7390,
+    "Put wall 7,390",
     0
+   ],
+   [
+    7400,
+    "Call wall, magnet 7,400",
+    1
    ],
    [
     7430,
-    "Vol call wall 7,430",
-    1
-   ],
-   [
-    7450,
-    "GEX strike 7,450",
+    "Old call wall 7,430",
     0
    ]
   ],
-  "bullText": "Above the 7,430 vol call wall the S&P breaks out of today's options range; the 7,450 and 7,500 strikes carry the next large call gamma.",
-  "rangeText": "Between the 7,400 vol put wall and the 7,430 call wall the S&P sits on its gamma flips, where 0DTE hedging around 7,400 can pin it into the close.",
-  "riskText": "Back under 7,400 the S&P loses its put wall and the gamma flips; the 7,357 open and the 7,300 OI magnet are next."
+  "bullText": "Above 7,410 the S&P clears today's 7,400 pin and Wednesday's 7,401.26 close; 7,430, the call wall at midday, is the next level.",
+  "rangeText": "Between the 7,390 put wall and the 7,400 call wall, today's expiry gamma at 7,400 can hold the S&P near Wednesday's close into 4pm.",
+  "riskText": "Under 7,390 the S&P loses the put wall and the 7,391 OI gamma flip; the 7,386 afternoon low and the 7,357 open are next."
  },
  "chart": {
   "title": "PATH · SINCE WED 4PM CLOSE",
@@ -416,26 +405,26 @@
   ]
  },
  "opt": {
-  "asof": "Thu 1:15pm",
-  "base": 7408.2,
+  "asof": "Thu 3:13pm",
+  "base": 7397.85,
   "em": [
    [
     "Rest of today",
-    0.192,
+    0.122,
     "Dec 3 expiry",
     "SPXW",
     "2026-12-03"
    ],
    [
     "Through Friday",
-    0.634,
+    0.61,
     "Dec 4 expiry",
     "SPXW",
     "2026-12-04"
    ],
    [
     "December monthly",
-    2.055,
+    2.091,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -507,23 +496,8 @@
    ],
    [
     "Vol call wall, magnet",
-    7430,
-    "g"
-   ],
-   [
-    "Vol gamma flip",
-    7408.15,
-    "b"
-   ],
-   [
-    "OI gamma flip",
-    7406.4,
-    "b"
-   ],
-   [
-    "Vol put wall",
     7400,
-    "r"
+    "g"
    ],
    [
     "Dec max pain",
@@ -531,168 +505,186 @@
     "b"
    ],
    [
+    "OI gamma flip",
+    7391.42,
+    "b"
+   ],
+   [
+    "Put wall (vol and OI)",
+    7390,
+    "r"
+   ],
+   [
     "OI magnet",
     7300,
     "b"
    ],
    [
-    "OI put wall",
-    7095,
-    "r"
+    "Vol gamma flip",
+    7279.6,
+    "b"
    ]
   ],
   "gex": [
    [
     7200,
-    6000,
-    -10465
+    6067,
+    -10570
    ],
    [
     7250,
-    4285,
-    -12895
+    4322,
+    -12983
    ],
    [
     7300,
-    5604,
-    -15994
+    5658,
+    -16021
    ],
    [
     7350,
-    8060,
-    -13979
+    8028,
+    -13840
    ],
    [
     7400,
-    24900,
-    -27954
+    28774,
+    -33401
    ],
    [
     7450,
-    11319,
-    -9679
+    10606,
+    -9461
    ],
    [
     7500,
-    19699,
-    -17021
+    18846,
+    -16706
+   ],
+   [
+    7550,
+    7474,
+    -6640
    ],
    [
     7600,
-    18471,
-    -14042
+    17902,
+    -13681
    ],
    [
     7650,
-    8736,
-    -7058
-   ],
-   [
-    7700,
-    14251,
-    -11131
+    8389,
+    -6806
    ]
   ],
   "emSpy": [
    [
     "Rest of today",
-    0.211,
+    0.14,
     "Dec 3 expiry"
    ],
    [
     "Through Friday",
-    0.642,
+    0.598,
     "Dec 4 expiry"
    ],
    [
     "December monthly",
-    2.136,
+    2.156,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 739.51,
-  "emSrc": "Unusual Whales implied moves at about 1:15pm Thu Dec 3, measured from spot. SPX base 7,408.2 is SPY 739.51 scaled by Wednesday's SPX to SPY close ratio. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options.",
-  "asofTs": "2026-12-03T13:15:00-05:00",
+  "spyBase": 738.52,
+  "emSrc": "Unusual Whales implied moves at about 3:13pm Thu Dec 3, measured from spot. SPX base 7,397.85 is SPY 738.52 scaled by Wednesday's SPX to SPY close ratio. SPX rows use SPXW dailies and weeklies and the SPX monthly, SPY rows use SPY options.",
+  "asofTs": "2026-12-03T15:13:00-05:00",
   "skew": {
-   "asof": "Thu 1:15pm",
-   "asofTs": "2026-12-03T13:15:00-05:00",
+   "asof": "Thu 3:13pm",
+   "asofTs": "2026-12-03T15:13:00-05:00",
    "rows": [
     [
      "Dec 4 weekly",
-     19.04,
-     16.7,
-     15.29
+     18.72,
+     16.55,
+     15.22
     ],
     [
      "Dec 18 monthly",
-     17.84,
-     14.92,
-     13.15
+     18.49,
+     14.95,
+     13.1
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 4 weekly ATM",
-    16.7,
-    15.9
+    16.55,
+    16.7
    ],
    [
     "Dec 18 monthly ATM",
-    14.92,
-    15.01
+    14.95,
+    14.92
    ]
   ],
   "zero": {
-   "asof": "Thu 1:15pm",
+   "asof": "Thu 3:13pm",
    "expiry": "2026-12-03",
-   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 1:15pm). Largest at 7,400 by far, then 7,405 and 7,410, all at or just above the S&P near 7,408; put gamma leads at 7,400.",
+   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 3:13pm). Largest at 7,400 by far, then 7,405 and 7,410, right at the S&P near 7,398; put gamma leads at 7,400 and 7,405.",
    "rows": [
     [
+     7380,
+     358,
+     -2017
+    ],
+    [
+     7385,
+     1019,
+     -920
+    ],
+    [
      7390,
-     1146,
-     -724
+     2076,
+     -1311
     ],
     [
      7395,
-     564,
-     -1383
+     1089,
+     -2669
     ],
     [
      7400,
-     4321,
-     -6196
+     7971,
+     -11430
     ],
     [
      7405,
-     2029,
-     -3020
+     3122,
+     -4645
     ],
     [
      7410,
-     2941,
-     -1306
+     3348,
+     -1487
     ],
     [
      7415,
-     1486,
-     -1954
-    ],
-    [
-     7420,
-     1658,
-     -1293
-    ],
-    [
-     7425,
-     1908,
-     -723
+     1202,
+     -1581
     ]
    ]
   }
  },
  "recapLabel": "Wed recap",
  "sources": [
+  [
+   "Yahoo Finance live: Dow, S&P 500 slip, Nasdaq edges higher amid crypto crash, Huang hearing",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+  ],
+  [
+   "Chip Dispatch: chip stocks rally as post quantum encryption warnings sink banks",
+   "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
+  ],
   [
    "Reuters via Investing.com: Wall St opens lower as Huang's Senate hearing looms",
    "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
@@ -760,61 +752,61 @@
  ],
  "top3": [
   [
-   "Chips erase the opening loss",
-   "The S&P opened −0.60% at 7,356.76 (Reuters) and its perp is +0.04% at 7,404 (Hyperliquid, 1:13pm); the chip index is +3.84% (The Library), with SanDisk +12.9%, Micron and AMD +6.2% on perps."
+   "The S&P is pinned at 7,400",
+   "The S&P perp is 7,396, −0.07% vs Wednesday's 7,401.26 close, after a 7,386 low at 3pm (Hyperliquid). Unusual Whales has the call wall and magnet at 7,400 and the put wall at 7,390, with today's expiry pricing ±0.12% more."
   ],
   [
-   "ISM services 55.8 beats, prices cool",
-   "ISM services rose to 55.8 vs 54.5 expected, with new orders 61.9 but employment 48.9 and prices 68.5, down from 73.0 (ISM). Gold rose to $3,765 after the release (Kitco)."
+   "Chips hold their gains",
+   "SMH perp +2.83%, AMD +7.6%, Micron +6.3%, SanDisk +13.6% vs the close at 3:17pm (Hyperliquid). Chip Dispatch ties the chip rally to a call by US security agencies for faster quantum resistant encryption."
   ],
   [
-   "Nvidia trims its loss during Huang's hearing",
-   "Nvidia was −3.27% at 9:33am (Yahoo Finance) and its perp is −1.06% at 1:13pm; Cryptonews says Huang denied knowingly selling restricted chips to buyers who might divert them to China."
+   "Nvidia, megacaps, banks and crypto weigh",
+   "Nvidia perp −1.45% and −1.1% since noon; Yahoo says Huang acknowledged chips were smuggled into China. XLF −1.27%, XLC −1.84% (Unusual Whales) and bitcoin −11.5% from 4pm."
   ]
  ],
  "risks": [
   [
    "Fri 8:30am",
-   "Payrolls, 90K consensus vs 165K, the last jobs report before a Dec 9 hike priced at about 91% (XTB)."
+   "Payrolls, 90K consensus vs 165K, the last jobs report before a Dec 9 hike priced at about 91% (XTB); SPXW prices ±0.61% through Friday."
   ],
   [
-   "7,400",
-   "The S&P near 7,408 sits on the 7,406 OI and 7,408 vol gamma flips and the 7,400 put wall; back under them the 7,357 open and the 7,300 OI magnet are next."
+   "7,390",
+   "The S&P near 7,396 sits just above the 7,390 put wall and the 7,391 OI gamma flip; under them the 7,386 low and the 7,357 open are next."
   ],
   [
    "Narrow rally",
-   "Only 4 of 11 sector ETFs are up and RSP (+0.08%) only matches SPY (+0.09%); communication services −1.53% and financials −1.23% (Unusual Whales, 1:15pm)."
+   "RSP +0.07% vs SPY −0.05% and only 4 of 11 sector ETFs up; XLC −1.84%, XLF −1.27% (Unusual Whales, 3:13pm)."
   ],
   [
    "Crypto",
-   "Bitcoin hit a two year low near $50,800 (TipRanks); the perp is −12.9% from 4pm and Strategy −15.7%, Coinbase −9.8% on perps."
+   "Bitcoin fell below $51,000, a two year low (Yahoo); the perp is −11.5% from 4pm and Strategy −15.7%."
   ],
   [
-   "10 year 5.09%",
-   "The 10 year was 5.086% at 11:27am (FatTail), above 5% before payrolls and the FOMC."
+   "10 year near 5.08%",
+   "Yahoo shows the 10 year at 5.08%, above 5% before payrolls and the FOMC."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P holds above the 7,408 vol gamma flip and pushes through the 7,430 vol call wall as chips keep their gains.",
-   "confirm": "Chip index still +3% or more, Nvidia above $151, VIX under 18, more sectors turn up.",
+   "cond": "The S&P climbs through the 7,400 call wall and closes above 7,410 as chips keep near +3% gains.",
+   "confirm": "Nvidia back above $151, SMH perp above 470, VIX under 18.5.",
    "risk": "A narrow, chip led rally can fade into Friday's payrolls.",
-   "inval": "A close under 7,400."
+   "inval": "A close under 7,390."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P pins between the 7,400 put wall and the 7,430 call wall into the close, near the 7,400 0DTE strike.",
-   "confirm": "VIX 18 to 19.5, 10 year near 5.08%, chips hold while megacaps stay lower.",
-   "risk": "0DTE hedging around 7,400 can swing it either way late in the day.",
-   "inval": "A close above 7,430 or below 7,385."
+   "cond": "The S&P pins between the 7,390 put wall and the 7,400 call wall into the close, near Wednesday's 7,401.26.",
+   "confirm": "VIX 18 to 19.5, chips hold while megacaps stay lower.",
+   "risk": "Late 0DTE hedging around 7,400 can push the close a few points either way.",
+   "inval": "A close above 7,410 or below 7,385."
   },
   {
    "n": "Bearish",
-   "cond": "The S&P slips back under 7,400 and the gamma flips toward the 7,357 open as the chip bid fades.",
+   "cond": "The S&P breaks the 7,390 put wall and 7,391 gamma flip and slides toward the 7,357 open as the chip bid fades.",
    "confirm": "Nvidia under $147, SMH perp under 460, VIX above 20, bitcoin under $50,000.",
-   "risk": "Memory and cybersecurity strength and the ISM beat can support dips.",
-   "inval": "A close above 7,430."
+   "risk": "The ISM beat and memory strength can support dips.",
+   "inval": "A close above 7,400."
   }
  ],
  "events7": [
@@ -950,8 +942,8 @@
   ]
  ],
  "priced": {
-  "asof": "Thu 1:20pm",
-  "asofTs": "2026-12-03T13:15:00-05:00",
+  "asof": "Thu 3:20pm",
+  "asofTs": "2026-12-03T15:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1009,52 +1001,62 @@
     "SNOW",
     "Reported Wed after close",
     11.5,
-    "−4.18% at 1:01pm (The Library) after +8.2% premarket (Reuters) vs about ±11.5% priced."
+    "−4.18% at 1:01pm (The Library) vs about ±11.5% priced."
    ]
   ],
   "other": [
    [
     "Rest of today",
-    "SPXW prices ±0.19% from spot at about 1:15pm, roughly 7,394 to 7,422 (Unusual Whales). Wednesday's close priced ±0.53% for the day, and the 7,356.76 open fell just under that range.",
+    "SPXW prices ±0.12% from spot at about 3:13pm, roughly 7,389 to 7,407 (Unusual Whales), with the call wall at 7,400 and the put wall at 7,390.",
     "exp"
    ],
    [
     "Through Friday",
-    "SPXW ±0.63% through Dec 4 with payrolls; SPX Dec 18 monthly ±2.06% (Unusual Whales).",
+    "SPXW ±0.61% through Dec 4 with payrolls; SPX Dec 18 monthly ±2.09% (Unusual Whales).",
     "exp"
    ],
    [
     "Futures and perps",
-    "S&P perp 7,404 (+0.04%), Nasdaq 100 perp 27,633 (+0.97%) at 1:13pm (Hyperliquid).",
+    "S&P perp 7,396 (−0.07%), Nasdaq 100 perp 27,603 (+0.86%) at 3:17pm (Hyperliquid).",
     "conf"
    ],
    [
     "10 year and VIX",
-    "10 year 5.086% and VIX 18.76 (+2.1%) at 11:27am (FatTail).",
+    "10 year 5.08% and VIX 18.73 (+1.9%) on Yahoo at about 1:36pm.",
     "conf"
    ],
    [
     "Bitcoin",
-    "About $51,965 on the perp at 1:13pm, −12.9% from 4pm; TipRanks had a two year low near $50,800.",
+    "About $52,799 on the perp at 3:17pm, −11.5% from 4pm; Yahoo had a two year low below $51,000.",
     "conf"
    ],
    [
     "Gold and oil",
-    "Gold $3,765 (+2.9%) at 10:14am (Kitco); Brent futures −1.94% to $90.86, WTI −1.93% to $85.31 (TipRanks).",
+    "Gold futures $3,772.40 (+2.52%) and WTI January $84.94 (−2.36%) on Yahoo; gold perp +2.55% and WTI perp −3.57% vs the close (Hyperliquid).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why did stocks recover from the open?",
-   "Not established for the index: TipRanks says stocks recovered from earlier losses as Wall Street assessed Nvidia's hearing, without naming a cause. The chip index was +3.84% at 12:26pm and the S&P perp is +0.85% since 9:30am.",
-   "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
+   "Why did the S&P give back its midday gain?",
+   "Not established: no source explains the afternoon drift. The S&P perp fell from 7,405 at 1:15pm to 7,386 at 3pm and was 7,396 at 3:17pm, with Nvidia −1.1% since noon.",
+   "https://app.hyperliquid.xyz/"
   ],
   [
-   "Why is Micron up?",
-   "Motley Fool says Micron rose after Goldman Sachs upgraded it to Buy and chip stocks rallied. Goldman cites about 57 gigawatts of AI data center builds in 2028, up from about 35 in 2027.",
-   "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/"
+   "Why are chips up?",
+   "Chip Dispatch says the catalyst was a call by US security agencies for a faster move to quantum resistant encryption. Motley Fool adds that Micron rose after a Goldman Sachs upgrade to Buy.",
+   "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
+  ],
+  [
+   "Why are crypto and tech weak?",
+   "Yahoo says crypto and tech fell on fears that AI could make encryption less secure, after a warning on upgrading encryption. Bitcoin fell below $51,000, a two year low.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2D135336408.html"
+  ],
+  [
+   "What did Huang say?",
+   "Yahoo says Huang acknowledged Nvidia chips have been smuggled into China and committed to stopping smuggling, per his prepared statement. Nvidia was −1.57% at 1:36pm.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2D135336408.html"
   ],
   [
    "What did ISM services show?",
@@ -1062,23 +1064,8 @@
    "https://www.prnewswire.com/news%2Dreleases/services%2Dpmi%2Dat%2D55%2D8%2Dnovember%2D2026%2Dism%2Dservices%2Dpmi%2Dreport%2D302955892.html"
   ],
   [
-   "What happened at Huang's hearing?",
-   "Cryptonews reports Huang denied knowingly selling restricted chips to buyers who might divert them to China, while acknowledging diversion was possible. It says Nvidia turned positive and added $80 billion in value after he began testifying; the perp is −1.06% at 1:13pm.",
-   "https://cryptonews.net/news/analytics/33845691/"
-  ],
-  [
-   "Why are cybersecurity stocks up?",
-   "TipRanks says CrowdStrike and Palo Alto gained on expectations of increased security spending after the encryption warnings. Reuters via Investing.com shows Palo Alto +16.08% and CrowdStrike +15.21%.",
-   "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
-  ],
-  [
-   "How far has bitcoin fallen?",
-   "TipRanks says bitcoin fell to a two year low near $50,800 as encryption security fears weighed on crypto stocks. The perp is about $51,965, −12.9% from 4pm Wednesday.",
-   "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
-  ],
-  [
    "What do options imply now?",
-   "SPXW prices ±0.19% for the rest of today and ±0.63% through Friday. The vol gamma flip is 7,408, the call wall 7,430 and the put wall 7,400 (Unusual Whales, about 1:15pm).",
+   "SPXW prices ±0.12% for the rest of today and ±0.61% through Friday. The call wall and magnet are 7,400 and the put wall 7,390 (Unusual Whales, about 3:13pm).",
    "https://unusualwhales.com/"
   ],
   [
@@ -1088,30 +1075,67 @@
   ],
   [
    "Why is Salesforce down?",
-   "Its Q4 revenue guide of $12.14B to $12.29B fell below the $12.34B consensus despite a third quarter beat. It was −6.89% at 1:01pm.",
+   "Its Q4 revenue guide of $12.14B to $12.29B fell below the $12.34B consensus. It was −6.89% at 1:01pm.",
    "https://thelibraryestate.com/united%2Dstates%2Dmarkets%2Dmidday%2Dupdate%2Dchips%2Dlift%2Dnasdaq%2Das%2Ddow%2Dslips%2Dat%2Dmidday%2Ddec%2D3%2D2026/"
   ],
   [
    "Any new bank failures?",
-   "The FDIC failed bank list shows no closing after United Fidelity Bank of Evansville, Indiana, closed Nov 27 and acquired by First Citizens. That is the seventh failure of 2026; no new regulator action was found in news searches.",
+   "The FDIC failed bank list, checked at 3:15pm, shows no closing after United Fidelity Bank of Evansville, Indiana, closed Nov 27 and acquired by First Citizens. That is the seventh failure of 2026.",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
+  ],
+  [
+   "What is the biggest risk this week?",
+   "Friday's payrolls, 90K expected vs 165K prior, are the last jobs report before the Dec 9 FOMC. SPXW prices ±0.61% through Friday.",
+   "https://unusualwhales.com/"
   ]
  ],
  "stories": [
   {
-   "t": "12:26pm",
-   "h": "Chips lead the rebound from the open",
-   "what": "The Philadelphia chip index was +3.84% (The Library). Motley Fool had Micron +6.63%, AMD +6.33% and Marvell +5.97% at 12:05pm; Reuters via Investing.com showed SanDisk +12.81%.",
-   "why": "Chips carried the S&P and Nasdaq 100 back from the opening loss while most sectors fell.",
+   "t": "12:41pm",
+   "h": "Chips hold the rebound from the open",
+   "what": "Chip Dispatch says chip stocks rallied after US security agencies called for a faster move to quantum resistant encryption; the Philadelphia chip index was +3.84% at 12:26pm (The Library) and Motley Fool cites a Goldman upgrade of Micron.",
+   "why": "Chips are carrying the Nasdaq 100 while most sectors fall.",
    "assets": "SOX, SMH, MU, SNDK, AMD, LRCX",
    "impl": "bull",
    "material": false,
-   "read": "Motley Fool ties Micron's gain to a Goldman Sachs upgrade and the chip rally. No source gives a cause for the whole index move.",
-   "reacted": "SMH perp 455.03 at 9:30am, 468.68 at 11:00am and 467.97 at 1:13pm, +2.84% vs the close; the S&P perp rose from 7,341.7 to 7,404 (Hyperliquid).",
-   "known": "new",
-   "confirm": "Chip index holds +3% into the close; Micron above $760.",
+   "read": "The encryption call is the stated catalyst for chips and for bank weakness; no source explains the index's afternoon fade.",
+   "reacted": "SMH perp 455.03 at 9:30am, 470.69 at noon, 465.26 at 3pm and 468.33 at 3:17pm, +2.83% vs the close (Hyperliquid).",
+   "known": "known",
+   "confirm": "SMH holds +2% into the close; Micron above $760.",
    "invalid": "SMH perp back under 460.",
-   "src": "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/"
+   "src": "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
+  },
+  {
+   "t": "1:36pm",
+   "h": "Nvidia trims its loss as Huang testifies",
+   "what": "Huang testified before Senate Banking. Yahoo says he acknowledged Nvidia chips have been smuggled into China and committed to stopping smuggling, per his prepared statement; lawmakers asked about his ties to a former Megaspeed employee.",
+   "why": "Export compliance risk for the largest index weight; the hearing passed without a new rule being reported.",
+   "assets": "NVDA, SMH, NDX",
+   "impl": "mixed",
+   "material": false,
+   "changes": "No change to export rules reported; the risk of a Dec 9 classified House hearing remains.",
+   "read": "Cryptonews says the stock turned positive and added $80 billion after he began testifying, without giving a cause.",
+   "reacted": "Nvidia −3.27% at 9:33am (Yahoo Finance); perp 151.23 at noon, 148.56 at 3pm and 149.62 at 3:17pm, −1.45% vs the close (Hyperliquid). Its intraday rebound began at the open, before the hearing.",
+   "known": "known",
+   "confirm": "Nvidia back above $151.83, Wednesday's close.",
+   "invalid": "Nvidia under $147 or a new export rule.",
+   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2D135336408.html"
+  },
+  {
+   "t": "11:44am",
+   "h": "Bitcoin at a two year low on encryption fears",
+   "what": "Yahoo says bitcoin fell below $51,000, a two year low, with about $170B lost across crypto, and ties the crypto and tech drop to fears that AI could make encryption less secure; Strategy sank 15%.",
+   "why": "Crypto is the asset most exposed to doubts over encryption, and its liquidations can spill into risk appetite.",
+   "assets": "BTC, ETH, COIN, MSTR, HOOD",
+   "impl": "bear",
+   "material": true,
+   "changes": "Changes positioning: a risk off driver for crypto linked stocks and a bid for cybersecurity and quantum names; no change to rates or chip earnings.",
+   "read": "US agencies said the AI cryptography findings are not an immediate and widespread threat.",
+   "reacted": "Bitcoin perp 52,869 at 9:30am, 54,055 at noon, 51,334 at 3pm and 52,799 at 3:17pm, −11.5% from 4pm (Hyperliquid); the decline began Wednesday evening.",
+   "known": "known",
+   "confirm": "Bitcoin under $50,000 and Coinbase under $90.",
+   "invalid": "Bitcoin back above $56,000.",
+   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2D135336408.html"
   },
   {
    "t": "10:00am",
@@ -1123,62 +1147,15 @@
    "material": false,
    "read": "Kitco says gold kept rallying after the data; employment slipped back into contraction.",
    "reacted": "FatTail: the S&P moved +0.001% in the five minutes after 10:00am; gold reached $3,765 (+2.9%) by 10:14am (Kitco); the 10 year was 5.086% at 11:27am.",
-   "known": "new",
+   "known": "known",
    "confirm": "Payrolls near the 90K consensus Friday.",
    "invalid": "A weak payrolls print would undercut the strength in activity.",
    "src": "https://www.prnewswire.com/news%2Dreleases/services%2Dpmi%2Dat%2D55%2D8%2Dnovember%2D2026%2Dism%2Dservices%2Dpmi%2Dreport%2D302955892.html"
-  },
-  {
-   "t": "10:00am",
-   "h": "Nvidia trims its loss as Huang testifies",
-   "what": "Huang testified before Senate Banking. Cryptonews says he denied knowingly selling restricted chips to buyers who might divert them to China, while acknowledging diversion was possible, and that lawmakers pointed to inconsistencies with his general counsel's testimony.",
-   "why": "Export compliance risk for the largest index weight; the hearing passed without a new rule being reported.",
-   "assets": "NVDA, SMH, NDX",
-   "impl": "mixed",
-   "material": false,
-   "changes": "No change to export rules reported; the risk of a Dec 9 classified House hearing remains.",
-   "read": "Cryptonews says the stock turned positive and added $80 billion after he began testifying, without giving a cause.",
-   "reacted": "Nvidia −3.27% at $146.76 at 9:33am (Yahoo Finance); perp 149.2 at 10:00am, 151.11 at 11:00am and 150.23 at 1:13pm, −1.06% vs the close (Hyperliquid). The rebound began at the open, before the hearing.",
-   "known": "new",
-   "confirm": "Nvidia back above $151.83, Wednesday's close.",
-   "invalid": "Nvidia under $147 or a new export rule.",
-   "src": "https://cryptonews.net/news/analytics/33845691/"
-  },
-  {
-   "t": "9:30am",
-   "h": "Bitcoin at a two year low on encryption fears",
-   "what": "TipRanks says bitcoin fell to a two year low near $50,800 as encryption security fears weighed on crypto stocks; Strategy −15.90% (Reuters via Investing.com).",
-   "why": "Crypto is the asset most exposed to doubts over encryption, and its liquidations can spill into risk appetite.",
-   "assets": "BTC, ETH, COIN, MSTR, HOOD",
-   "impl": "bear",
-   "material": true,
-   "changes": "Changes positioning: a risk off driver for crypto linked stocks and a bid for cybersecurity and quantum names; no change to rates or chip earnings.",
-   "read": "US agencies said the AI cryptography findings are not an immediate and widespread threat.",
-   "reacted": "Bitcoin perp 52,869 at 9:30am, 54,681 at 11:00am and 51,965 at 1:13pm, −12.9% from 4pm (Hyperliquid); the decline began Wednesday evening.",
-   "known": "known",
-   "confirm": "Bitcoin under $50,000 and Coinbase under $90.",
-   "invalid": "Bitcoin back above $56,000.",
-   "src": "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
-  },
-  {
-   "t": "9:50am",
-   "h": "Cybersecurity stocks surge",
-   "what": "Cloudflare +13.5%, Palo Alto +13.0%, Zscaler +12.3%, CrowdStrike +11.9% at the open (24/7 Wall St.); Palo Alto +16.08%, CrowdStrike +15.21%, Fortinet +13.18% later (Reuters via Investing.com).",
-   "why": "A spending theme after the US agencies' call to move to quantum resistant encryption.",
-   "assets": "PANW, CRWD, NET, ZS, FTNT",
-   "impl": "bull",
-   "material": false,
-   "read": "TipRanks says they gained on expectations of increased security spending.",
-   "reacted": "Perps vs the close at 1:13pm: Cloudflare +16.3%, Palo Alto +16.2%, CrowdStrike +15.7% (Hyperliquid); gains began Wednesday evening.",
-   "known": "new",
-   "confirm": "Gains hold into Friday.",
-   "invalid": "Gains halve by the close.",
-   "src": "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
   }
  ],
  "semis": {
-  "asof": "Thu midday",
-  "asofTs": "2026-12-03T12:20:00-05:00",
+  "asof": "Thu afternoon",
+  "asofTs": "2026-12-03T15:17:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1198,6 +1175,11 @@
   ],
   "notes": [
    [
+    "DEMAND",
+    "Chip Dispatch: chips rallied after US security agencies called for faster quantum resistant encryption; ASML +4.65%, STMicro +5.50%, Infineon +4.66% in Europe. Perps at 3:17pm: AMD +7.6%, Micron +6.3%, SanDisk +13.6% vs the close.",
+    "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
+   ],
+   [
     "PRICING",
     "Motley Fool: Micron +6.63% at 12:05pm after Goldman Sachs upgraded it to Buy, citing about 57 gigawatts of AI data center builds in 2028 vs about 35 in 2027; AMD +6.33%, Marvell +5.97%.",
     "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/"
@@ -1209,8 +1191,8 @@
    ],
    [
     "EXPORT",
-    "Huang before Senate Banking: Cryptonews says he denied knowingly selling restricted chips to buyers who might divert them to China; lawmakers cited inconsistencies with his general counsel's testimony.",
-    "https://cryptonews.net/news/analytics/33845691/"
+    "Huang before Senate Banking: Yahoo says he acknowledged Nvidia chips have been smuggled into China and committed to stopping smuggling; Cryptonews says he denied knowingly selling restricted chips to buyers who might divert them.",
+    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2D135336408.html"
    ],
    [
     "KOREA",
@@ -1225,68 +1207,61 @@
   ]
  },
  "forecast": {
-  "dir": "up",
+  "dir": "down",
   "date": "2026-12-03",
   "ref": 7401.26,
-  "basis": "The S&P perp is 7,404 at 1:13pm, back above the 7,401.26 close and the 7,400 put wall after a 0.6% opening loss, with chips +3.8%; narrow breadth and the 7,408 gamma flip right at spot are the case against."
+  "basis": "At 3:17pm the S&P perp is 7,396, under the 7,401.26 close after lower highs since 1:15pm, with Nvidia and megacaps weakening; the 7,400 pin and 7,390 put wall keep any miss small."
  },
  "daily": {
-  "asofTs": "2026-12-03T13:13:00-05:00",
-  "happened": "Since the 9:30am open the S&P perp rose 0.85% to 7,404 and the Nasdaq 100 perp 1.40% to 27,633, now +0.04% and +0.97% vs Wednesday's close (Hyperliquid, 1:13pm); Reuters had the S&P open −0.60% at 7,356.76. The chip index was +3.84% at 12:26pm (The Library), while only 4 of 11 sector ETFs are up (Unusual Whales).",
-  "cause": "Not established for the index. For chips, Motley Fool says Micron rose after a Goldman Sachs upgrade to Buy and as chip stocks rallied; TipRanks says stocks recovered as Wall Street assessed Nvidia's hearing.",
-  "causeSrc": "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/",
-  "since": "Since the 9:24am pre open brief the overnight loss reversed: the S&P perp went from −0.77% to +0.04% and the down call for today is dropped for an up call. New: ISM services 55.8 vs 54.5 with prices paid down to 68.5, and Huang's hearing, during which Nvidia cut its loss to about 1%. Confirmed: crypto weakness (bitcoin −12.9%) and the cybersecurity surge. The FDIC list loaded and shows no new failure.",
-  "expected": [
-   [
-    "ISM services PMI (Nov)",
-    "54.5",
-    "55.8; prices 68.5 from 73.0, employment 48.9, new orders 61.9",
-    "https://www.prnewswire.com/news%2Dreleases/services%2Dpmi%2Dat%2D55%2D8%2Dnovember%2D2026%2Dism%2Dservices%2Dpmi%2Dreport%2D302955892.html"
-   ]
-  ],
+  "asofTs": "2026-12-03T15:17:00-05:00",
+  "happened": "Since noon the S&P perp slipped 0.07% to 7,396 after a 7,386 low at 3pm and the Nasdaq 100 perp fell 0.20% to 27,603; vs Wednesday's close they are −0.07% and +0.86% (Hyperliquid, 3:17pm). Chips kept their gains (SMH perp +2.83%) while Nvidia lost 1.1% since noon and only 4 of 11 sector ETFs are up (Unusual Whales, 3:13pm).",
+  "cause": "Not established for the afternoon fade. For the session, Chip Dispatch says a call by US security agencies for faster quantum resistant encryption lifted chips and hit banks, and Yahoo ties the crypto and tech drop to fears AI could weaken encryption.",
+  "causeSrc": "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks",
+  "since": "Since the 1:20pm midday brief the S&P perp went from +0.04% to −0.07% vs the close, so the up call for today is switched to down. New: Yahoo's account that Huang acknowledged chips were smuggled into China, and the options call wall dropping to 7,400 from 7,430. Confirmed: chip strength, crypto weakness and a narrow tape. No data was released since; the FDIC list shows no new failure.",
+  "expected": [],
   "affected": [
    [
     "Memory (MU, SNDK, WDC)",
     "up",
-    "Perps +6.2%, +12.9%, +4.3% vs the close (Hyperliquid); Motley Fool cites a Goldman upgrade of Micron and a chip rally."
+    "Perps +6.3%, +13.6%, +3.3% vs the close at 3:17pm (Hyperliquid); Motley Fool cites a Goldman upgrade of Micron."
    ],
    [
-    "Chip equipment (LRCX, AMAT, ASML)",
+    "AMD and chip equipment (LRCX, AMAT, ASML)",
     "up",
-    "Perps +5.7%, +4.2%, +4.1% vs the close (Hyperliquid); the chip index +3.84% (The Library)."
+    "Perps +7.6%, +5.2%, +4.1%, +4.2% vs the close; Chip Dispatch cites the encryption call."
    ],
    [
     "Nvidia (NVDA)",
-    "mixed",
-    "−3.27% at 9:33am (Yahoo Finance), perp −1.06% at 1:13pm during Huang's hearing."
+    "down",
+    "Perp −1.45% vs the close and −1.1% since noon during and after Huang's hearing; no source gives a cause."
    ],
    [
-    "Cybersecurity (PANW, CRWD, NET)",
-    "up",
-    "Perps +16.2%, +15.7%, +16.3% vs the close; TipRanks cites expected security spending."
+    "Megacaps (META, MSFT, AMZN, AAPL)",
+    "down",
+    "Perps −2.7%, −1.9%, −1.5%, −1.4% vs the close; no source gives a cause."
+   ],
+   [
+    "Banks (XLF)",
+    "down",
+    "XLF −1.27% (Unusual Whales); Chip Dispatch ties bank weakness to cryptography concerns."
    ],
    [
     "Crypto stocks (MSTR, COIN)",
     "down",
-    "Perps −15.7% and −9.8% as bitcoin hit a two year low (TipRanks)."
-   ],
-   [
-    "Megacaps (META, MSFT, AAPL)",
-    "down",
-    "Perps −2.2%, −1.8%, −1.4% vs the close; no source gives a cause."
+    "Perps −15.7% and −9.8% as bitcoin hit a two year low (Yahoo)."
    ]
   ],
-  "priced": "SPXW prices ±0.19% for the rest of today and ±0.63% through Friday from spot at about 1:15pm (Unusual Whales). XTB put about 91% odds on a 25bp hike Dec 9 this morning.",
+  "priced": "SPXW prices ±0.12% for the rest of today and ±0.61% through Friday from spot at about 3:13pm (Unusual Whales). XTB put about 91% odds on a 25bp hike Dec 9 this morning.",
   "catalysts": [
+   [
+    "Thu 4:00pm",
+    "Close vs 7,401.26 with the 7,400 call wall and 7,390 put wall",
+    "Decides whether Thursday ends up or down after the chip led recovery."
+   ],
    [
     "Fri 8:30am",
     "November payrolls, 90K consensus vs 165K",
     "The last jobs report before the Dec 9 FOMC with a hike largely priced."
-   ],
-   [
-    "Thu 4:00pm",
-    "Close vs the 7,400 put wall and 7,430 call wall",
-    "Whether the chip led recovery holds above the 7,401.26 close."
    ],
    [
     "Wed Dec 9",
@@ -1294,33 +1269,39 @@
     "Rates and the next big AI chip guide."
    ]
   ],
-  "invalid": "A close back under the 7,400 vol put wall and the 7,401.26 reference would make the up call wrong; under the 7,357 open the 7,300 OI magnet is next."
+  "invalid": "A close above 7,410, clear of the 7,400 call wall and Wednesday's 7,401.26, would make the down call wrong; under 7,390 the 7,357 open is next."
  },
  "gaps": [],
  "internals": [
   [
    "SPDR sector ETFs up",
-   "4 of 11; XLK +1.99%, XLI +1.15%, XLB +1.14% best, XLC −1.53%, XLF −1.23% worst",
+   "4 of 11; XLK +1.82%, XLB +1.12%, XLI +0.99% best, XLC −1.84%, XLF −1.27%, XLE −1.04% worst",
    "Unusual Whales",
-   "2026-12-03T13:15:00-05:00"
+   "2026-12-03T15:13:00-05:00"
   ],
   [
    "Equal weight vs cap weight",
-   "RSP +0.08% vs SPY +0.09%",
+   "RSP +0.07% vs SPY −0.05%",
    "Unusual Whales",
-   "2026-12-03T13:15:00-05:00"
+   "2026-12-03T15:13:00-05:00"
   ],
   [
    "Russell 2000",
-   "IWM −0.15%",
+   "IWM −0.16%",
    "Unusual Whales",
-   "2026-12-03T13:15:00-05:00"
+   "2026-12-03T15:13:00-05:00"
+  ],
+  [
+   "Nasdaq 100",
+   "QQQ +0.91%",
+   "Unusual Whales",
+   "2026-12-03T15:13:00-05:00"
   ],
   [
    "SPY range",
-   "732.98 to 740.735, open 733.10, last 739.51",
+   "732.98 to 740.735, open 733.10, last 738.52",
    "Unusual Whales",
-   "2026-12-03T13:15:00-05:00"
+   "2026-12-03T15:13:00-05:00"
   ],
   [
    "Philadelphia chip index",
@@ -1329,16 +1310,10 @@
    "2026-12-03T12:26:00-05:00"
   ],
   [
-   "Nasdaq 100 vs Dow",
-   "QQQ +1.12% vs DIA −0.30%",
-   "TipRanks",
-   "2026-12-03T12:28:00-05:00"
-  ],
-  [
    "VIX",
-   "18.76, +2.1%",
-   "FatTail",
-   "2026-12-03T11:27:00-05:00"
+   "18.73, +1.9%",
+   "Yahoo Finance",
+   "2026-12-03T13:36:00-05:00"
   ],
   [
    "S&P stocks above 50 and 200 day",

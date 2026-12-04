@@ -1,144 +1,148 @@
 {
- "updated": "2026-12-04T07:22:00-05:00",
- "updatedLabel": "Fri 7:22am ET",
- "next": "9:12am",
- "kicker": "MORNING BRIEF · FRI DEC 4 · NASDAQ 100 FUTURES −1.8% · KOSPI −5.0% · OPENAI REVENUE REPORT · PAYROLLS 8:30AM",
- "headline": "AI stocks slide worldwide on a report that OpenAI's revenue stalled, and Nasdaq futures fall 1.8% into payrolls.",
- "lede": "The Wall Street Journal reported late Thursday that OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth quarter target (Reuters). The Kospi reversed from +2.98% to close −5.01% and Nasdaq 100 futures were −1.8% at 6:01am (CNBC via Kotak Neo); the S&P perp is 7,367, −0.47% since 4pm, with payrolls at 8:30am.",
+ "updated": "2026-12-04T09:27:00-05:00",
+ "updatedLabel": "Fri 9:27am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · FRI DEC 4 · PAYROLLS −6K · NVIDIA 10Q DELAY REPORT · S&P PERP 7,361",
+ "headline": "Payrolls fall 6,000 and a report that Nvidia will delay its 10Q erases the jobs bounce; the S&P perp is 7,361 into the open.",
+ "lede": "November payrolls fell 6,000 vs 86K expected, unemployment dipped to 4.0% and wages rose 0.2% (BLS, Dow Jones via StockAnalysis); the S&P perp rose from 7,361 to 7,382 by 8:45am, then gave it back. Semafor reported Nvidia is expected to delay its quarterly 10Q, and Nvidia was down 5.9% premarket at 9:07am (CoinDesk); a Dec 9 hike is still 92.6% priced (CME FedWatch via TokenPost).",
  "pills": [
   [
    "r",
-   "Nasdaq 100 perp −1.6% · S&P perp −0.5%"
+   "Payrolls −6K vs 86K · jobless 4.0%"
   ],
   [
    "r",
-   "Kospi −5.0% · Nikkei −2.7%"
+   "Nvidia perp −7.2% · 10Q delay report"
   ],
   [
    "r",
-   "SK hynix perp −8% · Nvidia −4.5%"
-  ],
-  [
-   "r",
-   "Oracle perp −6% · CoreWeave −7.6%"
+   "S&P perp 7,361 (−0.6%) · NDX perp −1.8%"
   ],
   [
    "a",
-   "Payrolls 8:30am · 86K expected"
+   "Dec 9 hike 92.6% priced"
+  ],
+  [
+   "g",
+   "10 year −3.5bp to 5.04%"
   ],
   [
    "b",
-   "FDIC list: no new failure"
+   "No new bank failure found"
   ]
  ],
  "drivers": [
   [
    "r",
-   "OPENAI REVENUE REPORT",
-   "WSJ: OpenAI ended November at about $50B annualized revenue, roughly flat for two months and nearly 20% below its internal Q4 target (Reuters, TradingKey). Reuters ties European tech weakness to it."
+   "JOBS CONTRACT",
+   "Payrolls −6,000 vs 86K expected; September and October revised down a combined 78,000; unemployment 4.0% vs 4.1% expected; hourly earnings +0.2% vs +0.3% (BLS, StockAnalysis)."
   ],
   [
    "r",
-   "ASIA CHIP ROUT",
-   "Kospi −5.01% to 5,241.55 after rising as much as 2.98%; Samsung −6.07%, SK hynix −6.28%, foreigners net sold 957.9B won (JoongAng). Nikkei −2.70%, SoftBank −7.04%, Kioxia −6.05% (TradingKey)."
+   "NVIDIA FILING",
+   "Semafor reported Nvidia is expected to delay its fiscal Q3 10Q; no reason given (CoinDesk, CryptoBriefing). Nvidia was −5.9% premarket at 9:07am (CoinDesk); its perp is 139.87, −7.2% since 4pm (Hyperliquid)."
   ],
   [
    "a",
-   "PAYROLLS, THEN A HIKE",
-   "November payrolls at 8:30am: 86K expected vs 165K, unemployment 4.1%, hourly earnings +0.3% (Dow Jones via Yahoo). CME FedWatch prices about 92% odds of a Dec 9 hike (Kotak Neo)."
+   "HIKE STILL PRICED",
+   "CME FedWatch showed 92.6% odds of a 25bp hike next week at 9:06am, 7.4% for a larger move and 0% for no change (TokenPost). The 10 year fell 3.5bp to 5.04% after the report (CoinDesk)."
   ],
   [
-   "a",
-   "S&P AT THE IMPLIED LOW",
-   "The S&P perp is 7,367, near the 7,361 low of Thursday's ±0.60% implied range and under the 7,390 put wall (Hyperliquid; Unusual Whales Thursday final)."
+   "r",
+   "AI TRADE UNDER PRESSURE",
+   "The WSJ OpenAI revenue report still weighs: SMH perp −5.2%, CoreWeave −9.1%, Oracle −6.2% since 4pm (Hyperliquid); Nasdaq 100 futures −1.7% at 9:07am (CoinDesk)."
   ]
  ],
  "picks": [
   [
-   "7:20am",
+   "9:20am",
    "FUT",
    "dn",
-   "Since 4pm: S&P perp 7,367 (−0.47%), Nasdaq 100 perp −1.61%, Nvidia −4.5%, AMD −5.0%, Micron −4.1%, Oracle −6.1%, CoreWeave −7.6%, SK hynix −8.1% (Hyperliquid). New."
+   "Since 4pm: S&P perp 7,361 (−0.56%), Nasdaq 100 perp −1.83%, Nvidia −7.2%, SMH −5.2%, CoreWeave −9.1%, Oracle −6.2%, Micron −5.5% (Hyperliquid). The 8:45am bounce to 7,382 has faded. New."
+  ],
+  [
+   "9:07am",
+   "AI",
+   "dn",
+   "Semafor: Nvidia is expected to delay its fiscal Q3 10Q; no reason given. Nvidia −5.9% premarket, Nasdaq 100 futures −1.7% (CoinDesk). New."
+  ],
+  [
+   "9:06am",
+   "FED",
+   "",
+   "CME FedWatch: 92.6% odds of a 25bp hike next week, 7.4% for a larger hike, 0% for no change (TokenPost). Little changed by payrolls."
+  ],
+  [
+   "8:40am",
+   "FUT",
+   "dn",
+   "After payrolls: Nasdaq 100 futures −1.41%, S&P 500 −0.41%, Dow +0.26% (TipRanks). New."
+  ],
+  [
+   "8:39am",
+   "MACRO",
+   "up",
+   "10 year yield −3.5bp to 5.04% after the jobs report (CoinDesk); yields fell across the curve (TokenPost). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "",
+   "Payrolls −6,000 vs 86K expected, September and October revised down 78,000 combined, unemployment 4.0% vs 4.1%, wages +0.2% vs +0.3% (BLS, StockAnalysis). New."
   ],
   [
    "6:01am",
    "FUT",
    "dn",
-   "CNBC: Nasdaq 100 futures −1.8%, S&P 500 futures −0.7%, Dow futures less than −0.1%. Premarket AMD −6.39%, Oracle −5.84%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% (Kotak Neo). New."
-  ],
-  [
-   "5:49am",
-   "EARN",
-   "up",
-   "SentinelOne more than +14% premarket after its Q3 beat; Amazon nearly −1.5% (Yahoo). Known."
+   "CNBC: Nasdaq 100 futures −1.8%, S&P 500 futures −0.7%, Dow futures less than −0.1%. Premarket AMD −6.39%, Oracle −5.84%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% (Kotak Neo). Known."
   ],
   [
    "3:00am",
    "AI",
    "dn",
-   "Stoxx 600 −0.25% to 654.91 and tech −1.24% at 0800 GMT on the OpenAI report; ASML −4.4% after saying it is revising its restructuring plan (Reuters). New."
+   "Stoxx 600 −0.25% to 654.91 and tech −1.24% at 0800 GMT on the OpenAI report; ASML −4.4% after saying it is revising its restructuring plan (Reuters). Known."
   ],
   [
    "1:30am",
    "ASIA",
    "dn",
-   "Kospi closes −5.01% at 5,241.55 after a 2.98% high, Samsung −6.07%, SK hynix −6.28% (JoongAng). Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2% (AP, TradingKey). New."
+   "Kospi closes −5.01% at 5,241.55 after a 2.98% high, Samsung −6.07%, SK hynix −6.28% (JoongAng). Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2% (AP, TradingKey). Known."
   ],
   [
    "1:30am",
    "ASIA",
    "dn",
-   "Nomura cut SK hynix's target to 3.8M won from 4.7M and Samsung's to 590,000 won from 670,000, keeping Buy, citing NAND price risk (TradingKey). New."
+   "Nomura cut SK hynix's target to 3.8M won from 4.7M and Samsung's to 590,000 won from 670,000, keeping Buy, citing NAND price risk (TradingKey). Known."
   ],
   [
    "1:30am",
    "MACRO",
    "dn",
-   "Gold −2.34% to $3,655.29 and silver −5.04% (TradingKey); the bitcoin perp is about 51,600, −1.8% since 4pm (Hyperliquid). New."
+   "Gold −2.34% to $3,655.29 and silver −5.04% (TradingKey); the bitcoin perp is about 51,600, −1.8% since 4pm (Hyperliquid). Known."
   ],
   [
    "9:43pm",
    "AI",
    "dn",
-   "WSJ: OpenAI's November annualized revenue about $50B, largely flat vs September and nearly 20% below its internal Q4 target. The Kospi turned negative at 11:43am Seoul (JoongAng, TradingKey). New."
-  ],
-  [
-   "7:10pm",
-   "EARN",
-   "dn",
-   "Veeva −8.7% after hours on a Q4 revenue guide flat with Q3 (JBizNews). Known."
-  ],
-  [
-   "6:01pm",
-   "EARN",
-   "dn",
-   "Guidewire −15% and UiPath −9% after hours on weak forecasts (Investing.com). Known."
-  ],
-  [
-   "4:00pm",
-   "FUT",
-   "",
-   "S&P 500 closed 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%), Dow 51,156.87 (−0.20%) (AP). Known."
-  ],
-  [
-   "4:00pm",
-   "AI",
-   "up",
-   "SMH closed 469.17, +3.02%; AMD +7.14%, Micron +5.78%, SanDisk +12.27%; Nvidia −0.76% (Unusual Whales). Known."
+   "WSJ: OpenAI's November annualized revenue about $50B, largely flat vs September and nearly 20% below its internal Q4 target. The Kospi turned negative at 11:43am Seoul (JoongAng, TradingKey). Known."
   ]
  ],
  "planTitle": "FRIDAY'S GAME PLAN",
  "means": [
-  "The S&P perp is <b>7,367</b>, under the <b>7,390</b> put wall and near the <b>7,361</b> low of Thursday's payrolls range.",
-  "The hit is in AI: Nasdaq 100 perp <b>−1.6%</b> vs S&P <b>−0.5%</b>; memory and OpenAI linked names lead lower.",
-  "Payrolls at <b>8:30am</b> (86K expected, 4.1%, wages <b>+0.3%</b>) decide whether the index holds <b>7,356.76</b>, Thursday's open.",
-  "A Dec 9 hike is about <b>92%</b> priced; a hot wage print adds a rates hit to the AI hit."
+  "The S&P perp is <b>7,361</b>, back at the <b>7,361</b> low of Thursday's implied range and under the <b>7,390</b> put wall.",
+  "Payrolls lifted the perp to <b>7,382</b> by 8:45am; the bounce faded as Nvidia fell to <b>−7.2%</b> since 4pm.",
+  "A weak jobs report did not move the Fed: a Dec 9 hike is <b>92.6%</b> priced, so rates offer little cushion.",
+  "Under Thursday's <b>7,356.76</b> open the index leaves the range, with the <b>7,300</b> OI magnet next."
  ],
  "calTitle": "TODAY AND NEXT · ET",
  "calendar": [
   [
    "Fri 8:30am",
-   "Jobs (Nov): payrolls 86K expected vs 165K, unemployment 4.1%, hourly earnings +0.3%"
+   "Jobs (Nov): payrolls −6K vs 86K expected (prior revised to 144K), unemployment 4.0% vs 4.1%, hourly earnings +0.2% vs +0.3%"
+  ],
+  [
+   "Fri 9:30am",
+   "US open after the OpenAI report and the Nvidia 10Q delay report"
   ],
   [
    "Fri 10:00am",
@@ -153,15 +157,11 @@
    "10 year note reopening"
   ],
   [
-   "Tue after close",
-   "Lululemon earnings"
-  ],
-  [
    "Wed Dec 9",
-   "FOMC decision, a 25bp hike about 92% priced; Broadcom earnings"
+   "FOMC decision, a 25bp hike 92.6% priced; Broadcom earnings"
   ]
  ],
- "impNote": "Morning readings: futures are CNBC at 6:01am ET via Kotak Neo; premarket stock moves are Kotak Neo (6:02am) and Yahoo (5:49am). Perp changes are Hyperliquid at 7:20am vs 4:00pm Thursday. Asia closes are JoongAng, AP and TradingKey; Europe is Reuters at 0800 GMT. Options levels, implied moves and skew are Unusual Whales final readings for Thursday; Unusual Whales was not available this run. VIX term structure rows are Wednesday's Cboe closes; no Thursday VIX close was sourced. No Friday 10 year yield was sourced.",
+ "impNote": "Pre open readings: perp changes are Hyperliquid at 9:20am vs 4:00pm Thursday and 7:00am today. Payrolls are the BLS release; consensus is Dow Jones via StockAnalysis (other calendars showed 80K to 93K). Futures after the report are TipRanks at 8:40am and CoinDesk at 9:07am; Fed odds are CME FedWatch at 9:06am via TokenPost; the 10 year is CoinDesk. Options levels, implied moves and skew are Unusual Whales final readings for Thursday, the last session. VIX rows are Wednesday's Cboe closes. The FDIC list did not load this run; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-03T16:00:00-05:00",
@@ -266,88 +266,89 @@
   "prevChg": -0.04
  },
  "anchor": {
-  "label": "Since 4pm close",
-  "ts": "2026-12-03T16:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-04T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7401.8,
-   "xyz:XYZ100": 27607.0,
-   "xyz:JP225": 61782.0,
-   "xyz:KR200": 871.39,
-   "xyz:NVDA": 150.72,
-   "xyz:AMD": 491.02,
-   "xyz:MU": 763.2,
-   "xyz:SNDK": 101.13,
-   "xyz:WDC": 329.76,
-   "xyz:AVGO": 344.29,
-   "xyz:TSM": 376.08,
-   "xyz:ASML": 1368.6,
-   "xyz:LRCX": 210.9,
-   "xyz:AMAT": 344.45,
-   "xyz:SMH": 469.0,
-   "xyz:SKHX": 1047.9,
-   "xyz:SMSN": 155.24,
-   "xyz:KIOXIA": 67.439,
-   "xyz:ORCL": 107.8,
-   "xyz:AAPL": 346.67,
-   "xyz:MSFT": 467.1,
-   "xyz:GOOGL": 291.75,
-   "xyz:AMZN": 258.82,
-   "xyz:META": 627.45,
-   "xyz:TSLA": 424.64,
-   "xyz:GOLD": 3742.2,
-   "xyz:SILVER": 46.047,
-   "xyz:BRENTOIL": 92.727,
-   "xyz:CL": 84.206,
-   "xyz:COPPER": 5.6898,
-   "xyz:JPY": 160.76,
-   "xyz:EUR": 1.0816,
-   "BTC": 52542.0,
-   "ETH": 1615.1,
-   "SOL": 68.304,
-   "xyz:HOOD": 73.303,
-   "xyz:INTC": 63.087,
-   "xyz:PLTR": 181.76,
-   "xyz:COIN": 97.451,
-   "xyz:MSTR": 71.072,
-   "xyz:CRCL": 45.635,
-   "xyz:NFLX": 59.766,
-   "xyz:COST": 1095.1,
-   "xyz:LLY": 1391.0,
-   "xyz:RIVN": 12.2,
-   "xyz:BABA": 87.453,
-   "xyz:CRWV": 54.599,
-   "xyz:GME": 25.448,
-   "xyz:HIMS": 15.375,
-   "xyz:DKNG": 17.848,
-   "xyz:LITE": 613.25,
-   "xyz:BX": 123.99,
-   "xyz:MRVL": 161.52,
-   "xyz:RKLB": 60.183,
-   "xyz:ZM": 90.75,
-   "xyz:EBAY": 106.89,
-   "xyz:ARM": 179.57,
-   "xyz:DELL": 376.29,
-   "xyz:IBM": 274.96,
-   "xyz:NOW": 87.44,
-   "xyz:NBIS": 114.85,
-   "xyz:NOK": 8.241,
-   "xyz:BE": 227.4,
-   "xyz:QCOM": 169.22,
-   "xyz:GEV": 843.8,
-   "xyz:IREN": 16.323,
-   "xyz:NET": 373.6,
-   "xyz:CRWD": 271.41,
-   "xyz:RDDT": 97.59,
-   "xyz:AAOI": 43.841,
-   "xyz:MRNA": 246.09,
-   "xyz:CVX": 212.93,
-   "xyz:UMC": 14.497,
-   "xyz:GLW": 119.66,
-   "xyz:TTWO": 229.46,
-   "xyz:ICE": 177.61,
-   "xyz:PANW": 461.53,
-   "xyz:SMCI": 25.905,
-   "xyz:RBLX": 57.125
+   "xyz:SP500": 7358.0,
+   "xyz:XYZ100": 27102.0,
+   "xyz:JP225": 60520.0,
+   "xyz:KR200": 821.2,
+   "xyz:NVDA": 144.2,
+   "xyz:AMD": 462.14,
+   "xyz:MU": 724.61,
+   "xyz:SNDK": 95.746,
+   "xyz:WDC": 312.22,
+   "xyz:AVGO": 330.31,
+   "xyz:TSM": 361.94,
+   "xyz:ASML": 1347.4,
+   "xyz:LRCX": 200.53,
+   "xyz:AMAT": 328.29,
+   "xyz:SMH": 449.15,
+   "xyz:SKHX": 957.63,
+   "xyz:SMSN": 144.89,
+   "xyz:KIOXIA": 68.034,
+   "xyz:ORCL": 100.82,
+   "xyz:AAPL": 347.72,
+   "xyz:MSFT": 456.66,
+   "xyz:GOOGL": 288.65,
+   "xyz:AMZN": 256.61,
+   "xyz:META": 623.64,
+   "xyz:TSLA": 416.97,
+   "xyz:GOLD": 3657.1,
+   "xyz:SILVER": 43.734,
+   "xyz:BRENTOIL": 90.445,
+   "xyz:CL": 82.236,
+   "xyz:COPPER": 5.5892,
+   "xyz:JPY": 160.99,
+   "xyz:EUR": 1.081,
+   "BTC": 51104.0,
+   "ETH": 1566.8,
+   "SOL": 66.631,
+   "xyz:HOOD": 71.97,
+   "xyz:INTC": 59.779,
+   "xyz:PLTR": 177.98,
+   "xyz:COIN": 96.099,
+   "xyz:MSTR": 70.094,
+   "xyz:CRCL": 45.078,
+   "xyz:NFLX": 59.987,
+   "xyz:COST": 1105.8,
+   "xyz:LLY": 1412.8,
+   "xyz:RIVN": 12.23,
+   "xyz:BABA": 85.977,
+   "xyz:CRWV": 50.102,
+   "xyz:GME": 25.307,
+   "xyz:HIMS": 15.138,
+   "xyz:DKNG": 17.855,
+   "xyz:LITE": 574.67,
+   "xyz:BX": 124.81,
+   "xyz:MRVL": 152.06,
+   "xyz:RKLB": 58.337,
+   "xyz:ZM": 90.132,
+   "xyz:EBAY": 107.94,
+   "xyz:ARM": 165.94,
+   "xyz:DELL": 359.09,
+   "xyz:IBM": 273.42,
+   "xyz:NOW": 87.505,
+   "xyz:NBIS": 105.77,
+   "xyz:NOK": 7.8607,
+   "xyz:BE": 213.06,
+   "xyz:QCOM": 162.97,
+   "xyz:GEV": 802.01,
+   "xyz:IREN": 15.36,
+   "xyz:NET": 361.97,
+   "xyz:CRWD": 268.25,
+   "xyz:RDDT": 95.451,
+   "xyz:AAOI": 41.193,
+   "xyz:MRNA": 243.38,
+   "xyz:CVX": 214.07,
+   "xyz:UMC": 13.696,
+   "xyz:GLW": 114.19,
+   "xyz:TTWO": 229.37,
+   "xyz:ICE": 177.3,
+   "xyz:PANW": 456.68,
+   "xyz:SMCI": 24.878,
+   "xyz:RBLX": 56.676,
+   "xyz:SNOW": 278.85
   }
  },
  "ladder": {
@@ -385,8 +386,8 @@
     1
    ]
   ],
-  "bullText": "Back above the 7,390 put wall, the S&P can retest Thursday's 7,405.98 close and the 7,407.77 OI gamma flip.",
-  "rangeText": "Between Thursday's 7,356.76 open and the 7,390 put wall the S&P sits at the low end of the ±0.60% payrolls range.",
+  "bullText": "Back above the 7,390 put wall, the S&P can retest Thursday's 7,405.98 close and the 7,407.77 OI gamma flip; the 8:45am high was 7,382.",
+  "rangeText": "The S&P perp at 7,361 sits on the low end of Thursday's ±0.60% range (7,361 to 7,451), between the 7,356.76 open and the 7,390 put wall.",
   "riskText": "Under 7,356.76 the S&P leaves the implied range; the 7,300 OI magnet is the next level in Thursday's options data."
  },
  "chart": {
@@ -394,8 +395,8 @@
   "start": "2026-12-03T16:00:00-05:00",
   "startLabel": "Thu 4pm",
   "marker": [
-   "2026-12-03T21:43:00-05:00",
-   "Kospi turns lower"
+   "2026-12-04T08:30:00-05:00",
+   "Payrolls −6K"
   ]
  },
  "opt": {
@@ -637,6 +638,50 @@
  "recapLabel": "Thu recap",
  "sources": [
   [
+   "BLS: Employment Situation, November 2026",
+   "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  ],
+  [
+   "StockAnalysis: US economy loses 6,000 jobs in November",
+   "https://stockanalysis.com/news/us%2Djobs%2Dreport%2Dnovember%2D2026/"
+  ],
+  [
+   "Unusual Whales: November payrolls fall below forecast",
+   "https://unusualwhales.com/news/november%2Djobs%2Dreport%2Dpayrolls%2Dfall%2Dbelow%2Dforecast%2D2026%2D12%2D04"
+  ],
+  [
+   "CoinDesk live: OpenAI report, jobs, Nvidia",
+   "https://www.coindesk.com/tech/2026/12/04/live%2Dnews%2Dbitcoin%2Dtests%2Dusd50%2D000%2Das%2Dopenai%2Drevenue%2Dreport%2Dsparks%2Dglobal%2Dtech%2Dselloff"
+  ],
+  [
+   "CryptoBriefing: Nvidia falls after Semafor 10Q report",
+   "https://cryptobriefing.com/nvidia%2Dshares%2Dfall%2D10q%2Dfiling%2Ddelay/"
+  ],
+  [
+   "TheReader: Nvidia slides 4% premarket",
+   "https://thereader.ai/news/market/double%2Dwhammy%2Dnvidia%2Dslides%2D4%2Dpremarket%2Don%2Dhuangs%2Dsenate%2Dhearing%2Dopenai%2Drevenue%2Dmiss%2D6b12bb0b355d02aa56f5dfb7"
+  ],
+  [
+   "Stocktwits: Nvidia's delayed 10Q, board and Huang",
+   "https://stocktwits.com/news%2Darticles/markets/equity/nvidia%2Ds%2Ddelayed%2D10%2Dq%2Ddraws%2Dmichael%2Dburry%2Ds%2Dattention%2Deven%2Das%2Dreport%2Dsays%2Dsome%2Dboard%2Dmembers%2Dwant%2Djensen%2Dhuang%2Dback/cNbXoFaR9ho"
+  ],
+  [
+   "TokenPost: CME FedWatch 92.6% December hike",
+   "https://www.tokenpost.com/news/investing/68597"
+  ],
+  [
+   "TokenPost: Treasury yields fall after payrolls",
+   "https://www.tokenpost.com/news/investing/68598"
+  ],
+  [
+   "TipRanks: Nasdaq futures fall after jobs report",
+   "https://www.tipranks.com/news/nasdaq%2Dfutures%2Dfall%2Don%2Dconcerns%2Dabout%2Dopenais%2Dq4%2Drevenue%2Dweakness%2Dand%2Da%2Ddismal%2Dnovember%2Djobs%2Dreport"
+  ],
+  [
+   "OPB (NPR): United Fidelity closure",
+   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
+  ],
+  [
    "Reuters via KFGO: European shares slip on tech weakness",
    "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
   ],
@@ -677,10 +722,6 @@
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "OPB (NPR): United Fidelity closure",
-   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
-  ],
-  [
    "JBizNews: SentinelOne jumps, Veeva slides after hours",
    "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
   ],
@@ -695,60 +736,60 @@
  ],
  "top3": [
   [
-   "OpenAI report hits the AI trade",
-   "The WSJ reported OpenAI ended November at about $50B in annualized revenue, nearly 20% below its internal Q4 target (Reuters). Nasdaq 100 futures were −1.8% at 6:01am, with AMD −6.39%, Oracle −5.84% and Nvidia −4.25% premarket (Kotak Neo)."
+   "Payrolls contract",
+   "Payrolls fell 6,000 vs 86K expected, with 78,000 in downward revisions and unemployment at 4.0% (BLS, StockAnalysis). The 10 year fell 3.5bp to 5.04% (CoinDesk), but a Dec 9 hike is still 92.6% priced (TokenPost)."
   ],
   [
-   "Asia's chip rally reverses",
-   "The Kospi rose as much as 2.98%, then closed −5.01% at 5,241.55; Samsung −6.07%, SK hynix −6.28% (JoongAng). The Nikkei fell 2.70% with SoftBank −7.04% (TradingKey)."
+   "Nvidia 10Q delay report",
+   "Semafor reported Nvidia is expected to delay its fiscal Q3 10Q, with no reason given (CoinDesk, CryptoBriefing). Nvidia was −5.9% premarket at 9:07am (CoinDesk); its perp is −7.2% since 4pm (Hyperliquid)."
   ],
   [
-   "Payrolls at 8:30am",
-   "86K expected vs 165K, unemployment 4.1%, wages +0.3% (Dow Jones via Yahoo), with a Dec 9 hike about 92% priced (Kotak Neo). Thursday's options priced ±0.60% for today, about 7,361 to 7,451 (Unusual Whales)."
+   "AI selloff into the open",
+   "The WSJ OpenAI revenue report still drives the tech hit: Nasdaq 100 futures −1.7% at 9:07am (CoinDesk), SMH perp −5.2%, CoreWeave −9.1% since 4pm (Hyperliquid). The S&P perp's 7,361 is the low end of the implied range."
   ]
  ],
  "risks": [
   [
-   "Fri 8:30am",
-   "Payrolls, 86K expected, the last jobs report before a Dec 9 hike priced at about 92%; a hot wage print would add a rates hit to the AI selloff."
+   "7,356.76",
+   "The S&P perp is 7,361; under Thursday's open and the 7,361 implied low the index leaves the range, with the 7,300 OI magnet next."
   ],
   [
-   "7,356.76",
-   "The S&P perp is 7,367; under Thursday's 7,356.76 open and the 7,361 implied low the index leaves the payrolls range, with the 7,300 OI magnet next."
+   "Nvidia",
+   "A filing delay at the largest chip name adds governance risk on top of the AI selloff; Nvidia's interim CEO is CFO Colette Kress and the board said it will not reinstate Jensen Huang (Stocktwits)."
+  ],
+  [
+   "Dec 9 FOMC",
+   "A hike is 92.6% priced even after a jobs contraction (TokenPost); a hike into a weakening labor market is the rates risk."
   ],
   [
    "AI funding",
-   "Oracle and CoreWeave perps are −6% and −7.6% since 4pm and SoftBank closed −7.04%: the market is testing names tied to OpenAI's spending (Hyperliquid, TradingKey)."
+   "Oracle and CoreWeave perps are −6.2% and −9.1% since 4pm after the OpenAI report (Hyperliquid)."
   ],
   [
    "Memory",
-   "SK hynix and Samsung perps are −8.1% and −6.2% since 4pm after Nomura target cuts citing NAND price risk (TradingKey)."
-  ],
-  [
-   "Crypto",
-   "The bitcoin perp is about 51,600, −1.8% since 4pm, near a two year low after Thursday's encryption warning (Hyperliquid, AP)."
+   "SK hynix and Samsung perps are −8.3% and about −6% since 4pm; Micron −5.5% (Hyperliquid)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Payrolls near the 86K consensus with wages at or under +0.3%, and the S&P reclaims the 7,390 put wall as chips stabilize.",
-   "confirm": "SMH back above 460, Nvidia above $148, the Nasdaq 100 perp loss under 1%.",
-   "risk": "More reporting on OpenAI's finances or AI spending cuts.",
+   "cond": "The soft jobs report and lower yields lift defensives and the S&P reclaims the 7,390 put wall as Nvidia stabilizes.",
+   "confirm": "S&P above the 7,382 post payrolls high, SMH back above 455, Nvidia above $145, 10 year under 5%.",
+   "risk": "Nvidia confirms a filing delay or OpenAI reporting widens.",
    "inval": "A close under 7,356.76, Thursday's open."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,356.76 and 7,390 while chips lag and defensive sectors steady the index.",
-   "confirm": "Equal weight RSP beats SPY, VIX under 20.",
-   "risk": "A hot wage print lifts January hike odds.",
+   "cond": "The S&P holds between 7,356.76 and 7,390 while chips lag and equal weight stocks hold.",
+   "confirm": "RSP beats SPY, VIX under 20, Nvidia losses contained near 7%.",
+   "risk": "A second leg lower in AI names after the open.",
    "inval": "A close above 7,405.98 or under 7,300."
   },
   {
    "n": "Bearish",
    "cond": "The AI selloff spreads to megacaps and the S&P breaks 7,356.76 toward the 7,300 OI magnet.",
-   "confirm": "SMH under 450, Nvidia under $144, Oracle and CoreWeave extend losses, VIX above 21.",
-   "risk": "A soft report that trims Dec 9 hike odds can spark a bounce.",
+   "confirm": "SMH under 440, Nvidia under $138, Oracle and CoreWeave extend losses, VIX above 21.",
+   "risk": "Falling yields and a weak jobs print that pull hike odds lower can spark a bounce.",
    "inval": "A close above 7,390."
   }
  ],
@@ -760,8 +801,8 @@
    3,
    "DATA",
    "86K, 4.1%, +0.3%",
-   "165K, 4.1%",
-   ""
+   "144K revised, 4.1%",
+   "−6K, 4.0%, +0.2%"
   ],
   [
    "2026-12-04",
@@ -845,12 +886,12 @@
   ]
  ],
  "priced": {
-  "asof": "Fri premarket",
-  "asofTs": "2026-12-04T06:01:00-05:00",
+  "asof": "Fri pre open",
+  "asofTs": "2026-12-04T09:06:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "CME FedWatch prices roughly 92% odds of a 25bp hike from the 3.75% to 4% range (Kotak Neo).",
+    "CME FedWatch at 9:06am, after payrolls: 92.6% odds of a 25bp hike, 7.4% for a larger hike, 0% for no change (TokenPost).",
     "exp"
    ],
    [
@@ -864,9 +905,9 @@
     "Nonfarm payrolls (Nov)",
     "Fri Dec 4 8:30am",
     "86K",
-    "165K",
-    "",
-    "Dow Jones consensus; unemployment 4.1% expected, hourly earnings +0.3% m/m (Yahoo)"
+    "144K (revised from 165K)",
+    "−6K",
+    "92K under Dow Jones consensus; unemployment 4.0% vs 4.1%, hourly earnings +0.2% vs +0.3%; Sep and Oct revised down 78K combined (BLS, StockAnalysis)"
    ],
    [
     "UMich sentiment prelim (Dec)",
@@ -910,7 +951,7 @@
   "other": [
    [
     "Friday",
-    "SPXW ±0.60% from the 7,405.98 close, about 7,361 to 7,451 (Unusual Whales, Thursday final); the S&P perp at 7,367 sits near the low end.",
+    "SPXW ±0.60% from the 7,405.98 close, about 7,361 to 7,451 (Unusual Whales, Thursday final); the S&P perp at 7,361 is at the low end.",
     "exp"
    ],
    [
@@ -920,17 +961,17 @@
    ],
    [
     "US futures",
-    "Nasdaq 100 −1.8%, S&P 500 −0.7%, Dow less than −0.1% at 6:01am (CNBC via Kotak Neo).",
+    "After payrolls Nasdaq 100 −1.41%, S&P 500 −0.41%, Dow +0.26% at 8:40am (TipRanks); Nasdaq 100 −1.7% at 9:07am (CoinDesk).",
+    "conf"
+   ],
+   [
+    "10 year yield",
+    "−3.5bp to 5.04% after the jobs report (CoinDesk).",
     "conf"
    ],
    [
     "Asia close",
-    "Kospi −5.01%, Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2%, ASX +0.4% (JoongAng, AP).",
-    "conf"
-   ],
-   [
-    "Gold and silver",
-    "Gold −2.34% to $3,655.29, silver −5.04% to $43.68 (TradingKey); the gold perp is −2.5% since 4pm (Hyperliquid).",
+    "Kospi −5.01%, Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2% (JoongAng, AP).",
     "conf"
    ]
   ]
@@ -938,56 +979,88 @@
  "qa": [
   [
    "Why are futures falling?",
-   "Reuters, Kotak Neo and JoongAng tie the tech selloff to a WSJ report that OpenAI is missing its internal Q4 revenue target. Nasdaq 100 futures were −1.8% at 6:01am vs −0.7% for the S&P.",
-   "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
+   "Reuters, Kotak Neo and JoongAng tie the tech selloff to a WSJ report that OpenAI is missing its internal Q4 revenue target. Nasdaq 100 futures were −1.7% at 9:07am (CoinDesk).",
+   "https://www.coindesk.com/tech/2026/12/04/live%2Dnews%2Dbitcoin%2Dtests%2Dusd50%2D000%2Das%2Dopenai%2Drevenue%2Dreport%2Dsparks%2Dglobal%2Dtech%2Dselloff"
   ],
   [
-   "What did the WSJ report?",
-   "OpenAI ended November at about $50B in annualized revenue, roughly flat for two months and nearly 20% below its internal Q4 target, per people familiar (Reuters, TradingKey). JoongAng adds that sales of its latest GPT model were sluggish.",
-   "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
+   "How bad was the jobs report?",
+   "Payrolls fell 6,000 vs 86K expected and September and October were revised down 78,000 combined. Unemployment dipped to 4.0% and wages rose 0.2%.",
+   "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  ],
+  [
+   "Did payrolls change the Fed call?",
+   "Barely: CME FedWatch showed 92.6% odds of a 25bp hike at 9:06am, 7.4% for a larger one and 0% for no change. Before the report it was about 92%.",
+   "https://www.tokenpost.com/news/investing/68597"
+  ],
+  [
+   "What happened to yields?",
+   "The 10 year fell 3.5bp to 5.04% after the report (CoinDesk). Yields fell across the curve (TokenPost).",
+   "https://www.tokenpost.com/news/investing/68598"
+  ],
+  [
+   "Why is Nvidia down 7%?",
+   "Semafor reported Nvidia is expected to delay its fiscal Q3 10Q, with no reason given (CryptoBriefing). It was already about 4% lower premarket on the OpenAI report.",
+   "https://cryptobriefing.com/nvidia%2Dshares%2Dfall%2D10q%2Dfiling%2Ddelay/"
+  ],
+  [
+   "Who runs Nvidia now?",
+   "Stocktwits reports CFO Colette Kress is interim CEO and the board said it will not reinstate Jensen Huang. Semafor reported a board faction wants him back.",
+   "https://stocktwits.com/news%2Darticles/markets/equity/nvidia%2Ds%2Ddelayed%2D10%2Dq%2Ddraws%2Dmichael%2Dburry%2Ds%2Dattention%2Deven%2Das%2Dreport%2Dsays%2Dsome%2Dboard%2Dmembers%2Dwant%2Djensen%2Dhuang%2Dback/cNbXoFaR9ho"
   ],
   [
    "Why did the Kospi reverse?",
-   "It opened +1.83%, rose as much as 2.98%, turned negative at 11:43am and closed −5.01%; JoongAng cites the OpenAI report and a Mirae Asset analyst cites profit taking after the rally. Foreigners net sold 957.9B won.",
+   "It rose as much as 2.98%, turned negative at 11:43am and closed −5.01%; JoongAng cites the OpenAI report and profit taking. Foreigners net sold 957.9B won.",
    "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
-  ],
-  [
-   "Is this about OpenAI alone?",
-   "TradingKey also cites Nomura's memory target cuts and Nvidia regulatory risk for Asia. Hana Securities warned against reading one company's problem as weaker demand across AI (Seoul Economic Daily).",
-   "https://www.tradingkey.com/analysis/stocks/more/262334729%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-  ],
-  [
-   "What is expected from payrolls?",
-   "86K jobs vs 165K in October, unemployment 4.1% and hourly earnings +0.3% (Dow Jones via Yahoo). It is the last jobs report before the Dec 9 FOMC.",
-   "https://finance.yahoo.com/markets/stocks/articles/stock%2Dfutures%2Dslide%2Dai%2Dfears%2D104930289.html"
-  ],
-  [
-   "What does the Fed price?",
-   "CME FedWatch prices roughly 92% odds of a 25bp hike on Dec 9 (Kotak Neo). Thursday's 181K claims supported higher for longer expectations (Reuters).",
-   "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
   ],
   [
    "What do options imply today?",
-   "Thursday's final SPXW pricing was ±0.60%, about 7,361 to 7,451, with the put wall at 7,390 (Unusual Whales). The S&P perp at 7,367 is already near the low end.",
+   "Thursday's final SPXW pricing was ±0.60%, about 7,361 to 7,451, with the put wall at 7,390 (Unusual Whales). The S&P perp at 7,361 is at the low end.",
    "https://unusualwhales.com/"
   ],
   [
-   "Why did ASML fall?",
-   "Reuters says ASML fell 4.4% after saying it is revising its restructuring plan and could cut fewer jobs than planned. European tech was −1.24% at 0800 GMT.",
-   "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
-  ],
-  [
-   "What changed since last night?",
-   "At 8:20pm the Kospi was +2.55% and memory perps were up 2% to 5%; now the Kospi closed −5.01% and SK hynix's perp is −8.1% since 4pm. The up call for today is reversed to down.",
-   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
+   "What changed since 7am?",
+   "Payrolls contracted and the S&P perp bounced to 7,382, then Nvidia fell further on the 10Q report and the bounce faded. The down call stands.",
+   "https://app.hyperliquid.xyz/trade"
   ],
   [
    "Any new bank failures?",
-   "No. The FDIC failed bank list's latest entry is still United Fidelity Bank, closed Nov 27 and acquired by First Citizens, the seventh failure this year (OPB).",
-   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
+   "None found in news searches; the latest known failure is United Fidelity Bank, closed Nov 27, the seventh this year (OPB). The FDIC list did not load this run.",
+   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
   ]
  ],
  "stories": [
+  {
+   "t": "9:07am",
+   "h": "Semafor: Nvidia expected to delay its 10Q",
+   "what": "Semafor reported Nvidia is expected to delay its fiscal Q3 10Q; no reason was given and no company comment is reported (CoinDesk, CryptoBriefing). CoinDesk says a further delay would pass the Dec 4 deadline; Nvidia said Tuesday it would file in the coming weeks (Stocktwits).",
+   "why": "Nvidia is the largest weight in chip indexes; a late filing adds governance uncertainty while CFO Colette Kress is interim CEO and the board says it will not reinstate Jensen Huang (Stocktwits).",
+   "assets": "NVDA, SMH, SOXX, AVGO, AMD, QQQ",
+   "impl": "bear",
+   "material": true,
+   "changes": "Adds a company specific risk to the largest chip name on top of the OpenAI hit; reinforces the down call.",
+   "read": "Unconfirmed by a filing: the report cites an expectation, not an SEC notice.",
+   "reacted": "Nvidia's perp was 143.95 at 8:29am and 139.87 at 9:20am, −7.2% since 4pm (Hyperliquid); it was already −4% premarket before the report (TheReader).",
+   "known": "new",
+   "confirm": "An SEC late filing notice, or Nvidia under $138 after the open.",
+   "invalid": "Nvidia files the 10Q or denies the report.",
+   "src": "https://cryptobriefing.com/nvidia%2Dshares%2Dfall%2D10q%2Dfiling%2Ddelay/"
+  },
+  {
+   "t": "8:30am",
+   "h": "Payrolls fall 6,000",
+   "what": "Payrolls −6,000 vs 86K expected; September revised to +3,000 from +60,000 and October to +144,000 from +165,000; unemployment 4.0% vs 4.1%; hourly earnings +0.2% vs +0.3%, +3.0% y/y (BLS, StockAnalysis).",
+   "why": "A contraction ahead of a Dec 9 hike priced at 92.6% raises the risk of tightening into a weakening labor market.",
+   "assets": "SPX, Treasuries, IWM, USD",
+   "impl": "mixed",
+   "material": true,
+   "changes": "Weaker growth, softer wages and lower yields, but hike odds barely moved, so it does not offset the AI selloff.",
+   "read": "The 10 year fell 3.5bp to 5.04% (CoinDesk); FedWatch 92.6% at 9:06am (TokenPost).",
+   "reacted": "The S&P perp rose from 7,361 at 8:29am to 7,382 at 8:45am, then fell back to 7,361 by 9:20am (Hyperliquid); SPY rose 0.32% in the minutes after the release (Unusual Whales).",
+   "known": "new",
+   "confirm": "Yields keep falling and small caps beat.",
+   "invalid": "Fed speakers push a larger hike.",
+   "src": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  },
   {
    "t": "Late Thu",
    "h": "WSJ: OpenAI misses its revenue target",
@@ -998,8 +1071,8 @@
    "material": true,
    "changes": "Changes positioning: it questions the return on AI spending, the driver of chip and memory earnings; it contradicts last night's up call.",
    "read": "Reuters says it adds to recent scrutiny of returns from heavy AI investments; Hana Securities cautions against extending one company's problem to all AI demand.",
-   "reacted": "The Kospi turned negative at 11:43am Seoul (9:43pm ET) and closed −5.01%; since 4pm the Nasdaq 100 perp is −1.61% and Nvidia −4.5% (JoongAng, Hyperliquid). Memory perps were higher before the report spread.",
-   "known": "new",
+   "reacted": "The Kospi turned negative at 11:43am Seoul (9:43pm ET) and closed −5.01%; since 4pm the Nasdaq 100 perp is −1.83% (Hyperliquid). Memory perps were higher before the report spread.",
+   "known": "known",
    "confirm": "Oracle and CoreWeave extend losses after the open; SMH under 450.",
    "invalid": "OpenAI or its partners dispute the figures and SMH regains 460.",
    "src": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
@@ -1014,45 +1087,15 @@
    "material": false,
    "read": "Nomura cut targets for SK hynix and Samsung citing NAND price risk, US regulatory threats and supply agreement assumptions (TradingKey).",
    "reacted": "SK hynix perp −8.1%, Samsung −6.2%, Micron −4.1%, SanDisk −4.3% since 4pm (Hyperliquid).",
-   "known": "new",
+   "known": "known",
    "confirm": "Micron and SanDisk open down more than 4%.",
    "invalid": "Kospi futures recover half the loss.",
    "src": "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
-  },
-  {
-   "t": "3:00am",
-   "h": "Europe's tech slips, ASML −4.4%",
-   "what": "The Stoxx 600 was −0.25% at 654.91 and tech −1.24% at 0800 GMT; ASML fell 4.4% after saying it is revising its restructuring plan and could cut fewer jobs than planned (Reuters).",
-   "why": "ASML is the main supplier of chip making tools; its move adds to pressure on SMH.",
-   "assets": "ASML, SMH, LRCX, AMAT",
-   "impl": "bear",
-   "material": false,
-   "read": "Reuters links European tech weakness to the OpenAI report; the Stoxx 600 is still on track for a weekly gain.",
-   "reacted": "ASML perp −1.7% since 4pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "Lam and Applied Materials open lower.",
-   "invalid": "ASML recovers to flat.",
-   "src": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
-  },
-  {
-   "t": "4:13pm",
-   "h": "Software guides split",
-   "what": "SentinelOne raised its FY2027 outlook and was up more than 14% premarket (Yahoo); Veeva fell 8.7% after hours on a flat Q4 guide (JBizNews).",
-   "why": "Guidance, not the quarter, set the reaction for software.",
-   "assets": "S, VEEV, GWRE, PATH",
-   "impl": "mixed",
-   "material": false,
-   "read": "A company specific split, not an index driver.",
-   "reacted": "SentinelOne about +13% by 7:10pm and more than +14% premarket (JBizNews, Yahoo).",
-   "known": "known",
-   "confirm": "Veeva holds its loss at the open.",
-   "invalid": "Losses halve before 10am.",
-   "src": "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
   }
  ],
  "semis": {
-  "asof": "Fri morning",
-  "asofTs": "2026-12-04T07:20:00-05:00",
+  "asof": "Fri pre open",
+  "asofTs": "2026-12-04T09:20:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1071,6 +1114,11 @@
    ]
   ],
   "notes": [
+   [
+    "EARNINGS",
+    "Semafor: Nvidia is expected to delay its fiscal Q3 10Q, no reason given; Nvidia −5.9% premarket at 9:07am (CoinDesk). Nvidia said Tuesday it would file in the coming weeks (Stocktwits).",
+    "https://www.coindesk.com/tech/2026/12/04/live%2Dnews%2Dbitcoin%2Dtests%2Dusd50%2D000%2Das%2Dopenai%2Drevenue%2Dreport%2Dsparks%2Dglobal%2Dtech%2Dselloff"
+   ],
    [
     "KOREA",
     "Kospi −5.01% to 5,241.55 after a 2.98% high; Samsung −6.07%, SK hynix −6.28%; foreigners net sold 957.9B won (JoongAng). Since 4pm the SK hynix perp is −8.1% and Samsung −6.2% (Hyperliquid).",
@@ -1098,13 +1146,8 @@
    ],
    [
     "DEMAND",
-    "Premarket: AMD −6.39%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% after Thursday's SMH +3.02% close (Kotak Neo, Unusual Whales).",
+    "Since 4pm: SMH perp −5.2%, Micron −5.5%, AMD −5.6%, Broadcom −4.8% (Hyperliquid), after Thursday's SMH +3.02% close (Unusual Whales). Earlier premarket: AMD −6.39%, Micron −4.55% (Kotak Neo).",
     "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
-   ],
-   [
-    "EXPORT",
-    "Huang told Senate Banking that computers are being smuggled with Nvidia chips in them (Yahoo); TradingKey cites Nvidia regulatory risk in Asia's selloff.",
-    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
    ]
   ]
  },
@@ -1112,53 +1155,72 @@
   "dir": "down",
   "date": "2026-12-04",
   "ref": 7405.98,
-  "basis": "The S&P perp is 7,367, 0.5% under Thursday's close, with Nasdaq 100 futures −1.8% and the Kospi −5% on the OpenAI revenue report; a soft payrolls print that trims hike odds is the case against."
+  "basis": "The S&P perp is 7,361, 0.6% under Thursday's close, with Nvidia −7% on the 10Q delay report and Nasdaq 100 futures −1.7%; the weak jobs report and lower yields are the case against."
  },
  "daily": {
-  "asofTs": "2026-12-04T07:20:00-05:00",
-  "happened": "Since the 4pm close the S&P perp is 7,367 (−0.47%) and the Nasdaq 100 perp −1.61%, with Nvidia −4.5%, Oracle −6.1% and SK hynix −8.1% (Hyperliquid); CNBC had Nasdaq 100 futures −1.8% and S&P 500 futures −0.7% at 6:01am. The Kospi closed −5.01% after a 2.98% gain and the Nikkei −2.70%.",
-  "cause": "Reuters, Kotak Neo and JoongAng attribute the tech selloff to a WSJ report that OpenAI ended November at about $50B in annualized revenue, nearly 20% below its internal Q4 target. TradingKey adds Nomura's memory target cuts for Asia.",
-  "causeSrc": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/",
-  "since": "This reverses last night's brief: the Kospi, +2.55% at 8:20pm, closed −5.01%, memory perps that were up 2% to 5% are down 4% to 8%, and the up call for today is now down. Confirmed: payrolls at 8:30am (consensus now 86K) and about 92% Dec 9 hike odds. No data was released overnight. The FDIC list shows no failure since United Fidelity on Nov 27. Options levels were not refreshed.",
-  "expected": [],
-  "affected": [
+  "asofTs": "2026-12-04T09:20:00-05:00",
+  "happened": "Since 7:00am the S&P perp is flat at 7,361 (7,401.80 at 4pm, −0.56%): it rose to 7,382 by 8:45am after payrolls, then fell back as Nvidia slid; the Nasdaq 100 perp is −1.83% since 4pm and Nvidia −7.2% (Hyperliquid). Nasdaq 100 futures were −1.7% at 9:07am (CoinDesk).",
+  "cause": "CoinDesk and CryptoBriefing tie Nvidia's added losses to a Semafor report that it is expected to delay its 10Q; Reuters and Kotak Neo tie the wider tech selloff to the WSJ OpenAI revenue report. No source explains the fade of the S&P's post payrolls bounce.",
+  "causeSrc": "https://cryptobriefing.com/nvidia%2Dshares%2Dfall%2D10q%2Dfiling%2Ddelay/",
+  "since": "New since 7:22am: payrolls fell 6,000 vs 86K expected with 78,000 in downward revisions, and the Semafor Nvidia 10Q report. Confirmed: the tech selloff and the down call; Dec 9 hike odds barely moved (92.6% vs about 92%). Reversed: the post payrolls bounce faded. The FDIC list did not load; news searches show no failure since United Fidelity on Nov 27.",
+  "expected": [
    [
-    "AI chips (NVDA, AMD, AVGO, MU)",
-    "down",
-    "Premarket AMD −6.39%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% (Kotak Neo) after the OpenAI report."
+    "Nonfarm payrolls (Nov)",
+    "86K",
+    "−6K",
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
    ],
    [
-    "Memory in Asia (SK hynix, Samsung, Kioxia)",
-    "down",
-    "Closes −6.28%, −6.07%, −6.05% (JoongAng, TradingKey); Nomura cut targets."
+    "Unemployment rate (Nov)",
+    "4.1%",
+    "4.0%",
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
    ],
    [
-    "OpenAI linked (ORCL, CRWV, SoftBank)",
-    "down",
-    "Oracle −5.84% premarket (Kotak Neo), CoreWeave perp −7.6% (Hyperliquid), SoftBank −7.04% (TradingKey)."
-   ],
-   [
-    "SentinelOne (S)",
-    "up",
-    "More than +14% premarket after its Q3 beat and raised outlook (Yahoo)."
-   ],
-   [
-    "Gold and silver",
-    "down",
-    "Gold −2.34%, silver −5.04% (TradingKey); no source gives a cause."
+    "Average hourly earnings (Nov, m/m)",
+    "+0.3%",
+    "+0.2%",
+    "https://stockanalysis.com/news/us%2Djobs%2Dreport%2Dnovember%2D2026/"
    ]
   ],
-  "priced": "Thursday's final SPXW pricing is ±0.60% for today from the 7,405.98 close, about 7,361 to 7,451, and ±1.21% through the Dec 9 FOMC (Unusual Whales); the S&P perp at 7,367 is near the low end. CME FedWatch prices roughly 92% odds of a 25bp hike on Dec 9 (Kotak Neo).",
-  "catalysts": [
+  "affected": [
    [
-    "Fri 8:30am",
-    "November payrolls, 86K expected vs 165K, unemployment 4.1%, wages +0.3%",
-    "The last jobs report before a Dec 9 hike priced at about 92%."
+    "Nvidia (NVDA)",
+    "down",
+    "−5.9% premarket at 9:07am after the Semafor 10Q report (CoinDesk); perp −7.2% since 4pm (Hyperliquid)."
    ],
    [
+    "AI chips and memory (SMH, MU, AMD, AVGO)",
+    "down",
+    "SMH perp −5.2%, Micron −5.5%, AMD −5.6%, Broadcom −4.8% since 4pm (Hyperliquid) after the OpenAI report."
+   ],
+   [
+    "OpenAI linked (ORCL, CRWV)",
+    "down",
+    "Oracle −6.2%, CoreWeave −9.1% since 4pm (Hyperliquid); TipRanks ties both to the WSJ report."
+   ],
+   [
+    "Treasuries",
+    "up",
+    "10 year yield −3.5bp to 5.04% after the jobs report (CoinDesk)."
+   ],
+   [
+    "Apple and Meta",
+    "up",
+    "Perps +0.7% each since 4pm (Hyperliquid); no source gives a cause."
+   ]
+  ],
+  "priced": "Thursday's final SPXW pricing is ±0.60% for today from the 7,405.98 close, about 7,361 to 7,451 (Unusual Whales); the S&P perp at 7,361 is at the low end. CME FedWatch prices 92.6% odds of a 25bp hike next week after payrolls (TokenPost).",
+  "catalysts": [
+   [
     "Fri 9:30am",
-    "US open after the OpenAI report",
-    "Whether Oracle, CoreWeave and memory names extend premarket losses."
+    "US open after the OpenAI and Nvidia reports",
+    "Whether Nvidia and the AI complex extend premarket losses."
+   ],
+   [
+    "Fri 10:00am",
+    "UMich sentiment prelim (Dec), 53.0 expected",
+    "Inflation expectations matter with a hike 92.6% priced."
    ],
    [
     "Wed Dec 9",
@@ -1166,7 +1228,7 @@
     "Rates and the next large AI chip guide."
    ]
   ],
-  "invalid": "A close above Thursday's 7,405.98 would make the down call wrong; a reclaim of the 7,390 put wall after payrolls would weaken it."
+  "invalid": "A close above Thursday's 7,405.98 would make the down call wrong; a reclaim of the 7,390 put wall would weaken it."
  },
  "gaps": [],
  "internals": [

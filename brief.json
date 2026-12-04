@@ -1,156 +1,144 @@
 {
- "updated": "2026-12-03T20:20:00-05:00",
- "updatedLabel": "Thu 8:20pm ET",
- "next": "7:12am",
- "kicker": "EVENING BRIEF · THU DEC 3 · S&P FUTURES +0.04% · SENTINELONE +13% AFTER HOURS · VEEVA −8.7% · KOSPI +2.6% · PAYROLLS 8:30AM",
- "headline": "S&P futures hold flat into payrolls as software splits after hours and the Kospi jumps 2.6% early Friday.",
- "lede": "S&P 500 futures were +0.04% and Nasdaq 100 futures +0.1% Thursday night (Wise Voter, citing CNBC) and the S&P perp is 7,396, −0.07% from 4pm. SentinelOne rose about 13% after hours on a raised outlook while Veeva fell 8.7% and Guidewire 15% on guidance (JBizNews, Investing.com); the Kospi was +2.55% and the Nikkei +0.72% at 9:47am Friday local time (JBizNews).",
+ "updated": "2026-12-04T07:22:00-05:00",
+ "updatedLabel": "Fri 7:22am ET",
+ "next": "9:12am",
+ "kicker": "MORNING BRIEF · FRI DEC 4 · NASDAQ 100 FUTURES −1.8% · KOSPI −5.0% · OPENAI REVENUE REPORT · PAYROLLS 8:30AM",
+ "headline": "AI stocks slide worldwide on a report that OpenAI's revenue stalled, and Nasdaq futures fall 1.8% into payrolls.",
+ "lede": "The Wall Street Journal reported late Thursday that OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth quarter target (Reuters). The Kospi reversed from +2.98% to close −5.01% and Nasdaq 100 futures were −1.8% at 6:01am (CNBC via Kotak Neo); the S&P perp is 7,367, −0.47% since 4pm, with payrolls at 8:30am.",
  "pills": [
   [
-   "g",
-   "Kospi +2.55% · Nikkei +0.72% early"
-  ],
-  [
-   "g",
-   "SentinelOne +13% after hours"
+   "r",
+   "Nasdaq 100 perp −1.6% · S&P perp −0.5%"
   ],
   [
    "r",
-   "Veeva −8.7% · Guidewire −15% · UiPath −9%"
+   "Kospi −5.0% · Nikkei −2.7%"
   ],
   [
-   "b",
-   "S&P perp 7,396 · −0.07% since 4pm"
+   "r",
+   "SK hynix perp −8% · Nvidia −4.5%"
   ],
   [
-   "g",
-   "SanDisk perp +4.8% · SK hynix +2.7%"
+   "r",
+   "Oracle perp −6% · CoreWeave −7.6%"
   ],
   [
    "a",
-   "Payrolls 8:30am · ±0.60% implied"
+   "Payrolls 8:30am · 86K expected"
+  ],
+  [
+   "b",
+   "FDIC list: no new failure"
   ]
  ],
  "drivers": [
   [
-   "g",
-   "ASIA AND MEMORY",
-   "Kospi +2.55% to 5,658.90 and Kospi 200 +3.04% at 9:47am Seoul; Nikkei +0.72% to 62,053.98 (JBizNews). Since 4pm the SanDisk perp is +4.8%, Kioxia +4.1%, SK hynix +2.7%, Samsung +2.5%, Micron +2.3% (Hyperliquid)."
-  ],
-  [
-   "a",
-   "SOFTWARE GUIDES SPLIT",
-   "SentinelOne about +13% after hours on a raised FY2027 outlook and a $300M buyback; Veeva −8.7% on a Q4 revenue guide flat with Q3 (JBizNews). Guidewire −15% and UiPath −9% on weak forecasts (Investing.com)."
-  ],
-  [
-   "a",
-   "INDEX PINNED NEAR 7,400",
-   "Final Unusual Whales levels: OI gamma flip 7,407.77, OI and flow put wall 7,390, flow call wall 7,405, flow magnet and Dec max pain 7,400. The S&P closed at 7,405.98 (Cboe via JBizNews)."
+   "r",
+   "OPENAI REVENUE REPORT",
+   "WSJ: OpenAI ended November at about $50B annualized revenue, roughly flat for two months and nearly 20% below its internal Q4 target (Reuters, TradingKey). Reuters ties European tech weakness to it."
   ],
   [
    "r",
+   "ASIA CHIP ROUT",
+   "Kospi −5.01% to 5,241.55 after rising as much as 2.98%; Samsung −6.07%, SK hynix −6.28%, foreigners net sold 957.9B won (JoongAng). Nikkei −2.70%, SoftBank −7.04%, Kioxia −6.05% (TradingKey)."
+  ],
+  [
+   "a",
    "PAYROLLS, THEN A HIKE",
-   "November payrolls at 8:30am Friday, 85K to 86K expected (FactSet via CNBC; Wise Voter) vs 165K; fed funds futures price about 92% odds of a quarter point hike on Dec 9 (Wise Voter)."
+   "November payrolls at 8:30am: 86K expected vs 165K, unemployment 4.1%, hourly earnings +0.3% (Dow Jones via Yahoo). CME FedWatch prices about 92% odds of a Dec 9 hike (Kotak Neo)."
+  ],
+  [
+   "a",
+   "S&P AT THE IMPLIED LOW",
+   "The S&P perp is 7,367, near the 7,361 low of Thursday's ±0.60% implied range and under the 7,390 put wall (Hyperliquid; Unusual Whales Thursday final)."
   ]
  ],
  "picks": [
   [
-   "8:00pm",
-   "ASIA",
+   "7:20am",
+   "FUT",
+   "dn",
+   "Since 4pm: S&P perp 7,367 (−0.47%), Nasdaq 100 perp −1.61%, Nvidia −4.5%, AMD −5.0%, Micron −4.1%, Oracle −6.1%, CoreWeave −7.6%, SK hynix −8.1% (Hyperliquid). New."
+  ],
+  [
+   "6:01am",
+   "FUT",
+   "dn",
+   "CNBC: Nasdaq 100 futures −1.8%, S&P 500 futures −0.7%, Dow futures less than −0.1%. Premarket AMD −6.39%, Oracle −5.84%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% (Kotak Neo). New."
+  ],
+  [
+   "5:49am",
+   "EARN",
    "up",
-   "Kospi +2.55% at 5,658.90 and Nikkei +0.72% at 62,053.98 at 9:47am Friday local; the Kospi opened +1.83% at 5,619.51 (JBizNews, Seoul Economic Daily). New."
+   "SentinelOne more than +14% premarket after its Q3 beat; Amazon nearly −1.5% (Yahoo). Known."
+  ],
+  [
+   "3:00am",
+   "AI",
+   "dn",
+   "Stoxx 600 −0.25% to 654.91 and tech −1.24% at 0800 GMT on the OpenAI report; ASML −4.4% after saying it is revising its restructuring plan (Reuters). New."
+  ],
+  [
+   "1:30am",
+   "ASIA",
+   "dn",
+   "Kospi closes −5.01% at 5,241.55 after a 2.98% high, Samsung −6.07%, SK hynix −6.28% (JoongAng). Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2% (AP, TradingKey). New."
+  ],
+  [
+   "1:30am",
+   "ASIA",
+   "dn",
+   "Nomura cut SK hynix's target to 3.8M won from 4.7M and Samsung's to 590,000 won from 670,000, keeping Buy, citing NAND price risk (TradingKey). New."
+  ],
+  [
+   "1:30am",
+   "MACRO",
+   "dn",
+   "Gold −2.34% to $3,655.29 and silver −5.04% (TradingKey); the bitcoin perp is about 51,600, −1.8% since 4pm (Hyperliquid). New."
+  ],
+  [
+   "9:43pm",
+   "AI",
+   "dn",
+   "WSJ: OpenAI's November annualized revenue about $50B, largely flat vs September and nearly 20% below its internal Q4 target. The Kospi turned negative at 11:43am Seoul (JoongAng, TradingKey). New."
   ],
   [
    "7:10pm",
    "EARN",
    "dn",
-   "Veeva −8.7% after hours: Q3 adjusted EPS $2.40 vs $2.34, but a Q4 revenue guide of $950M to $953M, flat with Q3 (JBizNews). New."
-  ],
-  [
-   "6:41pm",
-   "FUT",
-   "",
-   "S&P 500 futures +0.04%, Nasdaq 100 futures +0.1%, Dow futures near flat; fed funds futures price about 92% odds of a Dec 9 hike (Wise Voter, citing CNBC). New."
+   "Veeva −8.7% after hours on a Q4 revenue guide flat with Q3 (JBizNews). Known."
   ],
   [
    "6:01pm",
    "EARN",
    "dn",
-   "Guidewire −15% after hours on a weak revenue forecast, UiPath −9% on weak Q4 guidance, DocuSign +3% on a beat, Ulta +1% (Investing.com via News Minimalist). New."
-  ],
-  [
-   "4:13pm",
-   "EARN",
-   "up",
-   "SentinelOne: Q3 revenue $314.7M, +22%, adjusted EPS $0.11 vs $0.09, a raised FY2027 outlook and a $300M buyback; shares about +13% after hours by 7:10pm (JBizNews). New."
+   "Guidewire −15% and UiPath −9% after hours on weak forecasts (Investing.com). Known."
   ],
   [
    "4:00pm",
    "FUT",
    "",
-   "S&P 500 closes 7,405.98, +4.72 (+0.06%); Nasdaq 24,773.02, +0.34%; Dow 51,156.87, −0.20%; Russell 2000 2,778.70, −0.09% (AP). New."
+   "S&P 500 closed 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%), Dow 51,156.87 (−0.20%) (AP). Known."
   ],
   [
    "4:00pm",
    "AI",
    "up",
-   "SMH closes 469.17, +3.02%; AMD +7.14%, Micron +5.78%, SanDisk +12.27%, Lam +5.94%; Nvidia $150.57, −0.76% (Unusual Whales). New."
-  ],
-  [
-   "4:00pm",
-   "AI",
-   "",
-   "Cybersecurity and quantum stocks closed higher (Palo Alto +14.17%, CrowdStrike +13.53%) and bitcoin stocks lower (Strategy −15.49%, Coinbase −9.92%) after the NSA advisory (Stock Titan). New."
-  ],
-  [
-   "4:00pm",
-   "FUT",
-   "",
-   "6 of 11 sector ETFs up: XLK +1.84% and XLB +1.24% best, XLC −1.75%, XLE −1.27%, XLF −1.07% worst; RSP +0.15% vs SPY +0.04% (Unusual Whales). New."
-  ],
-  [
-   "3:37pm",
-   "OIL",
-   "dn",
-   "Yahoo: WTI January $84.27, −3.13%; gold $3,774.40, +2.58%; 10 year 5.08%. The Brent perp was −3.1% at 4pm (Hyperliquid). New."
-  ],
-  [
-   "1:36pm",
-   "AI",
-   "dn",
-   "Yahoo: Huang acknowledged computers are being smuggled with Nvidia chips in them and committed to stopping smuggling. Known."
-  ],
-  [
-   "12:04pm",
-   "EARN",
-   "dn",
-   "AP: Salesforce −8.1% on a profit forecast below expectations; Hormel −14.3% on a weak outlook. Known."
-  ],
-  [
-   "11:44am",
-   "AI",
-   "dn",
-   "Yahoo: bitcoin fell below $51,000, a two year low, on fears AI could weaken encryption. Known."
-  ],
-  [
-   "10:00am",
-   "MACRO",
-   "up",
-   "ISM services 55.8 vs 54.5 expected; prices 68.5 from 73.0 (ISM). Known."
+   "SMH closed 469.17, +3.02%; AMD +7.14%, Micron +5.78%, SanDisk +12.27%; Nvidia −0.76% (Unusual Whales). Known."
   ]
  ],
- "planTitle": "TOMORROW'S GAME PLAN",
+ "planTitle": "FRIDAY'S GAME PLAN",
  "means": [
-  "The S&P perp is <b>7,396</b>, just under the <b>7,405.98</b> close, between the <b>7,390</b> put wall and the <b>7,407.77</b> OI gamma flip.",
-  "Payrolls at <b>8:30am</b> (85K to 86K expected vs 165K) carry a <b>±0.60%</b> implied move, about <b>7,361 to 7,451</b>.",
-  "Asia extends the chip bid: Kospi <b>+2.55%</b>, memory perps up <b>2% to 5%</b> since 4pm, while software guides split.",
-  "A Dec 9 hike is about <b>92%</b> priced; a hot report that lifts January odds is the main risk to the up call."
+  "The S&P perp is <b>7,367</b>, under the <b>7,390</b> put wall and near the <b>7,361</b> low of Thursday's payrolls range.",
+  "The hit is in AI: Nasdaq 100 perp <b>−1.6%</b> vs S&P <b>−0.5%</b>; memory and OpenAI linked names lead lower.",
+  "Payrolls at <b>8:30am</b> (86K expected, 4.1%, wages <b>+0.3%</b>) decide whether the index holds <b>7,356.76</b>, Thursday's open.",
+  "A Dec 9 hike is about <b>92%</b> priced; a hot wage print adds a rates hit to the AI hit."
  ],
- "calTitle": "TOMORROW AND NEXT · ET",
+ "calTitle": "TODAY AND NEXT · ET",
  "calendar": [
   [
    "Fri 8:30am",
-   "Jobs (Nov): payrolls 85K to 86K expected vs 165K prior, unemployment 4.1%"
+   "Jobs (Nov): payrolls 86K expected vs 165K, unemployment 4.1%, hourly earnings +0.3%"
   ],
   [
    "Fri 10:00am",
@@ -170,10 +158,10 @@
   ],
   [
    "Wed Dec 9",
-   "FOMC decision, a 25bp hike largely priced; Broadcom earnings"
+   "FOMC decision, a 25bp hike about 92% priced; Broadcom earnings"
   ]
  ],
- "impNote": "Evening readings: futures are Wise Voter citing CNBC at about 6:41pm; after hours moves are JBizNews (7:10pm) and Investing.com via News Minimalist (6:01pm); Asia is JBizNews at 9:47am local (7:47pm ET). Perp changes are Hyperliquid at 8:19pm vs 4:00pm. Index closes are AP and Cboe; stock and ETF closes are Unusual Whales daily rows. Options levels are Unusual Whales final readings for Dec 3; implied moves and skew are from the close. VIX term structure index rows are Wednesday's Cboe closes; no Thursday VIX close was found. No Nasdaq 100 close was sourced.",
+ "impNote": "Morning readings: futures are CNBC at 6:01am ET via Kotak Neo; premarket stock moves are Kotak Neo (6:02am) and Yahoo (5:49am). Perp changes are Hyperliquid at 7:20am vs 4:00pm Thursday. Asia closes are JoongAng, AP and TradingKey; Europe is Reuters at 0800 GMT. Options levels, implied moves and skew are Unusual Whales final readings for Thursday; Unusual Whales was not available this run. VIX term structure rows are Wednesday's Cboe closes; no Thursday VIX close was sourced. No Friday 10 year yield was sourced.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-03T16:00:00-05:00",
@@ -363,51 +351,51 @@
   }
  },
  "ladder": {
-  "bull": 7410,
-  "floor": 7390,
+  "bull": 7390,
+  "floor": 7356.76,
   "marks": [
    [
-    7356.76,
-    "Thu open 7,357",
+    7300,
+    "OI magnet 7,300",
     0
    ],
    [
-    7361,
-    "Fri implied low 7,361",
+    7356.76,
+    "Thu open 7,357",
     1
+   ],
+   [
+    7361,
+    "Implied low 7,361",
+    0
    ],
    [
     7390,
     "Put wall 7,390",
-    0
-   ],
-   [
-    7400,
-    "Magnet 7,400",
     1
    ],
    [
-    7407.77,
-    "OI flip 7,408",
+    7405.98,
+    "Thu close 7,406",
     0
    ],
    [
     7451,
-    "Fri implied high 7,451",
+    "Implied high 7,451",
     1
    ]
   ],
-  "bullText": "Above 7,410, past the 7,405 flow call wall and the 7,407.77 OI gamma flip, the S&P leaves the 7,400 pin and the 7,451 implied high for payrolls day is next.",
-  "rangeText": "Between the 7,390 OI and flow put wall and 7,410 the 7,400 magnet and Dec max pain can hold the S&P near Thursday's 7,405.98 close.",
-  "riskText": "Under 7,390 the S&P loses the put wall; Thursday's 7,356.76 open and the 7,361 implied low are next."
+  "bullText": "Back above the 7,390 put wall, the S&P can retest Thursday's 7,405.98 close and the 7,407.77 OI gamma flip.",
+  "rangeText": "Between Thursday's 7,356.76 open and the 7,390 put wall the S&P sits at the low end of the ±0.60% payrolls range.",
+  "riskText": "Under 7,356.76 the S&P leaves the implied range; the 7,300 OI magnet is the next level in Thursday's options data."
  },
  "chart": {
   "title": "PATH · SINCE THU 4PM CLOSE",
   "start": "2026-12-03T16:00:00-05:00",
   "startLabel": "Thu 4pm",
   "marker": [
-   "2026-12-03T19:00:00-05:00",
-   "Kospi opens +1.8%"
+   "2026-12-03T21:43:00-05:00",
+   "Kospi turns lower"
   ]
  },
  "opt": {
@@ -649,169 +637,129 @@
  "recapLabel": "Thu recap",
  "sources": [
   [
-   "JBizNews: SentinelOne jumps, Veeva slides after hours",
-   "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
+   "Reuters via KFGO: European shares slip on tech weakness",
+   "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
   ],
   [
-   "JBizNews: Kospi jumps, Nikkei crosses 62,000 early Friday",
-   "https://jbiznews.com/kospi%2Djumps%2Dmore%2Dthan%2D2%2D5%2Dnikkei%2Dcrosses%2D62000%2Din%2Dearly%2Dfriday%2Dtrading%2Dafter%2Dthe%2Ddows%2Dseven%2Dsession%2Dwinning%2Dstreak%2Dends/"
+   "Kotak Neo (CNBC): Nasdaq futures fall 1.8% on OpenAI concerns",
+   "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
   ],
   [
-   "Seoul Economic Daily: Kospi opens up 101.24 points",
-   "https://en.sedaily.com/market/2026/12/04/kospi%2Dopens%2Dup%2D10124%2Dpoints%2Dat%2D561951"
+   "TradingKey: US premarket, Nvidia and TSMC fall 4%",
+   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262335104%2Dus%2Dpre%2Dmarket%2Dtrump%2Djensen%2Dhuang%2Dnvidia%2Dai%2Dchips%2Dxau%2Dwti%2Doil%2Dgold%2Dbtc%2Deth%2Dadp%2Dnfp%2Dspcx%2Dtradingkey"
   ],
   [
-   "News Minimalist (Investing.com): after hours moves",
-   "https://www.newsminimalist.com/articles/after%2Dhours%2Dmoves%2Dsentinelone%2Dsurges%2Dguidewire%2Dslumps%2D4554e5d0"
+   "TradingKey: Kospi closes down 5.02%, Nikkei falls 2.70%",
+   "https://www.tradingkey.com/analysis/stocks/more/262334729%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
   ],
   [
-   "Wise Voter (CNBC): stocks steady ahead of jobs report",
-   "https://wisevoter.com/world/us/2026/12/03/stocks%2Dsteady%2Dahead%2Djobs%2Dreport%2Dfed%2Ddecision"
+   "Korea JoongAng Daily: Kospi tumbles 5%",
+   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
   ],
   [
-   "FinanceFeeds: payrolls consensus and Fed",
-   "https://financefeeds.com/dow%2Djones%2D51257%2Dthursday%2Dfutures%2Dfall%2Dafter%2Dseventh%2Dstraight%2Dgain%2Dbull%2D51770%2Dbear%2D50019/"
+   "Seoul Economic Daily: Kospi plunges on OpenAI shock",
+   "https://en.sedaily.com/market/2026/12/04/kospi%2Dplunges%2Don%2Dopenai%2Dshock%2Dsamsung%2Dsk%2Dhynix%2Dswing%2Dto%2D3"
   ],
   [
-   "OPB (NPR): United Fidelity closure",
-   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
+   "AP via News4JAX: Asian shares fall",
+   "https://www.news4jax.com/business/2026/12/04/asian%2Dshares%2Dfall%2Dafter%2Dus%2Dstocks%2Dzigzag%2Dwhile%2Dbitcoin%2Dtumbles%2Dpast%2Da%2D2%2Dyear%2Dlow/"
   ],
   [
-   "Hyperliquid perps",
-   "https://app.hyperliquid.xyz/trade"
+   "Yahoo Finance: stock futures slide as AI fears rattle tech",
+   "https://finance.yahoo.com/markets/stocks/articles/stock%2Dfutures%2Dslide%2Dai%2Dfears%2D104930289.html"
   ],
   [
-   "AP via KRMG: how major US stock indexes fared Thursday",
-   "https://krmg.com/2026/12/03/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dthursday%2D12%2D3%2D2026/"
-  ],
-  [
-   "ChainCatcher: Dow, S&P and Nasdaq closes",
-   "https://www.chaincatcher.com/en/article/2310099"
-  ],
-  [
-   "Yahoo Finance live: Nvidia hearing, bitcoin crash",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
-  ],
-  [
-   "AP via PBS: bitcoin falls, stocks swing with Nvidia",
-   "https://www.pbs.org/newshour/economy/bitcoin%2Dfalls%2Dsharply%2Dwhile%2Du%2Ds%2Dstocks%2Dswing%2Din%2Dthe%2Dwake%2Dof%2Dnvidias%2Dmoves"
-  ],
-  [
-   "Stock Titan: stock market today live, Dec 3",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D3%2D2026"
-  ],
-  [
-   "Rallies: Wall Street ends mixed after senators grill Nvidia CEO",
-   "https://rallies.ai/news/wall%2Dstreet%2Dends%2Dmixed%2Dafter%2Dus%2Dsenators%2Dgrill%2Dnvidia%2Dceo%2D42b79256b5acc67a"
-  ],
-  [
-   "Reuters via Mecklenburg Times: chips lift Nasdaq",
-   "https://mecktimes.com/news/2026/12/03/chips%2Dlift%2Dnasdaq%2Din%2Dchoppy%2Dtrade%2Dnvidia%2Dceo%2Dhuangs%2Dtestimony%2Din%2Dfocus/"
-  ],
-  [
-   "Chip Dispatch: chip stocks rally on encryption warnings",
-   "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
-  ],
-  [
-   "Motley Fool: why Micron is up",
-   "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/"
-  ],
-  [
-   "TipRanks: Nasdaq 100 climbs despite Nvidia hearing",
-   "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
-  ],
-  [
-   "ISM services PMI, November",
-   "https://www.prnewswire.com/news%2Dreleases/services%2Dpmi%2Dat%2D55%2D8%2Dnovember%2D2026%2Dism%2Dservices%2Dpmi%2Dreport%2D302955892.html"
-  ],
-  [
-   "XTB morning wrap: Fed odds",
-   "https://www.xtb.com/en/market%2Danalysis/morning%2Dwrap%2Dbitcoin%2Dprices%2Dplunge%2Dthe%2Ddollar%2Dholds%2Dits%2Dground%2Dahead%2Dof%2Dtomorrow%2Ds%2Dnfp"
+   "Trading and Investment News: Nasdaq futures sink",
+   "https://www.tradingandinvestmentnews.co.uk/nasdaq%2Dfutures%2Dsink%2D2%2D5%2Dai%2Dtrade/"
   ],
   [
    "FDIC failed bank list",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "Cboe VIX history",
-   "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+   "OPB (NPR): United Fidelity closure",
+   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
   ],
   [
-   "Unusual Whales: closes, sector ETFs, SPX options",
-   "https://unusualwhales.com/"
+   "JBizNews: SentinelOne jumps, Veeva slides after hours",
+   "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
   ],
   [
    "Hyperliquid perps",
-   "https://app.hyperliquid.xyz/"
+   "https://app.hyperliquid.xyz/trade"
+  ],
+  [
+   "Unusual Whales: Thursday final SPX options",
+   "https://unusualwhales.com/"
   ]
  ],
  "top3": [
   [
-   "Payrolls decide Friday",
-   "S&P 500 futures were +0.04% Thursday night (Wise Voter, citing CNBC) ahead of November payrolls at 8:30am, 85K to 86K expected vs 165K. SPXW prices ±0.60%, about 7,361 to 7,451 (Unusual Whales)."
+   "OpenAI report hits the AI trade",
+   "The WSJ reported OpenAI ended November at about $50B in annualized revenue, nearly 20% below its internal Q4 target (Reuters). Nasdaq 100 futures were −1.8% at 6:01am, with AMD −6.39%, Oracle −5.84% and Nvidia −4.25% premarket (Kotak Neo)."
   ],
   [
-   "Asia extends the chip bid",
-   "The Kospi was +2.55% and the Kospi 200 +3.04% at 9:47am Seoul, the Nikkei +0.72% above 62,000 (JBizNews). Memory perps are up 2% to 5% since 4pm (Hyperliquid)."
+   "Asia's chip rally reverses",
+   "The Kospi rose as much as 2.98%, then closed −5.01% at 5,241.55; Samsung −6.07%, SK hynix −6.28% (JoongAng). The Nikkei fell 2.70% with SoftBank −7.04% (TradingKey)."
   ],
   [
-   "Software guides split after hours",
-   "SentinelOne rose about 13% on a raised FY2027 outlook and a $300M buyback, while Veeva fell 8.7% on a flat Q4 guide (JBizNews); Guidewire −15%, UiPath −9% (Investing.com)."
+   "Payrolls at 8:30am",
+   "86K expected vs 165K, unemployment 4.1%, wages +0.3% (Dow Jones via Yahoo), with a Dec 9 hike about 92% priced (Kotak Neo). Thursday's options priced ±0.60% for today, about 7,361 to 7,451 (Unusual Whales)."
   ]
  ],
  "risks": [
   [
    "Fri 8:30am",
-   "Payrolls, 85K to 86K expected vs 165K, the last jobs report before a Dec 9 hike priced at about 92% (Wise Voter); SPXW prices ±0.60% through Friday."
+   "Payrolls, 86K expected, the last jobs report before a Dec 9 hike priced at about 92%; a hot wage print would add a rates hit to the AI selloff."
   ],
   [
-   "7,390",
-   "The S&P closed at 7,405.98 between the 7,390 OI and flow put wall and the 7,407.77 OI gamma flip; under 7,390 the 7,356.76 Thursday open and the 7,361 implied low are next."
+   "7,356.76",
+   "The S&P perp is 7,367; under Thursday's 7,356.76 open and the 7,361 implied low the index leaves the payrolls range, with the 7,300 OI magnet next."
   ],
   [
-   "Narrow rally",
-   "RSP +0.15% vs SPY +0.04% and SMH +3.02% while XLC −1.75% and XLF −1.07% at the close (Unusual Whales); megacaps Meta and Microsoft fell."
+   "AI funding",
+   "Oracle and CoreWeave perps are −6% and −7.6% since 4pm and SoftBank closed −7.04%: the market is testing names tied to OpenAI's spending (Hyperliquid, TradingKey)."
   ],
   [
-   "Software guides",
-   "Veeva, Guidewire and UiPath fell 8.7% to 15% after hours on guidance (JBizNews, Investing.com), a read for software multiples Friday."
+   "Memory",
+   "SK hynix and Samsung perps are −8.1% and −6.2% since 4pm after Nomura target cuts citing NAND price risk (TradingKey)."
   ],
   [
    "Crypto",
-   "The bitcoin perp is about 53,000 after −11.9% Thursday (Hyperliquid); Yahoo had a two year low below $51,000."
+   "The bitcoin perp is about 51,600, −1.8% since 4pm, near a two year low after Thursday's encryption warning (Hyperliquid, AP)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Payrolls land near or above the 90K consensus without a jump in wages, and the S&P clears the 7,410 flow call wall toward the 7,451 implied high as chips hold.",
-   "confirm": "SMH above 470, Nvidia back above $152, VIX under 18, bitcoin above $55,000.",
-   "risk": "A hot report lifts the 10 year above 5.1% and January hike odds.",
-   "inval": "A close under 7,390."
+   "cond": "Payrolls near the 86K consensus with wages at or under +0.3%, and the S&P reclaims the 7,390 put wall as chips stabilize.",
+   "confirm": "SMH back above 460, Nvidia above $148, the Nasdaq 100 perp loss under 1%.",
+   "risk": "More reporting on OpenAI's finances or AI spending cuts.",
+   "inval": "A close under 7,356.76, Thursday's open."
   },
   {
    "n": "Neutral",
-   "cond": "Payrolls near consensus keep the S&P between the 7,390 OI put wall and the 7,410 flow call wall, pinned near the 7,400 magnet.",
-   "confirm": "VIX 18 to 19.5, sector moves under 1%.",
-   "risk": "Narrow chip led leadership can flip on a single headline.",
-   "inval": "A close above 7,451 or below 7,361."
+   "cond": "The S&P holds between 7,356.76 and 7,390 while chips lag and defensive sectors steady the index.",
+   "confirm": "Equal weight RSP beats SPY, VIX under 20.",
+   "risk": "A hot wage print lifts January hike odds.",
+   "inval": "A close above 7,405.98 or under 7,300."
   },
   {
    "n": "Bearish",
-   "cond": "A miss or a hot wage print breaks the 7,390 put wall and the S&P heads to Thursday's 7,356.76 open and the 7,361 implied low.",
-   "confirm": "SMH under 460, 10 year above 5.1%, VIX above 20, bitcoin under $50,000.",
-   "risk": "Claims at 181K, a 57 year low, argue against a weak labor read.",
-   "inval": "A close above 7,410."
+   "cond": "The AI selloff spreads to megacaps and the S&P breaks 7,356.76 toward the 7,300 OI magnet.",
+   "confirm": "SMH under 450, Nvidia under $144, Oracle and CoreWeave extend losses, VIX above 21.",
+   "risk": "A soft report that trims Dec 9 hike odds can spark a bounce.",
+   "inval": "A close above 7,390."
   }
  ],
  "events7": [
   [
    "2026-12-04",
    "8:30am",
-   "Jobs report (Nov): payrolls, unemployment",
+   "Jobs report (Nov): payrolls, unemployment, hourly earnings",
    3,
    "DATA",
-   "85K to 86K, 4.1%",
+   "86K, 4.1%, +0.3%",
    "165K, 4.1%",
    ""
   ],
@@ -897,21 +845,37 @@
   ]
  ],
  "priced": {
-  "asof": "Thu evening",
-  "asofTs": "2026-12-03T18:41:00-05:00",
+  "asof": "Fri premarket",
+  "asofTs": "2026-12-04T06:01:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Fed funds futures price about 92% odds of a quarter point hike (Wise Voter, citing CNBC, Thursday evening); XTB had about 91% Thursday morning.",
+    "CME FedWatch prices roughly 92% odds of a 25bp hike from the 3.75% to 4% range (Kotak Neo).",
     "exp"
    ],
    [
     "Jan 2027 FOMC",
-    "Near 68% odds of another 25bp hike (Reuters, CME FedWatch, Thursday morning).",
+    "Near 68% odds of another 25bp hike (Reuters, CME FedWatch, Thursday morning); not refreshed this run.",
     "exp"
    ]
   ],
   "data": [
+   [
+    "Nonfarm payrolls (Nov)",
+    "Fri Dec 4 8:30am",
+    "86K",
+    "165K",
+    "",
+    "Dow Jones consensus; unemployment 4.1% expected, hourly earnings +0.3% m/m (Yahoo)"
+   ],
+   [
+    "UMich sentiment prelim (Dec)",
+    "Fri Dec 4 10:00am",
+    "53.0",
+    "51.5",
+    "",
+    ""
+   ],
    [
     "Jobless claims",
     "Thu 8:30am",
@@ -926,23 +890,7 @@
     "54.5",
     "54.5",
     "55.8",
-    "1.3 points above consensus; prices 68.5 from 73.0, employment 48.9 (ISM)"
-   ],
-   [
-    "Nonfarm payrolls (Nov)",
-    "Fri Dec 4 8:30am",
-    "85K to 86K",
-    "165K",
-    "",
-    ""
-   ],
-   [
-    "UMich sentiment prelim (Dec)",
-    "Fri Dec 4 10:00am",
-    "53.0",
-    "51.5",
-    "",
-    ""
+    "1.3 points above consensus; prices 68.5 from 73.0 (ISM)"
    ]
   ],
   "earn": [
@@ -950,171 +898,161 @@
     "S",
     "Reported Thu after close",
     10.3,
-    "Options priced ±10.3% through the Dec 4 expiry (Unusual Whales); about +13% after hours on a raised FY2027 outlook (JBizNews)."
+    "Options priced ±10.3% through Dec 4 (Unusual Whales); more than +14% premarket (Yahoo)."
    ],
    [
     "VEEV",
     "Reported Thu after close",
     9.5,
-    "No weekly; the Dec 18 expiry priced ±9.5% (Unusual Whales). About −8.7% after hours on a flat Q4 guide (JBizNews)."
+    "Dec 18 expiry priced ±9.5% (Unusual Whales); −8.7% after hours (JBizNews)."
    ]
   ],
   "other": [
    [
     "Friday",
-    "SPXW ±0.60% from the 7,405.98 close, about 7,361 to 7,451 (Unusual Whales).",
+    "SPXW ±0.60% from the 7,405.98 close, about 7,361 to 7,451 (Unusual Whales, Thursday final); the S&P perp at 7,367 sits near the low end.",
     "exp"
    ],
    [
     "Through the FOMC",
-    "SPXW ±1.21% through Dec 9 and ±1.55% through Dec 11; SPX Dec 18 monthly ±2.04% (Unusual Whales).",
+    "SPXW ±1.21% through Dec 9 and ±1.55% through Dec 11; SPX Dec 18 monthly ±2.04% (Unusual Whales, Thursday final).",
     "exp"
    ],
    [
-    "Index close",
-    "S&P 500 7,405.98 (+0.06%), Nasdaq 24,773.02 (+0.34%), Dow 51,156.87 (−0.20%) (AP).",
+    "US futures",
+    "Nasdaq 100 −1.8%, S&P 500 −0.7%, Dow less than −0.1% at 6:01am (CNBC via Kotak Neo).",
     "conf"
    ],
    [
-    "10 year and VIX",
-    "10 year 5.08% and VIX 18.73 (+1.9%) on Yahoo at 3:37pm; AP had the 10 year at 5.09% at noon from 5.07% Wednesday.",
+    "Asia close",
+    "Kospi −5.01%, Nikkei −2.70%, Taiwan −2.6%, Hang Seng −1.2%, ASX +0.4% (JoongAng, AP).",
     "conf"
    ],
    [
-    "Bitcoin",
-    "The perp was 52,542 at 4pm, −11.9% from Wednesday's 4pm (Hyperliquid); Yahoo had a two year low below $51,000.",
-    "conf"
-   ],
-   [
-    "Gold and oil",
-    "Gold futures $3,774.40 (+2.58%) and WTI January $84.27 (−3.13%) on Yahoo at 3:37pm.",
+    "Gold and silver",
+    "Gold −2.34% to $3,655.29, silver −5.04% to $43.68 (TradingKey); the gold perp is −2.5% since 4pm (Hyperliquid).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "What moved after hours?",
-   "SentinelOne rose about 13% on a raised FY2027 outlook and a $300M buyback, while Veeva fell 8.7% on a Q4 revenue guide flat with Q3 (JBizNews). Guidewire fell 15% and UiPath 9% on weak forecasts (Investing.com).",
-   "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
+   "Why are futures falling?",
+   "Reuters, Kotak Neo and JoongAng tie the tech selloff to a WSJ report that OpenAI is missing its internal Q4 revenue target. Nasdaq 100 futures were −1.8% at 6:01am vs −0.7% for the S&P.",
+   "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
   ],
   [
-   "How is Asia opening?",
-   "The Kospi was +2.55% at 5,658.90 and the Nikkei +0.72% at 62,053.98 at 9:47am Friday local time. JBizNews cites renewed buying in large caps and gives no other cause.",
-   "https://jbiznews.com/kospi%2Djumps%2Dmore%2Dthan%2D2%2D5%2Dnikkei%2Dcrosses%2D62000%2Din%2Dearly%2Dfriday%2Dtrading%2Dafter%2Dthe%2Ddows%2Dseven%2Dsession%2Dwinning%2Dstreak%2Dends/"
+   "What did the WSJ report?",
+   "OpenAI ended November at about $50B in annualized revenue, roughly flat for two months and nearly 20% below its internal Q4 target, per people familiar (Reuters, TradingKey). JoongAng adds that sales of its latest GPT model were sluggish.",
+   "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
   ],
   [
-   "Why did the S&P recover from an early 0.8% loss?",
-   "AP says the market swung as Nvidia zigzagged during Huang's Senate hearing; Reuters says chips lifted the Nasdaq. The S&P closed 7,405.98, +0.06%.",
-   "https://krmg.com/2026/12/03/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dthursday%2D12%2D3%2D2026/"
+   "Why did the Kospi reverse?",
+   "It opened +1.83%, rose as much as 2.98%, turned negative at 11:43am and closed −5.01%; JoongAng cites the OpenAI report and a Mirae Asset analyst cites profit taking after the rally. Foreigners net sold 957.9B won.",
+   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
   ],
   [
-   "Why are chips up?",
-   "Chip Dispatch says the catalyst was the call for a faster move to quantum resistant encryption, and Motley Fool cites a Goldman upgrade of Micron. SMH closed +3.02%.",
-   "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
+   "Is this about OpenAI alone?",
+   "TradingKey also cites Nomura's memory target cuts and Nvidia regulatory risk for Asia. Hana Securities warned against reading one company's problem as weaker demand across AI (Seoul Economic Daily).",
+   "https://www.tradingkey.com/analysis/stocks/more/262334729%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
   ],
   [
-   "Why did bitcoin fall?",
-   "AP says bitcoin fell after a US government warning of a significant threat from AI to encryption. The perp was −11.9% at 4pm from Wednesday.",
-   "https://www.pbs.org/newshour/economy/bitcoin%2Dfalls%2Dsharply%2Dwhile%2Du%2Ds%2Dstocks%2Dswing%2Din%2Dthe%2Dwake%2Dof%2Dnvidias%2Dmoves"
-  ],
-  [
-   "What did Huang say?",
-   "Yahoo: he acknowledged computers are being smuggled with Nvidia chips in them and said he should have been more careful. Nvidia closed −0.76%.",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
-  ],
-  [
-   "Why did cybersecurity soar?",
-   "Stock Titan ties the move to the NSA advisory urging an immediate move to post quantum cryptography. Palo Alto closed +14.17%, CrowdStrike +13.53%.",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D3%2D2026"
-  ],
-  [
-   "What do options imply for Friday?",
-   "SPXW prices ±0.60% from the close, about 7,361 to 7,451. The OI put wall is 7,390 and the gamma flip 7,407.82 (Unusual Whales).",
-   "https://unusualwhales.com/"
+   "What is expected from payrolls?",
+   "86K jobs vs 165K in October, unemployment 4.1% and hourly earnings +0.3% (Dow Jones via Yahoo). It is the last jobs report before the Dec 9 FOMC.",
+   "https://finance.yahoo.com/markets/stocks/articles/stock%2Dfutures%2Dslide%2Dai%2Dfears%2D104930289.html"
   ],
   [
    "What does the Fed price?",
-   "Fed funds futures price about 92% odds of a quarter point hike at the Dec 9 meeting (Wise Voter, citing CNBC). Payrolls Friday are the last major data before it.",
-   "https://wisevoter.com/world/us/2026/12/03/stocks%2Dsteady%2Dahead%2Djobs%2Dreport%2Dfed%2Ddecision"
+   "CME FedWatch prices roughly 92% odds of a 25bp hike on Dec 9 (Kotak Neo). Thursday's 181K claims supported higher for longer expectations (Reuters).",
+   "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
+  ],
+  [
+   "What do options imply today?",
+   "Thursday's final SPXW pricing was ±0.60%, about 7,361 to 7,451, with the put wall at 7,390 (Unusual Whales). The S&P perp at 7,367 is already near the low end.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "Why did ASML fall?",
+   "Reuters says ASML fell 4.4% after saying it is revising its restructuring plan and could cut fewer jobs than planned. European tech was −1.24% at 0800 GMT.",
+   "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
+  ],
+  [
+   "What changed since last night?",
+   "At 8:20pm the Kospi was +2.55% and memory perps were up 2% to 5%; now the Kospi closed −5.01% and SK hynix's perp is −8.1% since 4pm. The up call for today is reversed to down.",
+   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
   ],
   [
    "Any new bank failures?",
-   "No new failure was found in news searches Thursday evening; the latest is United Fidelity Bank, closed Nov 27 with $5.9B in assets and an estimated $1.83B cost to the Deposit Insurance Fund, the seventh failure this year (OPB). The FDIC list did not load this run.",
-   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
-  ],
-  [
-   "What is the biggest risk now?",
-   "Friday's payrolls, 90K expected vs 165K, are the last jobs report before the Dec 9 FOMC. Claims at 181K were the lowest since May 1969.",
-   "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
+   "No. The FDIC failed bank list's latest entry is still United Fidelity Bank, closed Nov 27 and acquired by First Citizens, the seventh failure this year (OPB).",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ]
  ],
  "stories": [
   {
-   "t": "7:10pm",
-   "h": "Software guides split after hours",
-   "what": "SentinelOne reported Q3 revenue of $314.7M, +22%, adjusted EPS $0.11 vs $0.09, raised its FY2027 revenue outlook to about $1.209B and authorized a $300M buyback. Veeva beat with adjusted EPS $2.40 vs $2.34 but guided Q4 revenue to $950M to $953M, flat with Q3 (JBizNews); Guidewire and UiPath fell on weak forecasts (Investing.com).",
-   "why": "Guidance, not the quarter, set the reaction, a read for software multiples into Friday.",
-   "assets": "S, VEEV, GWRE, PATH, DOCU",
-   "impl": "mixed",
-   "read": "JBizNews calls it a split in software earnings; News Minimalist, citing Investing.com, has Guidewire −15% and UiPath −9%.",
-   "reacted": "SentinelOne about +13% and Veeva about −8.7% after hours by 7:10pm (JBizNews); Guidewire −15% by 6:01pm (Investing.com). The moves began after the 4pm results.",
-   "known": "new",
-   "confirm": "Veeva and Guidewire hold their losses at the open.",
-   "invalid": "Losses halve before 10am Friday.",
-   "src": "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
-  },
-  {
-   "t": "4:00pm",
-   "h": "Encryption warning splits crypto and cybersecurity",
-   "what": "The NSA said AI companies found a significant threat to cryptographic systems when combined with quantum advances, while adding it is not an immediate and widespread threat (AP). Cybersecurity and quantum stocks closed higher and bitcoin stocks lower (Stock Titan).",
-   "why": "It reprices crypto linked assets and moves money into security names; the S&P effect was small.",
-   "assets": "BTC, MSTR, COIN, PANW, CRWD, ZS, NET",
-   "impl": "mixed",
+   "t": "Late Thu",
+   "h": "WSJ: OpenAI misses its revenue target",
+   "what": "The WSJ, citing people familiar, reported OpenAI ended November at about $50B in annualized revenue, largely flat vs September and nearly 20% below its internal Q4 target (Reuters, TradingKey).",
+   "why": "OpenAI's spending underpins orders for chips, memory and cloud capacity; Seoul Economic Daily notes about $750B in computing contracts through 2030.",
+   "assets": "NVDA, AMD, MU, AVGO, ORCL, CRWV, SoftBank, SK hynix, Samsung",
+   "impl": "bear",
    "material": true,
-   "changes": "Changes positioning: a risk off driver for crypto and a bid for cybersecurity; no change to rates or chip earnings.",
-   "read": "CoinShares says the selling is driven in significant part by fears around cryptographic security after the NSA's call (Stock Titan).",
-   "reacted": "Bitcoin perp 52,542 at 4pm, −11.9% from Wednesday's 4pm (Hyperliquid); Palo Alto +14.17%, Strategy −15.49% at the close (Stock Titan). The bitcoin decline began Wednesday evening.",
-   "known": "known",
-   "confirm": "Bitcoin under $50,000 Friday.",
-   "invalid": "Bitcoin back above $56,000.",
-   "src": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D3%2D2026"
+   "changes": "Changes positioning: it questions the return on AI spending, the driver of chip and memory earnings; it contradicts last night's up call.",
+   "read": "Reuters says it adds to recent scrutiny of returns from heavy AI investments; Hana Securities cautions against extending one company's problem to all AI demand.",
+   "reacted": "The Kospi turned negative at 11:43am Seoul (9:43pm ET) and closed −5.01%; since 4pm the Nasdaq 100 perp is −1.61% and Nvidia −4.5% (JoongAng, Hyperliquid). Memory perps were higher before the report spread.",
+   "known": "new",
+   "confirm": "Oracle and CoreWeave extend losses after the open; SMH under 450.",
+   "invalid": "OpenAI or its partners dispute the figures and SMH regains 460.",
+   "src": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
   },
   {
-   "t": "4:00pm",
-   "h": "Chips close near their highs",
-   "what": "SMH closed 469.17, +3.02%, with AMD +7.14%, Micron +5.78%, SanDisk +12.27%, Lam +5.94% (Unusual Whales). Reuters, via the Mecklenburg Times, says chips lifted the Nasdaq; Chip Dispatch ties the rally to the encryption call and Motley Fool cites a Goldman upgrade of Micron.",
-   "why": "Chips carried the Nasdaq while megacaps fell.",
-   "assets": "SMH, SOX, MU, SNDK, AMD, LRCX",
-   "impl": "bull",
+   "t": "1:30am",
+   "h": "Kospi falls 5% from a record high run",
+   "what": "The Kospi closed −5.01% at 5,241.55 after rising as much as 2.98%; Samsung −6.07%, SK hynix −6.28%; foreigners net sold 957.9B won (JoongAng). Nikkei −2.70%, SoftBank −7.04%, Kioxia −6.05% (TradingKey).",
+   "why": "Korea and Japan hold the memory and AI supply chain that led Thursday's US chip rally.",
+   "assets": "SK hynix, Samsung, Kioxia, SoftBank, MU, SNDK, WDC",
+   "impl": "bear",
    "material": false,
-   "read": "Memory led again; no new DRAM or NAND pricing was published today.",
-   "reacted": "SMH 455 at the open, 473.93 high, 469.17 close (Unusual Whales).",
-   "known": "known",
-   "confirm": "SMH above 470 after payrolls.",
-   "invalid": "SMH under 455, Thursday's open.",
-   "src": "https://mecktimes.com/news/2026/12/03/chips%2Dlift%2Dnasdaq%2Din%2Dchoppy%2Dtrade%2Dnvidia%2Dceo%2Dhuangs%2Dtestimony%2Din%2Dfocus/"
+   "read": "Nomura cut targets for SK hynix and Samsung citing NAND price risk, US regulatory threats and supply agreement assumptions (TradingKey).",
+   "reacted": "SK hynix perp −8.1%, Samsung −6.2%, Micron −4.1%, SanDisk −4.3% since 4pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Micron and SanDisk open down more than 4%.",
+   "invalid": "Kospi futures recover half the loss.",
+   "src": "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
   },
   {
-   "t": "1:36pm",
-   "h": "Huang admits smuggling, Nvidia ends lower",
-   "what": "Yahoo: Huang said computers are being smuggled with our chips in them, that he learned of it from media reports and should have been more careful. AP: he said Nvidia never intentionally diverted technology.",
-   "why": "Export compliance risk for the largest index weight; no new rule was reported.",
-   "assets": "NVDA, SMH, NDX",
+   "t": "3:00am",
+   "h": "Europe's tech slips, ASML −4.4%",
+   "what": "The Stoxx 600 was −0.25% at 654.91 and tech −1.24% at 0800 GMT; ASML fell 4.4% after saying it is revising its restructuring plan and could cut fewer jobs than planned (Reuters).",
+   "why": "ASML is the main supplier of chip making tools; its move adds to pressure on SMH.",
+   "assets": "ASML, SMH, LRCX, AMAT",
+   "impl": "bear",
+   "material": false,
+   "read": "Reuters links European tech weakness to the OpenAI report; the Stoxx 600 is still on track for a weekly gain.",
+   "reacted": "ASML perp −1.7% since 4pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Lam and Applied Materials open lower.",
+   "invalid": "ASML recovers to flat.",
+   "src": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/"
+  },
+  {
+   "t": "4:13pm",
+   "h": "Software guides split",
+   "what": "SentinelOne raised its FY2027 outlook and was up more than 14% premarket (Yahoo); Veeva fell 8.7% after hours on a flat Q4 guide (JBizNews).",
+   "why": "Guidance, not the quarter, set the reaction for software.",
+   "assets": "S, VEEV, GWRE, PATH",
    "impl": "mixed",
    "material": false,
-   "changes": "No change to export rules reported; a classified House hearing Dec 9 remains possible.",
-   "read": "Rallies says Nvidia dipped after senators questioned Huang about whether its chips reached China.",
-   "reacted": "Nvidia opened $146.17, reached $152.33 and closed $150.57, −0.76% (Unusual Whales). Its rebound began at the open, before the hearing.",
+   "read": "A company specific split, not an index driver.",
+   "reacted": "SentinelOne about +13% by 7:10pm and more than +14% premarket (JBizNews, Yahoo).",
    "known": "known",
-   "confirm": "Nvidia back above $151.72, Wednesday's close.",
-   "invalid": "Nvidia under $146 or a new export rule.",
-   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
+   "confirm": "Veeva holds its loss at the open.",
+   "invalid": "Losses halve before 10am.",
+   "src": "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
   }
  ],
  "semis": {
-  "asof": "Thu evening",
-  "asofTs": "2026-12-03T20:19:00-05:00",
+  "asof": "Fri morning",
+  "asofTs": "2026-12-04T07:20:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1135,114 +1073,100 @@
   "notes": [
    [
     "KOREA",
-    "Kospi +2.55% to 5,658.90 and Kospi 200 +3.04% at 9:47am Friday in Seoul; Nikkei +0.72% to 62,053.98 (JBizNews). Since 4pm the SK hynix perp is +2.7%, Samsung +2.5%, Kioxia +4.1% (Hyperliquid).",
-    "https://jbiznews.com/kospi%2Djumps%2Dmore%2Dthan%2D2%2D5%2Dnikkei%2Dcrosses%2D62000%2Din%2Dearly%2Dfriday%2Dtrading%2Dafter%2Dthe%2Ddows%2Dseven%2Dsession%2Dwinning%2Dstreak%2Dends/"
+    "Kospi −5.01% to 5,241.55 after a 2.98% high; Samsung −6.07%, SK hynix −6.28%; foreigners net sold 957.9B won (JoongAng). Since 4pm the SK hynix perp is −8.1% and Samsung −6.2% (Hyperliquid).",
+    "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
    ],
    [
     "DEMAND",
-    "Closes: AMD +7.14%, Micron +5.78%, SanDisk +12.27%, Lam +5.94%, ASML +4.33%, SMH +3.02% (Unusual Whales). Chip Dispatch ties the rally to the US call for faster quantum resistant encryption.",
-    "https://chipdispatch.com/articles/chip%2Dstocks%2Drally%2Das%2Dpost%2Dquantum%2Dencryption%2Dwarnings%2Dsink%2Dbanks"
-   ],
-   [
-    "EXPORT",
-    "Huang told Senate Banking computers are being smuggled with Nvidia chips in them and he should have been more careful (Yahoo); Nvidia closed −0.76% at $150.57.",
-    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
+    "WSJ: OpenAI's November annualized revenue about $50B, nearly 20% below its internal Q4 target; Seoul Economic Daily notes about $750B of computing contracts through 2030.",
+    "https://en.sedaily.com/market/2026/12/04/kospi%2Dplunges%2Don%2Dopenai%2Dshock%2Dsamsung%2Dsk%2Dhynix%2Dswing%2Dto%2D3"
    ],
    [
     "PRICING",
-    "Motley Fool: Micron rose after Goldman Sachs upgraded it to Buy, citing about 57 gigawatts of AI data center builds in 2028 vs about 35 in 2027.",
-    "https://www.fool.com/investing/2026/12/03/why%2Dmicron%2Dstock%2Dis%2Dup%2Dtoday/"
-   ],
-   [
-    "DEMAND",
-    "TipRanks: SanDisk's CEO played down concern over falling NAND prices and said AI demand remains strong.",
-    "https://www.tipranks.com/news/nasdaq%2D100%2Dclimbs%2Ddespite%2Dnvidia%2Dceos%2Dsenate%2Dhearing%2Dand%2Dcryptocurrency%2Dsell%2Doff"
-   ],
-   [
-    "KOREA",
-    "Kospi +3.17% to 5,518.27; SK hynix +3.56% to 1.337 million won, Samsung +2.81%; foreigners net bought 2.69 trillion won of SK hynix and 2.18 trillion won of Samsung Nov 26 to Dec 2 (TradingKey).",
-    "https://www.tradingkey.com/analysis/stocks/more/262332781%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+    "Nomura cut SK hynix's target to 3.8M won from 4.7M and Samsung's to 590,000 won from 670,000, keeping Buy, citing NAND price risk and supply agreement assumptions (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262334729%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
    ],
    [
     "JAPAN",
-    "Kioxia +7.53% and SoftBank +8.74%; Nikkei +1.61% (TradingKey). XTB had Advantest +7.7% and Tokyo Electron +6.6% intraday.",
-    "https://www.tradingkey.com/analysis/stocks/more/262332781%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+    "Nikkei −2.70% to 59,944.73; SoftBank −7.04% as a major OpenAI investor, Kioxia −6.05% (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262334729%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+   ],
+   [
+    "HBM",
+    "Yahoo, citing the Korea Economic Daily: Amazon is in talks with Samsung and SK hynix on HBM for Trainium4.",
+    "https://finance.yahoo.com/markets/stocks/articles/stock%2Dfutures%2Dslide%2Dai%2Dfears%2D104930289.html"
+   ],
+   [
+    "DEMAND",
+    "Premarket: AMD −6.39%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% after Thursday's SMH +3.02% close (Kotak Neo, Unusual Whales).",
+    "https://www.kotakneo.com/news/global%2Dmarkets/nasdaq%2Dfutures%2Dfall%2D1%2D8%2Das%2Dopenai%2Drevenue%2Dconcerns%2Dtrigger%2Dai%2Dstock%2Dsell%2Doff%2Dahead%2Dof%2Dus%2Djobs%2Ddata/"
+   ],
+   [
+    "EXPORT",
+    "Huang told Senate Banking that computers are being smuggled with Nvidia chips in them (Yahoo); TradingKey cites Nvidia regulatory risk in Asia's selloff.",
+    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D3%2Ddow%2Dsp%2D500%2Dnasdaq%2Dcrypto%2Dencryption%2Dnvidia%2Dceo%2Djensen%2Dhuang%2D173424234.html"
    ]
   ]
  },
  "forecast": {
-  "dir": "up",
+  "dir": "down",
   "date": "2026-12-04",
   "ref": 7405.98,
-  "basis": "Futures are flat to slightly higher (+0.04%) and the Kospi is +2.55% with memory perps up 2% to 5% after the S&P erased an early 0.8% loss; a payrolls drop under the 7,390 put wall is the risk."
+  "basis": "The S&P perp is 7,367, 0.5% under Thursday's close, with Nasdaq 100 futures −1.8% and the Kospi −5% on the OpenAI revenue report; a soft payrolls print that trims hike odds is the case against."
  },
  "daily": {
-  "asofTs": "2026-12-03T20:19:00-05:00",
-  "happened": "Since the 4pm close the S&P perp is 7,396 vs 7,402 (−0.07%) and the Nasdaq 100 perp +0.07% (Hyperliquid); S&P 500 futures were +0.04% and Nasdaq 100 futures +0.1% Thursday night (Wise Voter, citing CNBC). SentinelOne rose about 13% after hours, Veeva fell 8.7% (JBizNews) and Guidewire 15% (Investing.com), and the Kospi was +2.55% and the Nikkei +0.72% at 9:47am Friday local time (JBizNews).",
-  "cause": "Not established for the flat futures. JBizNews says Veeva fell because its Q4 revenue guide of $950M to $953M is flat with the quarter just reported, and SentinelOne rose after raising its FY2027 revenue outlook and authorizing a $300M buyback. JBizNews gives only renewed buying in large caps for Asia's gains.",
-  "causeSrc": "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/",
-  "since": "Since the 4:40pm close brief: final Unusual Whales levels moved the flow call wall to 7,405 from 7,410 and the flow put wall to 7,390 from 7,400; the OI gamma flip is 7,407.77, unchanged. New are Veeva −8.7%, Guidewire −15% and UiPath −9% after hours and a higher Asia open; SentinelOne's gain widened to about 13% from 11.82%. The S&P close of 7,405.98 is confirmed (Cboe via JBizNews) and the up call for Friday stands. No new bank failure was found in news searches; the FDIC list did not load, and the latest failure remains United Fidelity Bank on Nov 27.",
-  "expected": [
-   [
-    "SentinelOne Q3 adjusted EPS",
-    "$0.09",
-    "$0.11",
-    "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
-   ],
-   [
-    "Veeva Q3 adjusted EPS",
-    "$2.34",
-    "$2.40",
-    "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
-   ],
-   [
-    "Veeva Q4 adjusted EPS guide",
-    "slightly above $2.29",
-    "about $2.29",
-    "https://jbiznews.com/sentinelone%2Djumps%2Dand%2Dveeva%2Dslides%2Dafter%2Dhours%2Das%2Dsoftware%2Dearnings%2Dsplit/"
-   ]
-  ],
+  "asofTs": "2026-12-04T07:20:00-05:00",
+  "happened": "Since the 4pm close the S&P perp is 7,367 (−0.47%) and the Nasdaq 100 perp −1.61%, with Nvidia −4.5%, Oracle −6.1% and SK hynix −8.1% (Hyperliquid); CNBC had Nasdaq 100 futures −1.8% and S&P 500 futures −0.7% at 6:01am. The Kospi closed −5.01% after a 2.98% gain and the Nikkei −2.70%.",
+  "cause": "Reuters, Kotak Neo and JoongAng attribute the tech selloff to a WSJ report that OpenAI ended November at about $50B in annualized revenue, nearly 20% below its internal Q4 target. TradingKey adds Nomura's memory target cuts for Asia.",
+  "causeSrc": "https://kfgo.com/2026/12/04/european%2Dshares%2Dslip%2Don%2Dtech%2Dweakness%2Dbut%2Dset%2Dfor%2Dweekly%2Dgain/",
+  "since": "This reverses last night's brief: the Kospi, +2.55% at 8:20pm, closed −5.01%, memory perps that were up 2% to 5% are down 4% to 8%, and the up call for today is now down. Confirmed: payrolls at 8:30am (consensus now 86K) and about 92% Dec 9 hike odds. No data was released overnight. The FDIC list shows no failure since United Fidelity on Nov 27. Options levels were not refreshed.",
+  "expected": [],
   "affected": [
    [
-    "Memory and chip perps (SNDK, Kioxia, SK hynix, MU)",
-    "up",
-    "Since 4pm SanDisk +4.8%, Kioxia +4.1%, SK hynix +2.7%, Samsung +2.5%, Micron +2.3% (Hyperliquid); no source gives a cause."
-   ],
-   [
-    "Kospi and Nikkei",
-    "up",
-    "Kospi +2.55%, Kospi 200 +3.04%, Nikkei +0.72% at 9:47am local (JBizNews)."
-   ],
-   [
-    "Software (S, VEEV, GWRE, PATH)",
-    "mixed",
-    "SentinelOne about +13% on a raised outlook; Veeva −8.7%, Guidewire −15%, UiPath −9% on guidance (JBizNews, Investing.com)."
-   ],
-   [
-    "Nvidia (NVDA)",
+    "AI chips (NVDA, AMD, AVGO, MU)",
     "down",
-    "Perp −0.2% since 4pm after a −0.76% close (Hyperliquid, Unusual Whales)."
+    "Premarket AMD −6.39%, Micron −4.55%, Broadcom −4.32%, Nvidia −4.25% (Kotak Neo) after the OpenAI report."
+   ],
+   [
+    "Memory in Asia (SK hynix, Samsung, Kioxia)",
+    "down",
+    "Closes −6.28%, −6.07%, −6.05% (JoongAng, TradingKey); Nomura cut targets."
+   ],
+   [
+    "OpenAI linked (ORCL, CRWV, SoftBank)",
+    "down",
+    "Oracle −5.84% premarket (Kotak Neo), CoreWeave perp −7.6% (Hyperliquid), SoftBank −7.04% (TradingKey)."
+   ],
+   [
+    "SentinelOne (S)",
+    "up",
+    "More than +14% premarket after its Q3 beat and raised outlook (Yahoo)."
+   ],
+   [
+    "Gold and silver",
+    "down",
+    "Gold −2.34%, silver −5.04% (TradingKey); no source gives a cause."
    ]
   ],
-  "priced": "SPXW prices ±0.60% for Friday from the 7,405.98 close, about 7,361 to 7,451, and ±1.21% through the Dec 9 FOMC (Unusual Whales). Fed funds futures price about 92% odds of a quarter point hike on Dec 9 (Wise Voter, citing CNBC).",
+  "priced": "Thursday's final SPXW pricing is ±0.60% for today from the 7,405.98 close, about 7,361 to 7,451, and ±1.21% through the Dec 9 FOMC (Unusual Whales); the S&P perp at 7,367 is near the low end. CME FedWatch prices roughly 92% odds of a 25bp hike on Dec 9 (Kotak Neo).",
   "catalysts": [
    [
     "Fri 8:30am",
-    "November payrolls, 85K to 86K expected vs 165K, unemployment 4.1%",
-    "The last jobs report before the Dec 9 FOMC with a hike about 92% priced; SPXW prices ±0.60%."
+    "November payrolls, 86K expected vs 165K, unemployment 4.1%, wages +0.3%",
+    "The last jobs report before a Dec 9 hike priced at about 92%."
    ],
    [
-    "Fri 10:00am",
-    "UMich sentiment prelim (Dec), 53.0 consensus",
-    "Inflation expectations inside the survey matter for the hike path."
+    "Fri 9:30am",
+    "US open after the OpenAI report",
+    "Whether Oracle, CoreWeave and memory names extend premarket losses."
    ],
    [
     "Wed Dec 9",
     "FOMC decision and Broadcom earnings",
-    "Rates and the next big AI chip guide."
+    "Rates and the next large AI chip guide."
    ]
   ],
-  "invalid": "A Friday close under 7,390, the OI put wall, would make the up call wrong; above 7,451 the S&P leaves the payrolls range to the upside."
+  "invalid": "A close above Thursday's 7,405.98 would make the down call wrong; a reclaim of the 7,390 put wall after payrolls would weaken it."
  },
  "gaps": [],
  "internals": [

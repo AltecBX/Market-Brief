@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-07T13:23:00-05:00",
- "updatedLabel": "Mon 1:23pm ET",
- "next": "3:12pm",
- "kicker": "MIDDAY · MON DEC 7 · S&P −1.0% · NASDAQ −1.7% · BERNSTEIN CUTS MICRON · TESLA −11% · NO NEW BANK FAILURE",
- "headline": "Chips and Tesla drag the S&P about 1% lower by midday: Bernstein's Micron downgrade sinks memory (Sandisk −12%), Nvidia holds near $130, and Meta +4.6% is the main offset.",
- "lede": "The S&P 500 was near 7,211, −1.2%, and the Nasdaq −1.7% at 12:42pm (Company Chronicle); the S&P perp is 7,221 at 1:23pm, −0.5% since the 9:30am open (Hyperliquid). Bernstein cut Micron to Market Perform and its target to $760 from $1,300, calling for a memory cycle normalization (Unusual Whales). The NY Fed's one year inflation expectation fell to 3.5% from 3.9%, and the 3 year auction stopped through 0.8bp.",
+ "updated": "2026-12-07T15:30:00-05:00",
+ "updatedLabel": "Mon 3:30pm ET",
+ "next": "4:12pm",
+ "kicker": "AFTERNOON · MON DEC 7 · S&P −1.3% · NASDAQ −1.8% · NVIDIA CHINA DEAL REPORT · CONSUMER CREDIT MISS · NO NEW BANK FAILURE",
+ "headline": "Chips hold the S&P about 1.2% lower into the close: Nvidia stays near $130 after a report on a confidential China agreement, memory keeps its losses, and the afternoon is flat since noon.",
+ "lede": "The S&P 500 was 7,205.47, −1.26%, and the Nasdaq −1.78% at about 2:35pm (Yahoo Finance); the S&P perp is 7,213 at 3:20pm, −0.2% since noon (Hyperliquid). Decrypt via Yahoo reports a CBS News investigation into a confidential 2020 Nvidia agreement with Beijing tied to Mellanox, and an investor suit over Huang's reinstatement. October consumer credit rose $6.15B vs $14.1B expected (TokenPost).",
  "pills": [
   [
    "r",
-   "S&P perp 7,221 · −1.0% vs Fri"
+   "S&P perp 7,213 · −1.1% vs Fri"
   ],
   [
    "r",
-   "Nasdaq −1.7% at 12:42pm"
+   "S&P 7,205 · −1.26% at 2:35pm"
   ],
   [
    "r",
-   "MU −7.5%, SNDK −12%: Bernstein cut"
+   "Nvidia $130 · China deal report"
   ],
   [
    "r",
-   "Tesla −11%, Nvidia −6%"
+   "MU −7.7%, SNDK −11.6%"
   ],
   [
-   "g",
-   "NY Fed 1y inflation 3.5% vs 3.85% est"
+   "a",
+   "Consumer credit $6.15B vs $14.1B est"
   ],
   [
    "b",
@@ -34,67 +34,79 @@
  "drivers": [
   [
    "r",
+   "NVIDIA GOVERNANCE AND CHINA",
+   "Decrypt via Yahoo: a CBS News investigation details a confidential 2020 agreement with Beijing tied to the $6.9B Mellanox deal, and an investor filed a derivative suit Friday in Delaware over reinstating Huang before the probe ended (Bloomberg). Nvidia was $129.84, −6.46%, about 1:28pm; the perp is 130.31 at 3:20pm, −6.1% vs Friday (Hyperliquid)."
+  ],
+  [
+   "r",
    "MEMORY DOWNGRADE",
-   "Bernstein cut Micron to Market Perform from Outperform and its target to $760 from $1,300, saying the cycle is trending toward normalization and conventional DRAM is trending less favorably than HBM into 2027 (Unusual Whales, 9:50am). The perps vs Friday at 1:23pm: Micron −7.5%, Sandisk −11.7%, WDC −5.3% (Hyperliquid)."
+   "Micron $670.18, −7.83%, at 2:35pm after Bernstein's cut to Market Perform; Bernstein warned demand for some memory chips could weaken as Chinese cloud providers cut orders amid tighter export controls (Yahoo Finance). Perps vs Friday: Sandisk −11.6%, WDC −5.9%, SK hynix −5.3% (Hyperliquid)."
   ],
   [
    "r",
-   "NVIDIA OVERHANG",
-   "Nvidia was $129.86, −6.5%, at 12:42pm after an intraday low of $126.54 (Company Chronicle). The Fool cites the delayed 10Q with material weaknesses and tighter Commerce controls on AI chip exports to Southeast Asia; UBS cut its target to $170 and Baird to $154 (Motley Fool)."
+   "TESLA AND CYCLICALS",
+   "The Tesla perp is 370.08, −9.8% vs Friday, after the ended SpaceX talks (AP). XLK −2.5%, XLI −2.3%, XLY −2.0% at about 3:15pm; XLC +2.0% is the only sector ETF up (Unusual Whales)."
   ],
   [
-   "r",
-   "TESLA AND INDUSTRIALS",
-   "Tesla fell 10.6% after ending SpaceX talks (AP); the perp is 365.73, −10.9%. XLI is −2.3% and XLY −2.1% vs Friday (Unusual Whales); Caterpillar −3.7% and FedEx −3.5% with no cause given (AP)."
-  ],
-  [
-   "g",
-   "SOFTER INFLATION READ",
-   "The NY Fed one year expectation fell to 3.5% from 3.9% vs 3.85% expected; job loss fears rose to 15.4%, the highest since March 2025 (Company Chronicle). The 10 year was 5.011% at 11:15am, −1.2bp (stl.news), and the 3 year sold at 4.819% with a 2.74 bid to cover (Helious)."
+   "a",
+   "SOFTER DATA, FLAT YIELDS",
+   "October consumer credit +$6.15B vs $14.1B expected, September revised to $26.1B from $27.8B (TokenPost), after the NY Fed's 3.5% one year inflation read. The 10 year was 5.019% at 2:17pm (stl.news) and about 5.02% at 2:35pm (Yahoo Finance)."
   ]
  ],
  "picks": [
   [
-   "1:20pm",
+   "3:15pm",
    "BANKS",
    "",
-   "FDIC failed bank list read at 1:20pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, acquired by First Citizens. No closure added since. Known."
+   "FDIC failed bank list read at 3:15pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, acquired by First Citizens. No closure added since. Known."
+  ],
+  [
+   "3:10pm",
+   "MACRO",
+   "",
+   "October consumer credit +$6.15B vs $14.1B expected; September revised to $26.1B from $27.8B (TokenPost). New."
+  ],
+  [
+   "2:35pm",
+   "FUT",
+   "dn",
+   "S&P 500 7,205.47, −1.26%; Nasdaq 23,755.80, −1.78%; Dow 50,339.39, −0.83%; Russell 2000 −1.58%; VIX 23.58, +8.8% (Yahoo Finance quote bar). New."
+  ],
+  [
+   "2:35pm",
+   "AI",
+   "dn",
+   "Micron $670.18, −7.83%; AMD −5%, Broadcom −3%, SOXX −4.4%. Bernstein warned demand for some memory chips could weaken as Chinese cloud providers cut orders amid tighter export controls (Yahoo Finance). New detail."
+  ],
+  [
+   "2:04pm",
+   "OIL",
+   "",
+   "Brent futures $90.51, −1.22%; WTI $82.14, −1.21%; gold futures $3,788.77, +0.14% (stl.news, Investing.com readings). New."
+  ],
+  [
+   "2:02pm",
+   "AI",
+   "dn",
+   "A CBS News investigation details a confidential 2020 Nvidia agreement with Beijing tied to Mellanox; an investor derivative suit filed Friday in Delaware alleges the board breached its duties by reinstating Huang before the probe ended (Decrypt via Yahoo, citing Bloomberg). Nvidia $129.84, −6.46%. New."
   ],
   [
    "1:04pm",
    "MACRO",
    "up",
-   "$58B 3 year notes sold at 4.819%, stopping through by 0.8bp; bid to cover 2.74, indirects 70.2% (Helious, which rates demand strong). New."
+   "$58B 3 year notes sold at 4.819%, stopping through by 0.8bp; bid to cover 2.74 (Helious). Known."
   ],
   [
    "12:42pm",
    "FUT",
    "dn",
-   "S&P 500 near 7,211, −1.2%; Nasdaq about 23,767, −1.7%; Dow about 50,406, −0.7% (Company Chronicle). New."
-  ],
-  [
-   "12:42pm",
-   "AI",
-   "dn",
-   "Nvidia $129.86, −6.5%, intraday low $126.54 (Company Chronicle). UBS cut its target to $170, Baird to $154, Citi to $190 (Motley Fool). Known causes, deeper move."
+   "S&P 500 near 7,211, −1.2%; Nasdaq −1.7%; Dow −0.7% (Company Chronicle). Known."
   ],
   [
    "11:40am",
    "FED",
    "up",
-   "NY Fed November survey: one year inflation expectations 3.5% (3.49%) from 3.9%, vs 3.85% expected; three year 3.2%, five year 3.0%; job loss probability 15.4%, highest since March 2025 (Company Chronicle). New."
-  ],
-  [
-   "11:31am",
-   "EARN",
-   "",
-   "MOD +37% on reports Samsung Electronics was nearing a $15B acquisition of the data center cooling equipment maker; Shopify +7% (Motley Fool). New."
-  ],
-  [
-   "11:23am",
-   "FUT",
-   "dn",
-   "VIX 23.63, +9.0%; 10 year 5.011%, −1.2bp; Brent futures $91.40, −0.25% (stl.news, Investing.com readings). New."
+   "NY Fed November survey: one year inflation expectations 3.5% from 3.9%, vs 3.85% expected; job loss probability 15.4% (Company Chronicle). Known."
   ],
   [
    "11:22am",
@@ -106,39 +118,27 @@
    "9:50am",
    "AI",
    "dn",
-   "Bernstein downgraded Micron to Market Perform, target $760 from $1,300: the cycle is trending toward normalization and conventional DRAM is trending less favorably than HBM into 2027. Micron $662.54, −8.9%, at 9:47am (Unusual Whales). New."
-  ],
-  [
-   "9:34am",
-   "AI",
-   "dn",
-   "Nvidia's late filing notice says senior management failed to set an appropriate tone at the top, per the FT; Nvidia says nothing is being restated; deadline Wednesday (TIKR via Yahoo). Known."
+   "Bernstein downgraded Micron to Market Perform, target $760 from $1,300, on a normalizing memory cycle (Unusual Whales). Known."
   ],
   [
    "9:30am",
    "FUT",
    "dn",
-   "The S&P opened −0.52% at 7,259 and the Nasdaq −1.10% at 23,920; the Dow +0.09% (The Library). New."
-  ],
-  [
-   "7:25am",
-   "AI",
-   "dn",
-   "Citi cut its Nvidia target to $190 from $240 on expected stricter export controls and the delayed filing (BigGo). Known."
+   "The S&P opened −0.52% at 7,259 and the Nasdaq −1.10% (The Library). Known."
   ]
  ],
- "planTitle": "AFTERNOON GAME PLAN",
+ "planTitle": "INTO THE CLOSE",
  "means": [
-  "The S&P near <b>7,221</b> on the perp sits under the <b>7,227</b> vol gamma flip and the <b>7,250</b> call wall and magnet; the <b>7,175</b> vol put wall is the next support.",
-  "Memory is the new leg: Bernstein's <b>$760</b> Micron target and Sandisk <b>−12%</b> put SMH near <b>423</b>, −4%, after Friday's −6%.",
-  "Equal weight RSP <b>−0.7%</b> vs QQQ <b>−1.7%</b>: the damage is in chips, Tesla and industrials, while Meta <b>+4.6%</b> and Alphabet <b>+1.5%</b> cushion the index.",
-  "A softer NY Fed inflation read and a strong 3 year auction did not lift stocks; Wednesday's <b>FOMC</b>, Nvidia's <b>10Q</b> deadline and Broadcom remain the tests."
+  "The S&P near <b>7,213</b> on the perp sits just above the <b>7,200</b> vol put wall and gamma magnet and under the <b>7,230</b> vol call wall; the vol gamma flip moved up to <b>7,329</b>.",
+  "SPXW prices only <b>±0.14%</b> for the rest of today, about 7,209 to 7,229 around 7,219; today's expiry gamma is heaviest at <b>7,220</b> and <b>7,200</b>.",
+  "The afternoon is flat: since noon the S&P perp is <b>−0.2%</b>, Nvidia <b>−0.6%</b>, Tesla <b>+0.8%</b>; the selling did not extend after the CBS report, and there is no bounce either.",
+  "Weekly SPX ATM IV <b>24.2%</b> and the VIX near <b>23.6</b> keep Wednesday's <b>FOMC</b>, Nvidia's <b>10Q</b> and Broadcom as the tests."
  ],
  "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
    "Mon 3:00pm",
-   "Consumer credit (Oct), $14.1B expected, $27.83B prior"
+   "Consumer credit (Oct) +$6.15B vs $14.1B expected; September revised to $26.1B (TokenPost)"
   ],
   [
    "Mon 11:00am",
@@ -165,7 +165,7 @@
    "Federal stopgap funding runs out at the end of the day"
   ]
  ],
- "impNote": "Index levels are Company Chronicle at 12:42pm, AP at 11:22am, stl.news (Investing.com) at 11:03am to 11:23am and The Library at the open; perp moves are Hyperliquid at 1:23pm vs Friday's cash closes and vs 9:30am. SPY, RSP, QQQ, SMH, IWM and the sector ETFs are Unusual Whales at about 1:15pm; the S&P options base 7,223 is SPY 720.69 scaled by Friday's SPX to SPY close ratio (7,297.07 / 728.08). Options levels, GEX, implied moves, skew and today's 0DTE gamma are Unusual Whales at about 1:21pm. VIX term structure rows are Friday's Cboe closes; the 23.63 intraday VIX is stl.news at 11:23am. Fed odds are early Monday (TokenPost). The FDIC list was read at 1:20pm.",
+ "impNote": "Index levels are the Yahoo Finance quote bar at about 2:35pm and stl.news (Investing.com) at 2:12pm to 2:24pm; perp moves are Hyperliquid at 3:20pm vs Friday's cash closes and vs 12:00pm. SPY, RSP, QQQ, SMH, IWM and the sector ETFs are Unusual Whales at about 3:15pm; RSP, QQQ and IWM changes are vs prior closes implied by the 1:23pm brief. The S&P options base 7,219 is SPY 720.27 scaled by Friday's SPX to SPY close ratio (7,297.07 / 728.08). Options levels, GEX, implied moves, skew and today's 0DTE gamma are Unusual Whales at about 3:15pm. VIX term structure rows are Friday's Cboe closes. Fed odds are early Monday (TokenPost). The FDIC list was read at 3:15pm.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-04T16:00:00-05:00",
@@ -272,129 +272,129 @@
   "prevChg": 0.06
  },
  "anchor": {
-  "label": "Since 9:30am open",
-  "ts": "2026-12-07T09:30:00-05:00",
+  "label": "Since 12:00pm",
+  "ts": "2026-12-07T12:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7259.3,
-   "xyz:XYZ100": 26564.0,
-   "xyz:JP225": 59298.0,
-   "xyz:KR200": 796.27,
-   "xyz:NVDA": 129.8,
-   "xyz:AMD": 425.94,
-   "xyz:MU": 681.98,
-   "xyz:SNDK": 93.769,
-   "xyz:WDC": 299.76,
-   "xyz:AVGO": 307.08,
-   "xyz:TSM": 342.92,
-   "xyz:ASML": 1317.1,
-   "xyz:LRCX": 189.75,
-   "xyz:AMAT": 311.22,
-   "xyz:SMH": 424.44,
-   "xyz:SKHX": 917.97,
-   "xyz:SMSN": 138.84,
-   "xyz:KIOXIA": 61.354,
-   "xyz:ORCL": 94.408,
-   "xyz:AAPL": 348.58,
-   "xyz:MSFT": 456.88,
-   "xyz:GOOGL": 290.47,
-   "xyz:AMZN": 255.96,
-   "xyz:META": 637.76,
-   "xyz:TSLA": 370.53,
-   "xyz:GOLD": 3761.4,
-   "xyz:SILVER": 45.079,
-   "xyz:BRENTOIL": 91.733,
-   "xyz:CL": 83.254,
-   "xyz:COPPER": 5.5629,
-   "xyz:JPY": 160.33,
-   "xyz:EUR": 1.0867,
-   "BTC": 46383.0,
-   "ETH": 1450.6,
-   "SOL": 60.777,
-   "xyz:HOOD": 67.796,
-   "xyz:INTC": 56.035,
-   "xyz:PLTR": 175.86,
-   "xyz:COIN": 90.639,
-   "xyz:MSTR": 63.847,
-   "xyz:CRCL": 44.629,
-   "xyz:NFLX": 58.1,
-   "xyz:COST": 1115.9,
-   "xyz:LLY": 1440.4,
-   "xyz:RIVN": 12.051,
-   "xyz:BABA": 86.354,
-   "xyz:CRWV": 46.094,
-   "xyz:GME": 25.246,
-   "xyz:HIMS": 14.636,
-   "xyz:DKNG": 17.774,
-   "xyz:LITE": 540.2,
-   "xyz:BX": 121.32,
-   "xyz:MRVL": 143.61,
-   "xyz:RKLB": 54.938,
-   "xyz:ZM": 90.289,
-   "xyz:EBAY": 109.19,
-   "xyz:ARM": 154.79,
-   "xyz:DELL": 333.29,
-   "xyz:IBM": 278.13,
-   "xyz:NOW": 86.043,
-   "xyz:NBIS": 96.367,
-   "xyz:NOK": 7.7149,
-   "xyz:BE": 201.64,
-   "xyz:QCOM": 159.74,
-   "xyz:GEV": 734.6,
-   "xyz:IREN": 13.967,
-   "xyz:NET": 374.44,
-   "xyz:CRWD": 267.29,
-   "xyz:RDDT": 97.391,
-   "xyz:AAOI": 37.118,
-   "xyz:MRNA": 248.7,
-   "xyz:CVX": 213.53,
-   "xyz:UMC": 13.285,
-   "xyz:GLW": 106.67,
-   "xyz:TTWO": 232.82,
-   "xyz:ICE": 177.85,
-   "xyz:PANW": 474.39,
-   "xyz:SMCI": 23.5,
-   "xyz:RBLX": 65.899,
-   "xyz:SNOW": 291.53
+   "xyz:SP500": 7226.6,
+   "xyz:XYZ100": 26456.0,
+   "xyz:JP225": 59092.0,
+   "xyz:KR200": 796.74,
+   "xyz:NVDA": 131.1,
+   "xyz:AMD": 426.59,
+   "xyz:MU": 675.41,
+   "xyz:SNDK": 90.371,
+   "xyz:WDC": 297.19,
+   "xyz:AVGO": 310.13,
+   "xyz:TSM": 342.52,
+   "xyz:ASML": 1320.3,
+   "xyz:LRCX": 187.99,
+   "xyz:AMAT": 311.71,
+   "xyz:SMH": 422.51,
+   "xyz:SKHX": 913.5,
+   "xyz:SMSN": 138.64,
+   "xyz:KIOXIA": 60.319,
+   "xyz:ORCL": 93.289,
+   "xyz:AAPL": 346.32,
+   "xyz:MSFT": 452.23,
+   "xyz:GOOGL": 289.4,
+   "xyz:AMZN": 256.09,
+   "xyz:META": 654.39,
+   "xyz:TSLA": 367.21,
+   "xyz:GOLD": 3757.9,
+   "xyz:SILVER": 44.871,
+   "xyz:BRENTOIL": 90.482,
+   "xyz:CL": 82.21,
+   "xyz:COPPER": 5.5586,
+   "xyz:JPY": 160.32,
+   "xyz:EUR": 1.087,
+   "BTC": 47451.0,
+   "ETH": 1447.2,
+   "SOL": 59.947,
+   "xyz:HOOD": 68.514,
+   "xyz:INTC": 55.073,
+   "xyz:PLTR": 177.1,
+   "xyz:COIN": 97.68,
+   "xyz:MSTR": 63.479,
+   "xyz:CRCL": 46.089,
+   "xyz:NFLX": 58.872,
+   "xyz:COST": 1106.1,
+   "xyz:LLY": 1424.2,
+   "xyz:RIVN": 12.063,
+   "xyz:BABA": 86.57,
+   "xyz:CRWV": 45.906,
+   "xyz:GME": 25.602,
+   "xyz:HIMS": 14.326,
+   "xyz:DKNG": 17.779,
+   "xyz:LITE": 543.86,
+   "xyz:BX": 120.09,
+   "xyz:MRVL": 145.13,
+   "xyz:RKLB": 54.346,
+   "xyz:ZM": 90.361,
+   "xyz:EBAY": 108.87,
+   "xyz:ARM": 154.06,
+   "xyz:DELL": 332.2,
+   "xyz:IBM": 268.89,
+   "xyz:NOW": 84.109,
+   "xyz:NBIS": 94.068,
+   "xyz:NOK": 7.7691,
+   "xyz:BE": 194.97,
+   "xyz:QCOM": 156.05,
+   "xyz:GEV": 727.49,
+   "xyz:IREN": 13.518,
+   "xyz:NET": 368.39,
+   "xyz:CRWD": 245.59,
+   "xyz:RDDT": 100.66,
+   "xyz:AAOI": 35.67,
+   "xyz:MRNA": 248.89,
+   "xyz:CVX": 213.44,
+   "xyz:UMC": 13.249,
+   "xyz:GLW": 106.38,
+   "xyz:TTWO": 232.55,
+   "xyz:ICE": 178.18,
+   "xyz:PANW": 452.1,
+   "xyz:SMCI": 23.339,
+   "xyz:RBLX": 63.219,
+   "xyz:SNOW": 290.36
   }
  },
  "ladder": {
-  "bull": 7250,
-  "floor": 7175,
+  "bull": 7230,
+  "floor": 7200,
   "marks": [
    [
     7095,
-    "OI put wall 7,095",
+    "OI put wall, flip 7,095",
     0
    ],
    [
-    7175,
-    "Vol put wall 7,175",
+    7200,
+    "Vol put wall, magnet 7,200",
     1
    ],
    [
-    7227.33,
-    "Vol gamma flip 7,227",
+    7230,
+    "Vol call wall 7,230",
     0
-   ],
-   [
-    7250,
-    "Call wall, magnet 7,250",
-    1
    ],
    [
     7297.07,
     "Fri close 7,297",
+    1
+   ],
+   [
+    7329.4,
+    "Vol gamma flip 7,329",
     0
    ],
    [
-    7356.98,
-    "OI flip 7,357",
+    7400,
+    "Dec max pain 7,400",
     1
    ]
   ],
-  "bullText": "Back above the 7,250 vol call wall and the 7,259 open turns the day into a range; Friday's 7,297.07 close is the level that would make the down call wrong.",
-  "rangeText": "The rest of today prices about ±0.26%, roughly 7,204 to 7,242 around 7,223; the perp at 7,221 sits just under the 7,227 vol gamma flip.",
-  "riskText": "Under the 7,175 vol put wall the next large level is the 7,095 OI put wall and gamma flip; the 7,000 strike holds the largest OI gamma near spot."
+  "bullText": "Back above the 7,230 vol call wall and the 7,259 open would turn the close into a range day; only a close above Friday's 7,297.07 makes the down call wrong.",
+  "rangeText": "The rest of today prices about ±0.14%, roughly 7,209 to 7,229 around 7,219; the perp at 7,213 sits between the 7,200 put wall and the 7,230 call wall.",
+  "riskText": "Under the 7,200 vol put wall the next large level is the 7,095 OI put wall and gamma flip; the 7,000 strike holds the largest OI gamma near spot."
  },
  "chart": {
   "title": "PATH · SINCE FRI 4PM CLOSE",
@@ -406,40 +406,40 @@
   ]
  },
  "opt": {
-  "asof": "Mon 1:21pm",
-  "base": 7223.0,
+  "asof": "Mon 3:15pm",
+  "base": 7219.0,
   "em": [
    [
     "Rest of today",
-    0.264,
+    0.144,
     "Dec 7 expiry",
     "SPXW",
     "2026-12-07"
    ],
    [
     "Through Tuesday",
-    0.824,
+    0.763,
     "Dec 8 expiry",
     "SPXW",
     "2026-12-08"
    ],
    [
     "Through FOMC",
-    1.228,
+    1.183,
     "Dec 9 expiry",
     "SPXW",
     "2026-12-09"
    ],
    [
     "Next Friday",
-    1.769,
+    1.733,
     "Dec 11 expiry",
     "SPXW",
     "2026-12-11"
    ],
    [
     "December monthly",
-    2.529,
+    2.497,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -506,7 +506,7 @@
   "levels": [
    [
     "OI call wall",
-    7600,
+    8200,
     "g"
    ],
    [
@@ -516,22 +516,22 @@
    ],
    [
     "OI flip above",
-    7356.98,
+    7357.47,
     "b"
-   ],
-   [
-    "Vol call wall, magnet",
-    7250,
-    "g"
    ],
    [
     "Vol gamma flip",
-    7227.33,
+    7329.4,
     "b"
    ],
    [
-    "Vol put wall",
-    7175,
+    "Vol call wall",
+    7230,
+    "g"
+   ],
+   [
+    "Vol put wall, magnet",
+    7200,
     "r"
    ],
    [
@@ -543,165 +543,181 @@
   "gex": [
    [
     7000,
-    76715,
-    -86070
+    78183,
+    -87595
    ],
    [
     7100,
-    3175,
-    -10545
+    3242,
+    -10712
    ],
    [
     7150,
-    2507,
-    -8904
+    2556,
+    -8911
    ],
    [
     7200,
-    8018,
-    -17556
+    8342,
+    -19468
    ],
    [
     7250,
     5143,
-    -17705
+    -16545
    ],
    [
     7300,
-    7420,
-    -18564
+    7325,
+    -18468
    ],
    [
     7350,
-    7179,
-    -12566
+    7116,
+    -12486
    ],
    [
     7400,
-    15624,
-    -16291
+    15406,
+    -16112
    ],
    [
     7450,
-    6337,
-    -6267
+    6228,
+    -6204
    ],
    [
     7500,
-    11554,
-    -10859
+    11300,
+    -10671
    ]
   ],
   "emSpy": [
    [
     "Rest of today",
-    0.286,
+    0.159,
     "Dec 7 expiry"
    ],
    [
     "Through Tuesday",
-    0.837,
+    0.786,
     "Dec 8 expiry"
    ],
    [
     "Through FOMC",
-    1.246,
+    1.213,
     "Dec 9 expiry"
    ],
    [
     "Next Friday",
-    1.778,
+    1.753,
     "Dec 11 expiry"
    ],
    [
     "December monthly",
-    2.633,
+    2.622,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 720.69,
-  "emSrc": "Unusual Whales implied moves at about 1:21pm Mon Dec 7, measured from spot. SPX base 7,223 is SPY 720.69 scaled by Friday's SPX to SPY close ratio (7,297.07 / 728.08). SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
-  "asofTs": "2026-12-07T13:21:00-05:00",
+  "spyBase": 720.27,
+  "emSrc": "Unusual Whales implied moves at about 3:15pm Mon Dec 7, measured from spot. SPX base 7,219 is SPY 720.27 scaled by Friday's SPX to SPY close ratio (7,297.07 / 728.08). SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
+  "asofTs": "2026-12-07T15:15:00-05:00",
   "skew": {
-   "asof": "Mon 1:21pm",
-   "asofTs": "2026-12-07T13:21:00-05:00",
+   "asof": "Mon 3:15pm",
+   "asofTs": "2026-12-07T15:15:00-05:00",
    "rows": [
     [
      "Dec 11 weekly",
-     27.6,
-     24.5,
-     22.0
+     27.1,
+     24.2,
+     21.9
     ],
     [
      "Dec 18 monthly",
-     26.0,
-     21.5,
-     18.7
+     25.2,
+     21.3,
+     18.4
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 11 weekly ATM",
-    24.5,
-    19.1
+    24.2,
+    24.5
    ],
    [
     "Dec 18 monthly ATM",
-    21.5,
-    18.1
+    21.3,
+    21.5
    ]
   ],
   "zero": {
-   "asof": "Mon 1:21pm",
+   "asof": "Mon 3:15pm",
    "expiry": "2026-12-07",
-   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 1:21pm). Put gamma leads at every large strike; 7,200 and 7,220 are the largest, either side of the S&P near 7,223.",
+   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 3:15pm). 7,220 and 7,200 hold the most gamma, either side of the S&P near 7,213; put gamma leads at every large strike.",
    "rows": [
     [
      7180,
-     16,
-     -1160
+     10,
+     -748
     ],
     [
      7200,
-     385,
-     -3541
+     559,
+     -5142
     ],
     [
      7205,
-     77,
-     -2322
+     132,
+     -3999
     ],
     [
      7210,
-     80,
-     -1844
+     152,
+     -3520
+    ],
+    [
+     7215,
+     99,
+     -1979
     ],
     [
      7220,
-     1273,
-     -3238
+     2340,
+     -5949
     ],
     [
      7225,
-     1301,
-     -937
+     2065,
+     -1488
     ],
     [
      7230,
-     72,
-     -1234
-    ],
-    [
-     7250,
-     121,
-     -2122
+     92,
+     -1578
     ]
    ]
   }
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "Yahoo Finance (Decrypt): Nvidia shares plunge as secret China deal surfaces",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
+  ],
+  [
+   "Yahoo Finance: Nvidia leads chip stocks lower as Micron gets a downgrade",
+   "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
+  ],
+  [
+   "TokenPost: US consumer credit gains $6.15B in October",
+   "https://www.tokenpost.com/news/investing/70645"
+  ],
+  [
+   "stl.news: stock market update 2:30pm",
+   "https://www.stl.news/stock%2Dmarket%2Dtoday%2Dupdate%2Ddecember%2D7%2D2026%2D230%2Dpm%2Det/"
+  ],
   [
    "Unusual Whales: Micron falls after Bernstein downgrade",
    "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
@@ -889,57 +905,57 @@
  ],
  "top3": [
   [
-   "Bernstein cuts Micron; memory leads the selloff",
-   "Bernstein cut Micron to Market Perform and its target to $760 from $1,300, saying the cycle is trending toward normalization (Unusual Whales). The perps at 1:23pm: Micron −7.5%, Sandisk −11.7%, WDC −5.3%, SK hynix −5.4% vs Friday (Hyperliquid)."
+   "Nvidia near $130 on a China deal report and a lawsuit",
+   "A CBS News investigation details a confidential 2020 agreement with Beijing tied to Mellanox, and an investor sued in Delaware over Huang's reinstatement (Decrypt via Yahoo). Nvidia was $129.84, −6.46%, about 1:28pm; the 10Q is due Wednesday."
   ],
   [
-   "Nvidia near $130 as analysts cut targets",
-   "Nvidia was $129.86, −6.5%, at 12:42pm after a $126.54 low (Company Chronicle); UBS cut its target to $170, Baird to $154 and Citi to $190 (Motley Fool). The 10Q is due Wednesday."
+   "Memory keeps its losses after Bernstein",
+   "Micron $670.18, −7.83%, at 2:35pm; Bernstein warned some memory demand could weaken as Chinese cloud providers cut orders (Yahoo Finance). Perps at 3:20pm: Sandisk −11.6%, WDC −5.9% vs Friday (Hyperliquid)."
   ],
   [
-   "Tesla −11%; S&P about −1%",
-   "Tesla fell 10.6% after ending SpaceX talks (AP). The S&P was near 7,211, −1.2%, and the Nasdaq −1.7% at 12:42pm (Company Chronicle), while Meta was +4.6% (Motley Fool)."
+   "S&P about −1.2%, flat since noon",
+   "The S&P 500 was 7,205.47, −1.26%, at about 2:35pm (Yahoo Finance); the perp is −0.2% since noon and sits on the 7,200 vol put wall (Unusual Whales). Tesla −9.8% on the perp."
   ]
  ],
  "risks": [
   [
-   "7,175",
-   "The perp at 7,221 is under the 7,227 vol gamma flip; under the 7,175 vol put wall the next large level is 7,095 (Unusual Whales, 1:21pm)."
+   "7,200",
+   "The S&P near 7,213 sits just above the 7,200 vol put wall and magnet; under it the 7,095 OI put wall and flip is the next large level (Unusual Whales, 3:15pm)."
   ],
   [
    "Nvidia, Dec 9",
-   "The 10Q is due Wednesday under the extension and the notice cites material weaknesses (Motley Fool); any new disclosure lands before the FOMC decision."
+   "The 10Q is due Wednesday; a derivative suit challenges Huang's reinstatement and he faces a classified House Intelligence session Thursday (Decrypt via Yahoo)."
   ],
   [
    "Memory",
-   "Bernstein's call that the memory cycle is normalizing is a new bear case for MU, SNDK and WDC after SMH fell 6% Friday; Micron reports Dec 17 (Unusual Whales)."
+   "Bernstein's call that the memory cycle is normalizing and that Chinese cloud orders may weaken is a new bear case for MU, SNDK and WDC; Micron reports Dec 17 (Yahoo Finance)."
   ],
   [
    "Dec 9 FOMC",
-   "A 25bp hike is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch); SPXW prices ±1.23% through Wednesday."
+   "A 25bp hike is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch); SPXW prices ±1.18% through Wednesday (Unusual Whales)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P reclaims the 7,250 call wall and the 7,259 open as yields ease after the softer NY Fed read and the strong 3 year auction.",
-   "confirm": "SMH back above 430, Nvidia above $131, RSP and SPY both turning up, VIX under 22.",
-   "risk": "New Nvidia disclosures or more memory downgrades.",
-   "inval": "A break under 7,175."
+   "cond": "The S&P reclaims the 7,230 vol call wall into the close and builds toward the 7,259 open.",
+   "confirm": "SMH back above 426, Nvidia above $131, RSP turning up, VIX under 22.",
+   "risk": "New Nvidia disclosures before Wednesday or more memory downgrades.",
+   "inval": "A close under 7,200."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds 7,175 to 7,250 into the close and Tuesday's 10 year reopening.",
-   "confirm": "VIX near 22 to 24, the 10 year near 5.0%, chips stabilize near their lows.",
-   "risk": "An oil spike on Gulf tanker attacks.",
-   "inval": "A close outside 7,175 to 7,250."
+   "cond": "The S&P closes between 7,200 and 7,230, pinned by today's expiry gamma at 7,200 and 7,220.",
+   "confirm": "VIX near 23 to 24, the 10 year near 5.02%, chips near their afternoon levels.",
+   "risk": "A late selling wave into the close.",
+   "inval": "A close outside 7,200 to 7,230."
   },
   {
    "n": "Bearish",
-   "cond": "Memory and Nvidia selling extends and Tesla keeps falling, breaking the 7,175 put wall toward 7,095.",
-   "confirm": "Nvidia under $126.54, SMH under 416, SPY under 718.98, QQQ under 641.",
+   "cond": "Chip selling resumes and the S&P breaks the 7,200 put wall toward 7,095.",
+   "confirm": "Nvidia under $126.54, SMH under 415.98, SPY under 718.92, QQQ under 641.28.",
    "risk": "Meta and Alphabet strength can cushion the index.",
-   "inval": "A close above 7,250."
+   "inval": "A close above 7,230."
   }
  ],
  "events7": [
@@ -991,7 +1007,7 @@
    "DATA",
    "$14.1B",
    "$27.83B",
-   ""
+   "$6.15B"
   ],
   [
    "2026-12-08",
@@ -1155,8 +1171,8 @@
   ]
  ],
  "priced": {
-  "asof": "Mon 1:21pm options; Fed odds early Monday; yields 11:15am",
-  "asofTs": "2026-12-07T13:21:00-05:00",
+  "asof": "Mon 3:15pm options; Fed odds early Monday; index 2:35pm",
+  "asofTs": "2026-12-07T15:15:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1196,8 +1212,8 @@
     "Mon 3:00pm",
     "$14.1B",
     "$27.83B",
-    "",
-    ""
+    "$6.15B",
+    "$7.95B under consensus; September revised to $26.1B from $27.8B (TokenPost)"
    ],
    [
     "CPI (Nov)",
@@ -1212,34 +1228,34 @@
    [
     "AVGO",
     "Wed Dec 9 after the close",
-    9.3,
-    "±9.3% priced through Dec 11 (Unusual Whales, 1:21pm), from ±9.1% Friday."
+    9.5,
+    "±9.5% priced through Dec 11 (Unusual Whales, 3:15pm), from ±9.3% at 1:21pm."
    ]
   ],
   "other": [
    [
     "Rest of today",
-    "SPXW prices ±0.26% from about 7,223, roughly 7,204 to 7,242 (Unusual Whales, 1:21pm).",
+    "SPXW prices ±0.14% from about 7,219, roughly 7,209 to 7,229 (Unusual Whales, 3:15pm).",
     "exp"
    ],
    [
     "Through the FOMC",
-    "SPXW ±1.23% through Dec 9 and ±1.77% through Dec 11; SPX Dec 18 monthly ±2.53% (Unusual Whales).",
+    "SPXW ±1.18% through Dec 9 and ±1.73% through Dec 11; SPX Dec 18 monthly ±2.50% (Unusual Whales).",
     "exp"
    ],
    [
     "Index",
-    "S&P 500 near 7,211, −1.2%; Nasdaq −1.7%; Dow −0.7% at 12:42pm (Company Chronicle).",
+    "S&P 500 7,205.47, −1.26%; Nasdaq 23,755.80, −1.78%; Dow 50,339.39, −0.83% at about 2:35pm (Yahoo Finance).",
     "conf"
    ],
    [
     "VIX",
-    "23.63, +9.0%, at 11:23am (stl.news); weekly SPX ATM IV 24.5% vs 19.1% Friday (Unusual Whales).",
+    "23.58, +8.8%, at about 2:35pm (Yahoo Finance); weekly SPX ATM IV 24.2% vs 24.5% at 1:21pm (Unusual Whales).",
     "conf"
    ],
    [
     "Treasuries",
-    "10 year 5.011%, −1.2bp, at 11:15am (stl.news); 3 year sold at 4.819% (Helious).",
+    "10 year 5.019%, −0.4bp, at 2:17pm (stl.news); 3 year sold at 4.819% (Helious).",
     "conf"
    ],
    [
@@ -1249,7 +1265,7 @@
    ],
    [
     "Oil",
-    "Brent futures $91.40, −0.25%, at 11:19am (stl.news); the Brent perp 90.27, −1.3% vs Friday 4pm (Hyperliquid).",
+    "Brent futures $90.51, −1.22%, at 2:04pm (stl.news); the Brent perp 89.09, −2.6% vs Friday 4pm (Hyperliquid).",
     "conf"
    ]
   ]
@@ -1257,98 +1273,81 @@
  "qa": [
   [
    "Why is the market down?",
-   "Chips, Tesla and industrials lead: Nvidia −6.5% and Tesla −10.8% at 12:42pm (Company Chronicle), Micron −8% (AP). The sources tie Nvidia to its delayed 10Q and Tesla to the ended SpaceX talks; no source gives one cause for the index.",
-   "https://thecompanychronicle.com/story/nvidia%2Dtesla%2Dlose%2D390%2Dbillion%2Dnasdaq%2Dfalls%2D1%2D7%2Dpercent%2Dmidday%2Ddecember%2D7%2D2026"
+   "Chips, Tesla and industrials lead: Micron −7.83% at 2:35pm (Yahoo Finance), Nvidia about −6.5% (Decrypt via Yahoo), Tesla about −10% on the perp. The sources tie Nvidia to its delayed 10Q and governance questions and Tesla to the ended SpaceX talks; no source gives one cause for the index.",
+   "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
+  ],
+  [
+   "What is the Nvidia China deal report?",
+   "Decrypt via Yahoo says a CBS News investigation details a confidential 2020 agreement with Beijing tied to the $6.9B Mellanox purchase, with two of seven approval conditions kept confidential. The article says the agreement alone does not mean Nvidia broke export laws.",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
+  ],
+  [
+   "Is Nvidia being sued?",
+   "An investor filed a derivative complaint Friday in Delaware's Court of Chancery alleging directors breached their duties by reinstating Huang before the independent probe ended (Bloomberg via Decrypt). Nvidia did not immediately comment.",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
   ],
   [
    "Why are memory stocks falling?",
-   "Bernstein downgraded Micron to Market Perform and cut its target to $760 from $1,300, saying the cycle is trending toward normalization and conventional DRAM is trending less favorably than HBM into 2027 (Unusual Whales). Sandisk is −11.7% on the perp; a PremarketDaily headline ties it to Bernstein calling a NAND cycle peak.",
-   "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
+   "Bernstein cut Micron to Market Perform, target $760 from $1,300, on a normalizing cycle (Unusual Whales). It also warned demand for some memory chips could weaken as Chinese cloud providers cut orders amid tighter export controls (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
   ],
   [
-   "What is new on Nvidia?",
-   "No new company disclosure today. UBS cut its target to $170 and Baird to $154 after Citi's $190 (Motley Fool); the late filing notice reportedly says management failed to set an appropriate tone at the top (TIKR via Yahoo, citing the FT).",
-   "https://www.fool.com/investing/2026/12/07/why%2Dnvidia%2Dstock%2Ddropped%2Don%2Dmonday/"
+   "What did consumer credit show?",
+   "October consumer credit rose $6.15B vs $14.1B expected, and September was revised to $26.1B from $27.8B (TokenPost).",
+   "https://www.tokenpost.com/news/investing/70645"
   ],
   [
-   "What did the NY Fed survey show?",
-   "One year inflation expectations fell to 3.5% from 3.9% vs 3.85% expected, three year to 3.2%, five year held at 3.0%. The probability of losing a job rose to 15.4%, the highest since March 2025.",
-   "https://thecompanychronicle.com/story/ny%2Dfed%2Dinflation%2Dexpectations%2Dfall%2D3%2D5%2Dpercent%2Djob%2Dloss%2Dfears%2D15%2D4%2Dfed%2Dhike%2Dweek%2Ddecember%2D7%2D2026"
-  ],
-  [
-   "How did the 3 year auction go?",
-   "$58B sold at 4.819%, 0.8bp through the when issued level, with a 2.74 bid to cover and 70.2% to indirects (Helious, which rates it strong).",
-   "https://helious.io/news/auc%2D91282CSB8%2D2026%2D12%2D07/3%2Dyear%2Dnote%2Dauction%2Dstrong"
+   "Did anything change since midday?",
+   "Little: the S&P perp is −0.2% since noon and Nvidia −0.6%, while Tesla is +0.8% (Hyperliquid). The vol call wall moved down to 7,230 and the put wall up to 7,200 (Unusual Whales).",
+   "https://unusualwhales.com/"
   ],
   [
    "What is the Fed expected to do?",
-   "A 25bp hike Wednesday is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch). The 10 year was 5.011% at 11:15am (stl.news).",
+   "A 25bp hike Wednesday is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch). The 10 year was 5.019% at 2:17pm (stl.news).",
    "https://www.tokenpost.com/news/investing/70339"
   ],
   [
    "What do options imply now?",
-   "SPXW prices ±0.26% for the rest of today and ±1.23% through the FOMC; the vol call wall and magnet is 7,250 and the put wall 7,175 (Unusual Whales, 1:21pm). Weekly ATM IV rose to 24.5% from 19.1% Friday.",
+   "SPXW prices ±0.14% for the rest of today and ±1.18% through the FOMC; the vol call wall is 7,230 and the put wall and magnet 7,200 (Unusual Whales, 3:15pm). Broadcom options price ±9.5% through Dec 11.",
    "https://unusualwhales.com/"
   ],
   [
-   "Is anything up?",
-   "Meta +4.6%, Alphabet +1.3%, Microsoft +0.5% (Motley Fool quote bar); MOD, a data center cooling maker, +37% on reports Samsung is nearing a $15B deal and Shopify +7% (Motley Fool). No source explains the Meta move.",
-   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/07/stock%2Dmarket%2Dtoday%2Ddec%2D7%2Dnasdaq%2Dslides%2Das%2Dnvidia%2Ds%2Dtroubles%2Ddeepen%2Dand%2Dtesla%2Dplunges%2D10%2Don%2Dspacex%2Dmerger%2Dfallout/"
-  ],
-  [
    "Any new bank failures?",
-   "None. The FDIC list read at 1:20pm Monday shows United Fidelity Bank, fsb, closed Nov 27, as the latest.",
+   "None. The FDIC list read at 3:15pm Monday shows United Fidelity Bank, fsb, closed Nov 27, as the latest.",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
    "Is equal weight holding up?",
-   "RSP is −0.7% vs SPY −1.0% and QQQ −1.7% at about 1:15pm (Unusual Whales); only XLC (+2.0%) is clearly up among sector ETFs.",
+   "RSP is about −0.9% vs SPY −1.07% and QQQ about −1.7% at about 3:15pm (Unusual Whales); XLC +2.0% is the only sector ETF up.",
    "https://unusualwhales.com/"
   ]
  ],
  "stories": [
   {
-   "t": "9:50am",
-   "h": "Bernstein downgrades Micron, calling for memory normalization",
-   "what": "Bernstein cut Micron to Market Perform from Outperform and its target to $760 from $1,300, saying the cycle is trending toward its predicted normalization and that conventional DRAM prices and volumes are trending less favorably than HBM into 2027. Micron was $662.54, −8.9%, at 9:47am (Unusual Whales).",
-   "why": "Memory has led the chip rally; a peak cycle call hits MU, SNDK, WDC and the Korean memory names and their multiples before Micron reports Dec 17.",
-   "assets": "MU, SNDK, WDC, SMH, SK hynix, Samsung",
-   "impl": "bear",
-   "material": true,
-   "changes": "Adds a memory pricing leg to the chip selloff, separate from Nvidia's filing issues; supports the down call for today.",
-   "read": "Unusual Whales cites CNBC for the call; the Bernstein note itself was not read.",
-   "reacted": "The Micron perp fell from 698.90 at 7:00am to 681.98 at 9:30am and 672.38 at 1:23pm, −7.5% vs Friday; the drop began before the open (Hyperliquid).",
-   "known": "new",
-   "confirm": "Micron under $653.88, its morning low.",
-   "invalid": "Micron back above $700.",
-   "src": "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
-  },
-  {
-   "t": "12:42pm",
-   "h": "Nvidia near $130 as targets fall",
-   "what": "Nvidia was $129.86, −6.5%, at 12:42pm after a $126.54 low (Company Chronicle). The Fool cites the delayed 10Q with material weaknesses and tighter Commerce controls on AI chip exports to Southeast Asia; UBS cut its target to $170 and Baird to $154 (Motley Fool).",
-   "why": "Nvidia is the largest index weight and its 10Q is due Wednesday, the day of the FOMC and Broadcom's results.",
+   "t": "2:02pm",
+   "h": "Nvidia: CBS China agreement report and a board lawsuit",
+   "what": "A CBS News investigation details a confidential 2020 agreement with Beijing tied to the $6.9B Mellanox purchase; two of seven approval conditions were confidential. An investor filed a derivative suit Friday in Delaware alleging the board breached its duties by reinstating Huang before the independent probe ended (Decrypt via Yahoo, citing Bloomberg).",
+   "why": "Nvidia is the largest index weight; legal and China questions add to the delayed 10Q due Wednesday, the FOMC day.",
    "assets": "NVDA, SMH, QQQ, SPX",
    "impl": "bear",
-   "material": true,
-   "changes": "No new disclosure; extends the chip leg of the down call.",
-   "read": "Secondary reports; the analyst notes were not read.",
-   "reacted": "The Nvidia perp was 129.80 at 9:30am and 130.03 at 1:23pm, flat since the open and −6.2% vs Friday (Hyperliquid).",
-   "known": "known",
-   "confirm": "Nvidia under $126.54.",
+   "material": false,
+   "read": "Secondary report (Decrypt via Yahoo); the CBS investigation and the complaint were not read. The article says the agreement alone does not mean Nvidia broke export laws.",
+   "reacted": "The Nvidia perp was 131.10 at 12:00pm and 130.31 at 3:20pm, −0.6% since noon and −6.1% vs Friday (Hyperliquid); most of the drop came before the report.",
+   "known": "new",
+   "confirm": "Nvidia under $126.54, the morning low.",
    "invalid": "Nvidia back above $138.63.",
-   "src": "https://www.fool.com/investing/2026/12/07/why%2Dnvidia%2Dstock%2Ddropped%2Don%2Dmonday/"
+   "src": "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
   },
   {
    "t": "11:40am",
-   "h": "NY Fed: inflation expectations fall to 3.5%",
-   "what": "The November survey put one year inflation expectations at 3.5% (3.49%) from 3.9%, three year at 3.2% and five year at 3.0%; the probability of losing a job rose 1.5 points to 15.4%, the highest since March 2025 (Company Chronicle).",
+   "h": "NY Fed expectations fall to 3.5%; consumer credit misses",
+   "what": "The November survey put one year inflation expectations at 3.5% (3.49%) from 3.9%, three year at 3.2% and five year at 3.0%; the probability of losing a job rose 1.5 points to 15.4%, the highest since March 2025 (Company Chronicle). October consumer credit rose $6.15B vs $14.1B expected, with September revised to $26.1B (TokenPost).",
    "why": "A softer expectations read two days before an expected hike can shape the Fed's guidance; rising job fears point the other way for growth.",
    "assets": "Yields, SPX, Fed funds",
    "impl": "mixed",
    "material": false,
    "read": "Secondary reports of the NY Fed release (Company Chronicle, PiQ).",
-   "reacted": "The 10 year was 5.011%, −1.2bp, at 11:15am (stl.news); the S&P perp kept falling after 11:00am (Hyperliquid).",
+   "reacted": "The 10 year was 5.011% at 11:15am and 5.019% at 2:17pm (stl.news); the S&P perp kept falling after 11:00am and was flat after noon (Hyperliquid).",
    "known": "new",
    "confirm": "A 10 year under 5.0% into Wednesday.",
    "invalid": "A hot CPI Thursday.",
@@ -1363,21 +1362,37 @@
    "impl": "bear",
    "material": false,
    "read": "Confirmed by a Tesla filing.",
-   "reacted": "The Tesla perp was 370.53 at 9:30am and 365.73 at 1:23pm, −10.9% vs Friday (Hyperliquid).",
+   "reacted": "The Tesla perp was 370.53 at 9:30am, 365.73 at 1:23pm and 370.08 at 3:20pm, −9.8% vs Friday (Hyperliquid).",
    "known": "known",
    "confirm": "Tesla under $365.",
    "invalid": "A revival of talks.",
    "src": "https://lancasteronline.com/business/stock_market/market%2Dturmoil%2Dhits%2Dtech%2Dagain%2Das%2Dnasdaq%2Dslides%2D1%2D3%2Dand%2Dtesla%2Dtumbles%2D12/article_5e9a8076%2Da3a2%2D56d6%2D8fb2%2De25b847c0492.html"
+  },
+  {
+   "t": "9:50am",
+   "h": "Bernstein downgrades Micron, calling for memory normalization",
+   "what": "Bernstein cut Micron to Market Perform from Outperform and its target to $760 from $1,300, saying the cycle is trending toward its predicted normalization and that conventional DRAM prices and volumes are trending less favorably than HBM into 2027. Micron was $662.54, −8.9%, at 9:47am (Unusual Whales).",
+   "why": "Memory has led the chip rally; a peak cycle call hits MU, SNDK, WDC and the Korean memory names and their multiples before Micron reports Dec 17.",
+   "assets": "MU, SNDK, WDC, SMH, SK hynix, Samsung",
+   "impl": "bear",
+   "material": true,
+   "changes": "Adds a memory pricing leg to the chip selloff, separate from Nvidia's filing issues; supports the down call for today.",
+   "read": "Unusual Whales cites CNBC for the call; Yahoo Finance adds Bernstein's warning on Chinese cloud orders; the note itself was not read.",
+   "reacted": "The Micron perp fell from 698.90 at 7:00am to 681.98 at 9:30am and 672.21 at 3:20pm, −7.7% vs Friday; the drop began before the open (Hyperliquid). Micron was $670.18 at 2:35pm (Yahoo Finance).",
+   "known": "new",
+   "confirm": "Micron under $653.88, its morning low.",
+   "invalid": "Micron back above $700.",
+   "src": "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
   }
  ],
  "semis": {
-  "asof": "Mon 1:23pm",
-  "asofTs": "2026-12-07T13:23:00-05:00",
+  "asof": "Mon 3:20pm",
+  "asofTs": "2026-12-07T15:20:00-05:00",
   "memory": [
    [
     "DRAM",
-    "Bernstein says conventional DRAM prices and volumes are trending less favorably than HBM into 2027 and the cycle is trending toward normalization (Unusual Whales). No new contract pricing since Dec 1: TrendForce saw 4Q26 conventional DRAM contract prices +10% to 15%.",
-    "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
+    "Bernstein says conventional DRAM is trending less favorably than HBM into 2027 and warned demand for some memory chips could weaken as Chinese cloud providers cut orders (Unusual Whales, Yahoo Finance). No new contract pricing since Dec 1: TrendForce saw 4Q26 conventional DRAM contract prices +10% to 15%.",
+    "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
    ],
    [
     "NAND",
@@ -1393,23 +1408,23 @@
   "notes": [
    [
     "PRICING",
-    "Bernstein cut Micron to Market Perform, target $760 from $1,300; Micron $662.54, −8.9%, at 9:47am (Unusual Whales). Perps at 1:23pm: Sandisk −11.7%, WDC −5.3%, SK hynix −5.4%, Samsung −5.4% (Hyperliquid).",
-    "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07"
+    "Micron $670.18, −7.83%, at 2:35pm after Bernstein's cut to Market Perform, target $760 (Yahoo Finance). Perps at 3:20pm: Sandisk −11.6%, WDC −5.9%, SK hynix −5.3% vs Friday (Hyperliquid).",
+    "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
    ],
    [
     "EXPORT",
-    "The Fool cites tighter Commerce Department controls on AI chip exports to Southeast Asia; UBS cut its Nvidia target to $170 and Baird to $154 (Motley Fool).",
-    "https://www.fool.com/investing/2026/12/07/why%2Dnvidia%2Dstock%2Ddropped%2Don%2Dmonday/"
+    "A CBS News investigation details a confidential 2020 Nvidia agreement with Beijing tied to Mellanox; Sen. Jim Banks said Nvidia agreed not to bring critical Mellanox technology into the US (Decrypt via Yahoo).",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
    ],
    [
     "EARNINGS",
-    "Nvidia's 10Q is due Wednesday; the late notice reportedly says management failed to set an appropriate tone at the top, and Nvidia says nothing is being restated (TIKR via Yahoo).",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dsinks%2D7%2Ddelayed%2D10%2D143400075.html"
+    "Nvidia's 10Q is due Wednesday after it disclosed material weaknesses; an investor suit challenges Huang's reinstatement (Decrypt via Yahoo).",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html"
    ],
    [
     "DEMAND",
-    "SMH 423.06, −4.0%, low 415.98 at about 1:15pm (Unusual Whales); SOXX −4.5% (Company Chronicle).",
-    "https://thecompanychronicle.com/story/nvidia%2Dtesla%2Dlose%2D390%2Dbillion%2Dnasdaq%2Dfalls%2D1%2D7%2Dpercent%2Dmidday%2Ddecember%2D7%2D2026"
+    "SMH 422.82, −4.1%, low 415.98 at about 3:15pm (Unusual Whales); SOXX −4.4%, AMD −5%, Broadcom −3% (Yahoo Finance).",
+    "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
    ],
    [
     "TAIWAN",
@@ -1418,7 +1433,7 @@
    ],
    [
     "GUIDANCE",
-    "Broadcom reports Dec 9 after the close; options price ±9.3% through Dec 11 (Unusual Whales); the perp is −2.4%.",
+    "Broadcom reports Dec 9 after the close; options price ±9.5% through Dec 11 (Unusual Whales, 3:15pm); the perp is −2.4% vs Friday.",
     "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262336404%2Dweek%2Dahead%2Dfed%2Ddecision%2Dnov%2Dcpi%2Dbroadcom%2Dearnings%2Dmicron%2Dbuyback%2Dspacex%2Dlockup%2Dtradingkey"
    ]
   ]
@@ -1427,71 +1442,65 @@
   "dir": "down",
   "date": "2026-12-07",
   "ref": 7297.07,
-  "basis": "The S&P is about 1% under Friday's close at midday with memory, Nvidia and Tesla leading and the perp under the 7,227 vol gamma flip; a rally above 7,297 by 4pm would make it wrong."
+  "basis": "The S&P is about 1.2% under Friday's close at 3:20pm with chips and Tesla leading and only ±0.14% priced for the rest of the day; a rally above 7,297 by 4pm would make it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-07T13:23:00-05:00",
-  "happened": "The S&P opened −0.52% at 7,259 (The Library) and was near 7,211, −1.2%, at 12:42pm, with the Nasdaq −1.7% and the Dow −0.7% (Company Chronicle). The S&P perp is 7,221 at 1:23pm, −0.5% since 9:30am; since the open Sandisk −3.5%, Micron −1.4%, Tesla −1.3%, while Meta +2.7% and Nvidia is flat (Hyperliquid).",
-  "cause": "For memory, Bernstein's Micron downgrade on a normalizing cycle (Unusual Whales); for Nvidia, the delayed 10Q and tighter AI chip export controls (Motley Fool); for Tesla, the ended SpaceX talks (AP). For the index as a whole, not established.",
-  "causeSrc": "https://unusualwhales.com/news/micron%2Dstock%2Dfalls%2Dbernstein%2Ddowngrade%2Dmemory%2Dprice%2Dpeak%2D2026%2D12%2D07",
-  "since": "New since the 9:17am brief: Bernstein's Micron downgrade; UBS ($170) and Baird ($154) Nvidia target cuts; NY Fed one year inflation expectations 3.5% vs 3.85% expected; a strong 3 year auction at 4.819%; MOD +37% on a reported Samsung deal. Extended: S&P from −0.45% on the perp to about −1%, Sandisk from −7.5% to −11.7%. Confirmed: Nvidia near $130, Tesla about −11%, no new bank failure.",
+  "asofTs": "2026-12-07T15:20:00-05:00",
+  "happened": "Since noon the S&P perp is −0.2% to 7,213 at 3:20pm (Hyperliquid); the S&P 500 was 7,205.47, −1.26%, and the Nasdaq −1.78% at about 2:35pm (Yahoo Finance). Since noon Nvidia −0.6%, Micron −0.5% and Meta −0.4%, while Tesla +0.8% (Hyperliquid).",
+  "cause": "For Nvidia, the delayed 10Q with material weaknesses plus the CBS report on a confidential China agreement (Decrypt via Yahoo); for Micron, Bernstein's downgrade (Yahoo Finance); for Tesla, the ended SpaceX talks (AP). For the index as a whole, not established.",
+  "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dshares%2Dplunge%2Dsecret%2Dchina%2D190209269.html",
+  "since": "New since the 1:23pm brief: the CBS report on Nvidia's confidential 2020 China agreement and a Delaware investor suit over Huang's reinstatement (Decrypt via Yahoo); October consumer credit +$6.15B vs $14.1B expected (TokenPost); the vol call wall moved down to 7,230 and the put wall up to 7,200. Confirmed: S&P about −1.2%, Nvidia near $130, memory and Tesla losses held, no new bank failure. Nothing reversed.",
   "expected": [
    [
-    "NY Fed 1 year inflation expectations (Nov)",
-    "3.85%",
-    "3.5%",
-    "https://thecompanychronicle.com/story/ny%2Dfed%2Dinflation%2Dexpectations%2Dfall%2D3%2D5%2Dpercent%2Djob%2Dloss%2Dfears%2D15%2D4%2Dfed%2Dhike%2Dweek%2Ddecember%2D7%2D2026"
-   ],
-   [
-    "3 year note auction",
-    "4.827% when issued (implied by 0.8bp stop through)",
-    "4.819%",
-    "https://helious.io/news/auc%2D91282CSB8%2D2026%2D12%2D07/3%2Dyear%2Dnote%2Dauction%2Dstrong"
+    "Consumer credit (Oct)",
+    "$14.1B",
+    "$6.15B",
+    "https://www.tokenpost.com/news/investing/70645"
    ]
   ],
   "affected": [
    [
-    "Memory (MU, SNDK, WDC)",
-    "down",
-    "Perps −7.5%, −11.7% and −5.3% vs Friday; Bernstein cut Micron to Market Perform (Unusual Whales)."
-   ],
-   [
     "Nvidia (NVDA)",
     "down",
-    "$129.86, −6.5%, at 12:42pm (Company Chronicle); UBS and Baird cut targets (Motley Fool)."
+    "$129.84, −6.46%, about 1:28pm; China agreement report and board suit (Decrypt via Yahoo)."
+   ],
+   [
+    "Memory (MU, SNDK, WDC)",
+    "down",
+    "Micron $670.18, −7.83%, at 2:35pm (Yahoo Finance); Sandisk −11.6%, WDC −5.9% on the perps."
    ],
    [
     "Semis (SMH)",
     "down",
-    "423.06, −4.0%, at about 1:15pm (Unusual Whales); SOXX −4.5% (Company Chronicle)."
+    "422.82, −4.1%, at about 3:15pm (Unusual Whales); SOXX −4.4% (Yahoo Finance)."
    ],
    [
     "Tesla (TSLA)",
     "down",
-    "−10.6% after ending SpaceX talks (AP)."
+    "Perp 370.08, −9.8% vs Friday after the ended SpaceX talks (AP, Hyperliquid)."
    ],
    [
-    "Industrials (XLI)",
+    "Industrials, discretionary (XLI, XLY)",
     "down",
-    "−2.3% at about 1:15pm (Unusual Whales); Caterpillar −3.7%, FedEx −3.5%, no cause given (AP)."
+    "−2.3% and −2.0% at about 3:15pm (Unusual Whales)."
    ],
    [
-    "Meta, Alphabet",
+    "Communication (XLC, Meta)",
     "up",
-    "+4.6% and +1.3% (Motley Fool quote bar); no source explains the moves."
+    "XLC +2.0% (Unusual Whales); Meta perp +4.2% vs Friday; no source explains the move."
    ]
   ],
-  "priced": "SPXW prices ±0.26% for the rest of today and ±1.23% through the Dec 9 FOMC (Unusual Whales, 1:21pm); a 25bp hike is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch).",
+  "priced": "SPXW prices ±0.14% for the rest of today and ±1.18% through the Dec 9 FOMC (Unusual Whales, 3:15pm); a 25bp hike is priced at about 93% to 94% (TokenPost; Zacks citing CME FedWatch).",
   "catalysts": [
    [
-    "Mon 3:00pm and 4:00pm",
-    "Consumer credit, then the cash close",
-    "Whether the S&P holds the 7,175 put wall into the close."
+    "Mon 4:00pm",
+    "The cash close",
+    "Whether the S&P holds the 7,200 put wall; it sets the base for the FOMC week."
    ],
    [
     "Tue 1:00pm",
     "$39B 10 year reopening",
-    "A supply test with the 10 year near 5.01% the day before the FOMC."
+    "A supply test with the 10 year near 5.02% the day before the FOMC."
    ],
    [
     "Wed Dec 9",
@@ -1499,51 +1508,51 @@
     "The filing, a priced hike and the next AI chip guide land on one day."
    ]
   ],
-  "invalid": "A close above Friday's 7,297.07 makes the down call wrong; Micron back above $700 would undo the memory leg."
+  "invalid": "A close above Friday's 7,297.07 makes the down call wrong; Nvidia back above $138.63 would undo the chip leg."
  },
  "gaps": [],
  "internals": [
   [
    "SPDR sector ETFs up",
-   "2 of 11; XLC +2.02%, XLP +0.01%, XLRE flat; XLK −2.51% worst, then XLI −2.32%, XLY −2.08%, XLB −1.44%",
+   "1 of 11; XLC +1.97%; XLK −2.51% worst, then XLI −2.31%, XLY −2.00%, XLB −1.64%, XLU −1.07%",
    "Unusual Whales",
-   "2026-12-07T13:15:00-05:00"
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "Equal weight vs cap weight",
-   "RSP 218.27, −0.69% vs SPY 720.69, −1.01%",
+   "RSP 217.79, about −0.9% vs SPY 720.27, −1.07%",
    "Unusual Whales",
-   "2026-12-07T13:20:00-05:00"
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "Russell 2000",
-   "IWM 272.22, −1.30%; Russell 2000 2,749.53, −0.84% at 10:36am (stl.news)",
-   "Unusual Whales, stl.news",
-   "2026-12-07T13:20:00-05:00"
+   "IWM 271.36, about −1.6%; Russell 2000 2,729.00, −1.58% at about 2:35pm (Yahoo Finance)",
+   "Unusual Whales, Yahoo Finance",
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "Nasdaq 100 ETF",
-   "QQQ 643.67, −1.66%, low 641.28",
+   "QQQ 643.19, about −1.7%, low 641.28",
    "Unusual Whales",
-   "2026-12-07T13:20:00-05:00"
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "SPY range",
-   "718.98 to 725.64, open 724.81, last 720.69",
+   "718.92 to 725.64, open 724.81, last 720.27",
    "Unusual Whales",
-   "2026-12-07T13:20:00-05:00"
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "Semis",
-   "SMH 423.06, −4.02%, low 415.98",
+   "SMH 422.82, −4.08%, low 415.98",
    "Unusual Whales",
-   "2026-12-07T13:20:00-05:00"
+   "2026-12-07T15:15:00-05:00"
   ],
   [
    "VIX",
-   "23.63, +9.0%",
-   "stl.news (Investing.com)",
-   "2026-12-07T11:23:00-05:00"
+   "23.58, +8.8%",
+   "Yahoo Finance",
+   "2026-12-07T14:35:00-05:00"
   ],
   [
    "S&P stocks above 50 and 200 day",

@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-06T09:20:00-05:00",
- "updatedLabel": "Sun 9:20am ET",
- "next": "Sun 8:12pm",
- "kicker": "WEEKEND BRIEF · SUN DEC 6 · MARKETS CLOSED · IRAN SAYS 5 TANKERS ON FIRE · F16 LIKELY FRIENDLY FIRE · BITCOIN REBOUNDS · NO NEW BANK FAILURE",
- "headline": "Hormuz flares as Iran says five tankers caught fire, yet the perps stay calm: the S&P perp is 7,286, −0.14% vs Friday's close, Brent is flat and bitcoin is back above $46,000.",
- "lede": "Iran's Revolutionary Guards said five oil tankers were hit by explosions and fires Saturday in the eastern Strait of Hormuz without naming a cause, and UKMTO reported a tanker struck by an unknown projectile off Fujairah (Al Jazeera, AFP); the Brent perp is 91.43, flat since Friday 4pm. Initial indications now point to friendly fire in Friday's F16 loss (ABC, CBS), bitcoin rebounded after OpenAI and Anthropic called new cryptography flaws no immediate threat (CoinDesk), and the FDIC list shows no new bank failure.",
+ "updated": "2026-12-06T20:21:00-05:00",
+ "updatedLabel": "Sun 8:21pm ET",
+ "next": "Mon 7:12am",
+ "kicker": "SUNDAY EVENING · DEC 6 · FUTURES REOPEN · NVIDIA RELIEF FADES · KOSPI GIVES UP 1.9% OPEN · NO NEW BANK FAILURE",
+ "headline": "Futures opened higher on a Justice Department comment about Nvidia, then faded as Korea's chip stocks reversed: the S&P perp is 7,261, −0.49% vs Friday's close.",
+ "lede": "S&P 500 futures rose 0.18% to 7,319 by 6:20pm after the attorney general said on ABC's This Week there was no evidence of criminal wrongdoing by Nvidia or its CEO (Investing.com). The gain faded once Seoul opened: the Kospi went from +1.9% to −1.0% by 9:44am local time with more than 300 billion won of foreign net selling (Edaily), and the S&P perp slid from 7,318 at 7:05pm to 7,261 at 8:15pm (Hyperliquid). No new bank failure is on the FDIC list.",
  "pills": [
   [
-   "r",
-   "Iran: 5 tankers on fire near Hormuz"
+   "a",
+   "S&P perp 7,261 · −0.49% vs Fri 4pm"
   ],
   [
-   "a",
-   "Brent perp 91.43 · flat since Fri 4pm"
+   "r",
+   "Kospi +1.9% open, −1.0% by 9:44am"
   ],
   [
    "g",
-   "Bitcoin 46,110 · +6.1% since Sat 9am"
-  ],
-  [
-   "a",
-   "S&P perp 7,286 · −0.14% vs Fri 4pm"
+   "DOJ: no Nvidia wrongdoing evidence"
   ],
   [
    "r",
-   "Nvidia perp −1.4% · 10Q due Dec 9"
+   "SK hynix perp −4.4%, Samsung −4.4%"
+  ],
+  [
+   "a",
+   "Brent perp 91.69 · +0.3%"
   ],
   [
    "b",
@@ -33,44 +33,80 @@
  ],
  "drivers": [
   [
+   "g",
+   "NVIDIA: DOJ COMMENT",
+   "Investing.com says futures rose Sunday evening after the attorney general told ABC's This Week that federal authorities had no evidence of criminal wrongdoing by Nvidia or its CEO; S&P futures were +0.18% at 7,319 and Nasdaq 100 futures +0.48% at 27,058.50 at 6:20pm. The Nvidia perp touched 140.01 at 7:05pm."
+  ],
+  [
    "r",
-   "HORMUZ TANKER FIRES",
-   "The IRGC navy, via IRNA, said five tankers were struck by explosions and intense fires Saturday in the eastern Strait of Hormuz during ship to ship transfers; it named no cause and there is no US confirmation (Al Jazeera, AFP). UKMTO reported four incidents off the UAE Friday and Saturday. The Brent perp is 91.43, flat since Friday 4pm (Hyperliquid)."
+   "KOREA CHIPS REVERSE",
+   "The Kospi opened +1.90% at 5,341.38, then traded at 5,188.27, −1.02%, at 9:44am Seoul time, with foreign net selling over 300 billion won; Samsung −1.11%, SK hynix −2.08% (Edaily). Friday's 5.01% drop followed a WSJ report that OpenAI's revenue was running about 20% under its Q4 target (Korea JoongAng Daily)."
   ],
   [
    "a",
-   "F16: FRIENDLY FIRE SUSPECTED",
-   "ABC says initial indications are that friendly fire brought down Friday's F16, and investigators are examining whether another US jet shot it down; CBS says a surface to air missile has not been ruled out. Iran's foreign minister said Iran is prepared for another war (ABC, Reuters)."
+   "FED HIKE WEEK",
+   "Trump said Sunday the Fed must make a giant cut and called the housing market dead because of the Fed (Bloomberg via Yahoo); the FOMC is still widely expected to hike 25bp Wednesday (Investing.com). CME FedWatch priced about 92% to 100% after payrolls (Schwab, CBS via FinanceFeeds)."
   ],
   [
-   "r",
-   "NVIDIA SCRUTINY",
-   "The CIA director said Saturday he would have to disclose a relationship like the one Nvidia's CEO was advised he need not report, and that he has briefed the Gang of Eight on Nvidia and China (Fox Business). Taiwan is weighing wider chip export controls (Taipei Times). The Nvidia perp is 136.85, −1.4% since 4pm, up from 133.86 Saturday."
-  ],
-  [
-   "g",
-   "CRYPTO REBOUND",
-   "OpenAI and Anthropic said Saturday the cryptography weaknesses their models found are not an immediate threat, and bitcoin rebounded (CoinDesk, TechCrunch). It was $46,289 at 8:01am, +12.0% in 24 hours after a $40,797 low (AltcoinBuzz, CoinGlass); the perp is 46,110, −5.5% since Friday 4pm."
+   "a",
+   "HORMUZ STILL CALM ON OIL",
+   "Iran's tanker fire claims remain uncorroborated by any maritime authority (Straits). Brent futures settled $91.63 Friday (DTN); the Brent perp is 91.69 at 8:15pm, +0.3% since Friday 4pm (Hyperliquid)."
   ]
  ],
  "picks": [
   [
-   "9:15am",
+   "8:15pm",
    "FUT",
-   "",
-   "Perps vs Friday 4pm at 9:15am Sunday: S&P 7,286 (−0.14%), up from 7,266 Saturday morning; Nasdaq 100 flat, Nvidia 136.85 (−1.4%), SMH −0.3%, Micron +1.4%, Sandisk +3.0%, Kospi 200 −0.5%, Nikkei −0.5% (Hyperliquid). No source explains the moves. CME futures reopen 6:00pm. New."
+   "dn",
+   "Perps vs Friday 4pm at 8:15pm: S&P 7,261 (−0.49%), off 7,318 at 7:05pm; Nasdaq 100 −0.87%, Nvidia 136.63 (−1.6%), SMH −1.9%, Micron −2.5%, Sandisk −2.9%, SK hynix −4.4%, Samsung −4.4%, Kospi 200 −3.4%, Nikkei −1.0% (Hyperliquid). New."
   ],
   [
-   "9:13am",
+   "8:15pm",
    "BANKS",
    "",
-   "FDIC failed bank list read at 9:13am Sunday: the latest closing is still United Fidelity Bank, Evansville, Nov 27, acquired by First Citizens. No closure was added since Saturday's check. Known."
+   "FDIC failed bank list read at 8:15pm Sunday: the latest closing is still United Fidelity Bank, Evansville, Nov 27, acquired by First Citizens. No closure added. Known."
   ],
   [
-   "8:03am",
+   "7:44pm",
+   "ASIA",
+   "dn",
+   "Kospi 5,188.27, −1.02%, at 9:44am Seoul after opening +1.90% at 5,341.38; foreign net selling over 300 billion won; Samsung 186,700 won (−1.11%), SK hynix 1,227,000 won (−2.08%) (Edaily). New."
+  ],
+  [
+   "7:12pm",
+   "ASIA",
+   "up",
+   "Nikkei 225 opened +1.07% at 60,586.68 on Monday; Kospi opened +1.9% with SK hynix and Samsung up over 2% (PANews). New."
+  ],
+  [
+   "6:20pm",
    "FUT",
    "up",
-   "Bitcoin $46,506 at 8:03am, +11.8% in 24 hours; total crypto market value $1.71T (WiseVoter). The bitcoin perp is 46,110, −5.5% since Friday 4pm but +6.1% since Saturday morning (Hyperliquid). New."
+   "S&P 500 futures +0.18% to 7,319, Nasdaq 100 futures +0.48% to 27,058.50, Dow futures +0.11% to 50,866 after the reopen; Investing.com ties the gain to the attorney general's comment that there is no evidence of criminal wrongdoing by Nvidia or its CEO. New."
+  ],
+  [
+   "Sun",
+   "AI",
+   "up",
+   "Attorney General Blanche on ABC's This Week: federal authorities have no evidence of criminal wrongdoing by Nvidia or CEO Huang (Investing.com). The export probe was earlier described as ongoing. New."
+  ],
+  [
+   "Sun 11:14am",
+   "FED",
+   "",
+   "Trump said the Fed must make a giant cut and act quickly, calling the housing market dead because of the Fed (Bloomberg via Yahoo). The FOMC is widely expected to hike Wednesday. New."
+  ],
+  [
+   "Sun",
+   "FUT",
+   "",
+   "US equities move to 23/5 trading: the first overnight session for stocks opens at 9:00pm Sunday (Massive, SIP notice). New."
+  ],
+  [
+   "Sun",
+   "OIL",
+   "",
+   "Iranian state media (Mehr) claims the tanker Andromeda caught fire after striking a sea mine in the eastern Strait of Hormuz; no maritime authority has corroborated it, nor Iran's five tanker claim (Straits). Brent perp +0.3%. New."
   ],
   [
    "Sat 6:34pm",
@@ -101,56 +137,20 @@
    "AI",
    "dn",
    "Taipei Times (Bloomberg): Taiwan's Ministry of Economic Affairs is considering expanding export controls on advanced chips and is working with the US against suspected transshipments, after Nvidia flagged Taiwan shipments in its compliance review. New."
-  ],
-  [
-   "Sat",
-   "OIL",
-   "dn",
-   "Iran's foreign minister told the Doha Forum that Iran is prepared for another war and the Strait of Hormuz will be open if the US takes the steps Iran wants (ABC, Reuters). New."
-  ],
-  [
-   "Fri 11:56pm",
-   "OIL",
-   "dn",
-   "UKMTO: a tanker at anchor about 18nm east of Fujairah was hit by an unknown projectile early Saturday; fire out, crew safe, no environmental impact; four incidents off the UAE Friday and Saturday (Al Jazeera, AFP). New to the brief."
-  ],
-  [
-   "Sat 9:05am",
-   "FUT",
-   "dn",
-   "Bitcoin hit a low near $40,800, its lowest since January 2024, with $4.34B of crypto liquidations in the selloff (Bitcoin.com, AltcoinBuzz). Known."
-  ],
-  [
-   "Sat",
-   "OIL",
-   "",
-   "Saudi Aramco cut its January Arab Light price for Asia by $1 a barrel, less than the $5 cut traders expected (Investing.com). Known."
-  ],
-  [
-   "Fri",
-   "AI",
-   "dn",
-   "Bloomberg (via HIMIAO): three China chip bills, including an 18 month ban on Blackwell class sales, are set to be attached to the defense authorization act; final passage pending. Known."
-  ],
-  [
-   "Fri 4:00pm",
-   "FUT",
-   "dn",
-   "Final closes: S&P 500 7,297.07, −1.47%; Nasdaq 24,186.78, −2.37%; Dow 50,760.79, −0.77% (Portfolio Terminal). Nvidia $138.63, −7.93%; SMH −6.05% (Unusual Whales). Known."
   ]
  ],
  "planTitle": "MONDAY'S GAME PLAN",
  "means": [
-  "The S&P perp at <b>7,286</b> is back above the <b>7,265</b> vol gamma flip and inside Monday's priced range, <b>7,234</b> to <b>7,360</b>, but still under Friday's <b>7,297</b> close.",
-  "Hormuz is the new weekend risk: Iran says <b>five</b> tankers caught fire, yet the Brent perp sits at <b>91.43</b>, flat; CME oil futures at <b>6:00pm</b> Sunday are the first regulated test.",
-  "The F16 loss now leans toward friendly fire and bitcoin is back above <b>46,000</b>, easing two of Saturday's risk signals.",
+  "The S&P perp at <b>7,261</b> is back under the <b>7,265</b> vol gamma flip and Friday's <b>7,297</b> close, inside Monday's priced range of <b>7,234</b> to <b>7,360</b>.",
+  "The Nvidia relief rally lasted about an hour: futures peaked near <b>7,318</b> at 7:05pm and faded as the Kospi flipped from <b>+1.9%</b> to <b>−1.0%</b> on foreign selling.",
+  "Korea's memory names lead the weakness on the perps (SK hynix and Samsung about <b>−4.4%</b>), so Micron and Sandisk are the first US tells at 9:30am.",
   "Wednesday <b>Dec 9</b> stacks Nvidia's 10Q deadline, the FOMC and Broadcom; a Monday close above <b>7,297</b> makes the down call wrong."
  ],
- "calTitle": "WEEKEND AND NEXT WEEK · ET",
+ "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
-   "Sun 6:00pm",
-   "CME futures reopen; Tokyo and Seoul open from 7:00pm; next brief 8:12pm"
+   "Sun 9:00pm",
+   "First 23/5 overnight session for US stocks; Tokyo and Seoul trading; next brief Mon 7:12am"
   ],
   [
    "Mon",
@@ -173,7 +173,7 @@
    "Federal stopgap funding runs out at the end of the day; FTSE Russell rebalance after the close"
   ]
  ],
- "impNote": "Markets are closed. Weekend moves are Hyperliquid perps at 9:15am Sunday vs Friday 4:00pm; perps trade 24/7 and are thin on weekends. Index closes are final figures from Portfolio Terminal (Yahoo data); stock, ETF and sector closes are Unusual Whales rows for Dec 4. Options levels, implied moves, skew, VIX and internals are Friday's readings with their own times. The FDIC list was read at 9:13am Sunday.",
+ "impNote": "Cash markets are closed until Monday 9:30am; CME futures reopened at 6:00pm. Moves are Hyperliquid perps at 8:15pm Sunday vs Friday 4:00pm; futures quotes are from Investing.com at 6:20pm and Asian cash quotes from Edaily and PANews. Index closes are final figures from Portfolio Terminal (Yahoo data); stock, ETF and sector closes are Unusual Whales rows for Dec 4. Options levels, implied moves, skew, VIX and internals are Friday's readings with their own times. The FDIC list was read at 8:15pm Sunday.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-04T16:00:00-05:00",
@@ -400,8 +400,8 @@
     1
    ]
   ],
-  "bullText": "Back above Friday's 7,297.07 close and the 7,300 vol call wall undoes the evening slide; above the 7,369 OI gamma flip the map turns neutral.",
-  "rangeText": "Monday prices about 7,234 to 7,360; the S&P perp at 7,286 Sunday morning is above the 7,265 vol gamma flip and under Friday's 7,297.07 close.",
+  "bullText": "Back above Friday's 7,297.07 close and the 7,300 vol call wall undoes the evening fade; the perp reached 7,318 at 7:05pm before slipping. Above the 7,369 OI gamma flip the map turns neutral.",
+  "rangeText": "Monday prices about 7,234 to 7,360; the S&P perp at 7,261 at 8:15pm Sunday is just under the 7,265 vol gamma flip and Friday's 7,297.07 close.",
   "riskText": "Under Monday's implied low near 7,234 the next large strikes are 7,200 and then the 7,095 OI put wall."
  },
  "chart": {
@@ -409,8 +409,8 @@
   "start": "2026-12-04T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-05T18:34:00-05:00",
-   "Iran tanker fire claim"
+   "2026-12-06T19:00:00-05:00",
+   "Seoul and Tokyo open"
   ]
  },
  "opt": {
@@ -652,6 +652,54 @@
  "recapLabel": "Fri recap",
  "sources": [
   [
+   "Investing.com: US stock index futures rise on Nvidia relief",
+   "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732"
+  ],
+  [
+   "Edaily: KOSPI gives up gains and turns down 1%",
+   "https://en.edaily.co.kr/news/eda202612075152/"
+  ],
+  [
+   "PANews: KOSPI opens up 1.9%, Nikkei up 1.07%",
+   "https://panews.io/articles/01a24dd7%2Dce7b%2D77ba%2D9fe7%2De5525fad5652"
+  ],
+  [
+   "Yahoo Finance (Bloomberg): Trump demands Fed make giant rate cut",
+   "https://finance.yahoo.com/economy/policy/articles/trump%2Ddemands%2Dfed%2Dgiant%2Drate%2D161451463.html"
+  ],
+  [
+   "Korea JoongAng Daily: KOSPI tumbles 5%",
+   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
+  ],
+  [
+   "TNW: OpenAI revenue stalls 20% below target, WSJ reports",
+   "https://thenextweb.com/news/openai%2Drevenue%2Dtarget%2Dwsj%2Dai%2Dstocks%2Dfall"
+  ],
+  [
+   "Seoul Economic Daily: KOSPI faces test after OpenAI setback",
+   "https://en.sedaily.com/market/2026/12/07/kospi%2Dfaces%2Dtest%2Das%2Dopenai%2Dsetback%2Djolts%2Dmarket%2Ddespite"
+  ],
+  [
+   "The Library: oil holds Friday's settlement into the reopen",
+   "https://thelibraryestate.com/futures%2Doptions%2Dmarket%2Dreport%2Doil%2Dholds%2Dfridays%2Dsettlement%2Dinto%2Dtonights%2Dreopen%2Das%2Dthe%2Dfed%2Dweek%2Dbegins%2Ddec%2D6%2D2026/"
+  ],
+  [
+   "Straits: Strait of Hormuz daily brief Dec 6",
+   "https://straits.live/briefs/2026%2D12%2D06"
+  ],
+  [
+   "Massive: US equities move to 23/5 trading",
+   "https://massive.com/blog/us%2Dequities%2Dmove%2Dto%2D23%2D5%2Dtrading"
+  ],
+  [
+   "Nocta: daily brief Sunday Dec 6",
+   "https://noctaaa.substack.com/p/daily%2Dbrief%2Dsunday%2D6%2Ddecember%2D2026"
+  ],
+  [
+   "FinanceFeeds: Dow futures reopen into Fed hike week",
+   "https://financefeeds.com/dow%2Djones%2D50760%2Dsunday%2Dfutures%2Dreopen%2Dinto%2Dfed%2Dhike%2Dweek%2Dbull%2D51257%2Dbear%2D50183/"
+  ],
+  [
    "Al Jazeera: Iran says five tankers catch fire in Strait of Hormuz",
    "https://www.aljazeera.com/news/2026/12/5/five%2Doil%2Dtankers%2Dcatch%2Dfire%2Din%2Dstrait%2Dof%2Dhormuz%2Dirgc%2Dnavy%2Dsays"
   ],
@@ -830,45 +878,45 @@
  ],
  "top3": [
   [
-   "Iran says five tankers caught fire near Hormuz",
-   "The IRGC navy said five tankers were hit by explosions and fires Saturday in the eastern Strait of Hormuz, naming no cause; UKMTO reported a tanker struck by an unknown projectile 18nm east of Fujairah, crew safe (Al Jazeera, AFP). The Brent perp is 91.43, flat since Friday 4pm (Hyperliquid)."
+   "Nvidia relief lifts the reopen, then fades",
+   "S&P futures rose 0.18% to 7,319 by 6:20pm after the attorney general said there is no evidence of criminal wrongdoing by Nvidia or its CEO (Investing.com). The S&P perp peaked at 7,318 at 7:05pm and was 7,261 at 8:15pm, −0.49% vs Friday (Hyperliquid)."
   ],
   [
-   "F16 loss now points to friendly fire",
-   "Initial indications are that friendly fire brought down Friday's F16, with investigators examining whether another US jet fired; a surface to air missile is not ruled out (ABC, CBS). That softens Saturday's read of an Iranian shootdown."
+   "Korea's chip stocks reverse again",
+   "The Kospi opened +1.90% and was −1.02% at 5,188.27 by 9:44am Seoul time with foreign net selling over 300 billion won; SK hynix −2.08%, Samsung −1.11% (Edaily). Friday it fell 5.01% after the WSJ OpenAI revenue report (Korea JoongAng Daily)."
   ],
   [
-   "Nvidia scrutiny widens before Dec 9",
-   "The CIA director said he would have to disclose a relationship like the one Nvidia's CEO was advised he need not report (Fox Business), and Taiwan is weighing wider chip export controls (Taipei Times). The Nvidia perp is −1.4% since 4pm, up from −3.6% Saturday (Hyperliquid)."
+   "Fed week opens with Trump demanding a giant cut",
+   "Trump said Sunday the Fed must cut and act quickly (Bloomberg via Yahoo), while a 25bp hike Wednesday is still widely expected (Investing.com). Nvidia's 10Q deadline and Broadcom land the same day."
   ]
  ],
  "risks": [
   [
-   "Strait of Hormuz",
-   "Iran says five tankers caught fire and ships off Fujairah were attacked Friday and Saturday while the US blockade of Iranian ports continues (AFP); Iran's foreign minister said Iran is prepared for another war. Brent has not reacted on the perp; CME reopens 6:00pm."
+   "7,265 and 7,234",
+   "The S&P perp at 7,261 is under the 7,265 vol gamma flip; under Monday's implied low of about 7,234 the next large gamma is 7,200, then the 7,095 OI put wall (Unusual Whales, Friday)."
+  ],
+  [
+   "Korea and memory",
+   "Foreign investors sold over 300 billion won of Korean stocks in the first 45 minutes Monday (Edaily); the SK hynix and Samsung perps are about −4.4% since Friday 4pm (Hyperliquid)."
   ],
   [
    "Nvidia, Dec 9",
-   "The 10Q is due by the end of the extension; the late notice warns of possible fines for any export rule breaches (SEC), and the CIA director has briefed congressional leaders on Nvidia and China (Fox Business)."
-  ],
-  [
-   "7,265 and 7,234",
-   "The S&P perp at 7,286 is above the 7,265 vol gamma flip; under Monday's implied low of about 7,234 the next large gamma is 7,200, then the 7,095 OI put wall (Unusual Whales, Friday)."
+   "The 10Q is due by the end of the extension; the late notice warns of possible fines for any export rule breaches (SEC). The DOJ comment eased the criminal question, not the filing."
   ],
   [
    "Dec 9 FOMC",
-   "A 25bp hike is still expected after payrolls fell 6,000 (Reuters via US News America); a hike into a weaker labor market is the rates risk."
+   "A 25bp hike is widely expected after payrolls fell 6,000 (Investing.com, FinanceFeeds); Trump is demanding a giant cut, so a hike into a weaker labor market is the rates risk."
   ],
   [
-   "Dec 11 funding",
-   "Federal stopgap funding runs out after Friday Dec 11; a lapse would start 12:01am Saturday Dec 12 (Rio Times)."
+   "Strait of Hormuz",
+   "Iran's claims of tanker fires remain uncorroborated (Straits); Brent futures settled $91.63 Friday and the Brent perp is +0.3% since (DTN via The Library, Hyperliquid)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Futures reopen near or above Friday's 7,297 close with oil calm after the tanker claims, and the S&P clears the 7,300 vol call wall.",
-   "confirm": "Nvidia back above $138.63, SMH above 440.79, Brent under $93, bitcoin holds 45,000, RSP and SPY both up Monday.",
+   "cond": "The S&P reclaims Friday's 7,297 close and the 7,300 vol call wall Monday as the Nvidia relief holds and Korea's selling fades.",
+   "confirm": "Nvidia back above $138.63, SMH above 440.79, Kospi closing positive, Brent under $93, RSP and SPY both up.",
    "risk": "Confirmation of attacks on tankers or a US response; defense bill chip curbs.",
    "inval": "A close under 7,234, Monday's implied low."
   },
@@ -881,8 +929,8 @@
   },
   {
    "n": "Bearish",
-   "cond": "Hormuz risk reaches oil and chips extend losses: the S&P breaks 7,234 toward 7,200.",
-   "confirm": "Brent futures jump at the 6:00pm reopen, SPY under Friday's 725.67 low, SMH under 437, RSP lower too.",
+   "cond": "Korea's chip selling carries into US memory and the S&P breaks 7,234 toward 7,200.",
+   "confirm": "Kospi closes lower with heavy foreign selling, Micron and Sandisk under Friday's closes, SPY under Friday's 725.67 low, SMH under 437.",
    "risk": "Lower yields and the rotation into defensives can cushion the index.",
    "inval": "A close above 7,300."
   }
@@ -1080,18 +1128,23 @@
   ]
  ],
  "priced": {
-  "asof": "Fri 5:00pm final; perps Sun 9:15am",
+  "asof": "Fri 5:00pm final; futures Sun 6:20pm; perps Sun 8:15pm",
   "asofTs": "2026-12-04T17:00:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Traders still expect a 25bp hike next week after payrolls (TipRanks); CME FedWatch showed nearly 95% for a 25bp hike intraday (CNBC TV18 via TradingView).",
+    "A 25bp hike to 4.25% is widely expected (Investing.com, Sunday); CME FedWatch put it at about 92% to 97% Friday (CBS, Fox Business via FinanceFeeds) and 100% after payrolls per Schwab (Nocta).",
     "exp"
    ],
    [
     "2027 path",
     "CME FedWatch shows two more quarter point hikes in 2027, down from three before payrolls (TipRanks, Reuters).",
     "exp"
+   ],
+   [
+    "White House",
+    "Trump said Sunday the Fed must make a giant cut and act quickly (Bloomberg via Yahoo).",
+    "conf"
    ]
   ],
   "data": [
@@ -1139,8 +1192,18 @@
   "other": [
    [
     "Through Monday",
-    "SPXW prices ±0.86% from the 7,297.07 close, about 7,234 to 7,360 (Unusual Whales final). The S&P perp at 7,286 at 9:15am Sunday sits inside the range (Hyperliquid).",
+    "SPXW prices ±0.86% from the 7,297.07 close, about 7,234 to 7,360 (Unusual Whales final). The S&P perp at 7,261 at 8:15pm Sunday sits inside the range (Hyperliquid).",
     "exp"
+   ],
+   [
+    "Futures reopen",
+    "S&P 500 futures +0.18% to 7,319, Nasdaq 100 +0.48% to 27,058.50, Dow +0.11% to 50,866 at 6:20pm (Investing.com); the S&P perp then fell to 7,261 by 8:15pm (Hyperliquid).",
+    "conf"
+   ],
+   [
+    "Korea",
+    "Kospi 5,188.27, −1.02%, at 9:44am Seoul after a +1.90% open (Edaily).",
+    "conf"
    ],
    [
     "Through the FOMC",
@@ -1163,52 +1226,52 @@
     "conf"
    ],
    [
-    "Bitcoin",
-    "Low $40,797, then $46,289 at 8:01am Sunday, +12.0% in 24 hours (AltcoinBuzz, CoinGlass); perp 46,110 at 9:15am, −5.5% since Friday 4pm (Hyperliquid).",
-    "conf"
-   ],
-   [
     "China chip curbs",
     "Three bills set for the defense authorization act still face final passage; the package may be released as soon as this week (HIMIAO, citing Bloomberg).",
     "spec"
    ],
    [
     "Hormuz tankers",
-    "Iran says five tankers caught fire Saturday; no US confirmation (Al Jazeera). The Brent perp at 91.43 prices no disruption so far (Hyperliquid).",
+    "Iran's tanker fire claims remain uncorroborated (Straits). The Brent perp at 91.69 is +0.3% since Friday 4pm (Hyperliquid).",
     "spec"
    ]
   ]
  },
  "qa": [
   [
-   "What happened over the weekend?",
-   "Iran says five tankers caught fire near Hormuz, the F16 loss now points to friendly fire, and bitcoin rebounded above $46,000. The S&P perp is 7,286, −0.14% since Friday's close (Hyperliquid).",
-   "https://www.aljazeera.com/news/2026/12/5/five%2Doil%2Dtankers%2Dcatch%2Dfire%2Din%2Dstrait%2Dof%2Dhormuz%2Dirgc%2Dnavy%2Dsays"
+   "Why did futures open higher?",
+   "Investing.com ties the reopen gain to the attorney general's comment on ABC's This Week that there is no evidence of criminal wrongdoing by Nvidia or its CEO. S&P futures were +0.18% at 7,319 at 6:20pm.",
+   "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732"
   ],
   [
-   "Did Iran attack tankers?",
-   "Not established. The IRGC said five tankers were hit by explosions and fires during ship to ship transfers but named no cause, and the US has not confirmed it; UKMTO reported a tanker hit by an unknown projectile off Fujairah.",
-   "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/iran%2Dsays%2D5%2Dtankers%2Dcatch%2Dfire%2Din%2Dstrait%2Dof%2Dhormuz"
+   "Why did they fade?",
+   "Not established. The fade began as Seoul opened: the Kospi went from +1.90% to −1.02% by 9:44am local time with over 300 billion won of foreign net selling (Edaily).",
+   "https://en.edaily.co.kr/news/eda202612075152/"
   ],
   [
-   "Did Iran shoot down the F16?",
-   "Probably not, on initial indications: ABC says friendly fire is suspected and investigators are looking at whether another US jet fired. CBS says a surface to air missile has not been ruled out.",
-   "https://abcnews.com/International/live%2Dupdates/iran%2Dlive%2Dupdates%2Dcentcom%2Dclaims%2Dstrike%2Diranian%2Dminelaying/?id=138525913"
-  ],
-  [
-   "Has oil reacted?",
-   "Not on the perps: the Brent perp is 91.43, flat since Friday 4pm (Hyperliquid). CME oil futures reopen at 6:00pm Sunday and are the first regulated read.",
+   "Where are the perps now?",
+   "At 8:15pm the S&P perp is 7,261, −0.49% vs Friday's close, Nasdaq 100 −0.87% and Nvidia −1.6%; SK hynix and Samsung are about −4.4% (Hyperliquid).",
    "https://app.hyperliquid.xyz/trade"
   ],
   [
-   "Why did bitcoin bounce?",
-   "CoinDesk ties the rebound to a Saturday statement from OpenAI and Anthropic that the cryptography weaknesses their models found are not an immediate threat. Bitcoin was $46,289 Sunday morning after a $40,797 low.",
-   "https://www.coindesk.com/markets/2026/12/05/bitcoin%2Drebounds%2Dto%2Dusd44%2D600%2Das%2Dopenai%2Danthropic%2Ddownplay%2Dencryption%2Dthreat"
+   "What hit Korea on Friday?",
+   "The Kospi fell 5.01% to 5,241.55 Friday as the WSJ reported OpenAI's fourth quarter revenue was falling short of its internal target. Samsung fell 6.07% and SK hynix 6.28%.",
+   "https://www.koreajoongangdaily.com/business/kospi%2Dtumbles%2D5%2Dto%2Dend%2D6day%2Dwinning%2Dstreak/13007200"
   ],
   [
-   "What is new on Nvidia?",
-   "The CIA director said he would have to disclose a relationship like the one Nvidia's CEO was advised he need not report, and Taiwan is weighing wider chip export controls. The 10Q is due by about Dec 9.",
-   "https://www.foxbusiness.com/politics/cia%2Ddirector%2Dpressed%2Dnvidia%2Dceo%2Djensen%2Dhuangs%2Dsecurity%2Dclearance%2Dchina%2Dconcerns"
+   "What did the WSJ say about OpenAI?",
+   "TNW, citing the WSJ, says OpenAI ended November with about $50bn in annualised revenue, nearly 20% under its fourth quarter target. It also reported difficulty closing a new funding round.",
+   "https://thenextweb.com/news/openai%2Drevenue%2Dtarget%2Dwsj%2Dai%2Dstocks%2Dfall"
+  ],
+  [
+   "Has oil reacted to the tanker claims?",
+   "Barely: Brent futures settled $91.63 Friday and the Brent perp is 91.69 at 8:15pm Sunday. No maritime authority has corroborated Iran's tanker fire claims.",
+   "https://straits.live/briefs/2026%2D12%2D06"
+  ],
+  [
+   "What is the Fed expected to do?",
+   "A 25bp hike to 4.25% Wednesday is widely expected, even as Trump demands a giant cut. The decision is at 2:00pm with a press conference at 2:30pm.",
+   "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732"
   ],
   [
    "What do options imply for Monday?",
@@ -1216,22 +1279,63 @@
    "https://unusualwhales.com/"
   ],
   [
-   "What is the Fed expected to do?",
-   "Traders still expect a 25bp hike Wednesday after payrolls fell 6,000. The decision is at 2:00pm with a press conference at 2:30pm, and CPI follows Thursday with 3.7% y/y expected.",
-   "https://usnewsamerica.com/the%2Dmorning%2Dbriefing%2Ddecember%2D5%2D2026/"
-  ],
-  [
    "Any new bank failures?",
-   "None. The FDIC list read at 9:13am Sunday shows United Fidelity Bank, closed Nov 27, as the latest.",
+   "None. The FDIC list read at 8:15pm Sunday shows United Fidelity Bank, closed Nov 27, as the latest.",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "What else is on the week's calendar?",
-   "Broadcom and Adobe report Wednesday after the close and Costco Thursday; Broadcom options price ±9.1% through Dec 11 (Unusual Whales). Stopgap funding runs out after Friday Dec 11.",
-   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262336404%2Dweek%2Dahead%2Dfed%2Ddecision%2Dnov%2Dcpi%2Dbroadcom%2Dearnings%2Dmicron%2Dbuyback%2Dspacex%2Dlockup%2Dtradingkey"
+   "What else is new tonight?",
+   "US stocks begin 23/5 trading with a first overnight session at 9:00pm Sunday. Broadcom and Adobe report Wednesday after the close.",
+   "https://massive.com/blog/us%2Dequities%2Dmove%2Dto%2D23%2D5%2Dtrading"
   ]
  ],
  "stories": [
+  {
+   "t": "6:20pm",
+   "h": "DOJ comment on Nvidia lifts the futures reopen",
+   "what": "Attorney General Blanche said on ABC's This Week that federal authorities had no evidence of criminal wrongdoing by Nvidia or CEO Huang; S&P 500 futures rose 0.18% to 7,319 and Nasdaq 100 futures 0.48% to 27,058.50 by 6:20pm (Investing.com).",
+   "why": "Nvidia fell 7.81% Friday on its late 10Q and board probe; a criminal case was one of the open tails before Dec 9.",
+   "assets": "NVDA, SMH, QQQ, SPX",
+   "impl": "bull",
+   "material": true,
+   "changes": "Removes part of the legal overhang but not the filing or export risk; the gain faded within about an hour, so it does not change Monday's down call.",
+   "read": "One report so far; the export control probe was earlier described as ongoing (ABC, Nov 24).",
+   "reacted": "The Nvidia perp rose from 139.52 at 5:55pm to 140.01 at 7:05pm, then fell to 136.63 by 8:15pm, −1.6% vs Friday 4pm (Hyperliquid). The perp was already higher before the reopen.",
+   "known": "new",
+   "confirm": "Nvidia holds above Friday's $138.63 close Monday.",
+   "invalid": "New disclosures in the 10Q or from Congress.",
+   "src": "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732"
+  },
+  {
+   "t": "7:44pm",
+   "h": "Kospi gives up a 1.9% opening gain",
+   "what": "The Kospi opened +1.90% at 5,341.38 and traded at 5,188.27, −1.02%, at 9:44am Seoul time, with foreign net selling over 300 billion won; Samsung 186,700 won (−1.11%), SK hynix 1,227,000 won (−2.08%) (Edaily).",
+   "why": "Korea's memory makers are the HBM and DRAM bellwethers for Micron, Sandisk and Nvidia's supply chain; Friday's 5.01% Kospi drop followed the WSJ OpenAI revenue report.",
+   "assets": "SK hynix, Samsung, MU, SNDK, SMH",
+   "impl": "bear",
+   "material": false,
+   "read": "Edaily describes foreign net selling as chip stocks extended losses; it names no new trigger.",
+   "reacted": "Since 7:05pm the S&P perp fell from 7,318 to 7,261 and the Kospi 200 perp from 826 to 798 (Hyperliquid). The move began after the Seoul open.",
+   "known": "new",
+   "confirm": "Kospi closes lower with foreign selling; Micron weak at the US open.",
+   "invalid": "Kospi recovers to positive by the close.",
+   "src": "https://en.edaily.co.kr/news/eda202612075152/"
+  },
+  {
+   "t": "Sun 11:14am",
+   "h": "Trump demands a giant Fed cut before an expected hike",
+   "what": "Trump said Sunday the Fed must make a giant cut and act quickly, and that the housing market is dead because of the Fed (Bloomberg via Yahoo). The FOMC is widely expected to hike 25bp to 4.25% Wednesday (Investing.com).",
+   "why": "Political pressure on a Fed that is hiking into a weaker labor market raises the stakes of Wednesday's statement and press conference.",
+   "assets": "SPX, 2 year and 10 year Treasuries, dollar",
+   "impl": "mixed",
+   "material": false,
+   "read": "No sign the hike expectation has changed.",
+   "reacted": "No measurable reaction: markets were closed and the perps were flat into the reopen (Hyperliquid).",
+   "known": "new",
+   "confirm": "Fed officials responding, or futures pricing shifting.",
+   "invalid": "A clear change in CME FedWatch odds.",
+   "src": "https://finance.yahoo.com/economy/policy/articles/trump%2Ddemands%2Dfed%2Dgiant%2Drate%2D161451463.html"
+  },
   {
    "t": "Sat 6:34pm",
    "h": "Iran says five tankers caught fire near Hormuz",
@@ -1240,58 +1344,12 @@
    "assets": "Brent, WTI, XLE, SPX",
    "impl": "bear",
    "material": false,
-   "read": "Unverified Iranian claim; the US has not confirmed it. Iran also says the Strait will be open only if the US meets its demands.",
-   "reacted": "The Brent perp is 91.43 at 9:15am Sunday, flat since Friday 4pm, and 91.33 before the claim Saturday morning (Hyperliquid): no reaction so far.",
-   "known": "new",
+   "read": "Still uncorroborated by any maritime authority, as is a Mehr claim that the tanker Andromeda hit a mine (Straits).",
+   "reacted": "The Brent perp is 91.69 at 8:15pm Sunday, +0.3% since Friday 4pm (Hyperliquid); Brent futures settled $91.63 Friday (DTN). No measurable reaction so far.",
+   "known": "known",
    "confirm": "UKMTO or CENTCOM confirmation, named vessels, Brent futures up at the 6:00pm reopen.",
    "invalid": "No confirmation and oil flat Monday.",
    "src": "https://www.aljazeera.com/news/2026/12/5/five%2Doil%2Dtankers%2Dcatch%2Dfire%2Din%2Dstrait%2Dof%2Dhormuz%2Dirgc%2Dnavy%2Dsays"
-  },
-  {
-   "t": "Sat 5:49pm",
-   "h": "F16 loss investigated as possible friendly fire",
-   "what": "CBS says the military is investigating Friday's F16 loss near Hormuz as a possible friendly fire incident and has not ruled out a surface to air missile; ABC says initial indications are friendly fire and the probe is examining whether another US jet shot it down. Iran's military called it a US misidentification.",
-   "why": "Saturday's brief read it as a likely Iranian shootdown; friendly fire would lower the odds of an immediate US strike in response.",
-   "assets": "Brent, WTI, defense stocks, SPX",
-   "impl": "mixed",
-   "material": false,
-   "read": "The cause is officially under investigation (CENTCOM via ABC).",
-   "reacted": "No measurable oil reaction either way: Brent perp flat since Friday 4pm (Hyperliquid).",
-   "known": "known",
-   "confirm": "An official finding of friendly fire.",
-   "invalid": "Evidence of an Iranian missile.",
-   "src": "https://www.cbsnews.com/news/f%2D16%2Ddowned%2Dstrait%2Dof%2Dhormuz%2Dpilot%2Drescued%2Diran/"
-  },
-  {
-   "t": "Sat",
-   "h": "Bitcoin rebounds after OpenAI and Anthropic statement",
-   "what": "OpenAI and Anthropic said in a joint statement Saturday that cryptography weaknesses found by their unreleased models are not an immediate threat to the public (TechCrunch); CoinDesk reported bitcoin rebounding to $44,600 after it. Bitcoin was $46,289 at 8:01am Sunday, +12.0% in 24 hours, after a $40,797 low (AltcoinBuzz, CoinGlass).",
-   "why": "Crypto is the only live risk market on weekends; the rebound eases one of Saturday's stress signals.",
-   "assets": "BTC, ETH, COIN, MSTR",
-   "impl": "bull",
-   "material": false,
-   "read": "CoinDesk ties the rebound to the statement. Bitcoin is still about 23% lower over seven days (AltcoinBuzz).",
-   "reacted": "The bitcoin perp is 46,110, +6.1% since 9:17am Saturday but −5.5% since Friday 4pm; Strategy −2.7%, Coinbase −1.1% since 4pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "Bitcoin holds above 45,000 and crypto stocks rise Monday.",
-   "invalid": "Bitcoin back under 42,000.",
-   "src": "https://www.coindesk.com/markets/2026/12/05/bitcoin%2Drebounds%2Dto%2Dusd44%2D600%2Das%2Dopenai%2Danthropic%2Ddownplay%2Dencryption%2Dthreat"
-  },
-  {
-   "t": "Sat",
-   "h": "Nvidia scrutiny widens before its Dec 9 filing",
-   "what": "The CIA director said at the Reagan National Defense Forum that he would \"absolutely\" have to disclose a relationship like the one Nvidia's CEO was advised he need not report, and that he has briefed the Gang of Eight on Nvidia and China (Fox Business). Taiwan's economy ministry is considering expanding export controls on advanced chips (Taipei Times, Bloomberg).",
-   "why": "Nvidia is the largest chip weight; its 10Q is due by about Dec 9, the same day as the FOMC and Broadcom.",
-   "assets": "NVDA, SMH, QQQ, SPX",
-   "impl": "bear",
-   "material": true,
-   "changes": "Adds political pressure but no new financial disclosure; it keeps Monday's down call and Dec 9 as the key chip date.",
-   "read": "No restatement of past results so far; the Taiwan shipment review is open ended (SEC, 24/7 Wall St).",
-   "reacted": "The Nvidia perp is 136.85 at 9:15am Sunday, −1.4% from 4pm and up from 133.86 Saturday morning (Hyperliquid); the rebound began before the remarks were published.",
-   "known": "new",
-   "confirm": "Further weakness Monday or more detail on the export review.",
-   "invalid": "A clean 10Q filing before Dec 9.",
-   "src": "https://www.foxbusiness.com/politics/cia%2Ddirector%2Dpressed%2Dnvidia%2Dceo%2Djensen%2Dhuangs%2Dsecurity%2Dclearance%2Dchina%2Dconcerns"
   },
   {
    "t": "Fri",
@@ -1311,8 +1369,8 @@
   }
  ],
  "semis": {
-  "asof": "Sun 9:15am",
-  "asofTs": "2026-12-06T09:15:00-05:00",
+  "asof": "Sun 8:15pm",
+  "asofTs": "2026-12-06T20:15:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1332,19 +1390,24 @@
   ],
   "notes": [
    [
-    "TAIWAN",
-    "Taiwan's Ministry of Economic Affairs is considering expanding export controls on advanced chips and is working with the US against suspected transshipments, after Nvidia flagged Taiwan shipments in its compliance review (Taipei Times, Bloomberg).",
-    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"
+    "KOREA",
+    "Kospi −1.02% at 9:44am Seoul after a +1.90% open; Samsung −1.11%, SK hynix −2.08%; foreign net selling over 300 billion won (Edaily). Perps since Friday 4pm: SK hynix −4.4%, Samsung −4.4%, Kioxia −7.9% (Hyperliquid, 8:15pm).",
+    "https://en.edaily.co.kr/news/eda202612075152/"
    ],
    [
     "EXPORT",
-    "The CIA director said he has briefed the Gang of Eight on Nvidia and China security concerns (Fox Business); Bloomberg reports three China chip bills are set for the defense authorization act, final passage pending (HIMIAO).",
-    "https://www.foxbusiness.com/politics/cia%2Ddirector%2Dpressed%2Dnvidia%2Dceo%2Djensen%2Dhuangs%2Dsecurity%2Dclearance%2Dchina%2Dconcerns"
+    "Attorney General Blanche said there is no evidence of criminal wrongdoing by Nvidia or its CEO (Investing.com); Taiwan is weighing wider chip export controls (Taipei Times) and three China chip bills are set for the defense act (HIMIAO, Bloomberg).",
+    "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732"
    ],
    [
-    "KOREA",
-    "Since Friday 4pm the SK hynix perp is +1.3%, Samsung −0.2% and the Kospi 200 −0.5%; Kioxia +2.0%, Micron +1.4%, Sandisk +3.0% (Hyperliquid, 9:15am Sun).",
-    "https://app.hyperliquid.xyz/trade"
+    "DEMAND",
+    "The WSJ reported OpenAI ended November with about $50bn of annualised revenue, nearly 20% under its Q4 target (TNW); it drove Friday's Asian chip selloff.",
+    "https://thenextweb.com/news/openai%2Drevenue%2Dtarget%2Dwsj%2Dai%2Dstocks%2Dfall"
+   ],
+   [
+    "TAIWAN",
+    "Taiwan's Ministry of Economic Affairs is considering expanding export controls on advanced chips and is working with the US against suspected transshipments, after Nvidia flagged Taiwan shipments in its compliance review (Taipei Times, Bloomberg).",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"
    ],
    [
     "EARNINGS",
@@ -1355,11 +1418,6 @@
     "GUIDANCE",
     "Broadcom reports Dec 9 after the close; it had guided Q4 revenue to about $34.8B with about $21.7B of AI chip revenue (TradingKey); options price ±9.1% through Dec 11 (Unusual Whales).",
     "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262336404%2Dweek%2Dahead%2Dfed%2Ddecision%2Dnov%2Dcpi%2Dbroadcom%2Dearnings%2Dmicron%2Dbuyback%2Dspacex%2Dlockup%2Dtradingkey"
-   ],
-   [
-    "DEMAND",
-    "SMH closed 440.79 Friday, −6.05%; AMD −8.12%, Broadcom −7.82%, Lam −6.85%, TSMC −4.69% (Unusual Whales).",
-    "https://www.tipranks.com/news/stocks%2Dclose%2Dlower%2Das%2Dnvidias%2Dproblems%2Dmount%2Dand%2Dopenais%2Dgrowth%2Dstalls"
    ]
   ]
  },
@@ -1367,43 +1425,43 @@
   "dir": "down",
   "date": "2026-12-07",
   "ref": 7297.07,
-  "basis": "The S&P perp is 7,286, 0.14% under Friday's close; Nvidia's filing, China chip curbs and Iran's tanker claims keep risk on the downside, while the friendly fire read, bitcoin's rebound and the perp's recovery from 7,242 are the case against."
+  "basis": "The S&P perp is 7,261, 0.49% under Friday's close, after the Nvidia relief faded and Korea's chip stocks reversed; a hold of the DOJ relief and a Kospi recovery are the case against."
  },
  "daily": {
-  "asofTs": "2026-12-06T09:15:00-05:00",
-  "happened": "Markets are closed. Since Friday 4pm the S&P perp is 7,286 at 9:15am Sunday (−0.14%), up from 7,266 Saturday morning; the Nasdaq 100 perp is flat, Nvidia −1.4%, SMH −0.3%, Micron +1.4%, Sandisk +3.0%, Brent flat and bitcoin −5.5% at 46,110, up from 43,454 Saturday (Hyperliquid).",
-  "cause": "Not established for the index perps. For bitcoin's rebound, CoinDesk ties it to a Saturday statement from OpenAI and Anthropic that the cryptography weaknesses their models found are not an immediate threat.",
-  "causeSrc": "https://www.coindesk.com/markets/2026/12/05/bitcoin%2Drebounds%2Dto%2Dusd44%2D600%2Das%2Dopenai%2Danthropic%2Ddownplay%2Dencryption%2Dthreat",
-  "since": "New since the Sat 9:22am brief: Iran's claim that five tankers caught fire near Hormuz, the UKMTO report of a tanker hit off Fujairah, the OpenAI and Anthropic statement and bitcoin's rebound, the CIA director's remarks on Nvidia's CEO and Taiwan weighing wider chip export controls. Reversed: the F16 loss, read Saturday as a likely Iranian shootdown, now points to friendly fire on initial indications (ABC, CBS); bitcoin and the Nvidia perp recovered part of their losses. Confirmed: no new bank failure on the FDIC list and Nvidia's Dec 9 deadline. No data was released.",
+  "asofTs": "2026-12-06T20:15:00-05:00",
+  "happened": "Since Friday 4pm the S&P perp is 7,261 at 8:15pm Sunday (−0.49%), after peaking at 7,318 at 7:05pm; Nasdaq 100 −0.87%, Nvidia −1.6%, SMH −1.9%, Micron −2.5%, SK hynix −4.4%, Kospi 200 −3.4%, Nikkei −1.0%, Brent +0.3% (Hyperliquid). S&P futures were +0.18% at 7,319 at 6:20pm (Investing.com).",
+  "cause": "For the reopen gain, Investing.com cites the attorney general's comment that there is no evidence of criminal wrongdoing by Nvidia or its CEO. For the fade after the Seoul open, not established.",
+  "causeSrc": "https://in.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dindex%2Dfutures%2Drise%2Don%2Dnvidia%2Drelief%2Dfed%2Drate%2Dhike%2Din%2Dfocus%2D5742732",
+  "since": "New since the Sun 9:20am brief: the DOJ comment on Nvidia, the futures reopen at +0.18%, Trump's call for a giant Fed cut, and Korea's reversal from +1.9% to −1.0% on foreign selling. Reversed: the S&P perp, 7,286 in the morning, rose to 7,318 and then fell to 7,261. Confirmed: no new bank failure on the FDIC list, oil still calm on Iran's tanker claims, Nvidia's Dec 9 deadline. No data was released.",
   "expected": [],
   "affected": [
    [
-    "Nvidia (NVDA)",
+    "Korea memory (SK hynix, Samsung)",
     "down",
-    "Perp 136.85 at 9:15am, −1.4% from Friday 4pm and up from 133.86 Saturday morning (Hyperliquid); new remarks from the CIA director (Fox Business)."
+    "Kospi −1.02% at 9:44am with foreign selling (Edaily); perps about −4.4% since Friday 4pm (Hyperliquid)."
    ],
    [
-    "Memory (MU, SNDK, SK hynix, Kioxia)",
-    "up",
-    "Perps +1.4%, +3.0%, +1.3% and +2.0% since Friday 4pm (Hyperliquid). No source explains the moves."
+    "Nvidia (NVDA)",
+    "mixed",
+    "Perp up to 140.01 at 7:05pm on the DOJ comment, then 136.63 at 8:15pm, −1.6% (Investing.com, Hyperliquid)."
+   ],
+   [
+    "US memory (MU, SNDK, WDC)",
+    "down",
+    "Perps −2.5%, −2.9% and −2.3% since Friday 4pm (Hyperliquid). No source explains the moves."
    ],
    [
     "Oil",
     "mixed",
-    "Brent perp 91.43, flat since Friday 4pm, WTI perp +0.2%, despite Iran's tanker fire claim (Hyperliquid)."
-   ],
-   [
-    "Bitcoin and crypto stocks",
-    "down",
-    "Bitcoin perp −5.5% since Friday 4pm but +6.1% since Saturday morning; Strategy −2.7%, Coinbase −1.1% (Hyperliquid)."
+    "Brent perp 91.69, +0.3% since Friday 4pm, despite Iran's tanker claims (Hyperliquid)."
    ]
   ],
-  "priced": "SPXW prices ±0.86% through Monday, about 7,234 to 7,360, and ±1.43% through the Dec 9 FOMC (Unusual Whales, Friday final); the S&P perp at 7,286 is just under Friday's close. Traders still expect a 25bp hike Wednesday (Reuters via US News America).",
+  "priced": "SPXW prices ±0.86% through Monday, about 7,234 to 7,360, and ±1.43% through the Dec 9 FOMC (Unusual Whales, Friday final); the S&P perp at 7,261 is under Friday's close. A 25bp hike Wednesday is widely expected (Investing.com).",
   "catalysts": [
    [
-    "Sun 6:00pm",
-    "CME futures reopen, Asia opens",
-    "First regulated read on the Hormuz tanker claims, oil and chips."
+    "Mon 9:30am",
+    "US cash open after Korea's reversal",
+    "Whether Micron, Sandisk and Nvidia follow Seoul's chip selling or the DOJ relief."
    ],
    [
     "Wed Dec 9",

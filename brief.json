@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-09T09:24:00-05:00",
- "updatedLabel": "Wed 9:24am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · WED DEC 9 · FUTURES PARE LOSSES · NVIDIA +1.6% · MICROSOFT −2.6% · FED AT 2PM · NO 10Q YET · NO NEW BANK FAILURE",
- "headline": "Chips bounce back into the open: the S&P perp is 7,247, −0.12% vs Tuesday's close but +0.46% since 7am, with Nvidia +1.6% while Microsoft lags; the 10Q is still unfiled and a hike lands at 2pm.",
- "lede": "At 9:20am the S&P perp is 7,247 (−0.12% vs 7,257.08) and the Nasdaq 100 perp −0.24%, up from 7,214 at 7am, with Nvidia +2.77%, Micron +2.79% and AMD +2.07% since 7am (Hyperliquid); Reuters had Nvidia +1.8% premarket at 8:30am, \"reversing earlier declines\", and Microsoft −3%. EDGAR shows no Nvidia 10Q at 9:20am, the 10 year is 4.985% with about 95% priced for a 25bp hike (CNBC via Wisevoter), and the FDIC list shows no new bank failure.",
+ "updated": "2026-12-09T13:23:00-05:00",
+ "updatedLabel": "Wed 1:23pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · WED DEC 9 · MICRON +10% · MICROSOFT −4% · S&P −0.2% · FED AT 2PM · NO NVIDIA 10Q YET · NO NEW BANK FAILURE",
+ "headline": "Micron's buyback release lifts chips, but Microsoft and software pull the S&P to about −0.2% into the 2pm hike; Nvidia's 10Q is still not on EDGAR.",
+ "lede": "The S&P was 7,243.52 (−0.19%) at 12:30pm after 7,282.03 (+0.35%) at 10:01am (JournalArta; Reuters), with Micron about +10% as its CHIPS Act buyback curb expired (Yahoo Finance) and Microsoft about −4%, Adobe −4.59% (JournalArta). The 10 year is 4.971%, about 95% is priced for a 25bp hike at 2pm, EDGAR shows no Nvidia 10Q at 1:18pm and the FDIC list shows no new bank failure.",
  "pills": [
   [
    "a",
-   "S&P perp 7,247 · −0.12%"
+   "S&P 7,243.52 · −0.19% (12:30pm)"
   ],
   [
    "g",
-   "Since 7am +0.46%"
-  ],
-  [
-   "g",
-   "Nvidia perp 132.04 · +1.61%"
+   "Micron about +10%"
   ],
   [
    "r",
-   "Microsoft perp −2.62%"
+   "Microsoft about −4%"
+  ],
+  [
+   "g",
+   "Nvidia perp +1.9%"
   ],
   [
    "a",
@@ -34,105 +34,111 @@
  "drivers": [
   [
    "g",
-   "CHIPS REVERSE HIGHER",
-   "Nvidia +2.77%, Micron +2.79%, AMD +2.07%, SMH +1.90% since 7am (Hyperliquid); Reuters has Nvidia +1.8% premarket, reversing earlier declines. No source states why."
+   "MICRON LEADS CHIPS",
+   "Micron about +10% as its CHIPS Act buyback curb expired (Yahoo Finance); AMD +3.65% (JournalArta); Nvidia perp +1.91%, SMH +1.72% vs Tuesday's close (Hyperliquid)."
   ],
   [
    "r",
-   "MICROSOFT LAGS",
-   "Microsoft −3% premarket (Reuters) and its perp −2.62% since 4pm; El Fondo cites remarks from Microsoft's president on AI safety."
+   "SOFTWARE SLIDES",
+   "Microsoft −3.99%, Adobe −4.59%, Salesforce −3.39% at 12:30pm (JournalArta); Fool cites Azure scrutiny in Europe for Microsoft. XLC −0.71%, XLP −1.20% (Unusual Whales)."
   ],
   [
    "a",
-   "FED AND NVIDIA DEADLINE",
-   "About 95% priced for a 25bp hike at 2pm (CME FedWatch via CNBC); no Nvidia 10Q on EDGAR at 9:20am."
+   "FED AT 2PM",
+   "About 95% priced for a 25bp hike (CME FedWatch via CNBC); Bloomberg says money markets price at least two more in 2027. No Nvidia 10Q on EDGAR at 1:18pm."
   ],
   [
-   "a",
+   "g",
    "YIELDS EASE",
-   "The 10 year 4.985% and the 2 year 4.790% (CNBC via Wisevoter), down from 5.021% and 4.842% Tuesday per El Fondo (Valor)."
+   "The 10 year is 4.971% from 5.004% at 12:30pm (JournalArta); existing home sales fell to 3.49M, the lowest since July 2010 (Yahoo Finance)."
   ]
  ],
  "picks": [
   [
-   "9:20am",
-   "FUT",
-   "up",
-   "S&P perp 7,247, +0.46% since 7am and −0.12% vs Tuesday's close; Nasdaq 100 perp +0.80% since 7am; Nvidia +2.77%, Micron +2.79%, Sandisk +2.81%, AMD +2.07%; Microsoft −0.59% (Hyperliquid). New."
-  ],
-  [
-   "9:20am",
+   "1:18pm",
    "AI",
    "",
-   "SEC EDGAR shows no Nvidia 10Q at 9:20am; the latest filings are still the Dec 4 NT 10Q and a Dec 7 Form 144. Today is the deadline. Known."
+   "SEC EDGAR shows no Nvidia 10Q at 1:18pm; the latest filings are still the Dec 4 NT 10Q and a Dec 7 Form 144. Bloomberg cites Semafor that Nvidia is on track to file by today's deadline. Known."
   ],
   [
-   "9:20am",
+   "1:18pm",
    "BANKS",
    "",
-   "FDIC failures data read at 9:20am: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No closure added since. Known."
+   "FDIC failures data read at 1:18pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No closure added since. Known."
   ],
   [
-   "8:57am",
-   "MACRO",
+   "12:30pm",
+   "FUT",
    "dn",
-   "AP (updated 8:57am): S&P 500 futures −0.5%, Nasdaq −0.9%; Brent fell under 1% to $90.20 and US crude −0.4% to $81.94 despite a Houthi attack on a Riyadh skyscraper; Tesla −2.2% premarket (AP via BNN Bloomberg). New."
+   "S&P 7,243.52 (−0.19%), Nasdaq 23,992.64 (−0.14%), Dow 50,652.12 (−0.17%); Micron +10.04%, AMD +3.65%; Microsoft −3.99%, Adobe −4.59%, Salesforce −3.39% (JournalArta). New."
   ],
   [
-   "8:50am",
+   "12:30pm",
    "FED",
    "",
-   "10 year 4.986% from 5.021% and 2 year 4.790% from 4.842% (Valor via El Fondo); CME FedWatch about 95% for 25bp and 5% for 50bp (CNBC via Wisevoter). New."
+   "10 year 4.971% from 5.004%, 30 year 5.338%; VIX 21.80 (JournalArta). New."
+  ],
+  [
+   "12:20pm",
+   "MACRO",
+   "",
+   "Existing home sales (Nov) 3.49M annual rate vs 3.65M expected, the lowest since July 2010 (Yahoo Finance; TheStreet), from October's 3.75M. New."
+  ],
+  [
+   "11:34am",
+   "AI",
+   "dn",
+   "Microsoft −3.9%; the Motley Fool cites increased regulatory scrutiny of its Azure business in Europe. New."
+  ],
+  [
+   "11:06am",
+   "AI",
+   "up",
+   "Micron +11% as a two year buyback restriction tied to its CHIPS Act funding expired; the board raised the buyback to more than $35B in October, effective Dec 9 (Yahoo Finance). Reports Dec 17. New."
+  ],
+  [
+   "11:00am",
+   "EARN",
+   "up",
+   "Chewy about +29% after a Q3 beat, a raised sales outlook and a $1.25B buyback (Finexus; Motley Fool). Extends the premarket gain."
+  ],
+  [
+   "10:01am",
+   "FUT",
+   "up",
+   "S&P 7,282.03 (+0.35%), Nasdaq +0.32%, Dow +0.39%; Reuters: chip gains offset megacap weakness; NYSE advancers led 2.1 to 1 (Reuters via MarketScreener). Reversed by midday. New."
+  ],
+  [
+   "10:00am",
+   "FED",
+   "",
+   "Bloomberg: money markets fully price a December hike followed by at least two more in 2027; the press conference follows at 2:30pm. New."
+  ],
+  [
+   "10:00am",
+   "MACRO",
+   "up",
+   "Bitcoin +6.6% to $50,563 (Bloomberg); Coinbase about +10%, MARA about +15%, Strategy +9% (Reuters; Finexus). New."
   ],
   [
    "8:30am",
    "FUT",
    "dn",
-   "Reuters: S&P E minis −0.23%, Nasdaq 100 −0.47%, Dow −0.32%; Nvidia +1.8% premarket, reversing earlier declines; Microsoft −3%, AMD and Broadcom −0.7%, Intel −1.1%; investors turned cautious ahead of the Fed (Reuters via AOL). New."
-  ],
-  [
-   "8:18am",
-   "AI",
-   "up",
-   "Nvidia rose as much as 2.2% premarket after a 16% four session drop, with the 10Q still pending (Business Upturn). New."
-  ],
-  [
-   "8:01am",
-   "EARN",
-   "dn",
-   "Lululemon −5.93% and GameStop −5.47% premarket; Chewy +11.42% on Q3 sales above guidance; Synopsys +4.04% (StockTitan). Known."
-  ],
-  [
-   "5:17am",
-   "FUT",
-   "dn",
-   "S&P 500 E minis −0.61%, Nasdaq 100 −1.11% with Micron −2.6%, AMD −2.1%, Broadcom −2% premarket (Reuters via PiQ). Known."
-  ],
-  [
-   "3:48am",
-   "AI",
-   "dn",
-   "FY2027 NDAA text carries the MATCH Act, AI Overwatch Act and Chip Security Act; not yet passed (Seoul Economic Daily). Known."
-  ],
-  [
-   "1:30am",
-   "ASIA",
-   "dn",
-   "Nikkei −1.10% at 59,354.99, Kospi −1.27% at 5,260.89; Tokyo Electron about −8%, Kioxia −5.7% (IBTimes; TradingKey). Known."
+   "Reuters: S&P E minis −0.23%, Nasdaq 100 −0.47% premarket; Nvidia +1.8% reversing earlier declines, Microsoft −3%. Known."
   ]
  ],
  "planTitle": "WEDNESDAY'S GAME PLAN",
  "means": [
-  "The S&P perp at <b>7,247</b> is back above the <b>7,228</b> flow flip but under the <b>7,254</b> OI gamma flip and Tuesday's <b>7,257.08</b> close (Unusual Whales, Tuesday final levels).",
-  "Options priced <b>±0.83%</b> for today, about <b>7,197 to 7,318</b>; the 7,213 reading at 7:16am stayed above the implied low.",
-  "Above <b>7,257</b> the <b>7,260</b> flow call wall and the <b>7,300</b> OI magnet are next; under <b>7,228</b>, 7,197 and the <b>7,180</b> flow put wall.",
-  "The open has to absorb the <b>2:00pm</b> hike and dots, Nvidia's <b>10Q</b> deadline and <b>Broadcom</b> after the close (±8.9% priced)."
+  "The S&P near <b>7,241</b> is under the <b>7,251</b> vol flip and Tuesday's <b>7,257.08</b> close, and the OI gamma flip moved up to <b>7,280</b>, so dealers are short gamma below it (Unusual Whales, 1:18pm).",
+  "SPXW prices <b>±0.55%</b> for the rest of today, about <b>7,201 to 7,281</b>; the decision lands inside that window.",
+  "Chips lead and software lags: Micron's buyback is stock specific, so the index needs Microsoft to stabilize to get back over <b>7,257</b>.",
+  "After 2pm, <b>Nvidia's 10Q</b> by 5:30pm and <b>Broadcom</b> after the close (±8.9% priced) decide whether the chip bid carries into CPI."
  ],
  "calTitle": "WEDNESDAY AND THIS WEEK · ET",
  "calendar": [
   [
    "Wed 10:00am",
-   "Existing home sales (Nov), −2% m/m expected, prior −5.5% (Yahoo); wholesale inventories (Oct final), prior +0.9%"
+   "Existing home sales (Nov) 3.49M vs 3.65M expected, lowest since July 2010 (Yahoo Finance); October was 3.75M"
   ],
   [
    "Wed 2:00pm",
@@ -151,7 +157,7 @@
    "Federal stopgap funding runs out at the end of the day"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close 7,257.08 (MarketWatch via ad hoc news). Moves are Hyperliquid perps at 9:20am vs 4:00pm Tuesday, and vs 7:00am for the Since column; E mini figures are Reuters at 8:30am (via AOL) and 5:17am. Yields are CNBC via Wisevoter and Valor via El Fondo (8:50am); Fed odds are CME FedWatch via CNBC. Options levels, GEX, implied moves and skew are Unusual Whales final readings for Tuesday (no Wednesday session yet). VIX9D and VIX3M are Tuesday Cboe closes; VIX futures are Tuesday's Cboe settlements. Oil text quotes are futures (AP); the tiles are perps. FDIC failures data and EDGAR were read at 9:20am.",
+ "impNote": "Base is Tuesday's S&P 500 close 7,257.08 (MarketWatch via ad hoc news). Moves are Hyperliquid perps at 1:20pm vs 4:00pm Tuesday, and vs the 9:30am open for the Since column. Cash index readings are Reuters (10:01am, via MarketScreener) and JournalArta (12:30pm). Options levels, GEX, implied moves, skew and 0DTE gamma are Unusual Whales intraday readings at about 1:18pm; implied moves run from an S&P near 7,241. VIX9D and VIX3M are Tuesday Cboe closes and VIX futures are Tuesday's Cboe settlements; the 12:30pm VIX is in internals. Fed odds are CME FedWatch via CNBC (Wednesday morning). FDIC failures data and EDGAR were read at 1:18pm.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-08T16:00:00-05:00",
@@ -253,167 +259,163 @@
   "prevChg": -1.02
  },
  "anchor": {
-  "label": "Since 7:00am",
-  "ts": "2026-12-09T07:00:00-05:00",
+  "label": "Since 9:30am open",
+  "ts": "2026-12-09T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7214.1,
-   "xyz:XYZ100": 26408.0,
-   "xyz:JP225": 59304.0,
-   "xyz:KR200": 808.29,
-   "xyz:NVDA": 128.47,
-   "xyz:AMD": 410.23,
-   "xyz:MU": 651.21,
-   "xyz:SNDK": 85.403,
-   "xyz:WDC": 290.27,
-   "xyz:AVGO": 305.92,
-   "xyz:TSM": 337.04,
-   "xyz:ASML": 1286.1,
-   "xyz:LRCX": 184.19,
-   "xyz:AMAT": 308.36,
-   "xyz:SMH": 416.67,
-   "xyz:SKHX": 931.14,
-   "xyz:SMSN": 137.92,
-   "xyz:KIOXIA": 57.526,
-   "xyz:ORCL": 95.295,
-   "xyz:AAPL": 352.77,
-   "xyz:MSFT": 466.96,
-   "xyz:GOOGL": 282.63,
-   "xyz:AMZN": 257.96,
-   "xyz:META": 654.41,
-   "xyz:TSLA": 356.24,
-   "xyz:GOLD": 3778.0,
-   "xyz:SILVER": 45.244,
-   "xyz:BRENTOIL": 89.379,
-   "xyz:CL": 81.84,
-   "xyz:COPPER": 5.6215,
-   "xyz:JPY": 161.21,
-   "xyz:EUR": 1.0874,
-   "BTC": 48556.0,
-   "ETH": 1442.0,
-   "SOL": 60.683,
-   "xyz:HOOD": 69.241,
-   "xyz:INTC": 53.984,
-   "xyz:PLTR": 181.44,
-   "xyz:COIN": 99.99,
-   "xyz:MSTR": 65.474,
-   "xyz:CRCL": 47.101,
-   "xyz:NFLX": 59.241,
-   "xyz:COST": 1090.0,
-   "xyz:LLY": 1432.5,
-   "xyz:RIVN": 11.794,
-   "xyz:BABA": 87.197,
-   "xyz:CRWV": 43.487,
-   "xyz:GME": 23.84,
-   "xyz:HIMS": 14.099,
-   "xyz:DKNG": 17.74,
-   "xyz:LITE": 540.31,
-   "xyz:BX": 119.66,
-   "xyz:MRVL": 143.16,
-   "xyz:RKLB": 56.461,
-   "xyz:ZM": 94.587,
-   "xyz:EBAY": 108.24,
-   "xyz:ARM": 149.89,
-   "xyz:DELL": 332.26,
-   "xyz:IBM": 284.56,
-   "xyz:NOW": 85.174,
-   "xyz:NBIS": 89.639,
-   "xyz:NOK": 7.8538,
-   "xyz:BE": 183.11,
-   "xyz:QCOM": 154.75,
-   "xyz:GEV": 723.61,
-   "xyz:IREN": 12.969,
-   "xyz:NET": 357.7,
-   "xyz:CRWD": 250.54,
-   "xyz:RDDT": 95.242,
-   "xyz:AAOI": 34.234,
-   "xyz:MRNA": 252.85,
-   "xyz:CVX": 212.59,
-   "xyz:UMC": 13.248,
-   "xyz:GLW": 104.65,
-   "xyz:TTWO": 235.53,
-   "xyz:ICE": 182.67,
-   "xyz:PANW": 460.97,
-   "xyz:SMCI": 22.128,
-   "xyz:RBLX": 67.094,
-   "xyz:SNOW": 296.39
+   "xyz:SP500": 7233.3,
+   "xyz:XYZ100": 26554.0,
+   "xyz:JP225": 59717.0,
+   "xyz:KR200": 817.0,
+   "xyz:NVDA": 130.09,
+   "xyz:AMD": 415.89,
+   "xyz:MU": 664.29,
+   "xyz:SNDK": 87.874,
+   "xyz:WDC": 294.55,
+   "xyz:STX": 507.66,
+   "xyz:AVGO": 312.08,
+   "xyz:TSM": 338.67,
+   "xyz:ASML": 1296.3,
+   "xyz:LRCX": 187.41,
+   "xyz:AMAT": 314.53,
+   "xyz:SMH": 423.35,
+   "xyz:SKHX": 945.32,
+   "xyz:SMSN": 139.52,
+   "xyz:KIOXIA": 58.296,
+   "xyz:ORCL": 97.043,
+   "xyz:AAPL": 353.49,
+   "xyz:MSFT": 465.71,
+   "xyz:GOOGL": 284.42,
+   "xyz:AMZN": 259.92,
+   "xyz:META": 662.11,
+   "xyz:TSLA": 359.64,
+   "xyz:GOLD": 3786.9,
+   "xyz:SILVER": 45.886,
+   "xyz:BRENTOIL": 89.571,
+   "xyz:CL": 82.231,
+   "xyz:COPPER": 5.6587,
+   "xyz:JPY": 161.15,
+   "xyz:EUR": 1.089,
+   "BTC": 49551.0,
+   "ETH": 1477.4,
+   "SOL": 61.843,
+   "xyz:HOOD": 70.846,
+   "xyz:INTC": 54.688,
+   "xyz:PLTR": 183.13,
+   "xyz:COIN": 103.46,
+   "xyz:MSTR": 67.639,
+   "xyz:CRCL": 48.812,
+   "xyz:NFLX": 59.871,
+   "xyz:COST": 1085.1,
+   "xyz:LLY": 1420.3,
+   "xyz:RIVN": 12.131,
+   "xyz:BABA": 87.875,
+   "xyz:CRWV": 44.59,
+   "xyz:GME": 24.91,
+   "xyz:HIMS": 14.268,
+   "xyz:DKNG": 17.743,
+   "xyz:LITE": 552.34,
+   "xyz:BX": 120.38,
+   "xyz:MRVL": 146.27,
+   "xyz:RKLB": 57.916,
+   "xyz:ZM": 94.324,
+   "xyz:EBAY": 107.41,
+   "xyz:ARM": 152.89,
+   "xyz:DELL": 338.54,
+   "xyz:IBM": 285.04,
+   "xyz:NOW": 85.689,
+   "xyz:NBIS": 91.97,
+   "xyz:NOK": 7.9067,
+   "xyz:BE": 188.01,
+   "xyz:QCOM": 155.88,
+   "xyz:GEV": 733.05,
+   "xyz:IREN": 13.324,
+   "xyz:NET": 356.88,
+   "xyz:CRWD": 248.2,
+   "xyz:RDDT": 97.304,
+   "xyz:AAOI": 34.686,
+   "xyz:MRNA": 258.47,
+   "xyz:CVX": 212.14,
+   "xyz:UMC": 13.487,
+   "xyz:GLW": 105.69,
+   "xyz:TTWO": 239.95,
+   "xyz:ICE": 183.03,
+   "xyz:PANW": 457.97,
+   "xyz:SMCI": 23.04,
+   "xyz:RBLX": 68.251,
+   "xyz:SNOW": 297.09
   }
  },
  "ladder": {
-  "bull": 7318,
-  "floor": 7197,
+  "bull": 7280,
+  "floor": 7200,
   "marks": [
    [
-    7180,
-    "Flow put wall 7,180",
+    7200,
+    "Vol put wall 7,200",
     0
    ],
    [
-    7197,
-    "Wed implied low 7,197",
+    7241,
+    "S&P near 7,241 at 1:18pm",
     1
    ],
    [
-    7228.05,
-    "Flow flip 7,228",
+    7250.91,
+    "Vol flip 7,251",
     0
    ],
    [
-    7247,
-    "Perp 7,247 at 9:20am",
+    7257.08,
+    "Tue close 7,257",
     1
    ],
    [
-    7254.23,
-    "OI flip 7,254, close 7,257",
+    7279.61,
+    "OI flip 7,280",
     0
-   ],
-   [
-    7318,
-    "Wed implied high 7,318",
-    1
    ]
   ],
-  "bullText": "Over the 7,254 OI flip and the 7,257.08 close, the 7,260 flow call wall and the 7,300 OI magnet are next, then the 7,318 implied high.",
-  "rangeText": "Today prices about ±0.83%, roughly 7,197 to 7,318; the S&P perp at 7,247 sits between the 7,228 flow flip and the 7,254 OI flip.",
-  "riskText": "Back under the 7,228 flow flip, the 7,197 implied low and the 7,180 flow put wall are next, then the 7,095 OI put wall."
+  "bullText": "Over the 7,251 vol flip and the 7,257.08 close, the 7,280 OI flip and today's 7,281 implied high are next; the 10:01am high was 7,282.",
+  "rangeText": "The rest of today prices about ±0.55%, roughly 7,201 to 7,281; the S&P near 7,241 sits between the 7,200 vol put wall and the 7,251 vol flip.",
+  "riskText": "Under the 7,200 vol put wall and today's implied low near 7,201, the next large OI support is the 7,095 put wall."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
   "start": "2026-12-08T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-09T08:30:00-05:00",
-   "Nvidia reverses higher premarket"
+   "2026-12-09T10:01:00-05:00",
+   "S&P +0.35% at 10:01am, then fades"
   ]
  },
  "opt": {
-  "asof": "Tue close, final",
-  "base": 7257.08,
+  "asof": "Wed 1:18pm",
+  "base": 7241,
   "em": [
    [
-    "Through FOMC",
-    0.834,
+    "Rest of today, FOMC",
+    0.55,
     "Dec 9 expiry",
     "SPXW",
     "2026-12-09"
    ],
    [
     "Through CPI",
-    1.229,
+    1.08,
     "Dec 10 expiry",
     "SPXW",
     "2026-12-10"
    ],
    [
     "Next Friday",
-    1.454,
+    1.345,
     "Dec 11 expiry",
     "SPXW",
     "2026-12-11"
    ],
    [
     "December monthly",
-    2.203,
+    2.153,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -485,32 +487,32 @@
    ],
    [
     "Dec max pain",
-    7385,
+    7375,
     "a"
    ],
    [
-    "OI gamma magnet",
-    7300,
+    "OI gamma flip",
+    7279.61,
     "b"
    ],
    [
-    "Flow call wall and magnet",
-    7260,
+    "Vol call wall",
+    7255,
     "g"
    ],
    [
-    "OI gamma flip",
-    7254.23,
+    "Vol gamma flip",
+    7250.91,
     "b"
    ],
    [
-    "Flow gamma flip",
-    7228.05,
+    "OI gamma magnet",
+    7250,
     "b"
    ],
    [
-    "Flow put wall",
-    7180,
+    "Vol put wall and magnet",
+    7200,
     "r"
    ],
    [
@@ -522,128 +524,195 @@
   "gex": [
    [
     7000,
-    76192,
-    -84955
+    78394,
+    -87349
    ],
    [
     7100,
-    3218,
-    -10853
+    3179,
+    -11285
+   ],
+   [
+    7150,
+    2708,
+    -9748
    ],
    [
     7200,
-    8489,
-    -14851
+    9275,
+    -16274
    ],
    [
     7250,
-    10831,
-    -20309
-   ],
-   [
-    7260,
-    3681,
-    -8547
+    8395,
+    -19095
    ],
    [
     7300,
-    9331,
-    -20405
+    10526,
+    -20926
    ],
    [
     7350,
-    8204,
-    -13628
+    8788,
+    -13738
    ],
    [
     7400,
-    17549,
-    -17492
+    18179,
+    -17678
    ],
    [
     7450,
-    7301,
-    -6691
+    7546,
+    -6372
    ],
    [
     7500,
-    12645,
-    -11317
+    13000,
+    -10858
    ]
   ],
   "emSpy": [
    [
-    "Through FOMC",
-    0.883,
+    "Rest of today, FOMC",
+    0.589,
     "Dec 9 expiry"
    ],
    [
     "Through CPI",
-    1.247,
+    1.077,
     "Dec 10 expiry"
    ],
    [
     "Next Friday",
-    1.472,
+    1.347,
     "Dec 11 expiry"
    ],
    [
     "December monthly",
-    2.318,
+    2.252,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 724.36,
-  "emSrc": "Unusual Whales implied moves, final readings for Tue Dec 8 (SPX close 7,257.08, SPY 724.36). SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
-  "asofTs": "2026-12-08T17:00:00-05:00",
+  "spyBase": 722.79,
+  "emSrc": "Unusual Whales implied moves, intraday Wed Dec 9 at about 1:18pm (S&P near 7,241, SPY 722.79). SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
+  "asofTs": "2026-12-09T13:18:00-05:00",
   "skew": {
-   "asof": "Tue close, final chains",
-   "asofTs": "2026-12-08T17:45:00-05:00",
+   "asof": "Wed 1:18pm chains",
+   "asofTs": "2026-12-09T13:18:00-05:00",
    "rows": [
     [
      "Dec 11 weekly",
-     26.8,
-     23.7,
-     21.5
+     28.9,
+     26.0,
+     23.7
     ],
     [
      "Dec 18 monthly",
-     23.8,
-     20.0,
-     17.3
+     24.2,
+     20.5,
+     17.7
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 11 weekly ATM",
-    23.7,
-    23.8
+    26.0,
+    23.7
    ],
    [
     "Dec 18 monthly ATM",
-    20.0,
-    20.2
+    20.5,
+    20.0
    ]
-  ]
+  ],
+  "zero": {
+   "asof": "Wed 1:18pm",
+   "expiry": "2026-12-09",
+   "note": "Today's SPXW expiry, gamma by strike (Unusual Whales, about 1:18pm). 7,250 holds the largest call gamma just above the S&P near 7,241; 7,200 has the largest put gamma, and 7,150 to 7,225 lean to puts.",
+   "rows": [
+    [
+     7150,
+     39,
+     -1121
+    ],
+    [
+     7180,
+     69,
+     -1159
+    ],
+    [
+     7200,
+     555,
+     -1422
+    ],
+    [
+     7220,
+     334,
+     -639
+    ],
+    [
+     7225,
+     498,
+     -1151
+    ],
+    [
+     7250,
+     1324,
+     -1268
+    ],
+    [
+     7260,
+     668,
+     -323
+    ],
+    [
+     7300,
+     1113,
+     -733
+    ]
+   ]
+  }
  },
  "recapLabel": "Tue recap",
  "sources": [
   [
-   "Reuters via AOL: Wall Street futures slip after tech rebound; Fed in focus (8:30am)",
-   "https://www.aol.com/articles/us%2Dstock%2Dfutures%2Dedge%2Ddown%2D105553000.html"
+   "Yahoo Finance: Micron stock surges as lockup for stock repurchases expires (11:06am)",
+   "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
   ],
   [
-   "AP via BNN Bloomberg: US tech stocks under pressure again ahead of likely hike",
-   "https://bnnbloomberg.ca/markets/2026/12/09/us%2Dtech%2Dstocks%2Dunder%2Dpressure%2Dagain%2Dahead%2Dof%2Dlikely%2Dinterest%2Drate%2Dhike%2Dfrom%2Dthe%2Dfed"
+   "JournalArta: S&P 500 slips 0.19% at midday as Micron jumps and software sags (12:31pm)",
+   "https://journalarta.com/en/2026/12/10/stock%2Dmarket%2Dtoday%2Dsp%2D500%2Dslips%2D0%2D19%2Dat%2Dmidday%2Das%2Dmicron%2Djumps%2Dand%2Dsoftware%2Dstocks%2Dsag%2Dbefore%2Dthe%2Dfed/"
   ],
   [
-   "StockTitan: Stock Market Today live, Dec 9",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D9%2D2026"
+   "Reuters via MarketScreener: Wall Street ticks higher as chip gains offset megacap weakness (10:29am)",
+   "https://www.marketscreener.com/news/wall%2Dstreet%2Dticks%2Dhigher%2Das%2Dchip%2Dgains%2Doffset%2Dmegacap%2Dweakness%2Dfed%2Ddecision%2Dawaited%2Dce7850dbdb89f321"
   ],
   [
-   "Business Upturn: Nvidia rises as much as 2.2% premarket (8:18am)",
-   "https://businessupturn.com/usa/money/us%2Dmarkets/nvidia%2Dshares%2Drise%2Das%2Dmuch%2Das%2D2%2D2%2Din%2Dpremarket%2Dtrading%2Damid%2Dinvestor%2Dfocus%2Don%2Dfiling%2Ddeadline/"
+   "Bloomberg via swissinfo: Stocks rise before Fed decision as Nvidia rebounds (10am)",
+   "https://swissinfo.ch/eng/stocks%2Drise%2Dbefore%2Dfed%2Ddecision%2Das%2Dnvidia%2Drebounds:%2Dmarkets%2Dwrap/92509541"
+  ],
+  [
+   "Yahoo Finance live: Dow, S&P 500, Nasdaq ahead of Fed decision",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D9%2Ddow%2Dsp%2D500%2Dnasdaq%2D091741216.html"
+  ],
+  [
+   "Motley Fool: Stock market midday, Dec 9 (12:16pm)",
+   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/09/stock%2Dmarket%2Dmidday%2Ddec%2D9%2Dinvestors%2Dawait%2Dfed%2Drate%2Ddecision%2Dand%2Dchewy%2Dsoars%2Dalmost%2D30"
+  ],
+  [
+   "Finexus: Small caps and tech lead as yields retreat (11:00am)",
+   "https://api.finexus.net/api/news/earnings/135503/html"
+  ],
+  [
+   "Upstox: US markets open in green ahead of Fed; Micron jumps 8% (10:20am)",
+   "https://upstox.com/news/market%2Dnews/us%2Dstocks/us%2Dmarkets%2Dopen%2Din%2Dgreen%2Dahead%2Dof%2Dfederal%2Dpolicy%2Ddecision%2Dchip%2Dstocks%2Dsnap%2Dloosing%2Dstreak%2Dmicron%2Djumps%2D8/article%2D204767"
+  ],
+  [
+   "TheStreet: existing home sales (October data and Dec 9 headline)",
+   "https://pro.thestreet.com/market%2Dcommentary/existing%2Dhome%2Dsales%2Dfall%2Dto%2Dlowest%2Dsince%2D2010%2Dbut%2Dthe%2Dworst%2Dmay%2Dbe%2Dyet%2Dto%2Dcome"
   ],
   [
    "Wisevoter (CNBC): Treasury yields fall ahead of Fed decision",
@@ -654,154 +723,90 @@
    "https://www.el%2Dfondo.com/en/news/us%2Dtreasury%2Dyields%2Dfall%2Dahead%2Dof%2Dfed%2Das%2Dtech%2Drisks%2Drise"
   ],
   [
-   "SEC EDGAR submissions: Nvidia",
+   "SEC EDGAR: Nvidia submissions (read 1:18pm)",
    "https://data.sec.gov/submissions/CIK0001045810.json"
   ],
   [
-   "Reuters via mix929: US stock futures edge down after recovery; Fed in focus (5:17am)",
-   "https://mix929.com/2026/12/09/us%2Dstock%2Dfutures%2Dedge%2Ddown%2Dafter%2Drecovery%2Dfed%2Din%2Dfocus/"
-  ],
-  [
-   "PiQ: US equity futures slip as Nvidia drags chips before Fed decision",
-   "https://piqmarkets.com/story/us%2Dequity%2Dfutures%2Dslip%2Das%2Dnvidia%2Ddrags%2Dchips%2Dbefore%2Dfed%2Ddecision"
-  ],
-  [
-   "Yahoo Finance live: stock market today, Dec 9",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D9%2Ddow%2Dsp%2D500%2Dnasdaq%2D091741216.html"
-  ],
-  [
-   "TradingKey: Kospi −1.27%, Kioxia −5%, Citi cuts Korea target",
-   "https://www.tradingkey.com/analysis/stocks/more/262341104%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-  ],
-  [
-   "IBTimes: Nikkei drops below 60,000 as Tokyo Electron plunges 8%",
-   "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
-  ],
-  [
-   "Reuters via Yahoo: Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/asian%2Dshares%2Ddip%2Dtech%2Dlosses%2D022918521.html"
-  ],
-  [
-   "Reuters via Investing.com: European shares open higher; Fed in focus",
-   "https://www.investing.com/news/economy%2Dnews/european%2Dshares%2Dopen%2Dhigher%2Don%2Dstrength%2Din%2Ddefence%2Dbanks%2Dfed%2Din%2Dfocus%2D5075601"
-  ],
-  [
-   "Seoul Economic Daily: Congress advances Chip 3 bills with five year Korean exemption",
-   "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
-  ],
-  [
-   "Kiplinger: December Fed meeting live, CME FedWatch",
-   "https://www.kiplinger.com/investing/live/december%2Dfed%2Dmeeting%2D2026%2Dupdates%2Dand%2Dcommentary"
-  ],
-  [
-   "Yahoo Finance (TIKR): Nvidia's delayed 10Q due Wednesday",
-   "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Ddelayed%2D10%2Dq%2Ddue%2D113652241.html"
-  ],
-  [
-   "ZeroHedge wrap (mirror), Dec 8: EDGAR 5:30pm cutoff",
-   "https://ifttt.itbehere.com/2026/12/08/futures%2Drebound%2Das%2Dnvidia%2Draces%2Dto%2Dbeat%2Dits%2Down%2D10%2Dq%2Ddeadline%2Don%2Dfed%2Dday/"
-  ],
-  [
-   "FDIC BankFind failures API",
+   "FDIC failures data (read 1:18pm)",
    "https://api.fdic.gov/banks/failures?limit=3&sort_by=FAILDATE&sort_order=DESC"
   ],
   [
-   "FDIC failed bank data (CSV)",
-   "https://www.fdic.gov/bank%2Dfailures/download%2Ddata.csv"
+   "FDIC failed bank list",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "Cboe VIX futures settlements, Dec 8",
-   "https://www.cboe.com/us/futures/market_statistics/settlement/csv?dt=2026%2D12%2D08"
+   "Seoul Economic Daily: Congress advances Chip 3 bills",
+   "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
   ],
   [
-   "Cboe VIX9D daily history",
-   "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv"
+   "IBTimes: Nikkei falls below 60,000 as chip stocks slide",
+   "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
   ],
   [
-   "Cboe VIX3M daily history",
-   "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
-  ],
-  [
-   "ad hoc news: VIX closes at 21.83; S&P 500 7,257.08 (MarketWatch)",
-   "https://www.ad%2Dhoc%2Dnews.de/boerse/news/marktberichte/vix%2Dcloses%2Dat%2D21%2D83%2Das%2Du%2Ds%2Dstocks%2Drally%2Dahead%2Dof%2Dfed%2Ddecision/70658484"
-  ],
-  [
-   "Investing.com: Synopsys earnings call, shares jump after hours",
-   "https://ca.investing.com/news/stock%2Dmarket%2Dnews/earnings%2Dcall%2Dtranscript%2Dsynopsys%2Dtops%2Dq4%2D2026%2Dforecasts%2Dshares%2Djump%2Dafter%2Dhours%2D93CH%2D5002999"
-  ],
-  [
-   "PiQ: Lululemon cuts fiscal 2026 revenue forecast and exits footwear",
-   "https://piqmarkets.com/story/lululemon%2Dcuts%2Dfiscal%2D2026%2Drevenue%2Dforecast%2Dand%2Dexits%2Dfootwear"
-  ],
-  [
-   "PiQ: US trade deficit widened to $120.3B in October",
-   "https://piqmarkets.com/story/us%2Dtrade%2Ddeficit%2Dwidened%2D15%2Dto%2D120%2D3b%2Din%2Doctober%2Das%2Dimports%2Dhit%2Drecord"
-  ],
-  [
-   "Unusual Whales",
+   "Unusual Whales: SPX GEX levels, implied moves, chains, sector ETFs (1:18pm)",
    "https://unusualwhales.com/"
   ],
   [
-   "Hyperliquid perps (tools/prices.py)",
-   "https://app.hyperliquid.xyz/"
+   "Hyperliquid perps",
+   "https://app.hyperliquid.xyz/trade"
   ]
  ],
  "top3": [
   [
-   "Chips reverse higher before the open",
-   "The S&P perp is 7,247 at 9:20am, +0.46% since 7am and −0.12% vs Tuesday's close; Nvidia +2.77%, Micron +2.79% and AMD +2.07% since 7am (Hyperliquid). Reuters: Nvidia +1.8% premarket, reversing earlier declines."
+   "Micron +10% as buyback curbs end",
+   "A two year CHIPS Act restriction on Micron's buybacks expired today, freeing a repurchase plan raised to more than $35B (Yahoo Finance). Micron was +10.04% at 12:30pm (JournalArta), AMD +3.65%, and the SMH perp is +1.72% vs Tuesday's close."
   ],
   [
-   "Microsoft −3% premarket",
-   "Microsoft was −3% premarket at 8:30am (Reuters) and its perp −2.62% since 4pm; El Fondo cites its president's AI safety remarks weighing on tech."
+   "Microsoft and software pull the index down",
+   "Microsoft −3.99%, Adobe −4.59% and Salesforce −3.39% at 12:30pm (JournalArta); the S&P went from +0.35% at 10:01am (Reuters) to −0.19%. The Motley Fool cites Azure regulatory scrutiny in Europe."
   ],
   [
    "Fed at 2pm, Nvidia's deadline, Broadcom tonight",
-   "About 95% priced for 25bp (CME FedWatch via CNBC); EDGAR shows no Nvidia 10Q at 9:20am; Broadcom prices ±8.9% through Friday (Unusual Whales)."
+   "About 95% priced for 25bp (CME FedWatch via CNBC); SEC EDGAR shows no Nvidia 10Q at 1:18pm; Broadcom prices ±8.9% through Friday (Unusual Whales, Tue)."
   ]
  ],
  "risks": [
   [
-   "7,228 and 7,197",
-   "The perp at 7,247 sits between the 7,228 flow flip and the 7,254 OI flip; under 7,228 the 7,197 implied low and the 7,180 flow put wall are next (Unusual Whales, final Tue; Hyperliquid)."
-  ],
-  [
-   "Nvidia, today",
-   "No 10Q on EDGAR at 9:20am; a filing after 5:30pm takes the next day's date (ZeroHedge), and a missed deadline could start a Nasdaq delisting process (Yahoo Finance)."
+   "7,200 and 7,095",
+   "The S&P near 7,241 sits under the 7,251 vol flip and well under the 7,280 OI flip; the 7,200 vol put wall and today's implied low near 7,201 are next, then the 7,095 OI put wall (Unusual Whales, 1:18pm)."
   ],
   [
    "FOMC 2:00pm",
-   "About 95% for 25bp and 5% for 50bp (CME FedWatch via CNBC); StoneX expects the dots to show two more hikes in 2027 (PiQ)."
+   "About 95% for 25bp (CME FedWatch via CNBC); Bloomberg says money markets price at least two more hikes in 2027, so hawkish dots are partly priced."
   ],
   [
-   "Chip export bills",
-   "The NDAA text carries the MATCH Act and AI Overwatch Act; tool servicing in China moves to licensing (Seoul Economic Daily)."
+   "Nvidia by 5:30pm",
+   "No 10Q on EDGAR at 1:18pm; Bloomberg cites Semafor that it is on track to file by today's deadline. A filing after 5:30pm takes the next day's date."
+  ],
+  [
+   "Broadcom and Adobe tonight",
+   "AVGO prices ±8.9% and ADBE ±8.3% through Dec 11 (Unusual Whales, Tue); Adobe is already −4.59% today (JournalArta)."
   ],
   [
    "CPI Thu 8:30am",
-   "3.7% y/y expected (AP); options price ±1.23% for the S&P through Thursday (Unusual Whales)."
+   "3.7% y/y expected (AP); SPXW prices ±1.08% through Thursday (Unusual Whales)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P opens near 7,247, holds the 7,228 flow flip and clears the 7,254 OI flip and the 7,257.08 close toward the 7,300 OI magnet and the 7,318 implied high.",
-   "confirm": "Nvidia files its 10Q before 5:30pm, a 25bp hike without a hawkish dots surprise, SMH above 422.91, the 10 year under 5%.",
-   "risk": "Microsoft weakness, Broadcom after the close and CPI Thursday.",
-   "inval": "A close under 7,228."
+   "cond": "The hike lands as priced and the S&P clears the 7,251 vol flip and the 7,257.08 close toward the 7,280 OI flip and the 7,281 implied high.",
+   "confirm": "Dots no more hawkish than two 2027 hikes, Microsoft stabilizing, Nvidia's 10Q on EDGAR before 5:30pm, the 10 year under 4.97%.",
+   "risk": "Broadcom and Adobe after the close and CPI Thursday.",
+   "inval": "A close under 7,200."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds 7,228 to 7,260 into the decision, between the flow flip and the flow call wall.",
-   "confirm": "Chips hold the premarket rebound while Microsoft stays weak, the 10 year near 4.99%, VIX near 22.",
-   "risk": "A press conference headline or a late Nvidia filing.",
-   "inval": "A close outside 7,197 to 7,318."
+   "cond": "The S&P holds 7,200 to 7,257 through the decision, between the vol put wall and Tuesday's close.",
+   "confirm": "Chips hold their gains while software stays weak, VIX near 22, a quiet press conference.",
+   "risk": "A late Nvidia filing or a guidance headline at 2:30pm.",
+   "inval": "A close outside 7,200 to 7,281."
   },
   {
    "n": "Bearish",
-   "cond": "The chip rebound fails after the open and the S&P loses 7,228, toward 7,197, the 7,180 flow put wall and the 7,095 OI put wall.",
-   "confirm": "No Nvidia 10Q, hawkish dots, SMH under 418.72, VIX above 23.26, Microsoft extending losses.",
-   "risk": "Megacap buying can cushion the index, as on Tuesday.",
+   "cond": "Hawkish dots or press conference push the S&P through the 7,200 vol put wall toward the 7,095 OI put wall, with dealers short gamma under 7,280.",
+   "confirm": "No Nvidia 10Q, the 10 year back over 5%, SMH giving back its gain, VIX above 23.26.",
+   "risk": "Micron's buyback and the chip bid can cushion the index.",
    "inval": "A close above 7,257.08."
   }
  ],
@@ -809,12 +814,12 @@
   [
    "2026-12-09",
    "10:00am",
-   "Existing home sales (Nov); wholesale inventories (Oct final)",
+   "Existing home sales (Nov)",
    1,
    "DATA",
-   "−2% m/m",
-   "−5.5% m/m",
-   ""
+   "3.65M",
+   "3.75M",
+   "3.49M"
   ],
   [
    "2026-12-09",
@@ -938,31 +943,39 @@
   ]
  ],
  "priced": {
-  "asof": "Tue close options, final (Unusual Whales, 5:00pm); Fed odds CME FedWatch via CNBC (Wisevoter 6:10am); yields 8:50am (El Fondo)",
-  "asofTs": "2026-12-09T08:50:00-05:00",
+  "asof": "Wed 1:18pm options (Unusual Whales); Fed odds CME FedWatch via CNBC (Wisevoter, Wed morning); yields 12:30pm (JournalArta)",
+  "asofTs": "2026-12-09T13:18:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "CME FedWatch: about 95% for a 25bp hike to 4.00% to 4.25% and 5% for 50bp (CNBC via Wisevoter, Wed morning); Kiplinger had 94.9% Tuesday.",
+    "CME FedWatch: about 95% for a 25bp hike to 4.00% to 4.25% and 5% for 50bp (CNBC via Wisevoter, Wed morning); Bloomberg says money markets fully price the hike.",
     "exp"
    ],
    [
-    "Jan 2027 FOMC",
-    "67% for 4.25% to 4.50%, 29.5% for a hold, 3.5% for 4.50% to 4.75% (CME FedWatch via Kiplinger).",
+    "2027 path",
+    "Bloomberg: money markets price at least two more hikes in 2027 after today's; CME FedWatch via Kiplinger had 67% for another 25bp in January.",
     "exp"
    ],
    [
     "Dots",
-    "StoneX expects a median of two more hikes in 2027 (PiQ citing Reuters); Robertson Stephens' Garretty says two may be too aggressive (Longbridge).",
+    "StoneX expects a median of two more hikes in 2027 (PiQ citing Reuters).",
     "spec"
    ],
    [
     "Treasuries",
-    "10 year 4.986% from 5.021% and 2 year 4.790% from 4.842% at about 8:50am (Valor via El Fondo); CNBC via Wisevoter has 4.985% and 4.790%.",
+    "10 year 4.971% from 5.004% and 30 year 5.338% at 12:30pm (JournalArta); 2 year 4.790% at about 8:50am (Valor via El Fondo).",
     "conf"
    ]
   ],
   "data": [
+   [
+    "Existing home sales (Nov)",
+    "Wed 10:00am",
+    "3.65M",
+    "3.75M",
+    "3.49M",
+    "Missed; the lowest since July 2010 (Yahoo Finance; TheStreet)"
+   ],
    [
     "China CPI (Nov)",
     "Wed overnight",
@@ -972,28 +985,12 @@
     "In line with expectations (AP)"
    ],
    [
-    "Existing home sales (Nov)",
-    "Wed 10:00am",
-    "−2% m/m",
-    "−5.5% m/m",
-    "",
-    "Consensus from Yahoo Finance"
-   ],
-   [
     "10 year reopening ($39B)",
     "Tue 1:00pm",
     "",
     "",
     "4.977%",
     "Stopped through 0.9bp; bid to cover 2.64 vs 2.60 average (helious.io)"
-   ],
-   [
-    "Trade deficit (Oct)",
-    "Tue 8:30am",
-    "$119.4B",
-    "$104.5B",
-    "$120.3B",
-    "Wider than the Reuters poll; record imports (PiQ, TipRanks)"
    ],
    [
     "CPI (Nov)",
@@ -1026,165 +1023,160 @@
   ],
   "other": [
    [
-    "Today",
-    "SPXW prices ±0.83% from the 7,257.08 close, about 7,197 to 7,318 (Unusual Whales, final Tue).",
+    "Rest of today",
+    "SPXW prices ±0.55% through the close from an S&P near 7,241, about 7,201 to 7,281 (Unusual Whales, 1:18pm).",
     "exp"
    ],
    [
-    "Futures",
-    "S&P 500 E minis −0.23%, Nasdaq 100 −0.47%, Dow −0.32% at 8:30am (Reuters via AOL); S&P perp 7,247 at 9:20am, −0.12% vs the close (Hyperliquid).",
+    "Cash index",
+    "S&P 7,243.52 (−0.19%) at 12:30pm (JournalArta) after 7,282.03 (+0.35%) at 10:01am (Reuters); S&P perp 7,238 at 1:20pm (Hyperliquid).",
     "conf"
    ],
    [
     "Through CPI and Friday",
-    "SPXW ±1.23% through Dec 10 and ±1.45% through Dec 11; SPX Dec 18 monthly ±2.20% (Unusual Whales).",
+    "SPXW ±1.08% through Dec 10 and ±1.345% through Dec 11; SPX Dec 18 monthly ±2.15% (Unusual Whales).",
     "exp"
    ],
    [
-    "VIX futures",
-    "Tuesday settlements: Dec 20.90, Jan 21.30, Feb 21.66, above Friday's 20.69, 21.21, 21.55 (Cboe); VIX closed 21.83.",
+    "Skew",
+    "Dec 11 weekly 25 delta puts 28.9% vs calls 23.7%, ATM 26.0% from 23.7% at Tuesday's close (Unusual Whales chains, 1:18pm).",
     "conf"
    ],
    [
-    "Skew",
-    "Dec 11 weekly 25 delta puts 26.8% vs calls 21.5%, ATM 23.7% (Unusual Whales final chains Tue).",
+    "VIX",
+    "21.80 at 12:30pm, −0.14% (JournalArta); Tuesday VIX futures settled Dec 20.90, Jan 21.30 (Cboe).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why did futures recover since 7am?",
-   "Not established; Reuters only says Nvidia rose 1.8% premarket, reversing earlier declines, while investors turned cautious ahead of the Fed. S&P E minis were −0.23% at 8:30am vs −0.61% at 5:17am.",
-   "https://www.aol.com/articles/us%2Dstock%2Dfutures%2Dedge%2Ddown%2D105553000.html"
+   "Why is Micron up 10%?",
+   "A two year restriction on buybacks tied to Micron's CHIPS Act funding expired today, letting it use a repurchase plan raised to more than $35B, effective Dec 9 (Yahoo Finance). It was +10.04% at 12:30pm (JournalArta).",
+   "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
+  ],
+  [
+   "Why did the S&P fade after 10am?",
+   "Not established. The S&P was +0.35% at 10:01am (Reuters) and −0.19% at 12:30pm, with Microsoft −3.99%, Adobe −4.59% and Salesforce −3.39% (JournalArta).",
+   "https://journalarta.com/en/2026/12/10/stock%2Dmarket%2Dtoday%2Dsp%2D500%2Dslips%2D0%2D19%2Dat%2Dmidday%2Das%2Dmicron%2Djumps%2Dand%2Dsoftware%2Dstocks%2Dsag%2Dbefore%2Dthe%2Dfed/"
   ],
   [
    "Why is Microsoft down?",
-   "Microsoft was −3% premarket at 8:30am (Reuters). El Fondo, citing Valor, says remarks from Microsoft's president on AI safety weighed on tech shares; no other source states a cause.",
-   "https://www.el%2Dfondo.com/en/news/us%2Dtreasury%2Dyields%2Dfall%2Dahead%2Dof%2Dfed%2Das%2Dtech%2Drisks%2Drise"
+   "The Motley Fool cites increased regulatory scrutiny of its Azure business in Europe; it was −3.9% at 11:34am. Earlier, El Fondo cited remarks from Microsoft's president on AI safety.",
+   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/09/stock%2Dmarket%2Dmidday%2Ddec%2D9%2Dinvestors%2Dawait%2Dfed%2Drate%2Ddecision%2Dand%2Dchewy%2Dsoars%2Dalmost%2D30"
   ],
   [
    "Has Nvidia filed its 10Q?",
-   "Not as of 9:20am: SEC EDGAR still shows the Dec 4 NT 10Q and a Dec 7 Form 144 as the latest filings. Today is the deadline; a filing after the 5:30pm EDGAR cutoff takes tomorrow's date.",
+   "Not as of 1:18pm: SEC EDGAR still shows the Dec 4 NT 10Q as the latest periodic filing. Bloomberg cites Semafor that it is on track to file by today's deadline; a filing after 5:30pm takes tomorrow's date.",
    "https://data.sec.gov/submissions/CIK0001045810.json"
   ],
   [
    "What is the Fed expected to do?",
-   "CME FedWatch shows about 95% for a 25bp hike to 4.00% to 4.25% and 5% for 50bp (CNBC via Wisevoter). The decision and projections are at 2:00pm, the press conference at 2:30pm.",
-   "https://wisevoter.com/world/us/2026/12/09/treasury%2Dyields%2Dfall%2Dahead%2Dfed%2Ddecision"
+   "About 95% is priced for a 25bp hike to 4.00% to 4.25% (CME FedWatch via CNBC), and Bloomberg says money markets price at least two more hikes in 2027. The decision is at 2:00pm, the press conference at 2:30pm.",
+   "https://swissinfo.ch/eng/stocks%2Drise%2Dbefore%2Dfed%2Ddecision%2Das%2Dnvidia%2Drebounds:%2Dmarkets%2Dwrap/92509541"
   ],
   [
    "Where are yields?",
-   "The 10 year was 4.986% and the 2 year 4.790% at about 8:50am, down from 5.021% and 4.842% (Valor via El Fondo). El Fondo says investors sought safety amid AI concerns.",
-   "https://www.el%2Dfondo.com/en/news/us%2Dtreasury%2Dyields%2Dfall%2Dahead%2Dof%2Dfed%2Das%2Dtech%2Drisks%2Drise"
-  ],
-  [
-   "Was there any 8:30am data?",
-   "No; today's releases are existing home sales and wholesale inventories at 10:00am, then the FOMC at 2:00pm. CPI is Thursday at 8:30am with 3.7% y/y expected (AP).",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D9%2Ddow%2Dsp%2D500%2Dnasdaq%2D091741216.html"
-  ],
-  [
-   "What is in the NDAA chip text?",
-   "The FY2027 NDAA text carries the MATCH Act, AI Overwatch Act and Chip Security Act: allies must match US tool controls, China servicing moves to licensing and Blackwell class chips stay barred from China for at least 18 months. Existing Korean plants in China get a five year exemption.",
-   "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
-  ],
-  [
-   "How did Asia close?",
-   "The Nikkei closed −1.10% at 59,354.99 with Tokyo Electron −8% and Kioxia −5.7%; the Kospi −1.3% at 5,260.88 (AP via BNN Bloomberg). Europe was higher in the morning, DAX +0.5%.",
-   "https://bnnbloomberg.ca/markets/2026/12/09/us%2Dtech%2Dstocks%2Dunder%2Dpressure%2Dagain%2Dahead%2Dof%2Dlikely%2Dinterest%2Drate%2Dhike%2Dfrom%2Dthe%2Dfed"
+   "The 10 year was 4.971% at 12:30pm from 5.004%, the 30 year 5.338% (JournalArta). Existing home sales fell to 3.49M vs 3.65M expected, the lowest since July 2010 (Yahoo Finance).",
+   "https://journalarta.com/en/2026/12/10/stock%2Dmarket%2Dtoday%2Dsp%2D500%2Dslips%2D0%2D19%2Dat%2Dmidday%2Das%2Dmicron%2Djumps%2Dand%2Dsoftware%2Dstocks%2Dsag%2Dbefore%2Dthe%2Dfed/"
   ],
   [
    "What do options imply?",
-   "SPXW priced ±0.83% for today from 7,257.08, about 7,197 to 7,318, and ±1.23% through Thursday's CPI (Unusual Whales, final Tue). The S&P perp at 7,247 is between the 7,228 flow flip and the 7,254 OI flip.",
+   "SPXW prices ±0.55% for the rest of today, about 7,201 to 7,281, and ±1.08% through CPI (Unusual Whales, 1:18pm). The S&P is under the 7,251 vol flip and the 7,280 OI flip, where dealers are short gamma.",
    "https://unusualwhales.com/"
   ],
   [
+   "Why is bitcoin up?",
+   "Bloomberg had bitcoin +6.6% to $50,563 at 10am and JournalArta +7.14% to $50,669; no source we read states a confirmed cause. Coinbase and MARA rose about 10% and 15% (Finexus).",
+   "https://swissinfo.ch/eng/stocks%2Drise%2Dbefore%2Dfed%2Ddecision%2Das%2Dnvidia%2Drebounds:%2Dmarkets%2Dwrap/92509541"
+  ],
+  [
    "Any new bank failures?",
-   "None. FDIC failures data read at 9:20am shows United Fidelity Bank, fsb, closed Nov 27, as the latest.",
+   "None. FDIC failures data read at 1:18pm shows United Fidelity Bank, fsb, closed Nov 27, as the latest.",
    "https://api.fdic.gov/banks/failures?limit=3&sort_by=FAILDATE&sort_order=DESC"
   ]
  ],
  "stories": [
   {
-   "t": "8:30am",
-   "h": "Chips reverse higher before the open",
-   "what": "Reuters had S&P 500 E minis −0.23%, Nasdaq 100 −0.47% and Dow −0.32% at 8:30am, up from −0.61%, −1.11% and −0.45% at 5:17am; Nvidia +1.8% premarket, reversing earlier declines, while Microsoft was −3%, AMD and Broadcom −0.7% (Reuters via AOL).",
-   "why": "The chip led overnight drop is mostly undone before the hike and Nvidia's deadline; the S&P perp is back above the 7,228 flow flip.",
-   "assets": "ES, NQ, NVDA, MU, AMD, SMH, MSFT",
+   "t": "11:06am",
+   "h": "Micron +10% as CHIPS Act buyback curb expires",
+   "what": "Micron rose more than 10% as a two year restriction on buybacks tied to its CHIPS Act funding expired; the board raised its authorization to more than $35B in October, effective Dec 9 (Yahoo Finance). Stifel cut its target to $1,000 from $1,500 Tuesday, keeping Buy. Micron reports Dec 17.",
+   "why": "A large buyback can support memory's biggest US name after a roughly 40% drop from its June high (Yahoo Finance); it does not change memory pricing.",
+   "assets": "MU, SMH, SNDK, WDC",
+   "impl": "bull",
+   "material": false,
+   "read": "Yahoo Finance and Upstox read; Proactive and CNBC could not be read.",
+   "reacted": "Micron perp +9.78% since the 9:30am open (Hyperliquid); Micron was +8.4% by about 10:20am (Upstox). The gain began at the open.",
+   "known": "new",
+   "confirm": "Micron holding above 700 into the close.",
+   "invalid": "Micron back under Tuesday's 665.15 close.",
+   "src": "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
+  },
+  {
+   "t": "12:30pm",
+   "h": "Microsoft and software slide",
+   "what": "Microsoft −3.99%, Adobe −4.59%, Salesforce −3.39%, Zscaler −2.72% at 12:30pm (JournalArta). The Motley Fool cites increased regulatory scrutiny of Microsoft's Azure business in Europe; Finexus describes rotation out of high multiple software names.",
+   "why": "Microsoft is a top index weight; its slide turned a +0.35% S&P at 10:01am into about −0.2% while chips rose.",
+   "assets": "MSFT, ADBE, CRM, QQQ",
+   "impl": "bear",
+   "material": false,
+   "read": "JournalArta, Motley Fool and Finexus read.",
+   "reacted": "Microsoft perp −3.74% vs Tuesday's close and −1.43% since the open (Hyperliquid); the drop began Tuesday evening, before these reports.",
+   "known": "new",
+   "confirm": "Microsoft closing under 460.",
+   "invalid": "Microsoft back above 476.88.",
+   "src": "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/09/stock%2Dmarket%2Dmidday%2Ddec%2D9%2Dinvestors%2Dawait%2Dfed%2Drate%2Ddecision%2Dand%2Dchewy%2Dsoars%2Dalmost%2D30"
+  },
+  {
+   "t": "2:00pm",
+   "h": "FOMC decision, a hike priced",
+   "what": "About 95% is priced for a 25bp hike to 4.00% to 4.25% (CME FedWatch via CNBC); Bloomberg says money markets also price at least two more hikes in 2027. The chair's press conference is at 2:30pm.",
+   "why": "The dots and guidance set the 2027 rate path with the 10 year near 5%.",
+   "assets": "SPX, TLT, 2 year, USD",
    "impl": "mixed",
    "material": false,
-   "read": "Reuters via AOL (updated 9:06am) and Business Upturn read.",
-   "reacted": "The S&P perp rose from 7,214 at 7:00am to 7,247 at 9:20am (+0.46%), Nvidia +2.77%, Micron +2.79% (Hyperliquid); no source states a cause for the rebound.",
-   "known": "new",
-   "confirm": "The S&P holding above 7,228 after the open and SMH above 422.91.",
-   "invalid": "Futures back under 7,228.",
-   "src": "https://www.aol.com/articles/us%2Dstock%2Dfutures%2Dedge%2Ddown%2D105553000.html"
+   "read": "Bloomberg via swissinfo and Wisevoter (CNBC) read.",
+   "reacted": "The 10 year eased to 4.971% from 5.004% by 12:30pm (JournalArta) before the decision.",
+   "known": "known",
+   "confirm": "A 25bp hike with dots near two 2027 hikes.",
+   "invalid": "A hold or a 50bp hike.",
+   "src": "https://swissinfo.ch/eng/stocks%2Drise%2Dbefore%2Dfed%2Ddecision%2Das%2Dnvidia%2Drebounds:%2Dmarkets%2Dwrap/92509541"
   },
   {
-   "t": "8:30am",
-   "h": "Microsoft −3% premarket",
-   "what": "Microsoft was −3% premarket at 8:30am and Meta −0.8% (Reuters via AOL). El Fondo, citing Valor, says remarks from Microsoft's president on AI safety weighed on tech shares.",
-   "why": "Microsoft gave back part of Tuesday's 3.99% gain; as a top index weight it caps the chip rebound's lift to the S&P.",
-   "assets": "MSFT, QQQ",
-   "impl": "bear",
-   "material": false,
-   "read": "Reuters via AOL and El Fondo read; the remarks themselves were not read.",
-   "reacted": "Microsoft perp −2.62% since 4pm and −0.59% since 7am (Hyperliquid); the slide began Tuesday evening, before the reports.",
-   "known": "new",
-   "confirm": "Microsoft opening near −3% with QQQ lagging SMH.",
-   "invalid": "Microsoft back above 476.88.",
-   "src": "https://www.el%2Dfondo.com/en/news/us%2Dtreasury%2Dyields%2Dfall%2Dahead%2Dof%2Dfed%2Das%2Dtech%2Drisks%2Drise"
-  },
-  {
-   "t": "1:30am",
-   "h": "Tokyo Electron −8% as Asia chips sell off",
-   "what": "The Nikkei closed −1.10% at 59,354.99 and the Kospi −1.27% at 5,260.89; Tokyo Electron fell about 8%, Kioxia −5.7%, SK hynix −3.23%, Samsung −2.46%, Advantest fell sharply (IBTimes; TradingKey). Saxo cites concerns over Nvidia's delayed filing, US chip export restrictions and AI spending.",
-   "why": "Equipment and memory names are the parts of the chip trade most exposed to export rules and capex cuts.",
-   "assets": "Tokyo Electron, Advantest, Kioxia, SK hynix, Samsung, ASML, LRCX, AMAT",
-   "impl": "bear",
-   "material": false,
-   "read": "IBTimes, TradingKey, AP and Saxo read.",
-   "reacted": "ASML perp −3.52%, Applied −2.69%, Lam −2.33%, Kioxia −3.49%, SK hynix −1.44% since 4pm (Hyperliquid); ASML −2.6% in Amsterdam (Reuters).",
-   "known": "new",
-   "confirm": "US equipment names opening lower.",
-   "invalid": "SMH back above 422.91.",
-   "src": "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
-  },
-  {
-   "t": "3:48am",
-   "h": "NDAA text carries the Chip 3 export bills",
-   "what": "The House Armed Services Committee released FY2027 NDAA text on Dec 8 with the core of the MATCH Act, AI Overwatch Act and Chip Security Act: allies must match US chip tool controls within 150 days or US rules apply directly, China servicing moves to licensing, Blackwell class chips are barred from China for at least 18 months, and existing Korean plants in China get a five year exemption (Seoul Economic Daily). No floor vote yet.",
-   "why": "Tighter rules on tools and servicing in China hit equipment makers' China revenue and keep Nvidia's top chips out of China.",
-   "assets": "ASML, LRCX, AMAT, KLAC, NVDA, SK hynix, Samsung",
-   "impl": "bear",
-   "material": true,
-   "changes": "Adds export rule risk for chip equipment and AI chips into 2027; it does not change near term earnings until passed, and the Korean exemption limits the memory impact.",
-   "read": "Seoul Economic Daily article read (AI translated from Korean).",
-   "reacted": "Equipment perps fell overnight (ASML −3.52%, Applied −2.69% since 4pm, Hyperliquid), but the slide began before this report; no source ties the moves to the bill.",
-   "known": "new",
-   "confirm": "House and Senate votes on the final NDAA.",
-   "invalid": "The chip provisions dropped from the final bill.",
-   "src": "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
-  },
-  {
-   "t": "9:20am",
+   "t": "1:18pm",
    "h": "Nvidia 10Q deadline today",
-   "what": "Nvidia must file its delayed 10Q today after flagging material weaknesses in internal controls; SEC EDGAR shows no 10Q as of 9:20am. Semafor reported finance expects to file Wednesday while some directors want more time (Yahoo Finance); a filing after 5:30pm takes the next day's date (ZeroHedge).",
+   "what": "Nvidia must file its delayed 10Q today after flagging material weaknesses in internal controls; SEC EDGAR shows no 10Q at 1:18pm. Bloomberg cites Semafor that it is on track to file by the deadline.",
    "why": "A clean filing could ease the AI trade's main overhang; a miss could start a Nasdaq delisting process (Yahoo Finance).",
    "assets": "NVDA, SMH, QQQ",
    "impl": "mixed",
    "material": false,
-   "read": "SEC EDGAR submissions data and Yahoo Finance article read.",
-   "reacted": "Nvidia +1.8% premarket at 8:30am (Reuters), its perp +1.61% since 4pm and +2.77% since 7am (Hyperliquid); no source ties the move to the filing.",
+   "read": "SEC EDGAR submissions data and Bloomberg via swissinfo read.",
+   "reacted": "Nvidia perp +1.91% vs Tuesday's close and +1.73% since the open (Hyperliquid); no source ties the move to the filing.",
    "known": "known",
    "confirm": "A 10Q on EDGAR before 5:30pm.",
    "invalid": "A further delay.",
    "src": "https://data.sec.gov/submissions/CIK0001045810.json"
+  },
+  {
+   "t": "3:48am",
+   "h": "NDAA text carries the Chip 3 export bills",
+   "what": "FY2027 NDAA text carries the core of the MATCH Act, AI Overwatch Act and Chip Security Act: allies must match US chip tool controls, China servicing moves to licensing, Blackwell class chips are barred from China for at least 18 months; existing Korean plants in China get a five year exemption (Seoul Economic Daily). No floor vote yet.",
+   "why": "Tighter rules on tools and servicing in China hit equipment makers' China revenue.",
+   "assets": "ASML, LRCX, AMAT, KLAC, NVDA",
+   "impl": "bear",
+   "material": true,
+   "changes": "Adds export rule risk for chip equipment and AI chips into 2027; no near term earnings change until passed.",
+   "read": "Seoul Economic Daily article read (AI translated from Korean).",
+   "reacted": "ASML perp −1.58% vs Tuesday's close but +0.94% since the open, Applied +0.10% (Hyperliquid); no source ties the moves to the bill.",
+   "known": "known",
+   "confirm": "House and Senate votes on the final NDAA.",
+   "invalid": "The chip provisions dropped from the final bill.",
+   "src": "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
   }
  ],
  "semis": {
-  "asof": "Wed 9:20am",
-  "asofTs": "2026-12-09T09:20:00-05:00",
+  "asof": "Wed 1:20pm",
+  "asofTs": "2026-12-09T13:20:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1204,38 +1196,38 @@
   ],
   "notes": [
    [
+    "SUPPLY",
+    "Micron's two year CHIPS Act buyback restriction expired Dec 9, freeing a plan raised to more than $35B; the stock was +10.04% at 12:30pm (Yahoo Finance; JournalArta). Stifel cut its target to $1,000 from $1,500, keeping Buy.",
+    "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
+   ],
+   [
     "DEMAND",
-    "Chips reversed before the open: Nvidia +1.8% premarket at 8:30am, reversing earlier declines (Reuters); perps since 7am Nvidia +2.77%, Micron +2.79%, Sandisk +2.81%, SMH +1.90% (Hyperliquid).",
-    "https://www.aol.com/articles/us%2Dstock%2Dfutures%2Dedge%2Ddown%2D105553000.html"
-   ],
-   [
-    "JAPAN",
-    "Tokyo Electron about −8%, Kioxia −5.7%, Advantest fell sharply; Nikkei −1.10% (IBTimes). Saxo cites Nvidia's filing, export restrictions and AI spending.",
-    "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
-   ],
-   [
-    "KOREA",
-    "SK hynix −3.23%, Samsung −2.46%, Kospi −1.27%; Citi set a 2027 Kospi target of 7,500 and expects chip price gains to slow while still favoring memory earnings (TradingKey citing Bloomberg).",
-    "https://www.tradingkey.com/analysis/stocks/more/262341104%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-   ],
-   [
-    "EXPORT",
-    "FY2027 NDAA text carries the MATCH Act (allied tool controls, China servicing under license), AI Overwatch Act (Blackwell class barred from China 18 months) and Chip Security Act; existing Korean plants get five years (Seoul Economic Daily).",
-    "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
-   ],
-   [
-    "EXPORT",
-    "No Nvidia 10Q on EDGAR at 9:20am; today is the deadline after the Dec 4 NT 10Q citing material weaknesses (SEC; Yahoo Finance).",
-    "https://data.sec.gov/submissions/CIK0001045810.json"
+    "Chips extended the premarket rebound: AMD +3.65% (JournalArta); perps vs Tuesday's close Nvidia +1.91%, AMD +3.91%, Sandisk +2.09%, WDC +2.46%, SMH +1.72% (Hyperliquid). Reuters says chip gains offset megacap weakness.",
+    "https://www.marketscreener.com/news/wall%2Dstreet%2Dticks%2Dhigher%2Das%2Dchip%2Dgains%2Doffset%2Dmegacap%2Dweakness%2Dfed%2Ddecision%2Dawaited%2Dce7850dbdb89f321"
    ],
    [
     "EARNINGS",
-    "Broadcom reports after the close, ±8.9% priced through Dec 11 (Unusual Whales); Synopsys beat and guided above consensus Tuesday (Investing.com).",
-    "https://unusualwhales.com/"
+    "Broadcom reports after the close, ±8.9% priced through Dec 11 (Unusual Whales, Tue); Upstox cites expected revenue of $34.8B and AI chip revenue of $27.1B. Micron reports Dec 17.",
+    "https://upstox.com/news/market%2Dnews/us%2Dstocks/us%2Dmarkets%2Dopen%2Din%2Dgreen%2Dahead%2Dof%2Dfederal%2Dpolicy%2Ddecision%2Dchip%2Dstocks%2Dsnap%2Dloosing%2Dstreak%2Dmicron%2Djumps%2D8/article%2D204767"
    ],
    [
-    "TAIWAN",
-    "Taiex −0.9% (IBTimes); TSMC perp −0.27% since 4pm (Hyperliquid).",
+    "EXPORT",
+    "No Nvidia 10Q on EDGAR at 1:18pm; today is the deadline after the Dec 4 NT 10Q citing material weaknesses (SEC).",
+    "https://data.sec.gov/submissions/CIK0001045810.json"
+   ],
+   [
+    "EXPORT",
+    "FY2027 NDAA text carries the MATCH Act, AI Overwatch Act and Chip Security Act; existing Korean plants get five years (Seoul Economic Daily).",
+    "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
+   ],
+   [
+    "KOREA",
+    "SK hynix and Samsung perps +2.07% and +1.59% vs Tuesday's close after the overnight drop (Hyperliquid).",
+    "https://app.hyperliquid.xyz/trade"
+   ],
+   [
+    "JAPAN",
+    "Tokyo Electron fell about 8% overnight and Kioxia −5.7% (IBTimes); the Kioxia perp is +4.25% since the US open (Hyperliquid).",
     "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
    ]
   ]
@@ -1244,121 +1236,110 @@
   "dir": "down",
   "date": "2026-12-09",
   "ref": 7257.08,
-  "basis": "The S&P perp is 7,247 at 9:20am, −0.12% vs Tuesday's close, under the 7,254 OI flip with Microsoft −2.6% and Nvidia's 10Q unfiled before the 2pm hike; the chip rebound since 7am is the case against, and a close above 7,257.08 makes it wrong."
+  "basis": "The S&P is 7,243.52 at 12:30pm, under Tuesday's close and the 7,251 vol flip with dealers short gamma under the 7,280 OI flip, Microsoft −4% and the hike at 2pm; the chip bid is the case against, and a close above 7,257.08 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-09T09:20:00-05:00",
-  "happened": "Since 7am the S&P perp rose from 7,214 to 7,247 (+0.46%) by 9:20am and the Nasdaq 100 perp +0.80%, led by Nvidia +2.77%, Micron +2.79%, Sandisk +2.81%, AMD +2.07% and SMH +1.90%; vs Tuesday's close the S&P is −0.12%, Nvidia +1.61%, Microsoft −2.62%, ASML −2.10% and Sandisk −2.12% (Hyperliquid). Reuters had S&P E minis −0.23% and Nasdaq 100 −0.47% at 8:30am, up from −0.61% and −1.11% at 5:17am.",
-  "cause": "Reuters says investors turned cautious ahead of the Fed decision and that Nvidia rose 1.8% premarket, reversing earlier declines; no source states why chips recovered since 7am. El Fondo (citing Valor) says Nvidia's postponed report and remarks from Microsoft's president on AI safety weighed on tech shares.",
-  "causeSrc": "https://www.aol.com/articles/us%2Dstock%2Dfutures%2Dedge%2Ddown%2D105553000.html",
-  "since": "New since the 7:19am brief: futures pared losses (S&P E minis −0.23% at 8:30am vs −0.61% at 5:17am, Reuters) and chips reversed higher, with Nvidia from −1% premarket to +1.8%; Microsoft deepened to −3% premarket; the 10 year slipped to 4.985% and the 2 year to 4.790% (CNBC via Wisevoter). Reversed: the chip led overnight drop, with SMH and Micron now above Tuesday's close on the perps. Confirmed: no Nvidia 10Q on EDGAR at 9:20am, a 25bp hike about 95% priced, no new bank failure. No 8:30am data today; the MBA result was not sourced.",
-  "expected": [],
-  "affected": [
+  "asofTs": "2026-12-09T13:20:00-05:00",
+  "happened": "The cash S&P rose to 7,282.03 (+0.35%) at 10:01am (Reuters) and faded to 7,243.52 (−0.19%) by 12:30pm (JournalArta); the S&P perp is 7,238 at 1:20pm, +0.07% since the 9:30am open, while the Nasdaq 100 perp is +0.64% with Micron +9.78%, AMD +4.68%, Nvidia +1.73% and SMH +1.61% since the open, and Microsoft −1.43%, Meta −2.13% (Hyperliquid).",
+  "cause": "Micron rose as a two year restriction on buybacks tied to its CHIPS Act funding expired (Yahoo Finance), and Reuters says chip gains offset megacap weakness; the Motley Fool ties Microsoft's drop to increased regulatory scrutiny of its Azure business in Europe. No source states why the S&P faded after 10am.",
+  "causeSrc": "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html",
+  "since": "New since the 9:24am brief: Micron's buyback curb expired and the stock is about +10%; Microsoft deepened to about −4% and software sold (Adobe −4.59%, Salesforce −3.39%, JournalArta); existing home sales missed at 3.49M; the 10 year eased to 4.971%. Reversed: the early S&P gain of +0.35% at 10:01am, now about −0.2%. Confirmed: the premarket chip rebound held (SMH perp +1.72% vs Tuesday's close), no Nvidia 10Q on EDGAR at 1:18pm, a hike priced, no new bank failure.",
+  "expected": [
    [
-    "Nvidia, Micron, SMH",
-    "up",
-    "+1.61%, +0.55% and +0.37% since 4pm, +2.77%, +2.79% and +1.90% since 7am (Hyperliquid); Reuters: Nvidia +1.8% premarket, reversing earlier declines."
-   ],
-   [
-    "Chip equipment and storage (ASML, AMAT, SNDK)",
-    "mixed",
-    "Still −2.10%, −0.77% and −2.12% since 4pm after Tokyo Electron's 8% drop, but +1.28%, +1.79% and +2.81% since 7am (Hyperliquid)."
-   ],
-   [
-    "Microsoft (MSFT)",
-    "down",
-    "−3% premarket (Reuters), perp −2.62% since 4pm; El Fondo points to remarks from Microsoft's president on AI safety."
-   ],
-   [
-    "AMD, Broadcom",
-    "mixed",
-    "−0.7% each premarket at 8:30am (Reuters); perps −0.14% and +0.16% since 4pm by 9:20am. Broadcom reports after the close."
-   ],
-   [
-    "Lululemon, GameStop",
-    "down",
-    "−5.93% and −5.47% premarket at 8:01am after results (StockTitan)."
+    "Existing home sales (Nov)",
+    "3.65M annual rate",
+    "3.49M, lowest since July 2010",
+    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D9%2Ddow%2Dsp%2D500%2Dnasdaq%2D091741216.html"
    ]
   ],
-  "priced": "SPXW priced ±0.83% for today from 7,257.08, about 7,197 to 7,318, and ±1.23% through Thursday's CPI (Unusual Whales, final Tue); about 95% for a 25bp hike and 5% for 50bp (CME FedWatch via CNBC and Wisevoter); Broadcom ±8.9% through Dec 11.",
+  "affected": [
+   [
+    "Micron (MU)",
+    "up",
+    "About +10% at 12:30pm (JournalArta) as the CHIPS Act buyback restriction expired; the board raised the buyback to more than $35B, effective Dec 9 (Yahoo Finance). Perp +9.64% vs Tuesday's close."
+   ],
+   [
+    "Nvidia, AMD, SMH",
+    "up",
+    "Perps +1.91%, +3.91% and +1.72% vs Tuesday's close (Hyperliquid); AMD +3.65% at 12:30pm (JournalArta). Reuters says chip gains offset megacap weakness."
+   ],
+   [
+    "Microsoft and software (MSFT, ADBE, CRM)",
+    "down",
+    "Microsoft −3.99%, Adobe −4.59%, Salesforce −3.39% at 12:30pm (JournalArta); the Motley Fool cites Azure regulatory scrutiny in Europe for Microsoft."
+   ],
+   [
+    "Crypto stocks (COIN, MSTR, MARA)",
+    "up",
+    "Bitcoin +7.14% to $50,669 (JournalArta); Coinbase about +10% and MARA about +15% (Finexus)."
+   ],
+   [
+    "Staples and communication services",
+    "down",
+    "XLP −1.20% and XLC −0.71% at about 1:18pm, the weakest SPDR sectors; XLI +0.66% leads (Unusual Whales)."
+   ]
+  ],
+  "priced": "SPXW prices ±0.55% for the rest of today through the 2pm decision, about 7,201 to 7,281 from 7,241, and ±1.08% through Thursday's CPI (Unusual Whales, 1:18pm); about 95% for a 25bp hike (CME FedWatch via CNBC), with Bloomberg saying money markets price at least two more hikes in 2027; Broadcom ±8.9% through Dec 11 (Tue).",
   "catalysts": [
    [
     "Wed 2:00pm",
-    "FOMC decision, projections, press conference 2:30pm",
-    "About 95% priced for 25bp; the dots set the 2027 path after StoneX's call for two more hikes."
+    "FOMC decision, projections; press conference 2:30pm",
+    "A 25bp hike is priced; the dots and the chair's guidance set the 2027 path."
    ],
    [
     "Wed by 5:30pm",
     "Nvidia 10Q deadline; Broadcom and Adobe after the close",
-    "The filing and Broadcom's AI guide decide whether the chip rebound holds; AVGO prices ±8.9%."
+    "The filing and Broadcom's AI guide decide whether the chip rebound holds; AVGO ±8.9%, ADBE ±8.3% priced (Tue)."
    ],
    [
     "Thu 8:30am",
     "CPI (Nov)",
-    "3.7% y/y expected (AP); a hot print would test the hike path."
+    "3.7% y/y expected (AP); SPXW prices ±1.08% through Thursday."
    ]
   ],
-  "invalid": "A Wednesday close above 7,257.08 makes the down call wrong; the perp at 7,247 is close, so a move back over the 7,254 OI flip would point there."
+  "invalid": "A close above 7,257.08 makes the down call wrong; a move over the 7,251 vol flip and Tuesday's close would point there, while a break of the 7,200 vol put wall opens the 7,095 OI put wall."
  },
  "gaps": [],
  "internals": [
   [
    "SPDR sector ETFs up",
-   "4 of 11; XLC +1.67%, XLK +1.46%, XLE +0.28%, XLF +0.20%; XLB −1.16% worst, then XLU −1.02%, XLP −0.48%",
+   "4 of 11 at about 1:18pm; XLI +0.66%, XLB +0.62%, XLK +0.20%, XLE +0.04%; XLP −1.20% worst, then XLC −0.71%, XLV −0.66%",
    "Unusual Whales",
-   "2026-12-08T16:00:00-05:00"
-  ],
-  [
-   "Equal weight vs cap weight",
-   "RSP 217.78, 0.00% vs SPY 724.36, +0.45%",
-   "Unusual Whales",
-   "2026-12-08T16:00:00-05:00"
-  ],
-  [
-   "Russell 2000 ETF",
-   "IWM 270.49, −0.35%",
-   "Unusual Whales",
-   "2026-12-08T16:00:00-05:00"
-  ],
-  [
-   "Nasdaq 100 ETF",
-   "QQQ 649.73, +0.86%, high 652.18",
-   "Unusual Whales",
-   "2026-12-08T16:00:00-05:00"
+   "2026-12-09T13:18:00-05:00"
   ],
   [
    "SPY range",
-   "719.36 to 725.82, open 722.79, close 724.36",
+   "721.95 to 727.62, open 722.22, last 722.79 (−0.22%)",
    "Unusual Whales",
-   "2026-12-08T16:00:00-05:00"
-  ],
-  [
-   "Semis",
-   "SMH 422.91, −0.10%, range 418.72 to 430.85; PHLX semis −0.65% (JBizNews)",
-   "Unusual Whales; JBizNews",
-   "2026-12-08T16:00:00-05:00"
+   "2026-12-09T13:18:00-05:00"
   ],
   [
    "NYSE breadth",
-   "Decliners ahead 1.26 to 1; 40 new highs, 309 new lows; Nasdaq 2,146 up, 2,572 down",
-   "Reuters (via GV Wire)",
-   "2026-12-08T14:30:00-05:00"
+   "Advancers ahead 2.1 to 1, Nasdaq 2.26 to 1; S&P 9 new highs, 1 new low; Nasdaq 28 new highs, 89 new lows",
+   "Reuters (via MarketScreener)",
+   "2026-12-09T10:01:00-05:00"
   ],
   [
-   "Volume",
-   "NYSE volume 13% and Nasdaq 10% below their one month averages",
-   "TheStreet",
-   "2026-12-08T16:45:00-05:00"
+   "Russell 2000",
+   "2,723.77, +0.27%",
+   "JournalArta",
+   "2026-12-09T12:30:00-05:00"
+  ],
+  [
+   "Semis",
+   "SMH perp +1.72% vs Tuesday's close; AMD +3.65%, Micron +10.04% at 12:30pm",
+   "Hyperliquid; JournalArta",
+   "2026-12-09T13:20:00-05:00"
   ],
   [
    "VIX",
-   "Closed 21.83, −6.15% from 23.26 (TheStreet shows 21.73)",
-   "ad hoc news; TheStreet",
-   "2026-12-08T16:15:00-05:00"
+   "21.80, −0.14% from 21.83",
+   "JournalArta",
+   "2026-12-09T12:30:00-05:00"
   ],
   [
    "VIX term structure",
-   "VIX9D 23.37, VIX3M 22.82, both lower on the day; 9 day above 30 day",
+   "VIX9D 23.37, VIX3M 22.82 at Tuesday's close; 9 day above 30 day",
    "Cboe",
    "2026-12-08T16:15:00-05:00"
   ],

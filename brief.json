@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-09T20:30:00-05:00",
- "updatedLabel": "Wed 8:30pm ET",
- "next": "7:12am",
- "kicker": "EVENING BRIEF · WED DEC 9 · NVIDIA FILES ITS 10Q · S&P PERP −0.4% AFTER AN EVENING POP FADES · KOSPI +2.6% · AVGO PERP +1.9% · NO NEW BANK FAILURE",
- "headline": "Nvidia filed its delayed 10Q at 4:41pm and futures rose about 0.4%, but the S&P perp faded to −0.4% by 8:24pm; the Kospi opened +3.1% on chips, and CPI is next at 8:30am.",
- "lede": "Investing.com had S&P futures +0.47% at 6:51pm after Nvidia's filing, which reports material weaknesses but no restatement (SEC EDGAR); the S&P perp then slid from about 7,289 to 7,227 by 8:24pm, a cause no source reports (Hyperliquid). Final closes revise the S&P to 7,258.07 (+0.01%), and the Kospi opened +3.10% and was +2.55% at 9:38am Seoul, with SK hynix +4.56% (Segye Ilbo).",
+ "updated": "2026-12-10T07:25:00-05:00",
+ "updatedLabel": "Thu 7:25am ET",
+ "next": "9:12am",
+ "kicker": "MORNING BRIEF · THU DEC 10 · FUTURES −0.7% ON NSCALE PAUSE · NASDAQ 100 PERP −1.0% · KOSPI +1.7% CLOSE · CPI 8:30AM · NO NEW BANK FAILURE",
+ "headline": "Futures fell overnight after Nscale paused its Anthropic data center for lack of financing; the S&P perp is −0.66% at 7,208, near the 7,189 CPI implied low, with CPI at 8:30am.",
+ "lede": "Bloomberg says stocks fell after the pause \"brought strains in artificial intelligence financing to the fore\"; Reuters adds the hawkish Fed and Nvidia's filing, which warns material export fines are reasonably possible. Asia closed higher on chips (Kospi +1.71%, Nikkei +0.77%), Europe is −0.5%, and the S&P perp sits at 7,208, −0.66% vs Wednesday's 7,258.07 close (Hyperliquid, 7:17am).",
  "pills": [
   [
    "r",
-   "S&P perp −0.4% since 4pm"
-  ],
-  [
-   "g",
-   "Nvidia 10Q filed 4:41pm"
-  ],
-  [
-   "g",
-   "Kospi +2.6% · Nikkei +1.5% early"
-  ],
-  [
-   "g",
-   "AVGO perp +1.9%"
+   "S&P perp −0.66% · NDX −0.96%"
   ],
   [
    "r",
-   "Adobe −6.2% after hours"
+   "Nscale pauses $45B site"
+  ],
+  [
+   "r",
+   "Nvidia warns of export fines"
+  ],
+  [
+   "g",
+   "Kospi +1.71% · Nikkei +0.77%"
+  ],
+  [
+   "g",
+   "Ciena beats, raises FY27"
   ],
   [
    "a",
@@ -33,131 +33,135 @@
  ],
  "drivers": [
   [
-   "a",
-   "EVENING FADE",
-   "The S&P perp rose to about 7,289 by 6:51pm, when Investing.com had S&P futures +0.47%, then slid to 7,227 by 8:24pm, −0.40% vs 4pm; the Nasdaq 100 perp is −0.73% (Hyperliquid). No source gives a cause for the fade."
+   "r",
+   "AI FUNDING",
+   "Nscale paused construction of its Monarch campus in West Virginia, built for Anthropic under a $45B contract, saying full financing \"is not yet secured\"; it expects to close financing and resume in Q1 2027 (Investing.com; WV MetroNews). Bloomberg ties the futures drop to it."
   ],
   [
-   "g",
-   "NVIDIA FILES",
-   "The 10Q was accepted at 4:41pm with Wednesday's date (SEC EDGAR). Controls were not effective and material weaknesses remain, but management concluded the statements fairly present results; nothing was restated. Q3 buybacks were $22.2B."
+   "r",
+   "NVIDIA 10Q",
+   "The filing says fines tied to a review of Taiwan deliveries to one customer are reasonably possible and could be material, and discloses a grand jury subpoena (StockAnalysis; Stocktwits). Nvidia was +0.3% premarket at 5:07am (Reuters); its perp is −0.21% vs 4pm."
   ],
   [
    "g",
    "ASIA CHIPS",
-   "The Kospi opened +3.10% at 5,424.23 and was +2.55% at 9:38am Seoul, Samsung +3.89% and SK hynix +4.56% (Segye Ilbo); the Nikkei was +1.51% early (JBizNews). Segye ties the gain to the US chip rally after the Fed."
+   "The Kospi closed +1.71% at 5,351.10 after an early gain above 3%, SK hynix +3.17%, Samsung +2.47%; the Nikkei closed +0.77% at 59,814.04, SoftBank +4.79% (TradingKey; Reuters)."
   ],
   [
-   "r",
-   "SOFTWARE",
-   "Adobe fell 6.19% after hours to $195.21: ending ARR grew 9.5% vs its own 10.2% target and FY2027 ARR growth is guided near 3% (Investing.com). The Microsoft perp is −0.56% since 4pm."
+   "a",
+   "CPI 8:30AM",
+   "Consensus −0.1% m/m and 3.7% y/y; core +0.2% (Kiplinger, TipRanks) to +0.3% (WSJ survey) m/m and 2.9% y/y. SPXW prices ±0.95% through today from 7,258.07 (Unusual Whales)."
   ]
  ],
  "picks": [
   [
-   "8:24pm",
+   "7:17am",
    "FUT",
    "dn",
-   "S&P perp 7,227, −0.40% vs 4pm and about −0.85% from its 6:51pm level near 7,289; Nasdaq 100 perp −0.73% (Hyperliquid). No source states a cause. New."
+   "S&P perp 7,208, −0.66% vs Wednesday 4pm; Nasdaq 100 perp −0.96%, SMH −1.34%, AMD −2.09%, MU −1.60%, CoreWeave −2.77%, AVGO +1.76% (Hyperliquid). New."
   ],
   [
-   "8:22pm",
+   "7:15am",
    "BANKS",
    "",
-   "FDIC failures data read at 8:22pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No closure added since. Known."
+   "FDIC failures data read at 7:15am: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No closure added. Known."
   ],
   [
-   "7:38pm",
-   "ASIA",
-   "up",
-   "Kospi 5,394.89, +2.55%, at 9:38am Seoul after a +3.10% open and a high near 5,443; Samsung +3.89%, SK hynix +4.56%; same day Korean futures and options expiry (Segye Ilbo). New."
-  ],
-  [
-   "7:29pm",
-   "FUT",
-   "up",
-   "Bloomberg: S&P 500 futures +0.3% at 9:29am Tokyo; Topix +1%, Kospi +2.5%; it says Warsh's comments were read as less hawkish. New."
-  ],
-  [
-   "7:16pm",
-   "FUT",
-   "up",
-   "JBizNews: S&P futures +0.37%, Nasdaq 100 +0.50%, Dow +0.25% vs 4pm; Nikkei +1.51% at 60,252.71 and ASX +0.45% early. New."
-  ],
-  [
-   "7:00pm",
-   "ASIA",
-   "up",
-   "Kospi opens +3.10% at 5,424.23; Korea JoongAng Daily cites eased uncertainty after the Fed decision and Nvidia's report. New."
-  ],
-  [
-   "6:51pm",
-   "FUT",
-   "up",
-   "S&P futures +0.47% to 7,298, Nasdaq 100 +0.48%, Dow +0.27% after Nvidia's filing (Investing.com via Yahoo Finance). New."
-  ],
-  [
-   "6:20pm",
+   "Pre open",
    "EARN",
+   "up",
+   "Ciena Q4 revenue $1.80B, +33%, above its $1.75B guide midpoint; adjusted EPS $1.89; Q1 guide $1.85B; FY2027 revenue guide raised to $8.60B; new $5.0B buyback (SEC 8K). New."
+  ],
+  [
+   "5:40am",
+   "ASIA",
+   "",
+   "Stoxx 600 −0.5%, DAX −0.5%, autos and tech weakest (Newsquawk); ASML −1.2% at 3:10am after warning on a US bill that could restrict China sales (Reuters). New."
+  ],
+  [
+   "5:07am",
+   "FUT",
    "dn",
-   "Adobe ARR $28.10B, +9.5% vs its 10.2% target, FY2027 ARR growth guided near 3%; shares −6.19% after hours at $195.21 (Investing.com). New detail."
+   "S&P E minis −0.68%, Nasdaq 100 −1.11%, Dow −0.79%; CoreWeave and Nebius −2.6%, Micron −2.3%, AMD −2.2%, Adobe −5.2%, Broadcom +0.9%, Nvidia +0.3% premarket (Reuters). New."
+  ],
+  [
+   "3:37am",
+   "FUT",
+   "dn",
+   "Bloomberg: Nasdaq futures −1.3%, S&P −0.8% after the Nscale pause; 10 year 4.94%, gold −1.6% to $3,773, bitcoin −3.6% to $48,225. New."
+  ],
+  [
+   "2:00am",
+   "MACRO",
+   "",
+   "German November HICP confirmed at 2.7% y/y, as expected (Newsquawk; Reuters). Known."
+  ],
+  [
+   "1:30am",
+   "ASIA",
+   "up",
+   "Kospi closes +1.71% at 5,351.10, SK hynix +3.17%, Samsung +2.47%; Nikkei +0.77% at 59,814.04, Topix +0.61%, SoftBank +4.79% (TradingKey; Reuters). Hang Seng −0.08% (TipRanks). New."
+  ],
+  [
+   "9:09pm",
+   "FUT",
+   "dn",
+   "S&P futures −0.9% to 7,199 and Nasdaq 100 −1.6% as the Nscale news spread; Nvidia swung from +3% after hours to nearly −1% (GazeWire, citing Investing.com). New."
+  ],
+  [
+   "Wed eve",
+   "AI",
+   "dn",
+   "Nscale pauses its Anthropic linked Monarch campus in stages; financing not secured, IPO delayed, talks with Nvidia on a credit backstop (Investing.com citing the FT; WV MetroNews). Aker −4.9% in Oslo. New."
   ],
   [
    "4:41pm",
    "AI",
-   "up",
-   "Nvidia 10Q accepted at 4:41pm with Wednesday's date, meeting the deadline; material weaknesses, no restatement. An 8K cuts the CEO's salary to $1 through fiscal 2028 (SEC EDGAR). New."
-  ],
-  [
-   "4:40pm",
-   "FUT",
-   "",
-   "Final closes: S&P 7,258.07 (+0.99 points), Nasdaq 24,063.38 (+0.16%), Dow 50,735.17 (−3.63), Russell 2000 +0.7%; VIX 20.73 from 21.83 (The Company Chronicle). Revises iux24's 7,257.45."
-  ],
-  [
-   "4:17pm",
-   "EARN",
-   "up",
-   "Broadcom Q4 beat, Q1 AI revenue guide $26.0B (8K). The AVGO perp peaked near 329.5 at 6:51pm, +4.2% vs 4pm, and was +1.9% at 8:24pm (Hyperliquid). Known."
+   "dn",
+   "Nvidia 10Q: export fines on Taiwan deliveries reasonably possible and could be material; grand jury subpoena on Megaspeed; eight shareholder suits (StockAnalysis). New detail."
   ],
   [
    "2:00pm",
    "FED",
    "dn",
-   "Fed raised 25bp to 4.00% to 4.25%, 12 to 0; median 2027 dot 4.6% from 4.1% (Yahoo Finance; BigGo). Known."
+   "Fed raised 25bp to 4.00% to 4.25%, 12 to 0; median 2027 dot 4.6%; FedWatch about 76% for a January hike (Benzinga). Known."
   ]
  ],
- "planTitle": "INTO THURSDAY'S CPI",
+ "planTitle": "INTO CPI AND THE OPEN",
  "means": [
-  "The S&P perp at <b>7,227</b> sits under the final OI gamma flip <b>7,267</b> and vol flip <b>7,280</b> (Unusual Whales, 5:00pm), where dealers run short gamma and moves can extend.",
-  "SPXW prices <b>±0.95%</b> through CPI from 7,258, about <b>7,189 to 7,327</b>; consensus is −0.1% m/m headline and +0.2% core (Kiplinger).",
-  "<b>Nvidia</b>'s filing ends the deadline risk but keeps material weaknesses and the board investigation open; the <b>AVGO</b> perp holds +1.9% of a +4.2% evening peak.",
-  "Korea's gain narrowed from about +3.4% to +2.6% in the first 40 minutes, on a <b>same day Korean futures and options expiry</b> (Segye Ilbo)."
+  "The S&P perp at <b>7,208</b> is already near the <b>7,189</b> CPI implied low (±0.95% from 7,258.07) and under both gamma flips, <b>7,267</b> OI and <b>7,280</b> vol (Unusual Whales, Wed 5:00pm), where dealer hedging can extend moves.",
+  "The overnight loss is in <b>AI infrastructure</b>: neoclouds and chips lower, Nasdaq 100 perp −0.96%, while <b>AVGO</b> holds +1.8% on its guide.",
+  "CPI consensus splits on core: <b>+0.2%</b> (Kiplinger, TipRanks) vs <b>+0.3%</b> (WSJ survey); headline −0.1% m/m on gasoline.",
+  "<b>Nvidia</b>'s export fine warning is new risk for the largest index weight; its perp is −0.21% vs 4pm."
  ],
  "calTitle": "THURSDAY AND AHEAD · ET",
  "calendar": [
   [
    "Thu 8:30am",
-   "CPI (Nov): −0.1% m/m and 3.7% y/y expected, core +0.2% and 2.9% (Kiplinger); jobless claims"
+   "CPI (Nov): −0.1% m/m, 3.7% y/y; core +0.2% to +0.3% m/m, 2.9% y/y (Kiplinger; WSJ survey)"
   ],
   [
-   "Thu",
-   "Nvidia CEO before Congress; Ciena before the open"
+   "Thu 8:30am",
+   "Jobless claims: 190K expected, 181K prior (WSJ survey); Ciena call"
+  ],
+  [
+   "Thu 2:00pm",
+   "Federal budget balance (Nov)"
   ],
   [
    "Thu after close",
-   "Costco earnings"
+   "Costco: EPS $4.94 and revenue $74.85B expected (Benzinga); ±2.9% priced through Friday"
   ],
   [
    "Fri Dec 11",
-   "Federal stopgap funding runs out at the end of the day"
+   "Federal funding runs out at the end of the day"
   ],
   [
    "Thu Dec 17",
    "Micron earnings"
   ]
  ],
- "impNote": "Base is Wednesday's final S&P 500 close 7,258.07 (+0.99 points; The Company Chronicle, Aju Press, Yahoo Finance quote), revising iux24's preliminary 7,257.45. Moves are Hyperliquid perps at 8:24pm vs 4:00pm Wednesday; S&P futures readings are Investing.com (6:51pm), JBizNews (7:16pm) and Bloomberg (7:29pm). Stock and ETF closes are Unusual Whales daily rows. Options levels and GEX are Unusual Whales final readings at 5:00pm; implied moves unchanged from 4:16pm; skew is the 4:16pm chain read. VIX 20.73 close is The Company Chronicle; VIX9D, VIX3M and VIX futures remain Tuesday Cboe values. FDIC failures data and EDGAR read at 8:22pm.",
+ "impNote": "Base is Wednesday's final S&P 500 close 7,258.07 (The Company Chronicle). Moves are Hyperliquid perps at 7:17am vs 4:00pm Wednesday; futures readings are Reuters (5:07am), Bloomberg via swissinfo (3:37am), GazeWire citing Investing.com (9:09pm) and TipRanks (5:51am). Options levels, GEX and implied moves are Unusual Whales final readings for Wednesday (5:00pm); skew is the Wednesday 4:16pm chain read. VIX 20.73 close is The Company Chronicle; VIX9D, VIX3M and VIX futures remain Tuesday Cboe values. FDIC failures data read at 7:15am.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-09T16:00:00-05:00",
@@ -355,26 +359,26 @@
  },
  "ladder": {
   "bull": 7280,
-  "floor": 7260,
+  "floor": 7189,
   "marks": [
    [
-    7189,
-    "CPI implied low 7,189",
+    7157,
+    "Wed low 7,157",
     1
    ],
    [
-    7227,
-    "Perp 8:24pm 7,227",
+    7189,
+    "CPI implied low 7,189",
     0
+   ],
+   [
+    7208,
+    "Perp 7:17am 7,208",
+    1
    ],
    [
     7258.07,
     "Close 7,258",
-    1
-   ],
-   [
-    7267,
-    "OI flip 7,267",
     0
    ],
    [
@@ -388,17 +392,17 @@
     0
    ]
   ],
-  "bullText": "Back above the 7,267 OI flip and 7,280 vol flip, dealers turn long gamma and the 7,300 OI magnet and the 7,327 CPI implied high come into play.",
-  "rangeText": "The close 7,258 sits just under the 7,260 put walls and both flips; the perp at 7,227 is below them. CPI prices ±0.95%, about 7,189 to 7,327.",
-  "riskText": "Below 7,260 dealers are short gamma; a hot CPI that breaks the 7,189 implied low leaves Wednesday's 7,157 low as the next reference."
+  "bullText": "A soft CPI that lifts the S&P back over the 7,258 close and the 7,267 OI and 7,280 vol flips turns dealers long gamma toward the 7,300 magnet and the 7,327 implied high.",
+  "rangeText": "The perp at 7,208 sits inside the CPI implied range of about 7,189 to 7,327 but in its lower quarter, under both gamma flips.",
+  "riskText": "A hot core CPI that breaks 7,189 leaves Wednesday's 7,157 low, set after the Fed, as the next reference with dealers short gamma."
  },
  "chart": {
   "title": "PATH · SINCE WED 4PM CLOSE",
   "start": "2026-12-09T16:00:00-05:00",
   "startLabel": "Wed 4pm",
   "marker": [
-   "2026-12-09T16:41:00-05:00",
-   "Nvidia 10Q filed"
+   "2026-12-09T21:09:00-05:00",
+   "Futures −0.9% on Nscale"
   ]
  },
  "opt": {
@@ -628,95 +632,103 @@
  "recapLabel": "Wed recap",
  "sources": [
   [
-   "SEC EDGAR: Nvidia 10Q for the quarter ended Oct 25, 2026 (accepted 4:41pm)",
+   "Bloomberg via swissinfo: Stocks fall as Nscale highlights AI funding strain",
+   "https://www.swissinfo.ch/eng/stocks%2Dfall%2Das%2Dnscale%2Dhighlights%2Dai%2Dfunding%2Dstrain:%2Dmarkets%2Dwrap/92516573"
+  ],
+  [
+   "Reuters via Investing.com: Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment (5:54am)",
+   "https://ca.investing.com/news/economy%2Dnews/wall%2Dst%2Dfutures%2Ddrop%2Das%2Dnvidia%2Dwarning%2Dhawkish%2Dfed%2Dsap%2Dsentiment%2D5006387"
+  ],
+  [
+   "Investing.com via Yahoo Finance: Nscale to temporarily pause construction of Anthropic data centre",
+   "https://finance.yahoo.com/technology/ai/articles/nscale%2Dtemporarily%2Dpause%2Dconstruction%2Danthropic%2D030017825.html"
+  ],
+  [
+   "Investing.com via Yahoo Finance: Aker shares slide after Nscale pause",
+   "https://finance.yahoo.com/technology/ai/articles/aker%2Dshares%2Dslide%2Dnscale%2Dpauses%2D090553077.html"
+  ],
+  [
+   "WV MetroNews: Nscale temporarily pausing construction at Monarch",
+   "https://wvmetronews.com/2026/12/09/nscale%2Dtemporarily%2Dpausing%2Dconstruction%2Dat%2Dsprawling%2Dmonarch%2Dcompute%2Dcampus%2Das%2Dcompany%2Dseeks%2Dto%2Dfinalize%2Dfinancing%2Dfor%2Ddata%2Dcenters/"
+  ],
+  [
+   "GazeWire: Futures tumble as Nscale halts AI data center (citing Investing.com)",
+   "https://gazewire.com/economy/capital%2Dmarkets/futures%2Dtumble%2Das%2Dnscale%2Dhalts%2D45%2Dbillion%2Dai%2Ddata%2Dcenter%2Dfed%2Dsignals%2Dmore%2Dhikes"
+  ],
+  [
+   "StockAnalysis: Nvidia 10Q reveals grand jury subpoena, possible export fines",
+   "https://stockanalysis.com/news/nvidia%2D10%2Dq%2Dgrand%2Djury%2Dsubpoena%2Dexport%2Dfines/"
+  ],
+  [
+   "Stocktwits via Yahoo Finance: Nvidia warns material fines reasonably possible",
+   "https://finance.yahoo.com/markets/stocks/articles/nvidia%2Dfiles%2Ddelayed%2D10%2Dq%2D000157919.html"
+  ],
+  [
+   "SEC EDGAR: Nvidia 10Q",
    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda%2D20261025.htm"
   ],
   [
-   "SEC EDGAR: Nvidia 8K, Dec 9 (compensation changes)",
-   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda%2D20261207.htm"
+   "TradingKey: Japan, South Korea stocks close higher",
+   "https://www.tradingkey.com/analysis/stocks/more/262343259%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
   ],
   [
-   "Investing.com via Yahoo Finance: US stock futures rise after Nvidia files delayed 10Q (6:51pm)",
-   "https://finance.yahoo.com/markets/stocks/articles/u%2Dstock%2Dfutures%2Drise%2Dnvidia%2D004018960.html"
+   "Reuters via Business Recorder: Nikkei ends higher",
+   "https://www.brecorder.com/news/40452974/japans%2Dnikkei%2Dends%2Dhigher%2Das%2Dinvestors%2Dlook%2Dpast%2Dfed%2Drate%2Dhike"
   ],
   [
-   "JBizNews: Asia rises as Broadcom earnings extend Wall Street's chip rally (7:30pm)",
-   "https://jbiznews.com/asia%2Drises%2Das%2Dbroadcom%2Dearnings%2Dextend%2Dwall%2Dstreets%2Dchip%2Drally/"
+   "Reuters via Business Recorder: European shares slip as Fed signals more hikes",
+   "https://www.brecorder.com/news/40452981/european%2Dshares%2Dslip%2Das%2Dfed%2Dsignals%2Dmore%2Dhikes%2Dtech%2Dweighs"
   ],
   [
-   "Bloomberg via swissinfo: Stocks rise as Fed seen less hawkish, Nvidia gains",
-   "https://www.swissinfo.ch/eng/stocks%2Drise%2Das%2Dfed%2Dseen%2Dless%2Dhawkish,%2Dnvidia%2Dgains:%2Dmarkets%2Dwrap/92516573"
+   "Newsquawk via StockNow: US opening news, Dec 10",
+   "https://stocknow.ai/en/breaking%2Dnews/lvxwm7v7xjm8c67zd2i85jlv/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D10th%2Ddecember%2D2026"
   ],
   [
-   "Korea JoongAng Daily: Kospi jumps 3.1% at open",
-   "https://www.koreajoongangdaily.com/business/kospi%2Dopens%2Dsharply%2Dhigher%2Dafter%2Dfeds%2Drate%2Dhike/13015788"
+   "The Library: Nikkei closing report, Dec 10",
+   "https://thelibraryestate.com/japan%2Dmarkets%2Dclosing%2Dreport%2Dnikkei%2Dfinishes%2Dhigher%2Das%2Dchip%2Drelated%2Dbuying%2Dsupports%2Dsoftbank%2Ddec%2D10%2D2026/"
   ],
   [
-   "Segye Ilbo: Kospi up over 2% on chips (9:38am KST)",
-   "https://www.segye.com/newsView/20261210505484"
+   "Benzinga: futures fall ahead of CPI",
+   "https://www.benzinga.com/markets/equities/26/12/64023892/stock%2Dmarket%2Dtoday%2Ddow%2Djones%2Dsp%2D500%2Dfutures%2Dfall%2Dahead%2Dof%2Dcpi%2Dreport%2Davgo%2Dadbe%2Dmtn%2Dresorts%2Din%2Dfocus"
   ],
   [
-   "Daejon Ilbo: Kospi 5,379.72 at 9:27am KST",
-   "https://www.daejonilbo.com/news/articleView.html?idxno=2319760"
+   "TipRanks: futures jittery ahead of November CPI",
+   "https://www.tipranks.com/news/stock%2Dmarket%2Dtoday%2Ddec%2D10%2Dfutures%2Djittery%2Dahead%2Dof%2Dnovember%2Dcpi%2Ddata"
   ],
   [
-   "The Company Chronicle: Stocks close flat after Fed hike (final closes, VIX)",
-   "https://thecompanychronicle.com/story/stocks%2Dclose%2Dflat%2Dfed%2Dhike%2D10%2Dyear%2Dyield%2D4%2D92%2Dpercent%2Ddecember%2D9%2D2026"
+   "PremarketDaily: S&P 500 futures at 7,221",
+   "https://premarketdaily.com/2026/12/10/sp%2D500%2Dfutures%2Dtest%2D7221%2Das%2Dcpi%2Darrives%2Dto%2Dsettle%2Dthe%2Dfed%2Ddebate/"
   ],
   [
-   "Investing.com: Adobe Q4 FY2026 slides, ARR miss",
-   "https://www.investing.com/news/company%2Dnews/adobe%2Dq4%2Dfy2026%2Dslides%2Dbeats%2Destimates%2Dbut%2Dstock%2Dslides%2Don%2Darr%2Dmiss%2D93CH%2D5077820"
+   "Dow Jones via Morningstar: WSJ survey, CPI seen down 0.1%",
+   "https://www.morningstar.com/news/dow%2Djones/202612046105/consumer%2Dprice%2Dindex%2Dseen%2Ddown%2D01%2Dover%2Dmonth%2Ddata%2Dweek%2Dahead"
   ],
   [
-   "TheStreet: Broadcom Q4 2026 earnings live",
-   "https://www.thestreet.com/latest%2Dnews/broadcom%2Dinc%2Davgo%2Dq4%2D2026%2Dearnings%2Dcall%2Dstock%2Dupdates"
-  ],
-  [
-   "TheStreet: Stock Market Today, Dec 9 (3:54pm, closing yields, late rally, Warsh)",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D09"
-  ],
-  [
-   "CoinDesk live: Warsh quotes and the late rally (to 4:09pm)",
-   "https://www.coindesk.com/tech/2026/12/09/live%2Dupdates%2Dbitcoin%2Dchallenges%2Dusd50%2D000%2Dahead%2Dof%2Dfed%2Drate%2Dhike"
-  ],
-  [
-   "Broadcom Q4 FY2026 release, 8 K exhibit 99.1 (SEC EDGAR)",
-   "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
-  ],
-  [
-   "Yahoo Finance: Adobe beats on Q4, 2027 forecast disappoints",
-   "https://finance.yahoo.com/markets/stocks/article/adobe%2Dto%2Dreport%2Dquarterly%2Dresults%2Das%2Dsoftware%2Dstock%2Dlags%2Damid%2Dai%2Ddisruption%2Dworries%2D211236418.html"
-  ],
-  [
-   "Adobe Q4 FY2026 release (Business Wire)",
-   "https://www.financialcontent.com/article/bizwire%2D2026%2D12%2D9%2Dadobe%2Dcloses%2Dfy26%2Dwith%2Drecord%2Drevenue%2Dand%2Doperating%2Dcash%2Dflow"
-  ],
-  [
-   "Kiplinger: November CPI report preview",
+   "Kiplinger: November CPI preview",
    "https://www.kiplinger.com/investing/economy/november%2Dcpi%2Dreport%2Dwhat%2Dthe%2Dinflation%2Ddata%2Dis%2Dexpected%2Dto%2Dshow"
   ],
   [
-   "Yahoo Finance live: Fed raises rates by 25 basis points",
-   "https://finance.yahoo.com/economy/live/fed%2Dmeeting%2Dlive%2Dupdates%2Dfed%2Draises%2Drates%2Dby%2D25%2Dbasis%2Dpoints%2Dfor%2Dthe%2Dsecond%2Dtime%2Dthis%2Dyear%2D190206747.html"
+   "Ciena Q4 FY2026 release (SEC 8K exhibit 99.1)",
+   "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
   ],
   [
-   "BigGo Finance: Fed raises benchmark rate; dot plot signals two more hikes",
-   "https://finance.biggo.com/news/8f64772a%2D51ab%2D4a65%2Dad65%2Db4e1fb094529"
+   "FourWeekMBA: Ciena guided $1.75B",
+   "https://fourweekmba.com/ai%2Dciena%2Dguided%2D1%2D75b%2Dup%2D30%2Da%2Dyear%2Dit%2Dreports%2Dthursday/"
   ],
   [
-   "Yahoo Finance: Micron stock surges as lockup for stock repurchases expires",
-   "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
+   "TrendForce: memory spot price update, Dec 2",
+   "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
   ],
   [
-   "Yahoo Finance live, Dec 9",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D9%2Ddow%2Dsp%2D500%2Dnasdaq%2D091741216.html"
+   "XenoSpectrum: TrendForce cuts NAND contract forecast",
+   "https://xenospectrum.com/en/nand%2Dcontract%2Dprice%2Dforecast%2Dcut/"
   ],
   [
-   "SEC EDGAR: Nvidia submissions (read 8:22pm)",
-   "https://data.sec.gov/submissions/CIK0001045810.json"
+   "IBTimes: Congress faces Dec 11 funding deadline",
+   "https://www.ibtimes.co.uk/congress%2Dshutdown%2Ddeadline%2Diran%2Dwar%2Dfunding%2Ddispute%2D1836057"
   ],
   [
-   "FDIC failures data (read 8:22pm)",
+   "FDIC failures data (read 7:15am)",
    "https://api.fdic.gov/banks/failures?limit=3&sort_by=FAILDATE&sort_order=DESC"
   ],
   [
@@ -724,15 +736,19 @@
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "OPB: United Fidelity closure",
-   "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
+   "The Company Chronicle: final closes Dec 9",
+   "https://thecompanychronicle.com/story/stocks%2Dclose%2Dflat%2Dfed%2Dhike%2D10%2Dyear%2Dyield%2D4%2D92%2Dpercent%2Ddecember%2D9%2D2026"
   ],
   [
-   "Seoul Economic Daily: Congress advances Chip 3 bills",
-   "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
+   "Broadcom Q4 FY2026 release (SEC 8K)",
+   "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
   ],
   [
-   "Unusual Whales: cash closes, SPX options final 5:00pm, chains 4:16pm",
+   "Investing.com: Adobe Q4 ARR miss",
+   "https://www.investing.com/news/company%2Dnews/adobe%2Dq4%2Dfy2026%2Dslides%2Dbeats%2Destimates%2Dbut%2Dstock%2Dslides%2Don%2Darr%2Dmiss%2D93CH%2D5077820"
+  ],
+  [
+   "Unusual Whales: SPX options final Wed 5:00pm, chains 4:16pm, CIEN and COST implied moves",
    "https://unusualwhales.com/"
   ],
   [
@@ -742,60 +758,60 @@
  ],
  "top3": [
   [
-   "Nvidia files, then futures fade",
-   "The 10Q landed at 4:41pm with material weaknesses but no restatement (SEC EDGAR), and S&P futures rose 0.47% by 6:51pm (Investing.com). The S&P perp has since slid to −0.40% vs 4pm (Hyperliquid); no source gives a cause."
+   "Nscale pause hits AI trade",
+   "Nscale paused its $45B Anthropic data center because financing is not secured (Investing.com); Bloomberg says that brought AI funding strain to the fore. S&P futures −0.68% and Nasdaq 100 −1.11% at 5:07am (Reuters)."
   ],
   [
-   "Asia chips rally on the US lead",
-   "The Kospi opened +3.10% and was +2.55% at 9:38am Seoul, SK hynix +4.56% (Segye Ilbo); the Nikkei was +1.51% early (JBizNews). Bloomberg says Warsh was read as less hawkish."
+   "Nvidia flags possible export fines",
+   "The 10Q says fines over Taiwan deliveries to one customer are reasonably possible and could be material, and discloses a grand jury subpoena (StockAnalysis). Nvidia was +0.3% premarket (Reuters)."
   ],
   [
-   "CPI Thursday 8:30am",
-   "Consensus −0.1% m/m and 3.7% y/y, core +0.2% and 2.9% (Kiplinger); SPXW prices ±0.95% through Thursday, about 7,189 to 7,327 from the 7,258.07 close (Unusual Whales)."
+   "CPI 8:30am",
+   "Consensus −0.1% m/m and 3.7% y/y, core +0.2% to +0.3% m/m (Kiplinger; WSJ survey). SPXW prices ±0.95%, about 7,189 to 7,327; the perp is at 7,208."
   ]
  ],
  "risks": [
   [
    "CPI 8:30am",
-   "A core print above +0.2% m/m would test the 4.6% 2027 dot; SPXW prices ±0.95%, about 7,189 to 7,327 (Unusual Whales; Kiplinger)."
+   "A core print of +0.3% or more would back the 4.6% 2027 dot; the perp is already 19 points above the 7,189 implied low (Unusual Whales; Hyperliquid)."
   ],
   [
-   "7,260 to 7,280",
-   "The close and the perp sit under the 7,267 OI and 7,280 vol gamma flips, so dealer hedging can extend a move (Unusual Whales, 5:00pm)."
+   "Under 7,267 to 7,280",
+   "Below both gamma flips dealers are short gamma, so moves can extend (Unusual Whales, Wed 5:00pm)."
   ],
   [
-   "Nvidia controls",
-   "The 10Q says disclosure controls were not effective and material weaknesses remain while the board investigation, including export controls, continues (SEC EDGAR)."
+   "AI financing",
+   "Nscale has until February to secure financing and is in talks with Nvidia on a credit backstop (FT via Investing.com); CoreWeave and Nebius −2.6% premarket (Reuters)."
   ],
   [
-   "Software",
-   "Adobe −6.19% after hours on ARR and a FY2027 guide under consensus (Investing.com); the Microsoft perp is −0.56% since 4pm."
+   "Nvidia",
+   "Possible material export fines and a grand jury subpoena are now disclosed (StockAnalysis)."
   ],
   [
    "Fri funding deadline",
-   "Federal stopgap funding expires at the end of Friday; a lapse would start 12:01am Saturday."
+   "Federal funding expires at the end of Friday; no deal had been reported in the sources read (IBTimes)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "CPI at or under consensus and the S&P reclaims the 7,267 OI and 7,280 vol flips, then the 7,300 magnet toward the 7,327 implied high.",
-   "confirm": "Core CPI +0.2% or lower, the 10 year under 4.95%, AVGO holding above $320 and Nvidia up after the filing.",
-   "risk": "Software weakness after Adobe and the 4.6% 2027 dot.",
+   "cond": "Core CPI +0.2% or lower and the S&P recovers the 7,258 close, then the 7,267 and 7,280 flips toward the 7,300 magnet.",
+   "confirm": "10 year under 4.90%, SMH and neoclouds recovering the overnight loss, AVGO holding +1.5%.",
+   "risk": "AI funding worries after Nscale and Nvidia's fine warning.",
    "inval": "A close under 7,189."
   },
   {
    "n": "Neutral",
-   "cond": "CPI near consensus and the S&P stays inside 7,189 to 7,327, chopping around the 7,260 to 7,280 walls and flips.",
-   "confirm": "VIX near 20 to 22, chips steady after Wednesday's 3% SMH gain.",
-   "risk": "Short gamma below 7,260 can stretch a small surprise.",
-   "inval": "A close outside 7,189 to 7,327."
+   "cond": "CPI near consensus and the S&P holds 7,189 to 7,258, with AI names lagging and defensives steady.",
+   "confirm": "VIX near 20 to 22, Nasdaq 100 underperforming the S&P.",
+   "risk": "Short gamma under 7,267 can stretch small moves.",
+   "inval": "A close outside 7,189 to 7,280."
   },
   {
    "n": "Bearish",
-   "cond": "A hot core CPI revives the hawkish dot read and the S&P breaks the 7,189 implied low toward Wednesday's 7,157 low.",
-   "confirm": "Core CPI +0.3% or more, the 10 year back over 5%, SMH giving back Wednesday's gain, the evening perp fade extending.",
-   "risk": "Wednesday's rebound from about 7,157 shows buyers below 7,160.",
+   "cond": "Core CPI +0.3% or more and the S&P breaks 7,189 toward Wednesday's 7,157 low.",
+   "confirm": "10 year back above 5%, SMH below Wednesday's close, more AI financing headlines.",
+   "risk": "Buyers stepped in near 7,157 after the Fed on Wednesday.",
    "inval": "A close above 7,280."
   }
  ],
@@ -803,12 +819,12 @@
   [
    "2026-12-10",
    "Before open",
-   "Ciena earnings, call 8:30am",
+   "Ciena Q4: revenue $1.80B, FY2027 guide raised to $8.60B",
    2,
    "EARN",
+   "$1.75B company guide",
    "",
-   "",
-   ""
+   "$1.80B"
   ],
   [
    "2026-12-10",
@@ -826,7 +842,7 @@
    "Core CPI (Nov)",
    3,
    "DATA",
-   "+0.2% m/m, 2.9% y/y",
+   "+0.2% to +0.3% m/m, 2.9% y/y",
    "+0.3% m/m (Oct)",
    ""
   ],
@@ -836,16 +852,16 @@
    "Initial jobless claims",
    2,
    "DATA",
-   "",
-   "",
+   "190K",
+   "181K",
    ""
   ],
   [
    "2026-12-10",
-   "TBD",
-   "Nvidia CEO before Congress",
-   2,
-   "AI",
+   "2:00pm",
+   "Federal budget balance (Nov)",
+   1,
+   "DATA",
    "",
    "",
    ""
@@ -856,14 +872,14 @@
    "Costco earnings",
    2,
    "EARN",
-   "",
+   "EPS $4.94, revenue $74.85B",
    "",
    ""
   ],
   [
    "2026-12-11",
    "End of day",
-   "Federal stopgap funding expires; a lapse starts 12:01am Sat",
+   "Federal funding expires; a lapse starts 12:01am Sat",
    2,
    "MACRO",
    "",
@@ -882,243 +898,241 @@
   ]
  ],
  "priced": {
-  "asof": "Wed evening: options final 5:00pm (Unusual Whales); FedWatch (TheStreet); CPI consensus (Kiplinger); futures 6:51pm to 7:29pm",
+  "asof": "Thu 7:17am: options final Wed 5:00pm (Unusual Whales); FedWatch (Benzinga); CPI consensus (Kiplinger; WSJ survey); futures 5:07am (Reuters)",
   "asofTs": "2026-12-09T17:00:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Raised 25bp to 4.00% to 4.25%, 12 to 0, as about 95% priced beforehand (CME FedWatch via CNBC; Yahoo Finance).",
-    "conf"
-   ],
-   [
-    "Dots",
-    "Median end 2027 rate 4.6% from 4.1%, two more hikes; core PCE 2027 2.7% from 2.5% (BigGo; Kiplinger).",
+    "Raised 25bp to 4.00% to 4.25%, 12 to 0; median end 2027 rate 4.6% from 4.1% (Yahoo Finance; BigGo).",
     "conf"
    ],
    [
     "Jan 27 FOMC",
-    "About 77% odds of another hike (CME FedWatch via TheStreet).",
+    "75.8% odds of another hike (CME FedWatch via Benzinga).",
     "exp"
    ],
    [
     "Treasuries",
-    "10 year near 4.96% to 4.97% in early Asia trading (Bloomberg) after about 5.00% right after the decision; 2 year near 4.78% to 4.80% at the close (The Company Chronicle; TheStreet).",
+    "10 year 4.94%, −1bp (Bloomberg); 2 year 4.78% (Benzinga).",
     "conf"
    ]
   ],
   "data": [
    [
-    "Existing home sales (Nov)",
-    "Wed 10:00am",
-    "3.65M",
-    "3.75M",
-    "3.49M",
-    "Missed; the lowest since July 2010 (Yahoo Finance)"
-   ],
-   [
     "CPI (Nov)",
-    "Thu Dec 10 8:30am",
+    "Thu 8:30am",
     "−0.1% m/m, 3.7% y/y",
     "+0.4% m/m (Oct)",
     "",
-    "Kiplinger consensus"
+    "Kiplinger; WSJ survey"
    ],
    [
     "Core CPI (Nov)",
-    "Thu Dec 10 8:30am",
-    "+0.2% m/m, 2.9% y/y",
+    "Thu 8:30am",
+    "+0.2% m/m (Kiplinger, TipRanks) or +0.3% (WSJ), 2.9% y/y",
     "+0.3% m/m (Oct)",
     "",
-    "Kiplinger consensus"
+    "Consensus differs by survey"
+   ],
+   [
+    "Jobless claims",
+    "Thu 8:30am",
+    "190K",
+    "181K",
+    "",
+    "WSJ survey"
+   ],
+   [
+    "German HICP final (Nov)",
+    "Thu 2:00am",
+    "2.7% y/y",
+    "2.8%",
+    "2.7%",
+    "As expected (Newsquawk)"
    ]
   ],
   "earn": [
    [
+    "CIEN",
+    "Reported Thu before the open",
+    10.8,
+    "Revenue $1.80B vs its $1.75B guide; FY2027 revenue guide raised to $8.60B; ±10.8% priced through Dec 11 (Unusual Whales, Wed)."
+   ],
+   [
+    "COST",
+    "Thu after the close",
+    2.9,
+    "EPS $4.94 and revenue $74.85B expected (Benzinga); ±2.9% priced through Dec 11 (Unusual Whales, Wed)."
+   ],
+   [
     "AVGO",
     "Reported Wed after the close",
     7.5,
-    "Beat: AI revenue $22.3B vs its $21.7B guide, Q1 AI guide $26.0B (8K); ±7.5% expected move (Unusual Whales); perp +1.9% vs 4pm at 8:24pm after +4.2% at 6:51pm (Hyperliquid)."
+    "Beat and Q1 AI guide $26.0B (8K); +0.9% premarket (Reuters), perp +1.76% vs 4pm."
    ],
    [
     "ADBE",
     "Reported Wed after the close",
     8.1,
-    "EPS $6.38 vs $6.33; ARR growth 9.5% vs its 10.2% target; −6.19% after hours at $195.21 (Investing.com); ±8.1% expected move (Unusual Whales)."
+    "ARR growth 9.5% vs its 10.2% target; −5.2% premarket (Reuters)."
    ]
   ],
   "other": [
    [
     "Through CPI",
-    "SPXW ±0.95% through Dec 10 from 7,258.07, about 7,189 to 7,327; ±1.24% through Dec 11; SPX Dec 18 monthly ±2.04% (Unusual Whales, final).",
+    "SPXW ±0.95% through Dec 10 from 7,258.07, about 7,189 to 7,327; ±1.24% through Dec 11; SPX Dec 18 monthly ±2.04% (Unusual Whales, final Wed).",
     "exp"
    ],
    [
-    "Cash index",
-    "S&P 7,258.07 (+0.01%) final after a low near 7,157 at 3:20pm (The Company Chronicle).",
+    "Futures",
+    "S&P E minis −0.68%, Nasdaq 100 −1.11% at 5:07am (Reuters); S&P perp 7,208, −0.66% at 7:17am (Hyperliquid).",
     "conf"
    ],
    [
     "Gamma",
-    "Final OI flip 7,267, vol flip 7,280, put walls 7,260, OI magnet 7,300, OI call wall 7,600 (Unusual Whales, 5:00pm).",
+    "OI flip 7,267, vol flip 7,280, put walls 7,260, OI magnet 7,300 (Unusual Whales, Wed 5:00pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 11 weekly 25 delta puts 26.0% vs calls 21.5%, ATM 23.4%; Dec 18 ATM 18.7% (Unusual Whales chains, 4:16pm).",
+    "Dec 11 weekly 25 delta puts 26.0% vs calls 21.5%, ATM 23.4% (Unusual Whales chains, Wed 4:16pm).",
     "conf"
    ],
    [
     "VIX",
-    "Closed 20.73 from 21.83 (The Company Chronicle). Tuesday VIX futures settled Dec 20.90, Jan 21.30 (Cboe).",
+    "Closed 20.73 Wednesday (The Company Chronicle).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Did Nvidia file its 10Q?",
-   "Yes. EDGAR accepted it at 4:41pm with Wednesday's date; it reports material weaknesses and ineffective disclosure controls, but management concluded the statements fairly present results and nothing was restated.",
-   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda%2D20261025.htm"
+   "Why are futures down?",
+   "Bloomberg says stocks fell after Nscale's data center pause brought AI financing strain to the fore. Reuters also cites the Fed's hike signals and Nvidia's filing.",
+   "https://www.swissinfo.ch/eng/stocks%2Dfall%2Das%2Dnscale%2Dhighlights%2Dai%2Dfunding%2Dstrain:%2Dmarkets%2Dwrap/92516573"
   ],
   [
-   "Why did futures rise after the close?",
-   "Investing.com tied the 0.47% gain in S&P futures at 6:51pm to Nvidia's delayed filing after the Fed hike. Bloomberg says Warsh's comments were read as less hawkish.",
-   "https://finance.yahoo.com/markets/stocks/articles/u%2Dstock%2Dfutures%2Drise%2Dnvidia%2D004018960.html"
+   "What did Nscale do?",
+   "It paused construction in stages at its Monarch campus in West Virginia, built for Anthropic under a $45B contract, because full financing is not secured; it expects financing and a restart in Q1 2027. The FT reports talks with Nvidia on a credit backstop and a delayed IPO.",
+   "https://finance.yahoo.com/technology/ai/articles/nscale%2Dtemporarily%2Dpause%2Dconstruction%2Danthropic%2D030017825.html"
   ],
   [
-   "Why did the evening gain fade?",
-   "The S&P perp slid from about 7,289 at 6:51pm to 7,227 at 8:24pm, −0.40% vs 4pm (Hyperliquid). No source reports a cause, so it is not established.",
-   "https://app.hyperliquid.xyz/trade"
+   "Why did last night's futures gain fade?",
+   "The Wednesday evening brief could not find a cause; GazeWire, citing Investing.com, had S&P futures −0.9% at 9:09pm as the Nscale news spread. The S&P perp fell from about 7,289 at 6:51pm to 7,208 at 7:17am (Hyperliquid).",
+   "https://gazewire.com/economy/capital%2Dmarkets/futures%2Dtumble%2Das%2Dnscale%2Dhalts%2D45%2Dbillion%2Dai%2Ddata%2Dcenter%2Dfed%2Dsignals%2Dmore%2Dhikes"
   ],
   [
-   "How is Asia trading?",
-   "The Kospi opened +3.10% and was +2.55% at 9:38am Seoul, with Samsung +3.89% and SK hynix +4.56%; Segye ties it to the US chip rally after the Fed. The Nikkei was +1.51% early (JBizNews).",
-   "https://www.segye.com/newsView/20261210505484"
+   "What did Nvidia's 10Q add?",
+   "Fines over Taiwan deliveries to one customer are reasonably possible and could be material, and it disclosed a grand jury subpoena tied to Megaspeed. Nvidia was +0.3% premarket at 5:07am (Reuters).",
+   "https://stockanalysis.com/news/nvidia%2D10%2Dq%2Dgrand%2Djury%2Dsubpoena%2Dexport%2Dfines/"
   ],
   [
-   "What was the final close?",
-   "The S&P closed 7,258.07, +0.99 points, the Nasdaq 24,063.38 (+0.16%) and the Dow 50,735.17 (−3.63). The VIX closed 20.73 from 21.83.",
-   "https://thecompanychronicle.com/story/stocks%2Dclose%2Dflat%2Dfed%2Dhike%2D10%2Dyear%2Dyield%2D4%2D92%2Dpercent%2Ddecember%2D9%2D2026"
+   "How did Asia close?",
+   "The Kospi closed +1.71% at 5,351.10 after an early gain above 3%, SK hynix +3.17%. The Nikkei closed +0.77% at 59,814.04, with SoftBank +4.79%.",
+   "https://www.tradingkey.com/analysis/stocks/more/262343259%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
   ],
   [
-   "How did Broadcom do?",
-   "Q4 revenue $35.4B and AI revenue $22.3B vs its $21.7B guide; Q1 guides revenue to $38.7B and AI revenue to $26.0B. The AVGO perp was +1.9% vs 4pm at 8:24pm after +4.2% at 6:51pm.",
-   "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
+   "What is CPI expected to show?",
+   "Headline −0.1% m/m and 3.7% y/y; core +0.2% (Kiplinger) or +0.3% (WSJ survey) m/m and 2.9% y/y. Claims are seen at 190K vs 181K.",
+   "https://www.morningstar.com/news/dow%2Djones/202612046105/consumer%2Dprice%2Dindex%2Dseen%2Ddown%2D01%2Dover%2Dmonth%2Ddata%2Dweek%2Dahead"
   ],
   [
-   "Why is Adobe down after hours?",
-   "Ending ARR grew 9.5% vs its own 10.2% target, FY2027 ARR growth is guided near 3%, and the revenue guide is under consensus. Shares were −6.19% at $195.21 after hours (Investing.com).",
-   "https://www.investing.com/news/company%2Dnews/adobe%2Dq4%2Dfy2026%2Dslides%2Dbeats%2Destimates%2Dbut%2Dstock%2Dslides%2Don%2Darr%2Dmiss%2D93CH%2D5077820"
+   "What do options imply?",
+   "SPXW prices ±0.95% through today, about 7,189 to 7,327 from 7,258.07, and ±1.24% through Friday. The perp at 7,208 sits in the lower part of that range.",
+   "https://unusualwhales.com/"
   ],
   [
-   "What do options imply for CPI?",
-   "SPXW prices ±0.95% through Thursday, about 7,189 to 7,327, and ±1.24% through Friday (Unusual Whales). Consensus is −0.1% m/m and 3.7% y/y, core +0.2% and 2.9% (Kiplinger).",
-   "https://www.kiplinger.com/investing/economy/november%2Dcpi%2Dreport%2Dwhat%2Dthe%2Dinflation%2Ddata%2Dis%2Dexpected%2Dto%2Dshow"
+   "Where are yields and the dollar?",
+   "The 10 year is 4.94%, down 1bp, and the dollar is about 0.2% to 0.3% higher; gold is −1.6% at $3,773 and bitcoin −3.6%.",
+   "https://www.swissinfo.ch/eng/stocks%2Dfall%2Das%2Dnscale%2Dhighlights%2Dai%2Dfunding%2Dstrain:%2Dmarkets%2Dwrap/92516573"
   ],
   [
-   "Where are yields?",
-   "Bloomberg has the 10 year near 4.96% to 4.97% in early Asia trading; CME FedWatch showed about 77% for a January hike late Wednesday (TheStreet).",
-   "https://www.swissinfo.ch/eng/stocks%2Drise%2Das%2Dfed%2Dseen%2Dless%2Dhawkish,%2Dnvidia%2Dgains:%2Dmarkets%2Dwrap/92516573"
+   "How did Ciena report?",
+   "Q4 revenue $1.80B, +33%, above its $1.75B guide, adjusted EPS $1.89, and FY2027 revenue guidance raised to $8.60B with a $5.0B buyback. Options priced ±10.8% through Friday.",
+   "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
   ],
   [
    "Any new bank failures?",
-   "No. FDIC failures data read at 8:22pm still shows United Fidelity Bank, closed Nov 27, as the latest; it was the biggest US failure since 2024 (OPB).",
+   "No. FDIC failures data read at 7:15am still shows United Fidelity Bank, closed Nov 27, as the latest.",
    "https://api.fdic.gov/banks/failures?limit=3&sort_by=FAILDATE&sort_order=DESC"
   ]
  ],
  "stories": [
   {
+   "t": "Wed eve",
+   "h": "Nscale pauses its $45B Anthropic data center",
+   "what": "Nscale is pausing construction in stages at its Monarch campus in Mason County, West Virginia, which is to supply Anthropic under a $45B contract, saying full financing \"is not yet secured\" and market conditions are making it take longer; it expects to close financing and resume in Q1 2027. The FT reports it has until February to finance construction and GPUs, is in talks with Nvidia on a credit backstop, delayed a planned IPO and dropped an Anyscale deal (Investing.com; WV MetroNews).",
+   "why": "It is the clearest sign yet of strain in financing for AI data centers, the spending that supports chip and neocloud earnings.",
+   "assets": "NQ, SMH, NVDA, CRWV, NBIS, ORCL",
+   "impl": "bear",
+   "material": true,
+   "changes": "Adds an AI funding risk to a CPI driven day; Bloomberg says it drove the overnight drop, which reverses Wednesday evening's futures gain.",
+   "read": "Investing.com via Yahoo Finance, WV MetroNews, Bloomberg via swissinfo, Reuters via Investing.com and GazeWire read.",
+   "reacted": "The S&P perp fell from about 7,289 at 6:51pm to 7,208 at 7:17am (Hyperliquid); S&P futures were −0.9% at 9:09pm (GazeWire). WV MetroNews reported the pause at 5:00pm, before the fade began. Aker fell 4.9% in Oslo; CoreWeave and Nebius −2.6% premarket (Reuters).",
+   "known": "new",
+   "confirm": "Neoclouds and SMH lower at the open and more project delays.",
+   "invalid": "Financing news for Monarch, or SMH recovering Wednesday's close.",
+   "src": "https://finance.yahoo.com/technology/ai/articles/nscale%2Dtemporarily%2Dpause%2Dconstruction%2Danthropic%2D030017825.html"
+  },
+  {
    "t": "4:41pm",
-   "h": "Nvidia files its 10Q, no restatement",
-   "what": "The delayed 10Q was accepted at 4:41pm with Wednesday's date. It says disclosure controls were not effective and material weaknesses remain, tied to senior management not reporting relationships during a board investigation that also reviews export control compliance, but management concluded the statements fairly present results. Q3 revenue $115.8B, buybacks $22.2B. An 8K cuts the CEO's salary to $1 through fiscal 2028 (SEC EDGAR).",
-   "why": "Filing on time removes the delisting and buyback overhang on the largest index weight; the control findings and investigation stay open.",
+   "h": "Nvidia's 10Q warns of possible export fines",
+   "what": "Nvidia is reviewing deliveries of export controlled products to Taiwan involving one customer and says fines are reasonably possible and could be material, with no estimate yet; it discloses a grand jury subpoena on Megaspeed and eight shareholder suits since Nov 9 (StockAnalysis; Stocktwits).",
+   "why": "New legal and regulatory risk for the largest index weight; Taiwan buyers were about $30.3B of quarterly revenue (Stocktwits).",
    "assets": "NVDA, SMH, QQQ, SPX",
-   "impl": "bull",
-   "material": true,
-   "changes": "Removes the filing risk flagged in earlier briefs; it does not change the CPI driven outlook for Thursday.",
-   "read": "The 10Q and 8K on SEC EDGAR read; Investing.com via Yahoo Finance read; CNN and CNBC could not be read.",
-   "reacted": "The Nvidia perp rose from 132.91 at 4pm to about 136.7 at 6:51pm (+2.8%) and was 133.5 at 8:24pm (+0.4%) (Hyperliquid); Investing.com says shares rose 3% in extended trade. The move began after the filing.",
-   "known": "new",
-   "confirm": "Nvidia holding above $133 and SMH higher Thursday.",
-   "invalid": "Nvidia back under Wednesday's $132.82 close.",
-   "src": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda%2D20261025.htm"
-  },
-  {
-   "t": "4:17pm",
-   "h": "Broadcom beats, guides AI revenue to $26.0B",
-   "what": "Q4 revenue $35.4B (+97%), AI semiconductor revenue $22.3B (+245%) vs its $21.7B guide, non GAAP EPS $3.91 vs $3.82 expected; Q1 FY2027 revenue guide $38.7B and AI revenue $26.0B; dividend +11% to $0.72 (company release; Unusual Whales).",
-   "why": "The largest custom AI chip supplier guides AI revenue up about 17% quarter on quarter, a read on hyperscaler spending into early 2027.",
-   "assets": "AVGO, SMH, NVDA, MRVL, TSM",
-   "impl": "bull",
-   "material": true,
-   "changes": "Supports the chip side of the index after Micron's gain; it does not change the rate outlook, which now runs through CPI.",
-   "read": "Broadcom's 8K exhibit on SEC EDGAR, TheStreet, JBizNews and Bloomberg via swissinfo read.",
-   "reacted": "AVGO closed +1.39% at $316.37 before the release; the perp rose to about 329.5 by 6:51pm, +4.2% vs 4pm, and was 322.2 at 8:24pm, +1.9% (Hyperliquid); Bloomberg cites +3.3% and JBizNews about +4.5% after hours.",
-   "known": "known",
-   "confirm": "AVGO holding above $316 Thursday and SMH up again.",
-   "invalid": "AVGO under Wednesday's $306.69 low.",
-   "src": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
-  },
-  {
-   "t": "7:00pm",
-   "h": "Kospi opens +3.1% on chips",
-   "what": "The Kospi opened +3.10% at 5,424.23, peaked near 5,443 and was 5,394.89 (+2.55%) at 9:38am Seoul; Samsung +3.89%, SK hynix +4.56%, foreigners net buyers (Segye Ilbo). The Nikkei was +1.51% at 60,252.71 early (JBizNews).",
-   "why": "Korean memory makers read through from Micron's 11% gain and Broadcom's AI guide; Segye names US chips and Warsh's inflation comments.",
-   "assets": "EWY, SK hynix, Samsung, MU, SMH",
-   "impl": "bull",
-   "material": false,
-   "read": "Segye Ilbo, Korea JoongAng Daily, Daejon Ilbo and JBizNews read.",
-   "reacted": "The gain narrowed from about +3.4% at 9:12am to +2.26% at 9:27am and +2.55% at 9:38am Seoul; the SK hynix and Samsung perps are −2.15% and −1.96% since 4pm because they had already priced much of the gap (Hyperliquid).",
-   "known": "new",
-   "confirm": "Kospi holding above +2% into the close with foreign buying.",
-   "invalid": "Kospi giving back the open on the expiry.",
-   "src": "https://www.segye.com/newsView/20261210505484"
-  },
-  {
-   "t": "4:05pm",
-   "h": "Adobe guides 2027 under consensus",
-   "what": "Q4 EPS $6.38 vs $6.33 and revenue $6.87B vs $6.83B; ending ARR $28.10B, +9.5% vs its own 10.2% target; FY2027 revenue guide $27.90B to $28.10B vs $29.05B consensus, ARR growth guided near 3% (Yahoo Finance; Investing.com).",
-   "why": "Software has been the weak side of the market on AI disruption worries; a soft guide from a major name extends that.",
-   "assets": "ADBE, CRM, NOW, MSFT, IGV",
    "impl": "bear",
    "material": false,
-   "read": "Yahoo Finance and Investing.com read.",
-   "reacted": "ADBE closed −5.66% before the release and was −6.19% at $195.21 after hours (Investing.com).",
+   "read": "StockAnalysis, Stocktwits via Yahoo Finance and Reuters via Investing.com read.",
+   "reacted": "Nvidia rose about 3% after hours, then slipped to nearly −1% as the Nscale news spread (GazeWire); it was +0.3% premarket at 5:07am (Reuters) and the perp is −0.21% vs 4pm.",
    "known": "new",
-   "confirm": "ADBE under $194 Thursday and software lagging again.",
-   "invalid": "ADBE back above $208.",
-   "src": "https://www.investing.com/news/company%2Dnews/adobe%2Dq4%2Dfy2026%2Dslides%2Dbeats%2Destimates%2Dbut%2Dstock%2Dslides%2Don%2Darr%2Dmiss%2D93CH%2D5077820"
+   "confirm": "Nvidia under Wednesday's $132.82 close after the open.",
+   "invalid": "Nvidia holding above $133.",
+   "src": "https://stockanalysis.com/news/nvidia%2D10%2Dq%2Dgrand%2Djury%2Dsubpoena%2Dexport%2Dfines/"
   },
   {
-   "t": "2:00pm",
-   "h": "Fed hikes 25bp, dots see 4.6% in 2027",
-   "what": "The Fed raised to 4.00% to 4.25%, 12 to 0; the median end 2027 rate rose to 4.6% from 4.1%, two more hikes, with cuts in 2028 and 2029; core PCE 2027 raised to 2.7% (Yahoo Finance; BigGo; Kiplinger). Warsh said inflation must move to goal \"clearly and at sufficient speed\".",
-   "why": "A higher 2027 path keeps rate pressure on equity multiples with the 10 year near 5%.",
-   "assets": "SPX, QQQ, TLT, 2 year, USD",
-   "impl": "bear",
-   "material": true,
-   "changes": "The hike was priced; the 4.6% dot raised the 2027 path, but stocks and yields fully reversed the initial reaction by the close, so the near term outlook now hinges on CPI.",
-   "read": "Yahoo Finance live pages, BigGo and Kiplinger read; CNBC and Bloomberg could not be read.",
-   "reacted": "The S&P fell to about 7,157 by 3:20pm (SPY 714.55, Unusual Whales), more than 1% lower, then closed +0.01% at 7,257.45 (iux24); the 10 year ended near 4.96%, about 6bp lower (TheStreet).",
-   "known": "known",
-   "confirm": "A hot core CPI Thursday and the 10 year back near 5%.",
-   "invalid": "A soft core CPI and the S&P above 7,270.",
-   "src": "https://finance.yahoo.com/economy/live/fed%2Dmeeting%2Dlive%2Dupdates%2Dfed%2Draises%2Drates%2Dby%2D25%2Dbasis%2Dpoints%2Dfor%2Dthe%2Dsecond%2Dtime%2Dthis%2Dyear%2D190206747.html"
+   "t": "1:30am",
+   "h": "Asia closes higher on chips",
+   "what": "The Kospi closed +1.71% at 5,351.10 after rising more than 3% early, SK hynix +3.17%, Samsung +2.47%; the Nikkei closed +0.77% at 59,814.04 after a high of 60,446.61, Topix +0.61%, SoftBank +4.79%, Kioxia +1.59% (TradingKey; Reuters; The Library).",
+   "why": "Reuters says Tokyo looked past the Fed hike; TradingKey ties Korea to Micron's 11% gain.",
+   "assets": "EWY, EWJ, SK hynix, Samsung, Kioxia",
+   "impl": "bull",
+   "material": false,
+   "read": "TradingKey, Reuters via Business Recorder and The Library read.",
+   "reacted": "Both indexes closed well off their early highs; the SK hynix perp is −2.96% and the Kioxia perp −4.44% vs Wednesday 4pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "US chips stabilizing after CPI.",
+   "invalid": "SMH breaking under Wednesday's open.",
+   "src": "https://www.tradingkey.com/analysis/stocks/more/262343259%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+  },
+  {
+   "t": "Pre open",
+   "h": "Ciena beats and raises FY2027",
+   "what": "Q4 revenue $1.80B, +33% y/y, vs its $1.75B guide midpoint; adjusted EPS $1.89; Q1 revenue guide $1.85B; FY2027 revenue guide raised to $8.60B, adjusted operating margin 27%; record orders and backlog; new $5.0B buyback (SEC 8K; FourWeekMBA).",
+   "why": "Optical networking demand from AI data centers is a read on hyperscaler spending.",
+   "assets": "CIEN, LITE, AAOI, GLW",
+   "impl": "bull",
+   "material": false,
+   "read": "Ciena 8K exhibit 99.1 and FourWeekMBA read.",
+   "reacted": "No premarket move sourced; options priced ±10.8% through Friday (Unusual Whales).",
+   "known": "new",
+   "confirm": "CIEN and optical peers up at the open despite the AI selloff.",
+   "invalid": "CIEN down on the day.",
+   "src": "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
   }
  ],
  "semis": {
-  "asof": "Wed 8:24pm",
-  "asofTs": "2026-12-09T20:24:00-05:00",
+  "asof": "Thu 7:17am",
+  "asofTs": "2026-12-10T07:17:00-05:00",
   "memory": [
    [
     "DRAM",
-    "Bernstein says conventional DRAM is trending less favorably than HBM into 2027 and warned demand for some memory chips could weaken as Chinese cloud providers cut orders (Unusual Whales, Yahoo Finance). No new contract pricing since Dec 1: TrendForce saw 4Q26 conventional DRAM contract prices +10% to 15%.",
-    "https://finance.yahoo.com/markets/article/nvidia%2Dleads%2Dchip%2Dstocks%2Dlower%2Dmicron%2Dgets%2Da%2Ddowngrade%2D132823818.html"
+    "TrendForce Dec 2: DDR4 1Gx8 spot −2.66% to $42.06 (Nov 25 to Dec 1) on inventory digestion and quiet supplier concessions. No new contract pricing since Dec 1.",
+    "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
    ],
    [
     "NAND",
-    "No new NAND contract pricing; a PremarketDaily headline says Bernstein calls the NAND cycle peak as Sandisk falls 12%. TrendForce via TradingKey: top five NAND suppliers' Q3 revenue +25.2% q/q.",
-    "https://premarketdaily.com/2026/12/07/sandisk%2Dtests%2D89%2Das%2Dbernstein%2Dcalls%2Dthe%2Dnand%2Dcycle%2Dpeak/"
+    "512Gb TLC wafer spot −8.18% in the week to Nov 30, outlook pessimistic (TrendForce, Dec 2); TrendForce cut its 4Q26 NAND contract forecast to +8% to +13% and sees 1Q27 flat to −5% (XenoSpectrum, Nov 19).",
+    "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
    ],
    [
     "HBM",
@@ -1129,38 +1143,38 @@
   "notes": [
    [
     "EARNINGS",
-    "Nvidia's 10Q: Q3 revenue $115.8B, net income $65.3B, buybacks $22.2B in the quarter; material weaknesses in controls, no restatement (SEC EDGAR, 4:41pm).",
-    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda%2D20261025.htm"
-   ],
-   [
-    "KOREA",
-    "SK hynix +4.56% and Samsung +3.89% at 9:12am Seoul, Kospi +2.55% at 9:38am, foreigners net buying (Segye Ilbo).",
-    "https://www.segye.com/newsView/20261210505484"
-   ],
-   [
-    "EARNINGS",
-    "Broadcom Q4 AI semiconductor revenue $22.3B, +245% y/y, vs its $21.7B guide; Q1 FY2027 AI revenue guided to $26.0B and total revenue to $38.7B (company release).",
-    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
-   ],
-   [
-    "SUPPLY",
-    "Micron closed +11.11% at $739.08 after its CHIPS Act buyback restriction expired, freeing a buyback of more than $35B (Yahoo Finance; Unusual Whales). Micron reports Dec 17.",
-    "https://finance.yahoo.com/markets/article/micron%2Dstock%2Dsurges%2D8%2Das%2Dlockup%2Dfor%2Dstock%2Drepurchases%2Dexpires%2D160651211.html"
+    "Ciena Q4 revenue $1.80B, +33%; FY2027 revenue guide raised to $8.60B; CEO: \"AI cannot scale without the network\" (SEC 8K).",
+    "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
    ],
    [
     "DEMAND",
-    "Chips led the close: WDC +5.56%, AMD +4.51%, Sandisk +4.26%, AMAT +3.03%, Nvidia +2.28%, LRCX +1.46%, TSM +1.12%; ASML −1.53%; SMH +3.04% (Unusual Whales).",
-    "https://unusualwhales.com/"
+    "Premarket at 5:07am: Micron −2.3%, AMD −2.2%, Intel −2.8%, Broadcom +0.9%, Nvidia +0.3%; Bloomberg cites the chip ETF −1.9% overnight (Reuters; Bloomberg).",
+    "https://ca.investing.com/news/economy%2Dnews/wall%2Dst%2Dfutures%2Ddrop%2Das%2Dnvidia%2Dwarning%2Dhawkish%2Dfed%2Dsap%2Dsentiment%2D5006387"
    ],
    [
     "EXPORT",
-    "FY2027 NDAA text carries the MATCH Act, AI Overwatch Act and Chip Security Act; existing Korean plants get five years (Seoul Economic Daily).",
-    "https://en.sedaily.com/world/2026/12/09/us%2Dcongress%2Dadvances%2Dchip%2D3%2Dbills%2Dwith%2D5%2Dyear%2Dexemption%2Dfor"
+    "Nvidia says fines over Taiwan deliveries to one customer are reasonably possible and could be material; it will self report if rules were broken (StockAnalysis).",
+    "https://stockanalysis.com/news/nvidia%2D10%2Dq%2Dgrand%2Djury%2Dsubpoena%2Dexport%2Dfines/"
+   ],
+   [
+    "EXPORT",
+    "ASML −1.2% in Europe after warning of \"unintended consequences\" from a US bill that could further restrict its China sales; Stoxx tech −1.1% (Reuters).",
+    "https://www.brecorder.com/news/40452981/european%2Dshares%2Dslip%2Das%2Dfed%2Dsignals%2Dmore%2Dhikes%2Dtech%2Dweighs"
+   ],
+   [
+    "CAPEX",
+    "Nscale pauses its Anthropic data center pending financing and is in talks with Nvidia on a credit backstop (Investing.com citing the FT).",
+    "https://finance.yahoo.com/technology/ai/articles/nscale%2Dtemporarily%2Dpause%2Dconstruction%2Danthropic%2D030017825.html"
+   ],
+   [
+    "KOREA",
+    "SK hynix +3.17% and Samsung +2.47% at the close, Kospi +1.71% after more than +3% early; Nomura cut 2027 to 2028 Korean earnings forecasts 6% to 6.6% (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262343259%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
    ],
    [
     "JAPAN",
-    "Tokyo Electron fell about 8% overnight and Kioxia −5.7% (IBTimes); the Kioxia perp is +4.25% since the US open (Hyperliquid).",
-    "https://www.ibtimes.com.au/nikkei%2Dfalls%2Dbelow%2D60000%2Dchip%2Dstocks%2Dfed%2Ddecision%2D1880126"
+    "Nikkei +0.77%, SoftBank +4.79%, Kioxia +1.59%, Ibiden +2.55% (Reuters).",
+    "https://www.brecorder.com/news/40452974/japans%2Dnikkei%2Dends%2Dhigher%2Das%2Dinvestors%2Dlook%2Dpast%2Dfed%2Drate%2Dhike"
    ]
   ]
  },
@@ -1168,83 +1182,77 @@
   "dir": "down",
   "date": "2026-12-10",
   "ref": 7258.07,
-  "basis": "The evening futures gain after Nvidia's filing faded to −0.40% on the S&P perp by 8:24pm, and the close sits under both final gamma flips (7,267 and 7,280) into CPI (±0.95% priced). A Thursday close above 7,258.07 makes it wrong."
+  "basis": "S&P futures are about −0.7% before CPI on the Nscale pause and Nvidia's fine warning, and the perp at 7,208 is under both gamma flips (7,267, 7,280). A Thursday close above 7,258.07 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-09T20:24:00-05:00",
-  "happened": "Since the 4pm close the S&P perp rose to about 7,289 by 6:51pm, then slid to 7,227 at 8:24pm, −0.40%, with the Nasdaq 100 perp −0.73% and Nvidia +0.43% (Hyperliquid); S&P futures were +0.47% at 6:51pm (Investing.com) and +0.3% at 7:29pm (Bloomberg). The Kospi opened +3.10% and was +2.55% at 9:38am Seoul (Segye Ilbo).",
-  "cause": "Investing.com ties the evening gain in futures to Nvidia's delayed filing; Bloomberg says Asian stocks rose as Warsh was seen less hawkish. No source states a cause for the fade after 7:16pm, so that is not established.",
-  "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/u%2Dstock%2Dfutures%2Drise%2Dnvidia%2D004018960.html",
-  "since": "New since the 4:35pm close brief: Nvidia filed its 10Q at 4:41pm, meeting the deadline, with material weaknesses but no restatement; the final S&P close is 7,258.07, not 7,257.45; the VIX closed 20.73; final gamma flips moved up to 7,267 (OI) and 7,280 (vol). Reversed: the evening futures gain faded to a perp loss of 0.40%, so this brief calls Thursday down where the close brief called it up. Confirmed: no new bank failure.",
+  "asofTs": "2026-12-10T07:17:00-05:00",
+  "happened": "Since Wednesday's 4pm close the S&P perp rose to about 7,289 by 6:51pm, then fell to 7,208 at 7:17am, −0.66%, with the Nasdaq 100 perp −0.96% (Hyperliquid); S&P E minis were −0.68% at 5:07am (Reuters). Asia closed higher (Kospi +1.71%, Nikkei +0.77%) and the Stoxx 600 is −0.5%.",
+  "cause": "Bloomberg says stocks fell \"after a pause in a high stakes data center project brought strains in artificial intelligence financing to the fore\"; Reuters cites the Fed's rate hike signals and Nvidia's delayed filing.",
+  "causeSrc": "https://www.swissinfo.ch/eng/stocks%2Dfall%2Das%2Dnscale%2Dhighlights%2Dai%2Dfunding%2Dstrain:%2Dmarkets%2Dwrap/92516573",
+  "since": "New since the 8:30pm brief: Nscale's pause of its Anthropic data center, now cited by Bloomberg as the reason for the overnight drop, which explains the evening fade the last brief could not; Nvidia's 10Q adds possible material export fines and a grand jury subpoena; Asia closed with Kospi +1.71% after +3.10% at the open; Ciena beat and raised. Confirmed: the down call for today and no new bank failure. Unchanged: options levels and CPI consensus, though the WSJ survey has core at +0.3%, above Kiplinger's +0.2%.",
   "expected": [
    [
-    "Nvidia 10Q",
-    "Due by the Dec 9 deadline after the NT 10Q",
-    "Filed 4:41pm Dec 9; material weaknesses, no restatement",
-    "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda%2D20261025.htm"
+    "Ciena Q4 revenue",
+    "$1.75B company guide",
+    "$1.80B",
+    "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
    ],
    [
-    "Adobe ending ARR growth",
-    "10.2% company target",
-    "9.5%",
-    "https://www.investing.com/news/company%2Dnews/adobe%2Dq4%2Dfy2026%2Dslides%2Dbeats%2Destimates%2Dbut%2Dstock%2Dslides%2Don%2Darr%2Dmiss%2D93CH%2D5077820"
+    "Ciena FY2027 revenue guide",
+    "Raised from its prior outlook",
+    "$8.60B",
+    "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
    ],
    [
-    "Broadcom Q4 AI revenue",
-    "$21.7B company guide",
-    "$22.3B",
-    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo%2D11012026x8kxex99.htm"
-   ],
-   [
-    "Broadcom Q1 revenue guide",
-    "$36.98B (TheStreet)",
-    "$38.7B",
-    "https://www.thestreet.com/latest%2Dnews/broadcom%2Dinc%2Davgo%2Dq4%2D2026%2Dearnings%2Dcall%2Dstock%2Dupdates"
+    "German HICP final (Nov)",
+    "2.7% y/y",
+    "2.7% y/y",
+    "https://stocknow.ai/en/breaking%2Dnews/lvxwm7v7xjm8c67zd2i85jlv/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D10th%2Ddecember%2D2026"
    ]
   ],
   "affected": [
    [
-    "Nvidia (NVDA)",
-    "up",
-    "Perp +0.43% vs 4pm at 8:24pm after +2.8% at 6:51pm, on its 10Q filing (Hyperliquid; Investing.com)."
+    "Chips (AMD, MU, SMH)",
+    "down",
+    "Perps −2.09%, −1.60% and −1.34% vs 4pm (Hyperliquid); Micron −2.3% and AMD −2.2% premarket (Reuters)."
    ],
    [
     "Broadcom (AVGO)",
     "up",
-    "Perp +1.9% vs 4pm after its beat and $26.0B AI guide, off a +4.2% peak (Hyperliquid)."
+    "Perp +1.76% vs 4pm after its beat and AI guide (Hyperliquid); +0.9% premarket (Reuters)."
    ],
    [
-    "Memory (MU, SK hynix, Samsung)",
+    "Neoclouds (CRWV, NBIS)",
+    "down",
+    "CoreWeave and Nebius −2.6% premarket after the Nscale pause (Reuters)."
+   ],
+   [
+    "Nvidia (NVDA)",
     "mixed",
-    "Kospi chip names +3.9% to +4.6% in Seoul (Segye Ilbo), while the MU, SK hynix and Samsung perps are −1.5%, −2.2% and −2.0% since 4pm (Hyperliquid)."
+    "+0.3% premarket (Reuters), perp −0.21% vs 4pm, after a 3% after hours gain faded (GazeWire)."
    ],
    [
-    "Software (ADBE, MSFT)",
+    "Software (ADBE)",
     "down",
-    "Adobe −6.19% after hours (Investing.com); Microsoft perp −0.56%."
-   ],
-   [
-    "S&P and Nasdaq 100 perps",
-    "down",
-    "−0.40% and −0.73% since 4pm at 8:24pm (Hyperliquid)."
+    "Adobe −5.2% premarket on its 2027 guide (Reuters)."
    ]
   ],
-  "priced": "SPXW prices ±0.95% through Thursday's CPI from 7,258.07 and ±1.24% through Friday (Unusual Whales, final); CME FedWatch about 77% for a January hike (TheStreet); CPI consensus −0.1% m/m and 3.7% y/y, core +0.2% (Kiplinger).",
+  "priced": "SPXW prices ±0.95% through today from 7,258.07, about 7,189 to 7,327, and ±1.24% through Friday (Unusual Whales, final Wed); CME FedWatch 75.8% for a January hike (Benzinga); CPI consensus −0.1% m/m, core +0.2% to +0.3%.",
   "catalysts": [
    [
     "Thu 8:30am",
     "CPI (Nov) and jobless claims",
-    "Core +0.2% m/m expected (Kiplinger); SPXW ±0.95% priced."
+    "Core +0.2% to +0.3% m/m expected; SPXW ±0.95% priced."
    ],
    [
-    "Thu",
-    "Nvidia CEO before Congress; Ciena before the open",
-    "First public comments after the filing and the control findings."
+    "Thu 9:30am",
+    "Open after the Nscale pause",
+    "Whether AI infrastructure losses extend in cash trading."
    ],
    [
-    "Fri end of day",
-    "Federal stopgap funding expires",
-    "A lapse would start 12:01am Saturday."
+    "Thu after close",
+    "Costco earnings; Fri funding deadline",
+    "±2.9% priced for Costco; a funding lapse would start 12:01am Saturday."
    ]
   ],
   "invalid": "A Thursday close above 7,258.07 makes the down call wrong; a reclaim of the 7,267 OI and 7,280 vol flips would turn dealers long gamma."

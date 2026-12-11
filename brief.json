@@ -1,138 +1,126 @@
 {
- "updated": "2026-12-10T20:25:00-05:00",
- "updatedLabel": "Thu 8:25pm ET",
- "next": "7:12am",
- "kicker": "EVENING · THU DEC 10 · S&P CLOSES 7,046.57 (−2.91%) · PERP 7,026, UNDER THE CORRECTION LINE · NIKKEI −2.7% · KOSPI −3.8% · VIX 26.23 · NO NEW BANK FAILURE",
- "headline": "Asia extends Thursday's rout: the Nikkei opens 2.7% lower and the Kospi 3.8% lower, and the S&P perp slips to 7,026, under the 7,037 correction line.",
- "lede": "The S&P 500 closed at 7,046.57 (−2.91%), the Dow at 49,148.59 (−1,586.58) and the Nasdaq at 23,334.34 (−3.03%), final (AP); VIX closed 26.23. MLQ ties Asia's drop to Thursday's Wall Street selloff; the S&P perp was 7,026 at 8:17pm, −0.29% vs 4pm. The Senate plans a Friday vote on the House stopgap, and Democrats signaled support (NYT).",
+ "updated": "2026-12-11T07:19:00-05:00",
+ "updatedLabel": "Fri 7:19am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · FRI DEC 11 · S&P PERP 7,067 (+0.3%) AFTER A 7,001 LOW · KOSPI −5.4% · NIKKEI −3.8% · STOXX 600 −2% · BRENT −4.6% · NO NEW BANK FAILURE",
+ "headline": "US futures claw back the overnight drop as chips bounce: the S&P perp is 7,067, +0.3% vs Thursday's close, after Asia closed 4% to 5% lower and Brent fell to its lowest since August.",
+ "lede": "The S&P perp fell to 7,001 at 3am and recovered to 7,067 by 7:17am (Hyperliquid); TradingKey and TipRanks report Micron and SanDisk up about 2% premarket, TipRanks citing Broadcom's results and a UBS view on DRAM and HBM demand. The Kospi closed −5.4% and the Nikkei −3.8% (AP; The Library); Reuters says a House Iran war powers vote and the change of Israeli government eroded oil's risk premium.",
  "pills": [
   [
-   "r",
-   "S&P 7,046.57 · −2.91%"
+   "g",
+   "S&P perp 7,067 · +0.3%"
   ],
   [
    "r",
-   "Perp 7,026 · under 7,037"
+   "Kospi −5.4% · Nikkei −3.8%"
   ],
   [
    "r",
-   "Nikkei −2.7% · Kospi −3.8%"
-  ],
-  [
-   "a",
-   "VIX 26.23 close"
+   "Stoxx 600 −2%"
   ],
   [
    "g",
-   "Senate stopgap vote Fri"
+   "Brent $86 · −4.6%"
   ],
   [
-   "r",
-   "RH −11% · GME −13% after hours"
+   "a",
+   "VIX9D 28.34 over VIX 26.23"
+  ],
+  [
+   "a",
+   "Senate stopgap vote today"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "ASIA EXTENDS THE SELLOFF",
-   "Kospi −3.81% to 5,147.31 at 9:19am Seoul and Nikkei −2.72% to 58,188.42 at 9:04am Tokyo, extending Thursday's Wall Street selloff (MLQ). SK hynix perp −2.4% and Samsung perp −1.5% vs 4pm (Hyperliquid)."
+   "g",
+   "CHIPS BOUNCE PREMARKET",
+   "Micron and SanDisk about +2%, Nvidia +0.9%, AMD +1.0% premarket (TradingKey); TipRanks cites Broadcom's results and UBS's positive DRAM and HBM view through 2027. MU perp +3.2% vs 4pm (Hyperliquid)."
   ],
   [
    "r",
-   "INFLATION AND THE FED",
-   "Vista Partners and AP cite a steady inflation reading a day after the Fed hiked to 4.00% to 4.25% and signaled more in 2027; futures price about 80% for a January hike (Tilt)."
-  ],
-  [
-   "r",
-   "AI FUNDING JITTERS",
-   "Vista cites fresh cracks in AI financing: Nvidia's delayed 10Q, the Nscale ramp down and costlier Oracle credit protection. SMH closed −5.06%, NVDA −5.50% (Unusual Whales)."
+   "ASIA AND EUROPE SELL OFF",
+   "Kospi −5.4% to 5,064.32, Taiex −5.3%, Nikkei −3.8% to 57,564.61 (AP; The Library); Stoxx 600 about −2% at 9:33 GMT, banks −3.7%, energy −4.6% (Reuters). Mizuho: \"doubts over AI infrastructure funding\" (AP)."
   ],
   [
    "g",
-   "SHUTDOWN RISK EASES",
-   "Thune said the Senate will vote Friday on taking up the House stopgap through Mar 19, and Senate Democrats signaled support (NYT via GV Wire). A final vote could slip into the weekend without unanimous consent (Roll Call)."
+   "OIL RISK PREMIUM FADES",
+   "Brent futures $86.06 (−4.6%) and WTI $77.98 (−4.8%) at 8:52 GMT, lowest since August (advfn); Reuters ties it to the House Iran war powers vote and Netanyahu's replacement."
+  ],
+  [
+   "a",
+   "SHUTDOWN DEADLINE TONIGHT",
+   "The Senate votes today on the House stopgap to Mar 19; Schumer endorsed it (TLDR Daily News citing The Hill). Funding lapses at midnight without a signed bill (Al Jazeera)."
   ]
  ],
  "picks": [
   [
-   "8:17pm",
+   "7:17am",
    "FUT",
-   "dn",
-   "S&P perp 7,026, −0.29% vs 4pm and under the 7,037 correction line; Nasdaq 100 perp 25,814, −0.57%; NVDA 125.26, SMH 411.27 (Hyperliquid). New."
+   "up",
+   "S&P perp 7,067, +0.29% vs Thursday 4pm, from a 7,001 low at 3am; Nasdaq 100 perp 26,106, +0.56%; MU perp +3.2%, META +2.3%, GOOGL −1.5% (Hyperliquid). New."
   ],
   [
-   "8:13pm",
+   "7:13am",
    "BANKS",
    "",
-   "FDIC failures data read at 8:13pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No new closure; no new regulator action found. Known."
+   "FDIC failures data read at 7:13am: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27. No new closure or regulator action found. Known."
   ],
   [
-   "7:25pm",
-   "MACRO",
-   "up",
-   "Thune says the Senate will vote Friday on taking up the House stopgap through Mar 19; Senate Democrats signaled support (NYT via GV Wire). New."
-  ],
-  [
-   "7:19pm",
-   "ASIA",
-   "dn",
-   "Kospi −3.81% to 5,147.31 at 9:19am Seoul, after opening 5,139.76; ASX 200 −1.69% (MLQ). New."
-  ],
-  [
-   "7:04pm",
-   "ASIA",
-   "dn",
-   "Nikkei 225 −2.72% to 58,188.42 at 9:04am Tokyo; Topix −2.24% (MLQ). New."
-  ],
-  [
-   "6:04pm",
-   "EARN",
-   "dn",
-   "After hours: Planet Labs −16.66%, RH −11.39% (Q3 revenue $909M, +2.9%, short of its 5.5% guidance midpoint), GameStop −13.07% after filing to sell up to 600M new shares; Stitch Fix +15.32% (StockTitan). New."
-  ],
-  [
-   "6:00pm",
-   "FUT",
-   "dn",
-   "Futures reopen: S&P perp 7,025 at 6pm, −0.30% vs 4pm; Dell perp −4.5% by 6pm, no cause found (Hyperliquid). New."
-  ],
-  [
-   "4:46pm",
-   "MACRO",
-   "dn",
-   "Final closes: S&P 500 7,046.57 (−211.50, −2.91%), Dow 49,148.59 (−1,586.58), Nasdaq 23,334.34 (−3.03%), Russell 2000 2,653.03 (−2.99%); S&P 9.9% below its record (AP). Revises the preliminary 7,044.14. New."
-  ],
-  [
-   "4:46pm",
-   "MACRO",
-   "dn",
-   "VIX closed 26.23, +5.50; 10 year 4.929%, −0.8bp; gold $3,713.10, −2.33%; bitcoin $47,357, −5.28% (Vista Partners; Yahoo quote strip). New."
-  ],
-  [
-   "4:15pm",
-   "EARN",
-   "",
-   "Costco Q1: EPS $5.66 vs $4.94 expected, including $0.73 of one time benefits; COST perp 1,068.6 at 8:17pm, +0.1% vs 4pm (release; Hyperliquid). Known."
-  ],
-  [
-   "4:00pm",
+   "6:42am",
    "AI",
-   "dn",
-   "Chips closed at the lows: AMAT −8.92%, SNDK −8.53%, LRCX −7.22%, AMD −7.04%, NVDA −5.50%, SMH −5.06%; AVGO +1.99% (Unusual Whales). Known."
+   "up",
+   "Micron, SanDisk, Nvidia and AMD rebound premarket; TipRanks cites Broadcom's results and UBS's positive DRAM and HBM demand view through 2027. TradingKey: MU and SNDK about +2%, NVDA +0.92%. New."
   ],
   [
-   "11:55am",
+   "6:26am",
+   "EARN",
+   "dn",
+   "Premarket: Planet Labs −16.7% on a weak outlook; RH −13.5% after cutting fiscal 2026 revenue growth to 2.7% to 3.2%; GameStop lower on its 600M share offering filing (Investing.com). Known from after hours."
+  ],
+  [
+   "5:03am",
+   "OIL",
+   "up",
+   "Brent futures $86.06 (−4.6%) and WTI $77.98 (−4.8%) at 8:52 GMT, lowest since August; Reuters: the House Iran war powers vote and Netanyahu's ouster \"eroded some of the geopolitical risk premium.\" Brent perp $83.33, −5.4% (Hyperliquid). New."
+  ],
+  [
+   "4:33am",
+   "MACRO",
+   "dn",
+   "Stoxx 600 634.46, about −2% at 9:33 GMT, lowest in over two weeks; banks −3.7%, energy −4.6%; DAX −2.56% at 11:08 CET (Reuters via Euronext; MLQ). New."
+  ],
+  [
+   "1:31am",
+   "ASIA",
+   "dn",
+   "Nikkei 225 closed 57,564.61, −3.8%; Kioxia −8.15%, Advantest −5.61%, Tokyo Electron −4.15% (The Library). New."
+  ],
+  [
+   "1:30am",
+   "ASIA",
+   "dn",
+   "Kospi −5.4% to 5,064.32, Taiex −5.3%, ASX 200 −2.4%, Hang Seng −1%; AP cites the US inflation report and AI funding doubts. SK hynix −8.1%, Samsung −5.6% (The Brief). New."
+  ],
+  [
+   "Thu 7:25pm",
    "MACRO",
    "up",
-   "Trump says the US and China will extend the trade truce that expires Jan 10; he meets Xi at the G20 Monday and Tuesday (AP). Known."
+   "Thune says the Senate votes Friday on the House stopgap through Mar 19; Schumer endorsed it (TLDR Daily News citing The Hill). Known."
+  ],
+  [
+   "Thu 4:46pm",
+   "MACRO",
+   "dn",
+   "Final closes Thursday: S&P 500 7,046.57 (−2.91%), Dow 49,148.59 (−1,586.58), Nasdaq 23,334.34 (−3.03%) (AP). VIX 26.23; VIX9D 28.34, above VIX (Saxo). Known."
   ]
  ],
- "planTitle": "INTO FRIDAY",
+ "planTitle": "INTO THE OPEN",
  "means": [
-  "The S&P perp at <b>7,026</b> is under the <b>7,037</b> correction line (10% under the 7,819 record) and the <b>7,055</b> vol gamma flip; the cash close was <b>7,046.57</b>.",
-  "Asia opened sharply lower: <b>Kospi −3.8%</b>, <b>Nikkei −2.7%</b>; Korean chip perps are down 1% to 2% since 4pm.",
-  "SPXW prices <b>±1.13%</b> for Friday, about <b>6,967 to 7,127</b>; <b>7,000</b> holds the largest gamma on calls and puts (Unusual Whales).",
-  "Shutdown risk eased: the Senate votes Friday on the House stopgap. Next week: Trump and Xi Monday, <b>Oracle</b> Monday (±13.5%), PPI Tuesday, <b>Micron</b> Thursday (±11.6%)."
+  "The S&P perp at <b>7,067</b> is back above Thursday's <b>7,046.57</b> close and the <b>7,055</b> vol gamma flip, but under the <b>7,093</b> OI flip.",
+  "The overnight low was <b>7,001</b> at 3am, just over the <b>7,000</b> gamma strike; a return there reopens the <b>6,967</b> implied low.",
+  "Asia closed <b>4% to 5%</b> lower in Korea and Taiwan and Europe is down about <b>2%</b>; the US bounce is led by memory names, not breadth.",
+  "VIX9D <b>28.34</b> over VIX <b>26.23</b> at Thursday's close is an inverted curve (Saxo). Today: Goolsbee 9:40am, Waller 2pm, Cook 2:15pm, Senate stopgap vote, midnight funding deadline."
  ],
  "calTitle": "FRIDAY AND NEXT WEEK · ET",
  "calendar": [
@@ -141,16 +129,16 @@
    "Chicago Fed President Goolsbee speaks (Unusual Whales calendar)"
   ],
   [
-   "Fri",
-   "Senate vote on taking up the House stopgap to Mar 19 (NYT via GV Wire)"
+   "Fri 2:00pm",
+   "Fed Governor Waller speaks (Saxo)"
   ],
   [
    "Fri 2:15pm",
    "Fed Governor Cook speaks at NYABE (Unusual Whales calendar)"
   ],
   [
-   "Fri midnight",
-   "Federal funding lapses unless the stopgap is signed; final Senate vote could slip into the weekend (Roll Call)"
+   "Fri",
+   "Senate vote on the House stopgap to Mar 19; funding lapses at midnight without a signed bill (Al Jazeera)"
   ],
   [
    "Mon and Tue",
@@ -162,7 +150,7 @@
   ],
   [
    "Tue 8:30am",
-   "PPI (Nov), prior +0.3% m/m and 6.5% y/y; Empire State survey"
+   "PPI (Nov), prior +0.3% m/m and 6.5% y/y; Empire State, prior 7.8"
   ],
   [
    "Wed 8:30am",
@@ -173,7 +161,7 @@
    "Micron earnings; ±11.6% priced (Unusual Whales)"
   ]
  ],
- "impNote": "Base is Thursday's final S&P 500 close 7,046.57 (AP via Yahoo Finance; Portfolio Terminal and Vista Partners match). Moves are Hyperliquid perps vs 4:00pm Thursday; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 10. Options levels and GEX are Unusual Whales end of day readings at 4:59pm; skew from chains at 5:45pm. VIX 26.23 is the close on the Yahoo quote strip and Vista Partners; Portfolio Terminal shows 26.34. VIX9D and VIX3M are Wednesday Cboe closes and VIX futures Tuesday settlements. FDIC failures data read at 8:13pm.",
+ "impNote": "Base is Thursday's final S&P 500 close 7,046.57 (AP via Yahoo Finance). Moves are Hyperliquid perps vs 4:00pm Thursday; the Since column is also 4:00pm Thursday. Stock and ETF closes are Unusual Whales daily rows for Dec 10. Options levels, GEX and skew are Thursday end of day Unusual Whales readings (4:59pm and 5:45pm); no session has traded since. VIX 26.23 and VIX9D 28.34 are Thursday closes (Saxo); the VIX panel still shows Wednesday Cboe index closes and Tuesday futures settlements. Brent and WTI in text are front month futures; the tiles are perps, about $2.70 lower. FDIC failures data read at 7:13am.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-10T16:00:00-05:00",
@@ -416,8 +404,8 @@
   "start": "2026-12-10T16:00:00-05:00",
   "startLabel": "Thu 4pm",
   "marker": [
-   "2026-12-10T19:00:00-05:00",
-   "Asia opens: Nikkei −2.7%, Kospi −3.8%"
+   "2026-12-11T03:00:00-05:00",
+   "3am low: perp 7,001"
   ]
  },
  "opt": {
@@ -501,7 +489,7 @@
      22.18
     ]
    ],
-   "asof": "VIX9D, VIX and VIX3M are Wednesday Cboe closes; futures Tue Dec 8 settlements (Cboe). Thursday VIX closed 26.23, +5.50 (Yahoo quote strip; Vista Partners); Thursday VIX9D and VIX3M closes not found",
+   "asof": "VIX9D, VIX and VIX3M are Wednesday Cboe closes; futures Tue Dec 8 settlements (Cboe). Thursday closes: VIX 26.23, VIX9D 28.34, VIX3M to VIX ratio 0.99 (Saxo); Thursday VIX3M level and futures settlements not found",
    "asofTs": "2026-12-09T16:15:00-05:00"
   },
   "levels": [
@@ -647,72 +635,88 @@
  "recapLabel": "Thu recap",
  "sources": [
   [
-   "AP via Yahoo Finance: how major US stock indexes fared Thursday (final closes)",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D214633896.html"
+   "AP via KSAT: world shares sink after inflation report, Brent falls 5%",
+   "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
   ],
   [
-   "Portfolio Terminal: stock market close Dec 10",
-   "https://portfolio%2Dterminal.com/markets/stock%2Dmarket%2Dclose/december%2D10%2D2026"
+   "The Library: Nikkei closes 3.8% lower at 57,564.61",
+   "https://thelibraryestate.com/japan%2Dmarkets%2Dclosing%2Dreport%2Dnikkei%2Dcloses%2D3%2D8%2Dlower%2Dat%2D57564%2D61%2Das%2Dchip%2Dand%2Dmaterials%2Dnames%2Dlead%2Da%2Dbroad%2Dsell%2Doff%2Ddec%2D11%2D2026/"
+  ],
+  [
+   "Startup Fortune: Kospi falls more than 4%, sidecar halt",
+   "https://startupfortune.com/kospi%2Dfalls%2Dmore%2Dthan%2D4%2Das%2Dsamsung%2Dand%2Dsk%2Dhynix%2Dlead%2Dseouls%2Dai%2Dselloff/"
+  ],
+  [
+   "The Brief: oil at lowest since August; Kospi, SK hynix, Samsung",
+   "https://www.thebrief.news/en/standard/article/52691/oil%2Dprices%2Dfall%2Dto%2Dlowest%2Dsince%2Daugust%2Don%2Dhopes%2Dof%2Deasing%2Diran%2Dconflict"
+  ],
+  [
+   "Reuters via Euronext: European shares hit two week low",
+   "https://live.euronext.com/en/financial%2Dnews/european%2Dshares%2Dhit%2Dtwo%2Dweek%2Dlow%2Denergy%2Dand%2Dbanks%2Dlead%2Dselloff"
+  ],
+  [
+   "MLQ: European stocks deepen losses by midday, DAX −2.6%",
+   "https://mlq.ai/news/european%2Dstocks%2Ddeepen%2Dlosses%2Dby%2Dmidday%2Das%2Ddax%2Dfalls%2D26%2Dand%2Doil%2Dslides/"
+  ],
+  [
+   "advfn via Yahoo UK: Brent and WTI fall to lowest since August",
+   "https://uk.finance.yahoo.com/news/brent%2Dwti%2Dfall%2Dlowest%2Dlevels%2D100356637.html"
+  ],
+  [
+   "TradingKey: US futures rebound as chips and memory recover",
+   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262345796%2Dstock%2Dcpi%2Dfomc%2Davgo%2Dmu%2Dnvda%2Damd%2Dai%2Diran%2Dtradingkey"
+  ],
+  [
+   "TipRanks: chip stocks rebounding premarket Dec 11",
+   "https://www.tipranks.com/news/chip%2Dstocks%2Dmicron%2Dsandisk%2Dnvidia%2Dand%2Damd%2Dare%2Drebounding%2Din%2Dpre%2Dmarket%2Ddecember%2D11%2Dheres%2Dwhy"
+  ],
+  [
+   "Investing.com: premarket movers, Planet Labs and RH slide",
+   "https://in.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dplanet%2Dlabs%2Drh%2Dslide%2Don%2Dweak%2Doutlooks%2Dnvidia%2Drebounds%2D5753437"
+  ],
+  [
+   "Yahoo Finance live: stock market today Dec 11",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
+  ],
+  [
+   "Saxo options brief Dec 11: VIX, VIX9D, curve inverts",
+   "https://www.home.saxo/en%2Dmena/content/articles/options/stocks%2Dfall%2Das%2Done%2Dand%2Dthe%2Dcurve%2Dinverts%2D%2D%2Doptions%2Dbrief%2D%2D%2D11%2Ddecember%2D2026%2D11122026"
+  ],
+  [
+   "Al Jazeera: will the US government shut down?",
+   "https://www.aljazeera.com/news/2026/12/11/will%2Dthe%2Dus%2Dgovernment%2Dshut%2Ddown%2Dheres%2Dwhat%2Dto%2Dknow"
+  ],
+  [
+   "TLDR Daily News: Schumer endorses House stopgap, Senate votes Friday",
+   "https://tldrdailynews.com/news/nation/politics/schumer%2Dendorses%2Dhouse%2Dstopgap%2Das%2Dsenate%2Dsets%2Dfriday%2Dvote%2Dto%2Davert%2Dshutdown%2Dxsxxx2d5ym"
+  ],
+  [
+   "KuCoin (Zhitong): oil drops, Fed speaker times",
+   "https://www.kucoin.com/news/flash/u%2Ds%2Dstock%2Dfutures%2Drise%2Doil%2Dprices%2Ddrop%2Dsharply%2Dahead%2Dof%2Dfed%2Dofficials%2Dspeeches"
+  ],
+  [
+   "AP via Yahoo Finance: how major US stock indexes fared Thursday (final closes)",
+   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D214633896.html"
   ],
   [
    "Vista Partners: Dow falls 1,587 points (closes, VIX, causes)",
    "https://vistapglobal.com/stock%2Dmarket%2Dtoday%2Ddecember%2D10%2D2026%2Ddow%2Dfalls%2D1587%2Dpoints%2Das%2Dsticky%2Dcpi%2Da%2Dhawkish%2Dfed%2Dand%2Dai%2Dfunding%2Dworries%2Drattle%2Dwall%2Dstreet%2Daapl%2Dant%2Davgo%2Dbmy%2Dcat%2Dcost%2Deprx%2Dgoogl%2Dmodd%2Dnvda%2Dpsky/"
   ],
   [
-   "StockTitan: stocks close sharply lower, after hours movers (6:04pm)",
+   "StockTitan: after hours movers Dec 10",
    "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D10%2D2026"
   ],
   [
-   "MLQ: Kospi sinks nearly 4% and Nikkei 2.7%",
-   "https://mlq.ai/news/kospi%2Dsinks%2Dnearly%2D4%2Dand%2Dnikkei%2D27%2Das%2Dwall%2Dstreets%2Drout%2Dhits%2Dasia"
-  ],
-  [
-   "NYT via GV Wire: Senate plans vote on stopgap",
-   "https://gvwire.com/2026/12/10/shutdown%2Dthreat%2Ddims%2Das%2Dsenate%2Dplans%2Dvote%2Don%2Dstopgap%2Dspending%2Dbill/"
-  ],
-  [
-   "Roll Call: shutdown risk ebbs as Senate turns to House bill",
-   "https://www.rollcall.com/2026/12/10/shutdown%2Drisk%2Debbs%2Das%2Dsenate%2Dturns%2Dto%2Dhouse%2Dpassed%2Dfunding%2Dbill"
-  ],
-  [
-   "FDIC failures data (read 8:13pm)",
-   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
-  ],
-  [
-   "AP via News and Sentinel: S&P 500 sinks 2.5%, Dow drops 1,300",
-   "https://www.newsandsentinel.com/news/business/2026/12/the%2Dsp%2D500%2Dsinks%2D2%2D5%2Dand%2Dthe%2Ddow%2Ddrops%2D1300%2Din%2Da%2Dwipeout%2Don%2Dwall%2Dstreet%2Das%2Dinflation%2Dstays%2Dhigh"
-  ],
-  [
-   "Quartz: Dow drops 1,324 points on AI buildout fears and inflation",
+   "Quartz: Dow drops on AI buildout fears and inflation",
    "https://qz.com/dow%2Ddrops%2D1324%2Dpoints%2Dai%2Dbuildout%2Dinflation%2D121026"
-  ],
-  [
-   "Quartz: Nvidia wipes out gains from Huang's return",
-   "https://qz.com/nvidia%2Dstock%2Derases%2Dgains%2Dhuang%2Dreturn%2Dceo%2D121026"
-  ],
-  [
-   "Unbiased Headlines: Dow drops about 1,400 points (2:10pm)",
-   "https://unbiasedheadlines.com/article/dow%2Ddrops%2Dabout%2D1400%2Dpoints%2Dand%2Dsp%2D500%2Dsheds%2D15%2Dtrillion%2Das%2Dnvidia%2Dslides"
-  ],
-  [
-   "Costco Q1 FY2027 release (GlobeNewswire)",
-   "https://www.globenewswire.com/news%2Drelease/2026/12/10/3419636/0/en/costco%2Dwholesale%2Dcorporation%2Dreports%2Dfirst%2Dquarter%2Dfiscal%2Dyear%2D2027%2Doperating%2Dresults.html"
   ],
   [
    "AP via ClickOnDetroit: Trump says China trade truce will be extended",
    "https://www.clickondetroit.com/business/2026/12/10/trump%2Dsays%2Dus%2Dand%2Dchina%2Dwill%2Dextend%2Da%2Dtrade%2Dtruce%2Dset%2Dto%2Dexpire%2Djan%2D10%2Das%2Dhe%2Dprepares%2Dto%2Dmeet%2Dxi/"
   ],
   [
-   "The Company Chronicle: 30 year auction at 5.30%",
-   "https://thecompanychronicle.com/story/treasury%2D30%2Dyear%2Dauction%2D5%2D30%2Dpercent%2Ddemand%2Ddecember%2D10%2D2026"
-  ],
-  [
    "The Company Chronicle: S&P 500 near a correction (record 7,819)",
    "https://thecompanychronicle.com/story/update%2Ddow%2Ddown%2D1400%2Dpoints%2Dsp%2D500%2Dnear%2Dcorrection%2Ddecember%2D10%2D2026"
-  ],
-  [
-   "Political.org: shutdown looms Friday",
-   "https://political.org/2026/12/10/shutdown%2Dlooms%2Dfriday%2Das%2Dhouse%2Dpasses%2Dstopgap%2D344%2D74%2Dand%2Dsenate%2Dmust%2Dact%2Dbefore%2Dchristmas/"
   ],
   [
    "Tilt: January hike odds 80%",
@@ -727,15 +731,15 @@
    "https://gvwire.com/2026/12/10/wall%2Dstreet%2Ddeclines%2Das%2Dtech%2Dindustrials%2Dweigh%2Drate%2Dhike%2Dbets%2Dbuild%2Dafter%2Ddata/"
   ],
   [
-   "Oracle Q2 FY2027 earnings date",
-   "https://investor.oracle.com/investor%2Dnews/news%2Ddetails/2026/Oracle%2DSets%2Dthe%2DDate%2Dfor%2Dits%2DSecond%2DQuarter%2DFiscal%2DYear%2D2027%2DEarnings%2DAnnouncement/default.aspx"
+   "FDIC failures data (read 7:13am)",
+   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ],
   [
    "FDIC failed bank list",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "Unusual Whales: closes, options, chains (4:59pm and 5:45pm), calendar",
+   "Unusual Whales: closes, options, chains, calendar",
    "https://unusualwhales.com/"
   ],
   [
@@ -747,48 +751,48 @@
    "https://www.trendforce.com/presscenter/news/20261127%2D13327.html"
   ],
   [
-   "TradingKey: Japan, South Korea stocks close higher",
-   "https://www.tradingkey.com/analysis/stocks/more/262343259%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-  ],
-  [
    "TrendForce: memory spot price update, Dec 2",
    "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
   ],
   [
    "XenoSpectrum: TrendForce cuts NAND contract forecast",
    "https://xenospectrum.com/en/nand%2Dcontract%2Dprice%2Dforecast%2Dcut/"
+  ],
+  [
+   "TradingKey: HBM 2027 pricing (Dec 1)",
+   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262329466%2Dus%2Dpre%2Dmarket%2Dtrump%2Djensen%2Dhuang%2Dnvidia%2Dai%2Dchips%2Dxau%2Dwti%2Doil%2Dgold%2Dant%2Dmrvl%2Dspcx%2Dgtc%2Dtradingkey"
   ]
  ],
  "top3": [
   [
-   "Asia extends the rout",
-   "Kospi −3.81% and Nikkei −2.72% in the first minutes of Friday trade, extending Thursday's Wall Street selloff (MLQ). The S&P perp was 7,026 at 8:17pm, under the 7,037 correction line (Hyperliquid)."
+   "Futures recover, chips lead",
+   "The S&P perp is 7,067, +0.29% vs Thursday's close, after a 7,001 low at 3am (Hyperliquid). Micron and SanDisk are about +2% premarket; TipRanks cites Broadcom's results and UBS's DRAM and HBM view."
   ],
   [
-   "S&P final −2.91%, VIX 26.23",
-   "Final closes: S&P 7,046.57, Dow −1,586.58, Nasdaq −3.03%, 9.9% below the record (AP). VIX closed 26.23 after one of its biggest one day jumps this year (Vista Partners)."
+   "Asia and Europe sell off",
+   "Kospi −5.4%, Taiex −5.3%, Nikkei −3.8% (AP; The Library); Stoxx 600 about −2% with banks −3.7% (Reuters). AP quotes Mizuho on doubts over AI infrastructure funding."
   ],
   [
-   "Shutdown risk eases",
-   "Thune said the Senate will vote Friday on the House stopgap through Mar 19 and Senate Democrats signaled support (NYT via GV Wire); funding runs out at midnight Friday."
+   "Oil drops to an August low",
+   "Brent futures $86.06, −4.6%, WTI $77.98, −4.8% (advfn); Reuters cites the House Iran war powers vote and Israel's change of government."
   ]
  ],
  "risks": [
   [
-   "7,037",
-   "10% below the 7,819 Oct 6 record (Company Chronicle); the cash close is 10 points above it and the perp is under it at 7,026."
-  ],
-  [
    "7,000",
-   "The largest gamma strike on calls and puts (Unusual Whales, 4:59pm); a break opens the 6,967 implied low and the 6,900 put strike."
+   "The largest gamma strike (Unusual Whales, Thursday 4:59pm); the perp bottomed at 7,001 at 3am. A break opens the 6,967 implied low and the 6,900 put strike."
   ],
   [
-   "Short gamma",
-   "The close is under the 7,055 vol flip and the 7,093 OI flip; SPXW prices ±1.13% for Friday."
+   "7,037",
+   "10% below the 7,819 record (Company Chronicle); a close under it marks a correction."
   ],
   [
-   "Asia chips",
-   "Kospi −3.8% at the open (MLQ); SK hynix perp −2.4% and Samsung perp −1.5% vs 4pm (Hyperliquid)."
+   "Inverted VIX curve",
+   "VIX9D 28.34 over VIX 26.23 at Thursday's close (Saxo): near term hedging demand stays high."
+  ],
+  [
+   "Midnight",
+   "Funding lapses unless the Senate passes and Trump signs the stopgap today (Al Jazeera)."
   ],
   [
    "Mon and Thu",
@@ -798,10 +802,10 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P reclaims 7,037 at the open and the 7,055 vol flip, then the 7,093 OI flip toward the 7,127 implied high.",
-   "confirm": "Kospi and Nikkei paring losses, VIX back under 24, SMH and Nvidia green, the Senate advancing the stopgap.",
-   "risk": "January hike odds near 80% and AI funding worries.",
-   "inval": "A close under 7,000."
+   "cond": "The open holds over the 7,055 vol flip and the S&P clears the 7,093 OI flip toward the 7,127 implied high.",
+   "confirm": "Memory and chip names holding premarket gains, VIX back under 24, the Senate passing the stopgap.",
+   "risk": "January hike odds near 80% and AI funding doubts that hit Asia and Europe overnight.",
+   "inval": "A move back under 7,037."
   },
   {
    "n": "Neutral",
@@ -812,33 +816,13 @@
   },
   {
    "n": "Bearish",
-   "cond": "A close under 7,037 confirms a correction and opens 7,000 and the 6,967 implied low.",
-   "confirm": "The perp holding under 7,037, Korean and Japanese chips falling further, VIX over 28.",
-   "risk": "Oversold breadth after about 94% of S&P stocks fell; shutdown risk easing.",
+   "cond": "The bounce fades, a close under 7,037 confirms a correction and opens 7,000 and the 6,967 implied low.",
+   "confirm": "The perp back under 7,037, Europe's bank selloff spreading to US banks, VIX over 28.",
+   "risk": "Oversold breadth after about 94% of S&P stocks fell Thursday; oil's drop eases inflation pressure.",
    "inval": "A close over 7,093."
   }
  ],
  "events7": [
-  [
-   "2026-12-10",
-   "After close",
-   "Costco Q1 earnings",
-   2,
-   "EARN",
-   "EPS $4.94 (Benzinga)",
-   "",
-   "EPS $5.66 incl. $0.73 one time; net sales $74.36B"
-  ],
-  [
-   "2026-12-10",
-   "After close",
-   "RH Q3 earnings",
-   1,
-   "EARN",
-   "Revenue growth guidance midpoint +5.5%",
-   "",
-   "Revenue $909M, +2.9%; shares −11.4% after hours"
-  ],
   [
    "2026-12-11",
    "9:40am",
@@ -853,6 +837,16 @@
    "2026-12-11",
    "2:15pm",
    "Fed: Governor Cook speaks at NYABE",
+   2,
+   "FED",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-11",
+   "2:00pm",
+   "Fed: Governor Waller speaks",
    2,
    "FED",
    "",
@@ -1001,7 +995,7 @@
   ]
  ],
  "priced": {
-  "asof": "Thu close: options 4:59pm (Unusual Whales); FedWatch (Tilt); yields at the close (Vista Partners)",
+  "asof": "Thu close options 4:59pm (Unusual Whales); FedWatch (Tilt); oil 8:52 GMT Fri (advfn); perps 7:17am",
   "asofTs": "2026-12-10T16:59:58-05:00",
   "fed": [
    [
@@ -1083,168 +1077,168 @@
   "other": [
    [
     "Friday range",
-    "SPXW ±1.13% for Friday from 7,046.57, about 6,967 to 7,127; ±1.65% through Monday; Dec 18 monthly ±2.55% (Unusual Whales, end of day). Thursday's −2.91% was about 3.1 times the ±0.95% priced Wednesday.",
+    "SPXW ±1.13% for Friday from 7,046.57, about 6,967 to 7,127; ±1.65% through Monday; Dec 18 monthly ±2.55% (Unusual Whales, Thursday end of day).",
     "exp"
    ],
    [
     "Gamma",
-    "Vol flip 7,054.88, vol call wall and magnet 7,040, vol put wall 7,030; OI flip 7,092.93, OI magnet 7,050; 7,000 the largest gamma strike; Dec max pain 7,365 (Unusual Whales, 4:59pm).",
+    "Vol flip 7,054.88, OI flip 7,092.93, OI magnet 7,050; 7,000 the largest gamma strike; Dec max pain 7,365 (Unusual Whales, Thursday 4:59pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 11 weekly 25 delta puts 35.2% vs calls 30.6%, ATM 32.8% from 30.9% at 4:22pm; Dec 18 monthly ATM 26.1% from 26.0% (Unusual Whales chains, 5:45pm).",
+    "Dec 11 weekly 25 delta puts 35.2% vs calls 30.6%, ATM 32.8%; Dec 18 monthly ATM 26.1% (Unusual Whales chains, Thursday 5:45pm).",
     "conf"
    ],
    [
     "VIX",
-    "Closed 26.23, +5.50 (Yahoo quote strip; Vista Partners); Portfolio Terminal shows 26.34. 20.73 Wednesday (Cboe).",
+    "Thursday closes VIX 26.23 and VIX9D 28.34, VIX3M to VIX 0.99: backwardation (Saxo).",
     "conf"
    ],
    [
     "Overnight",
-    "S&P perp 7,026 at 8:17pm, −0.29% vs 4pm; Nasdaq 100 perp −0.57% (Hyperliquid).",
+    "S&P perp 7,067 at 7:17am, +0.29% vs 4pm, low 7,001 at 3am; Brent futures $86.06, −4.6% (Hyperliquid; advfn).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why did the market fall today?",
-   "Vista Partners cites a steady inflation reading, a hawkish Fed and fresh cracks in AI financing; AP says inflation remains too high a day after the Fed hiked. Quartz adds AI buildout fears after the Nscale pause.",
-   "https://vistapglobal.com/stock%2Dmarket%2Dtoday%2Ddecember%2D10%2D2026%2Ddow%2Dfalls%2D1587%2Dpoints%2Das%2Dsticky%2Dcpi%2Da%2Dhawkish%2Dfed%2Dand%2Dai%2Dfunding%2Dworries%2Drattle%2Dwall%2Dstreet%2Daapl%2Dant%2Davgo%2Dbmy%2Dcat%2Dcost%2Deprx%2Dgoogl%2Dmodd%2Dnvda%2Dpsky/"
+   "Why are futures up after the overnight drop?",
+   "TradingKey and TipRanks report a chip and memory rebound premarket, with TipRanks citing Broadcom's results and a positive UBS view on DRAM and HBM demand through 2027. No source explains the timing of the bounce from the 3am low.",
+   "https://www.tipranks.com/news/chip%2Dstocks%2Dmicron%2Dsandisk%2Dnvidia%2Dand%2Damd%2Dare%2Drebounding%2Din%2Dpre%2Dmarket%2Ddecember%2D11%2Dheres%2Dwhy"
   ],
   [
-   "Is the S&P in a correction?",
-   "Not at the close: 7,046.57 is 9.9% under the record (AP), about 10 points above the 7,037 line. The S&P perp traded 7,026 at 8:17pm, under it.",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D214633896.html"
+   "Why did Asia fall so hard?",
+   "AP ties it to the US inflation report reinforcing Fed hike expectations and quotes Mizuho on doubts over AI infrastructure funding. The Kospi fell 5.4% and the Taiex 5.3%.",
+   "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
   ],
   [
-   "What is Asia doing?",
-   "Kospi fell 3.81% to 5,147.31 and the Nikkei 2.72% to 58,188.42 in the first minutes Friday. MLQ says the drop extends Thursday's Wall Street selloff.",
-   "https://mlq.ai/news/kospi%2Dsinks%2Dnearly%2D4%2Dand%2Dnikkei%2D27%2Das%2Dwall%2Dstreets%2Drout%2Dhits%2Dasia"
+   "What happened to Korean and Japanese chips?",
+   "SK hynix fell 8.1% and Samsung 5.6% (The Brief); Kioxia fell 8.15%, Advantest 5.61% and Tokyo Electron 4.15% (The Library). A Kospi sidecar halted program selling for five minutes (Startup Fortune).",
+   "https://www.thebrief.news/en/standard/article/52691/oil%2Dprices%2Dfall%2Dto%2Dlowest%2Dsince%2Daugust%2Don%2Dhopes%2Dof%2Deasing%2Diran%2Dconflict"
   ],
   [
-   "Where did VIX close?",
-   "26.23, up 5.50, after one of its biggest one day jumps this year (Vista Partners). Portfolio Terminal shows 26.34; Cboe's own close was not reachable.",
-   "https://vistapglobal.com/stock%2Dmarket%2Dtoday%2Ddecember%2D10%2D2026%2Ddow%2Dfalls%2D1587%2Dpoints%2Das%2Dsticky%2Dcpi%2Da%2Dhawkish%2Dfed%2Dand%2Dai%2Dfunding%2Dworries%2Drattle%2Dwall%2Dstreet%2Daapl%2Dant%2Davgo%2Dbmy%2Dcat%2Dcost%2Deprx%2Dgoogl%2Dmodd%2Dnvda%2Dpsky/"
+   "Why is oil down 5%?",
+   "Reuters says the House vote limiting military action against Iran and Netanyahu's ouster eroded some of the geopolitical risk premium. Brent futures hit $86.06, the lowest since August.",
+   "https://live.euronext.com/en/financial%2Dnews/european%2Dshares%2Dhit%2Dtwo%2Dweek%2Dlow%2Denergy%2Dand%2Dbanks%2Dlead%2Dselloff"
   ],
   [
-   "Will the government shut down?",
-   "Thune said the Senate votes Friday on the House stopgap through Mar 19, and Senate Democrats signaled support. Roll Call says the final vote could slip into the weekend without unanimous consent.",
-   "https://gvwire.com/2026/12/10/shutdown%2Dthreat%2Ddims%2Das%2Dsenate%2Dplans%2Dvote%2Don%2Dstopgap%2Dspending%2Dbill/"
+   "How is Europe trading?",
+   "The Stoxx 600 was about −2% at 9:33 GMT, a two week low, with energy −4.6% and banks −3.7% (Reuters). The DAX was −2.56% at 11:08 CET (MLQ).",
+   "https://live.euronext.com/en/financial%2Dnews/european%2Dshares%2Dhit%2Dtwo%2Dweek%2Dlow%2Denergy%2Dand%2Dbanks%2Dlead%2Dselloff"
   ],
   [
-   "What moved after hours?",
-   "RH fell 11.39% on revenue short of guidance, Planet Labs 16.66% and GameStop 13.07% after a filing to sell up to 600M shares. Stitch Fix rose 15.32%.",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D10%2D2026"
+   "Will the government shut down tonight?",
+   "The Senate votes today on the House stopgap to Mar 19 and Schumer endorsed it (TLDR Daily News citing The Hill). Funding lapses at midnight without a signed bill (Al Jazeera).",
+   "https://www.aljazeera.com/news/2026/12/11/will%2Dthe%2Dus%2Dgovernment%2Dshut%2Ddown%2Dheres%2Dwhat%2Dto%2Dknow"
   ],
   [
-   "What do options price for Friday?",
-   "SPXW prices ±1.13%, about 6,967 to 7,127, and ±2.55% to the Dec 18 monthly. 7,000 holds the largest gamma on calls and puts.",
+   "What does the VIX curve say?",
+   "VIX9D closed 28.34 Thursday, above the VIX at 26.23, and VIX3M to VIX fell to 0.99 from 1.07: the curve is inverted (Saxo). Near term protection is bid.",
+   "https://www.home.saxo/en%2Dmena/content/articles/options/stocks%2Dfall%2Das%2Done%2Dand%2Dthe%2Dcurve%2Dinverts%2D%2D%2Doptions%2Dbrief%2D%2D%2D11%2Ddecember%2D2026%2D11122026"
+  ],
+  [
+   "What do options price for today?",
+   "SPXW priced ±1.13% for Friday at Thursday's close, about 6,967 to 7,127. 7,000 holds the largest gamma on calls and puts (Unusual Whales).",
    "https://unusualwhales.com/"
   ],
   [
-   "What happened to Nvidia?",
-   "It closed $125.51, −5.50%, under its close before its board reinstated Huang on Nov 23 (Quartz citing Bloomberg). The perp was little changed after hours.",
-   "https://qz.com/nvidia%2Dstock%2Derases%2Dgains%2Dhuang%2Dreturn%2Dceo%2D121026"
-  ],
-  [
-   "What did Costco report?",
-   "EPS $5.66 vs $4.94 expected, including $0.73 of tax and tariff refund benefits, and net sales $74.36B, +12.7%. The perp was +0.1% vs 4pm at 8:17pm.",
-   "https://www.globenewswire.com/news%2Drelease/2026/12/10/3419636/0/en/costco%2Dwholesale%2Dcorporation%2Dreports%2Dfirst%2Dquarter%2Dfiscal%2Dyear%2D2027%2Doperating%2Dresults.html"
+   "Any data or Fed today?",
+   "No notable economic data (Yahoo Finance). Goolsbee speaks at 9:40am, Waller at 2pm and Cook at 2:15pm (Unusual Whales calendar; Saxo).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
   ],
   [
    "Any bank failures?",
-   "None new. FDIC failures data read at 8:13pm shows United Fidelity Bank, closed Nov 27, as the latest.",
+   "None new. FDIC failures data read at 7:13am shows United Fidelity Bank, closed Nov 27, as the latest.",
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ]
  ],
  "stories": [
   {
-   "t": "7:04pm",
-   "h": "Asia opens sharply lower",
-   "what": "Kospi opened 5,139.76 and was 5,147.31, −3.81%, at 9:19am Seoul; Nikkei 225 58,188.42, −2.72%, at 9:04am Tokyo; Topix −2.24%; ASX 200 −1.69% (MLQ).",
-   "why": "Korea and Japan are chip heavy; a weak Asia session carries Thursday's chip selloff into the US open.",
-   "assets": "KOSPI, Nikkei, SK hynix, Samsung, SMH, SPX",
-   "impl": "bear",
-   "material": true,
-   "changes": "Extends the down outlook into Friday; the S&P perp is under the 7,037 correction line.",
-   "read": "MLQ read in full; it says the drop extends Thursday's Wall Street selloff.",
-   "reacted": "S&P perp 7,025 at 6pm, 7,027 at 7pm, 7,026 at 8:17pm; SK hynix perp −2.4% and Samsung perp −1.5% vs 4pm (Hyperliquid). The slide began before Asia opened.",
+   "t": "6:42am",
+   "h": "Memory and chip names rebound premarket",
+   "what": "Micron and SanDisk about +2%, Nvidia +0.92%, AMD +1.02%, Broadcom +0.77% premarket (TradingKey). TipRanks cites Broadcom's results and UBS's positive DRAM and HBM demand view through 2027.",
+   "why": "Chips led Thursday's 2.91% drop; a rebound there sets the tone for the index open.",
+   "assets": "MU, SNDK, NVDA, AMD, SMH, NDX",
+   "impl": "bull",
+   "material": false,
+   "changes": "Softens the down outlook for the open; does not change the AI funding concern behind Asia's selloff.",
+   "read": "TradingKey and TipRanks read; TipRanks gives no premarket figures.",
+   "reacted": "MU perp +3.2%, SNDK +2.5%, NVDA +0.7%, SMH +1.0% vs Thursday 4pm at 7:17am; the bounce began after the 3am low (Hyperliquid).",
    "known": "new",
-   "confirm": "Kospi closing down 3% or more.",
-   "invalid": "Asia recovering most of the drop.",
-   "src": "https://mlq.ai/news/kospi%2Dsinks%2Dnearly%2D4%2Dand%2Dnikkei%2D27%2Das%2Dwall%2Dstreets%2Drout%2Dhits%2Dasia"
+   "confirm": "SMH holding green after 10am.",
+   "invalid": "NVDA back under $125.",
+   "src": "https://www.tipranks.com/news/chip%2Dstocks%2Dmicron%2Dsandisk%2Dnvidia%2Dand%2Damd%2Dare%2Drebounding%2Din%2Dpre%2Dmarket%2Ddecember%2D11%2Dheres%2Dwhy"
   },
   {
-   "t": "4:46pm",
-   "h": "Final closes: S&P −2.91%, VIX 26.23",
-   "what": "S&P 500 7,046.57 (−211.50), Dow 49,148.59 (−1,586.58), Nasdaq 23,334.34 (−3.03%), Russell 2000 2,653.03 (−2.99%); the S&P is 9.9% below its record and −3.4% this week (AP). VIX closed 26.23 (Vista Partners).",
-   "why": "The index closed about 10 points above the 7,037 correction line with VIX up 26.5%.",
-   "assets": "SPX, NDX, RUT, VIX",
+   "t": "1:30am",
+   "h": "Korea and Taiwan close 5% lower",
+   "what": "Kospi −5.4% to 5,064.32, Taiex −5.3%, Nikkei −3.8% to 57,564.61, ASX 200 −2.4%, Hang Seng −1% (AP; The Library). SK hynix −8.1%, Samsung −5.6% (The Brief).",
+   "why": "Korea and Taiwan are the memory and foundry supply chain; AP quotes Mizuho on doubts over AI infrastructure funding.",
+   "assets": "KOSPI, TAIEX, Nikkei, SK hynix, Samsung, TSM, SMH",
    "impl": "bear",
    "material": true,
-   "changes": "Revises the preliminary 7,044.14 close up 2.43 points; the forecast reference is now 7,046.57.",
-   "read": "AP index table on Yahoo Finance read; Portfolio Terminal and Vista Partners match.",
-   "reacted": "Perps drifted lower after the close (Hyperliquid).",
-   "known": "known",
-   "confirm": "A Friday close under 7,037.",
-   "invalid": "A close over 7,093.",
-   "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D214633896.html"
+   "changes": "Confirms the AI funding worry is global; the US premarket bounce has not yet been matched abroad.",
+   "read": "AP (KSAT), The Library and The Brief read.",
+   "reacted": "SK hynix perp −0.8% vs Thursday 4pm at 7:17am while US memory perps are up (Hyperliquid).",
+   "known": "new",
+   "confirm": "Asian chip names failing to bounce Monday.",
+   "invalid": "A Kospi rebound of 3% or more Monday.",
+   "src": "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
   },
   {
-   "t": "7:25pm",
-   "h": "Senate to vote Friday on the stopgap",
-   "what": "Thune said the Senate will vote Friday on taking up the House bill funding agencies at current levels through Mar 19; Senate Democrats signaled support (NYT via GV Wire). Roll Call says a final vote could drag into the weekend without unanimous consent.",
-   "why": "Funding runs out at midnight Friday; a lapse would delay data releases and weigh on sentiment.",
+   "t": "5:03am",
+   "h": "Oil falls to its lowest since August",
+   "what": "Brent futures $86.06 (−$4.12, −4.6%) and WTI $77.98 (−4.8%) at 8:52 GMT, about 6% lower on the week (advfn). Reuters ties it to the House Iran war powers vote and Netanyahu's ouster.",
+   "why": "Lower oil eases the inflation pressure behind the Fed's hikes; energy stocks fall.",
+   "assets": "Brent, WTI, XLE, Treasuries",
+   "impl": "mixed",
+   "material": true,
+   "changes": "Eases one input to the hike outlook; energy shares lead Europe lower (−4.6%, Reuters).",
+   "read": "advfn via Yahoo UK and Reuters via Euronext read.",
+   "reacted": "Brent perp $83.33, −5.4% vs Thursday 4pm at 7:17am; Brent perp was already −2.0% by midnight (Hyperliquid).",
+   "known": "new",
+   "confirm": "Brent futures under $85.",
+   "invalid": "New Strait of Hormuz disruption.",
+   "src": "https://uk.finance.yahoo.com/news/brent%2Dwti%2Dfall%2Dlowest%2Dlevels%2D100356637.html"
+  },
+  {
+   "t": "4:33am",
+   "h": "Europe falls 2%, banks lead",
+   "what": "Stoxx 600 634.46, about −2% at 9:33 GMT, lowest in over two weeks and on track for a weekly loss over 3%; banks −3.7%, energy −4.6%, Standard Chartered −5% (Reuters). DAX −2.56% and ASML −2.45% at 11:08 CET (MLQ).",
+   "why": "Reuters says investors reassessed the outlook for rates and technology after hawkish Fed commentary and a hot US inflation print.",
+   "assets": "Stoxx 600, DAX, European banks, ASML",
+   "impl": "bear",
+   "material": false,
+   "changes": "Does not change the outlook; shows the selloff spreading to banks.",
+   "read": "Reuters via Euronext and MLQ read.",
+   "reacted": "S&P perp rose from 7,014 at 5am to 7,067 at 7:17am while Europe fell (Hyperliquid).",
+   "known": "new",
+   "confirm": "US banks opening lower.",
+   "invalid": "Europe recovering to flat.",
+   "src": "https://live.euronext.com/en/financial%2Dnews/european%2Dshares%2Dhit%2Dtwo%2Dweek%2Dlow%2Denergy%2Dand%2Dbanks%2Dlead%2Dselloff"
+  },
+  {
+   "t": "Thu 7:25pm",
+   "h": "Senate votes today on the stopgap",
+   "what": "Thune confirmed a Friday vote on the House continuing resolution to Mar 19, passed 344 to 74; Schumer endorsed it (TLDR Daily News citing The Hill). Funding lapses at midnight without a signed bill (Al Jazeera).",
+   "why": "A lapse would delay data releases and weigh on sentiment.",
    "assets": "SPX, Treasuries",
    "impl": "bull",
    "material": false,
    "changes": "Lowers the odds of a lapse; does not change the index outlook.",
-   "read": "GV Wire (NYT) and Roll Call read.",
-   "reacted": "No measurable reaction; perps were flat to lower after it.",
-   "known": "new",
-   "confirm": "A Senate cloture vote passing Friday.",
-   "invalid": "Funding lapsing at midnight.",
-   "src": "https://gvwire.com/2026/12/10/shutdown%2Dthreat%2Ddims%2Das%2Dsenate%2Dplans%2Dvote%2Don%2Dstopgap%2Dspending%2Dbill/"
-  },
-  {
-   "t": "6:04pm",
-   "h": "After hours: RH, Planet Labs and GameStop fall",
-   "what": "RH −11.39% after Q3 revenue of $909M, +2.9%, short of its 5.5% guidance midpoint; Planet Labs −16.66% on revenue of $107.1M, +32%; GameStop −13.07% after filing to sell up to 600M new shares; Stitch Fix +15.32% (StockTitan).",
-   "why": "Single stock moves; RH is a read on high end housing demand.",
-   "assets": "RH, PL, GME, SFIX",
-   "impl": "mixed",
-   "material": false,
-   "changes": "Does not change the index outlook.",
-   "read": "StockTitan read.",
-   "reacted": "GME perp 21.95 at 8:17pm, −13.0% vs 4pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "",
-   "invalid": "",
-   "src": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D10%2D2026"
-  },
-  {
-   "t": "3:30pm",
-   "h": "Nvidia erases its gain from Huang's return",
-   "what": "Nvidia closed $125.51 (−5.50%), under the $125.53 close before the board reinstated Huang on Nov 23; Quartz cites a $952B swing (Bloomberg) and a filing warning of material fines and probes.",
-   "why": "The largest AI weight is down 47% from its Oct 6 peak (Quartz), weighing on the index and chips.",
-   "assets": "NVDA, SMH, SOXX, NDX",
-   "impl": "bear",
-   "material": true,
-   "changes": "Adds to chip pressure; the export and governance probes stay open.",
-   "read": "Quartz read in full.",
-   "reacted": "NVDA perp 125.26 at 8:17pm, −0.2% vs 4pm (Hyperliquid).",
+   "read": "Al Jazeera and TLDR Daily News read.",
+   "reacted": "No measurable reaction.",
    "known": "known",
-   "confirm": "NVDA under $125 Friday.",
-   "invalid": "NVDA back over $132.82, Wednesday's close.",
-   "src": "https://qz.com/nvidia%2Dstock%2Derases%2Dgains%2Dhuang%2Dreturn%2Dceo%2D121026"
+   "confirm": "Senate passage Friday.",
+   "invalid": "Funding lapsing at midnight.",
+   "src": "https://www.aljazeera.com/news/2026/12/11/will%2Dthe%2Dus%2Dgovernment%2Dshut%2Ddown%2Dheres%2Dwhat%2Dto%2Dknow"
   }
  ],
  "semis": {
-  "asof": "Thu 8:17pm",
-  "asofTs": "2026-12-10T20:17:00-05:00",
+  "asof": "Fri 7:17am",
+  "asofTs": "2026-12-11T07:17:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1264,34 +1258,39 @@
   ],
   "notes": [
    [
-    "KOREA",
-    "Kospi −3.81% at 9:19am Seoul and Nikkei −2.72% at 9:04am Tokyo Friday (MLQ); SK hynix perp −2.4%, Samsung perp −1.5% and Kioxia perp −0.3% vs Thursday 4pm (Hyperliquid).",
-    "https://mlq.ai/news/kospi%2Dsinks%2Dnearly%2D4%2Dand%2Dnikkei%2D27%2Das%2Dwall%2Dstreets%2Drout%2Dhits%2Dasia"
+    "DEMAND",
+    "Premarket: Micron and SanDisk about +2%, Nvidia +0.92%, AMD +1.02% (TradingKey); TipRanks cites UBS's positive DRAM and HBM demand view through 2027. MU perp +3.2% vs 4pm (Hyperliquid).",
+    "https://www.tipranks.com/news/chip%2Dstocks%2Dmicron%2Dsandisk%2Dnvidia%2Dand%2Damd%2Dare%2Drebounding%2Din%2Dpre%2Dmarket%2Ddecember%2D11%2Dheres%2Dwhy"
    ],
    [
-    "DEMAND",
-    "Closes vs Wednesday: AMAT −8.92%, SNDK −8.53%, LRCX −7.22%, AMD −7.04%, WDC −5.83%, NVDA −5.50%, SMH −5.06%, TSM −5.03%, ASML −4.75%, MU −4.08%, AVGO +1.99% (Unusual Whales).",
-    "https://unusualwhales.com/"
+    "KOREA",
+    "Kospi −5.4% to 5,064.32 (AP); SK hynix −8.1%, Samsung −5.6% (The Brief); a sidecar halted program selling (Startup Fortune).",
+    "https://www.thebrief.news/en/standard/article/52691/oil%2Dprices%2Dfall%2Dto%2Dlowest%2Dsince%2Daugust%2Don%2Dhopes%2Dof%2Deasing%2Diran%2Dconflict"
+   ],
+   [
+    "TAIWAN",
+    "Taiex −5.3% (AP).",
+    "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
+   ],
+   [
+    "JAPAN",
+    "Nikkei −3.8% to 57,564.61; Kioxia −8.15%, Advantest −5.61%, Tokyo Electron −4.15%, SoftBank Group −4.05% (The Library).",
+    "https://thelibraryestate.com/japan%2Dmarkets%2Dclosing%2Dreport%2Dnikkei%2Dcloses%2D3%2D8%2Dlower%2Dat%2D57564%2D61%2Das%2Dchip%2Dand%2Dmaterials%2Dnames%2Dlead%2Da%2Dbroad%2Dsell%2Doff%2Ddec%2D11%2D2026/"
    ],
    [
     "CAPEX",
-    "Quartz cites AI buildout fears after Nscale paused an Anthropic linked West Virginia campus to seek financing; Nebius −7% and CoreWeave −3% intraday.",
-    "https://qz.com/dow%2Ddrops%2D1324%2Dpoints%2Dai%2Dbuildout%2Dinflation%2D121026"
+    "AP quotes Mizuho: \"doubts over AI infrastructure funding\" drove another broad selloff; The Library cites Nscale's paused West Virginia campus for Anthropic.",
+    "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
+   ],
+   [
+    "GUIDANCE",
+    "Broadcom raised its fiscal 2027 AI semiconductor revenue forecast to $125B from $115B and closed +1.99% Thursday (Reuters; Unusual Whales).",
+    "https://gvwire.com/2026/12/10/wall%2Dstreet%2Ddeclines%2Das%2Dtech%2Dindustrials%2Dweigh%2Drate%2Dhike%2Dbets%2Dbuild%2Dafter%2Ddata/"
    ],
    [
     "EXPORT",
     "Trump says the China truce that eased chip export restrictions will be extended; he meets Xi at the G20 Monday and Tuesday (AP).",
     "https://www.clickondetroit.com/business/2026/12/10/trump%2Dsays%2Dus%2Dand%2Dchina%2Dwill%2Dextend%2Da%2Dtrade%2Dtruce%2Dset%2Dto%2Dexpire%2Djan%2D10%2Das%2Dhe%2Dprepares%2Dto%2Dmeet%2Dxi/"
-   ],
-   [
-    "EXPORT",
-    "Huang's written testimony: Nvidia will keep ownership of systems for regional clouds, which must disclose customers and get US licenses (StockAnalysis).",
-    "https://stockanalysis.com/news/huang%2Dhouse%2Dintelligence%2Dtestimony%2Dapology/"
-   ],
-   [
-    "GUIDANCE",
-    "Broadcom raised its fiscal 2027 AI semiconductor revenue forecast to $125B from $115B and closed +1.99% (Reuters; Unusual Whales).",
-    "https://gvwire.com/2026/12/10/wall%2Dstreet%2Ddeclines%2Das%2Dtech%2Dindustrials%2Dweigh%2Drate%2Dhike%2Dbets%2Dbuild%2Dafter%2Ddata/"
    ],
    [
     "EARNINGS",
@@ -1301,78 +1300,65 @@
   ]
  },
  "forecast": {
-  "dir": "down",
+  "dir": "up",
   "date": "2026-12-11",
   "ref": 7046.57,
   "regime": "",
-  "basis": "The S&P closed near its low under both gamma flips with VIX 26.23, and the perp is 0.29% lower at 7,026 as Asia opens 2.7% to 3.8% lower. A Friday close above 7,046.57 makes it wrong."
+  "basis": "The S&P perp is 7,067, 0.29% over Thursday's close, with memory and chip names bouncing premarket and oil 5% lower; Asia's 4% to 5% drop and the inverted VIX curve are the case against. A close under 7,046.57 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-10T20:17:00-05:00",
-  "happened": "The S&P 500 closed at 7,046.57 (−2.91%), the Dow 49,148.59 (−3.13%) and the Nasdaq 23,334.34 (−3.03%), final (AP). Since 4pm the S&P perp slipped 0.29% to 7,026 at 8:17pm, and Asia opened lower: Kospi −3.81%, Nikkei −2.72% (Hyperliquid; MLQ).",
-  "cause": "MLQ says Asia's drop extends Thursday's Wall Street selloff, which Vista Partners ties to a steady inflation reading, a hawkish Fed and fresh cracks in AI financing. No source explains the perp move after 4pm.",
-  "causeSrc": "https://mlq.ai/news/kospi%2Dsinks%2Dnearly%2D4%2Dand%2Dnikkei%2D27%2Das%2Dwall%2Dstreets%2Drout%2Dhits%2Dasia",
-  "since": "New since the 4:25pm brief: the final S&P close is 7,046.57, not the preliminary 7,044.14; VIX closed 26.23; Asia opened 2.7% to 3.8% lower and the S&P perp is under the 7,037 line; the Senate votes Friday on the stopgap with Democratic support; RH, Planet Labs and GameStop fell after hours. Confirms the down outlook. No new bank failure.",
-  "expected": [
-   [
-    "RH Q3 revenue growth",
-    "+5.5% guidance midpoint",
-    "+2.9% to $909M; shares −11.39% after hours",
-    "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D10%2D2026"
-   ],
-   [
-    "S&P 500 close",
-    "7,044.14 preliminary (Global Eye 24)",
-    "7,046.57 final, −2.91%",
-    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D214633896.html"
-   ]
-  ],
+  "asofTs": "2026-12-11T07:17:00-05:00",
+  "happened": "Since Thursday 4pm the S&P perp fell to 7,001 at 3am and recovered to 7,067 by 7:17am, +0.29% (Hyperliquid). The Kospi closed −5.4%, the Taiex −5.3% and the Nikkei −3.8% (AP; The Library); the Stoxx 600 was about −2% (Reuters); Brent futures fell 4.6% to $86.06 (advfn).",
+  "cause": "AP ties Asia's drop to the US inflation report and quotes Mizuho on doubts over AI infrastructure funding; Reuters ties oil's drop to the House Iran war powers vote and Israel's change of government. TipRanks credits the US chip rebound to Broadcom's results and a UBS memory view; no source explains the timing of the bounce.",
+  "causeSrc": "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/",
+  "since": "New since the 8:25pm brief: Asia closed much lower than at its open (Kospi −5.4% from −3.8%, Nikkei −3.8% from −2.7%); Europe fell about 2%; oil fell about 5%; the S&P perp reversed from under the 7,037 line to 7,067, above Thursday's close. This reverses Thursday evening's down call for the open. No data released; no new bank failure.",
+  "expected": [],
   "affected": [
+   [
+    "Memory and chips",
+    "up",
+    "MU perp +3.2%, SNDK +2.5%, SMH +1.0% vs 4pm; MU and SNDK about +2% premarket (TradingKey)."
+   ],
    [
     "Korea and Japan chips",
     "down",
-    "Kospi −3.81% (MLQ); SK hynix perp −2.4%, Samsung perp −1.5% vs 4pm."
+    "SK hynix −8.1%, Samsung −5.6%, Kioxia −8.15% at their closes (The Brief; The Library)."
    ],
    [
-    "Chip equipment and memory",
+    "Energy",
     "down",
-    "AMAT −8.92%, SNDK −8.53%, LRCX −7.22% at the close; SMH perp −0.7% more since 4pm."
-   ],
-   [
-    "Nvidia",
-    "down",
-    "Closed $125.51, −5.50%; perp −0.2% since 4pm."
+    "Brent −4.6% (advfn); European energy −4.6% (Reuters)."
    ],
    [
     "RH and Planet Labs",
     "down",
-    "−11.39% and −16.66% after hours on results (StockTitan)."
+    "−13.5% and −16.7% premarket on weak outlooks (Investing.com)."
    ],
    [
-    "GameStop",
-    "down",
-    "−13.07% after hours after a filing to sell up to 600M shares (StockTitan)."
+    "Meta and Alphabet",
+    "mixed",
+    "META perp +2.3%, GOOGL perp −1.5% vs 4pm; no cause found (Hyperliquid)."
    ]
   ],
-  "priced": "SPXW prices ±1.13% for Friday, about 6,967 to 7,127, and ±2.55% to the Dec 18 monthly; FedWatch about 80% for a January hike (Unusual Whales; Tilt).",
+  "priced": "SPXW priced ±1.13% for Friday at Thursday's close, about 6,967 to 7,127; FedWatch about 80% for a January hike (Unusual Whales; Tilt). VIX9D 28.34 over VIX 26.23 (Saxo).",
   "catalysts": [
    [
     "Fri",
-    "Senate vote on the House stopgap",
-    "Funding lapses at midnight Friday without it; Democrats signaled support."
+    "Senate stopgap vote and Fed speakers Goolsbee 9:40am, Waller 2pm, Cook 2:15pm",
+    "Funding lapses at midnight without a signed bill; the speakers frame the January hike odds."
    ],
    [
     "Mon after close",
     "Oracle earnings and the Trump Xi G20 meeting",
-    "Oracle tests AI spending; the truce covers chip export rules and rare earths."
+    "Oracle tests AI spending; the truce covers chip export rules."
    ],
    [
     "Thu Dec 17 after close",
     "Micron earnings",
-    "Memory pricing and HBM demand after an 8.5% drop in SanDisk Thursday."
+    "Memory pricing and HBM demand after the overnight memory selloff in Asia."
    ]
   ],
-  "invalid": "A close under 7,037 turns this into a correction and opens 7,000; a close back over 7,093 would undo the short gamma setup."
+  "invalid": "A move back under 7,037 would undo the premarket bounce and point to a correction; a close over 7,093 would put dealers long gamma again."
  },
  "gaps": [],
  "internals": [
@@ -1413,9 +1399,9 @@
    "2026-12-10T15:00:00-05:00"
   ],
   [
-   "VIX",
-   "Closed 26.23, +5.50 (Portfolio Terminal: 26.34)",
-   "Vista Partners; Yahoo Finance",
+   "VIX and VIX9D",
+   "VIX 26.23, VIX9D 28.34 at Thursday's close; VIX3M to VIX 0.99 (backwardation)",
+   "Saxo",
    "2026-12-10T16:15:00-05:00"
   ],
   [

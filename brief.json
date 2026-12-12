@@ -1,167 +1,163 @@
 {
- "updated": "2026-12-11T20:22:00-05:00",
- "updatedLabel": "Fri 8:22pm ET",
- "next": "9:12am",
- "kicker": "EVENING · FRI DEC 11 · S&P 500 CLOSED 7,066.17 (+0.28%) · PERP 7,090 (+0.41% SINCE 4PM) · WEEK −3.16% · NO NEW BANK FAILURE · SENATE FINAL VOTE UNCONFIRMED",
- "headline": "Quiet Friday night: the S&P perp edges up to 7,090, +0.41% since 4pm, the FDIC list shows no new bank failure, and the Senate's final stopgap vote is still unconfirmed.",
- "lede": "The S&P 500 closed at 7,066.17 (+0.28%) after a 3.16% weekly loss (JBizNews); the S&P perp was 7,090 at 8:21pm, above the 7,089 vol gamma flip, with no source giving a cause (Hyperliquid). FDIC failures data read at 8:13pm still shows United Fidelity Bank, Nov 27, as the latest closing. CNBC and The Hill report Sen. Rick Scott lifted his hold on the stopgap; no page read confirms final passage.",
+ "updated": "2026-12-12T09:25:00-05:00",
+ "updatedLabel": "Sat 9:25am ET",
+ "next": "Sun 9:12am",
+ "kicker": "WEEKEND BRIEF · SAT DEC 12 · MARKETS CLOSED · SENATE PASSES STOPGAP 82 TO 14 · NO NEW BANK FAILURE · IRAN CLAIMS HORMUZ TANKER MINE STRIKE · S&P PERP 7,103",
+ "headline": "The Senate passed the stopgap and the FDIC list shows no new bank failure; the S&P perp holds 7,103, +0.52% vs Friday's close, while Iran claims a supertanker hit a Hormuz mine.",
+ "lede": "The Senate voted 82 to 14 Friday night to fund most agencies through March 19, sending the bill to Trump, who is expected to sign (FNN, The Hill); no page read confirms the signature. The IRGC says a supertanker carrying over 2 million barrels hit mines south of the Strait of Hormuz Friday night (Xinhua), with no independent confirmation; the WTI perp is flat and the S&P perp is 7,103 at 9:23am, above Friday's 7,089 and 7,093 gamma flips (Hyperliquid, Unusual Whales).",
  "pills": [
   [
    "g",
-   "S&P perp 7,090 · +0.41% since 4pm"
-  ],
-  [
-   "g",
-   "MU perp +0.9% · ORCL +1.1%"
+   "Stopgap passed 82 to 14 · to Mar 19"
   ],
   [
    "b",
-   "No new bank failure (FDIC 8:13pm)"
+   "FDIC list 9:21am: no new failure"
   ],
   [
-   "a",
-   "Senate final vote unconfirmed"
+   "g",
+   "S&P perp 7,103 · +0.52% vs Fri close"
   ],
   [
    "r",
-   "Week −3.16%"
+   "Iran claims tanker mine strike"
   ],
   [
    "a",
-   "VIX 23.51"
+   "KRE down 10 straight sessions"
+  ],
+  [
+   "g",
+   "Bitcoin perp 48,072 · +3.4% since 4pm"
   ]
  ],
  "drivers": [
   [
    "g",
-   "CHIPS REBOUND",
-   "PHLX semiconductor index 9,167.84, +4.24% (JBizNews). Broadcom 350.80 (+8.7%), Micron 756.45 (+6.6%), ASML +5.3%, AMAT +4.4%, AMD +3.2%, NVDA +1.5%; SMH 427.08, +3.29% (Unusual Whales)."
+   "SHUTDOWN AVERTED",
+   "The Senate passed the House stopgap 82 to 14 Friday night; most agencies are funded through March 19, with full year money for veterans, military construction and the legislative branch (FNN)."
   ],
   [
    "r",
-   "NARROW TAPE",
-   "Equal weight RSP −0.18%, IWM −0.35%, Dow −0.31% vs SPY +0.27% and QQQ +1.23% (Unusual Whales; JBizNews). Six of 11 sector ETFs rose; energy −4.8% and utilities −2.5%."
+   "HORMUZ RISK",
+   "The IRGC claims a supertanker hit mines south of the strait Friday night (Xinhua); Iran will bar ships that call at Israeli ports from Jan 1 for 24 months (HNGN). Oil perps are flat (Hyperliquid)."
   ],
   [
    "a",
    "FED HIKE PATH",
-   "Waller said the projections show two or three more hikes in 2027 (Newsquawk via StockNow); Yahoo Finance says January hike pricing moved from about 70% to about 75%."
+   "TheStreet puts January hike odds at 80%; Waller backed about another half point of hikes early in 2027 and Cook two or three more hikes (TheStreet)."
   ],
   [
-   "g",
-   "OIL SLIDE",
-   "WTI January $77.13, −5.84% (Yahoo Finance), lowest since August; Yahoo ties it to the House vote to curb the Iran war and Netanyahu's ouster. The WTI perp was flat after the close at 76.42 (Hyperliquid)."
+   "r",
+   "REGIONAL BANKS",
+   "KRE fell for a 10th straight session to 62.54 (Unusual Whales). The FDIC list shows no failure since United Fidelity on Nov 27."
   ]
  ],
  "picks": [
   [
-   "8:21pm",
+   "9:23am",
    "FUT",
    "up",
-   "S&P perp 7,089.8, +0.41% vs 4pm (7,060.7) and +0.33% vs the 7,066.17 cash close; Nasdaq 100 perp +0.19%. No source gives a cause (Hyperliquid). New."
+   "Perps vs Friday 4pm: S&P 7,102.7 (+0.59%; +0.52% vs the 7,066.17 cash close), Nasdaq 100 +0.46%, MU +1.60%, ORCL +1.73%, SMH +1.07%, NVDA +0.40% (Hyperliquid). No source gives a cause. CME futures reopen Sunday 6:00pm. New."
   ],
   [
-   "8:21pm",
-   "AI",
-   "up",
-   "After hours perps vs 4pm: Micron 763.61 (+0.91%), NVDA +0.52%, SMH +0.35%, Oracle 98.24 (+1.10%) ahead of Monday's report (Hyperliquid). New."
-  ],
-  [
-   "8:13pm",
+   "9:21am",
    "BANKS",
    "",
-   "FDIC failures data read at 8:13pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27; no Friday closing found in news searches. New check."
+   "FDIC failed bank list read at 9:21am: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, acquired by First Citizens; no Friday closing announced. Known."
   ],
   [
-   "Fri pm",
-   "MACRO",
-   "",
-   "CNBC: Sen. Scott relents on his daylight saving push, paving the way for the funding deal; The Hill: Scott lifts objection. Final passage and a signature not confirmed by any page read at 8:20pm. New."
-  ],
-  [
-   "4:00pm",
+   "9:23am",
    "FUT",
    "up",
-   "S&P 500 7,066.17 (+19.60, +0.28%), Nasdaq 23,587.96 (+1.09%), Nasdaq 100 26,312.85 (+1.28%), Dow 48,993.88 (−0.31%) (JBizNews). New."
+   "Bitcoin perp 48,072, +3.38% vs Friday 4pm; ETH +2.5% (Hyperliquid). No source gives a cause. New."
   ],
   [
-   "4:00pm",
-   "AI",
-   "up",
-   "PHLX semiconductor index 9,167.84, +4.24%; Broadcom about +9% to near $351 (JBizNews). Micron +6.6%, SMH +3.29% (Unusual Whales). New."
-  ],
-  [
-   "4:00pm",
-   "FUT",
-   "dn",
-   "Week: S&P 500 −3.16%, Dow −3.48%, Nasdaq −2.48% vs Dec 4 closes (JBizNews). New."
-  ],
-  [
-   "4:00pm",
-   "MACRO",
-   "",
-   "VIX 23.51 (−10.4%), 10 year 4.88% (Yahoo Finance). New."
-  ],
-  [
-   "3:54pm",
+   "6:07am",
    "OIL",
-   "up",
-   "WTI January near $77.10, −5.87% (JBizNews); Yahoo ties oil's drop to the House vote to curb the Iran war and Netanyahu's ouster. Known."
+   "dn",
+   "HNGN: Iran's Persian Gulf Strait Authority says ships calling at Israeli ports from Jan 1 2027 will not be allowed through Hormuz for 24 months; UKMTO reported a tanker hit by a projectile near the strait, crew safe. New to this brief."
   ],
   [
-   "2:11pm",
+   "5:50am",
+   "OIL",
+   "dn",
+   "IRGC navy says a supertanker carrying over 2 million barrels hit naval mines and caught fire Friday night on a route south of the Strait of Hormuz (Xinhua, Iran International). No independent confirmation; WTI perp +0.15% vs 4pm (Hyperliquid). New."
+  ],
+  [
+   "3:38am",
+   "MACRO",
+   "dn",
+   "Iranian lawmaker Hossein Samsami said Iran should build a nuclear weapon and \"we can do it\" (Iran International); one MP, not official policy. New."
+  ],
+  [
+   "8:58pm",
+   "MACRO",
+   "up",
+   "The Senate passed the House stopgap 82 to 14 Friday night, funding most agencies through March 19; Trump is expected to sign (The Hill, FNN). New."
+  ],
+  [
+   "5:53pm",
    "FED",
    "dn",
-   "Waller: projections show two or three further hikes in 2027; core inflation not making much progress (Newsquawk via StockNow). Known."
+   "TheStreet: January hike odds 80%; Cook said two or three more hikes are in order and Waller backed about another half point early in 2027. Known remarks, new odds."
   ],
   [
-   "12:44pm",
-   "MACRO",
-   "",
-   "Senate cleared the stopgap 85 to 14 on a procedural vote; final vote planned later Friday, before the midnight deadline (NPR via WUNC). Final passage not confirmed at the close. Known."
-  ],
-  [
-   "11:53am",
-   "AI",
+   "5:53pm",
+   "FUT",
    "dn",
-   "CoreWeave, IREN and Nebius fell after Nscale paused a West Virginia data center (Reuters); IREN perp −13.5% since the open. Known."
+   "TheStreet: the S&P 500 is 9.6% below its Oct 6 record after a 3.2% weekly loss. KRE fell a 10th straight session to 62.54, −1.90% (Unusual Whales). New."
+  ],
+  [
+   "4:00pm",
+   "FUT",
+   "up",
+   "S&P 500 7,066.17 (+0.28%), Nasdaq 100 26,312.85 (+1.28%), Dow 48,993.88 (−0.31%); chip index +4.24% (JBizNews). Known."
   ]
  ],
  "planTitle": "INTO MONDAY",
  "means": [
-  "The S&P closed at <b>7,066.17</b> on the <b>7,065</b> put wall; the perp has since moved to about <b>7,090</b>, near the <b>7,089</b> vol and <b>7,093</b> OI gamma flips.",
-  "Options price <b>±1.02%</b> through Monday, about <b>6,994</b> to <b>7,138</b>, and <b>±2.10%</b> to next Friday's expiry.",
-  "No new bank failure on the FDIC list at <b>8:13pm</b>; the Saturday run checks again.",
-  "Weekend watch: the Senate final stopgap vote, Trump and Xi at the G20 Monday, Oracle Monday after the close, PPI Tuesday."
+  "The S&P closed at <b>7,066.17</b>; the perp is <b>7,103</b> Saturday, over the <b>7,089</b> vol and <b>7,093</b> OI gamma flips and near the <b>7,100</b> call wall.",
+  "Options price <b>±1.02%</b> through Monday, about <b>6,994</b> to <b>7,138</b>, and <b>±2.10%</b> to Friday's quarterly expiration.",
+  "The stopgap passed and the FDIC list shows <b>no new failure</b>; Hormuz and regional banks are the open risks.",
+  "Monday: Trump and Xi at the G20, Oracle after the close; then PPI Tuesday, retail sales Wednesday, Micron Thursday."
  ],
  "calTitle": "WEEKEND AND NEXT WEEK · ET",
  "calendar": [
   [
-   "Fri night",
-   "Senate final vote on the House stopgap to Mar 19; Scott lifted his hold (CNBC, The Hill); a Saturday vote would end a brief lapse (USA Today)"
+   "Sun 6:00pm",
+   "CME futures reopen; Japan Tankan at 6:50pm (TheStreet)"
   ],
   [
-   "Mon and Tue",
-   "Trump meets Xi at the G20 in Doral, Florida; truce extension expected (AP)"
+   "Mon",
+   "Trump meets Xi at the G20 in Doral through Tue; truce expires Jan 10 (AP)"
+  ],
+  [
+   "Mon",
+   "Musalem on CNBC; House hearing on Governor Cook (TheStreet)"
   ],
   [
    "Mon after close",
-   "Oracle Q2 earnings; ±13.5% priced Thursday (Unusual Whales)"
+   "Oracle Q2 FY27; EPS $1.89 and revenue about $21.32B consensus (TipRanks via QUE.com); about ±14% priced"
   ],
   [
    "Tue 8:30am",
-   "PPI (Nov), prior +0.3% m/m and 6.5% y/y; Empire State, prior 7.8"
+   "PPI (Nov): −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet); prior +0.3%. Bowman testifies, Williams speaks"
   ],
   [
    "Wed 8:30am",
-   "Retail sales (Nov), prior +0.2%"
+   "Retail sales (Nov): flat, control +0.4% consensus (TheStreet); prior +0.2%. Flash PMIs 9:45am"
   ],
   [
-   "Thu Dec 17 after close",
-   "Micron earnings; ±11.6% priced Thursday (Unusual Whales)"
+   "Thu",
+   "Housing starts 1.26M vs 1.31M prior (TheStreet); Micron after the close; BoE, ECB and BoJ expected to hike Thu and Fri (CMC via QUE.com)"
+  ],
+  [
+   "Fri",
+   "Quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps vs 4:00pm Friday; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX and implied moves are Unusual Whales end of day readings at 4:15pm; skew from SPX chains with a last trade at 5:45pm. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; Friday VIX closed 23.51 (Yahoo Finance). WTI in text is front month futures; the tiles are perps. FDIC failures data read at 8:13pm.",
+ "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps vs 4:00pm Friday; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX and implied moves are Unusual Whales end of day readings from Friday at 4:15pm; skew from SPX chains with a last trade at 5:45pm Friday. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; Friday VIX closed 23.51 (Yahoo Finance). WTI in text is front month futures; the tiles are perps. FDIC failed bank list read at 9:21am Saturday.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-11T16:00:00-05:00",
@@ -269,7 +265,7 @@
   "prevChg": -2.91
  },
  "anchor": {
-  "label": "Since 4pm",
+  "label": "Since Fri 4pm close",
   "ts": "2026-12-11T16:00:00-05:00",
   "prices": {
    "xyz:SP500": 7060.7,
@@ -387,8 +383,8 @@
     1
    ]
   ],
-  "bullText": "Back over the 7,089 and 7,093 gamma flips, the 7,100 call wall and Friday's 7,105 midday high are next.",
-  "rangeText": "Friday closed at 7,066.17 on the 7,065 put wall. Options price ±1.02% through Monday, about 6,994 to 7,138.",
+  "bullText": "The perp is over the 7,089 and 7,093 gamma flips; a Monday hold there puts Friday's 7,105 midday high and the 7,138 top of the implied range next.",
+  "rangeText": "Friday closed at 7,066.17 on the 7,065 put wall; the perp is 7,103 Saturday. Options price ±1.02% through Monday, about 6,994 to 7,138.",
   "riskText": "Under 7,065 and Thursday's 7,046.57, the 7,000 OI magnet and the Nov 20 correction low close of 6,910.39 come next."
  },
  "chart": {
@@ -396,8 +392,8 @@
   "start": "2026-12-11T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-11T17:00:00-05:00",
-   "5pm: perp 7,078, over the cash close"
+   "2026-12-11T20:58:00-05:00",
+   "Senate passes stopgap 82 to 14"
   ]
  },
  "opt": {
@@ -622,193 +618,157 @@
  "recapLabel": "Fri recap",
  "sources": [
   [
-   "Sen. Scott relents on daylight saving push, paving way for funding deal (CNBC)",
-   "https://www.cnbc.com/2026/12/11/government%2Dshutdown%2Dsenate.html"
+   "Senate approves stopgap funding (The Hill)",
+   "https://thehill.com/homenews/senate/6272839%2Dsenate%2Dapproves%2Dstopgap%2Dfunding/amp/"
   ],
   [
-   "Live updates: Rick Scott lifts objection to stopgap funding bill (The Hill)",
-   "https://thehill.com/homenews/administration/6273717%2Dlive%2Dupdates%2Dtrump%2Dcongress%2Dgovernment%2Dshutdown/amp/"
+   "Senate passes stopgap bill to keep government open (Federal News Network, AP)",
+   "https://federalnewsnetwork.com/government%2Dshutdown/2026/12/senators%2Dare%2Don%2Dthe%2Dclock%2Das%2Dthey%2Dtry%2Dto%2Davert%2Da%2Dpossible%2Dgovernment%2Dshutdown%2D2/"
   ],
   [
-   "Senate poised to avert shutdown after spending bill overcomes key hurdle (USA Today via Central Oregon Daily)",
-   "https://www.centraloregondaily.com/news/politics/senate%2Dpoised%2Dto%2Davert%2Dshutdown%2Dafter%2Dspending%2Dbill%2Dovercomes%2Dkey%2Dhurdle/article_9347d53c%2D7f0f%2D5a2c%2Da070%2D039d9f8ab899.html"
+   "US Congress passes stopgap bill (dpa via Yahoo)",
+   "https://www.yahoo.com/news/politics/articles/us%2Dcongress%2Dpasses%2Dstopgap%2Dbill%2D033318046.html"
   ],
   [
-   "Senate clears key hurdle to avert government shutdown (Axios)",
-   "https://www.axios.com/2026/12/11/government%2Dshutdown%2Dsenate%2Dcongress%2Dmidnight%2Ddeadline"
+   "IRGC: supertanker hits mines south of Hormuz (Xinhua)",
+   "https://english.news.cn/20261212/22c6cdeaadb84887a3eb07b8c7025135/c.html"
+  ],
+  [
+   "Iran threatens 2 year Hormuz ban on ships visiting Israel (HNGN)",
+   "https://www.hngn.com/articles/274112/20261212/iran%2Dthreatens%2D2%2Dyear%2Dhormuz%2Dban%2Dships%2Dvisiting%2Disrael.htm"
+  ],
+  [
+   "Iran live blog, Dec 12 (Iran International)",
+   "https://www.iranintl.com/en/liveblog/202612126297"
+  ],
+  [
+   "FDIC failed bank list",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
+  ],
+  [
+   "Trump says US, China will extend trade truce (AP via Korea Times)",
+   "https://www.koreatimes.co.kr/world/20261211/trump%2Dsays%2Dus%2Dchina%2Dwill%2Dextend%2Dtrade%2Dtruce%2Dahead%2Dof%2Dxi%2Dmeeting"
+  ],
+  [
+   "G20 opens Monday at Doral (Unbiased Headlines)",
+   "https://unbiasedheadlines.com/article/g20%2Dsummit%2Dopens%2Dmonday%2Dat%2Dtrumps%2Ddoral%2Dresort%2Dwithout%2Dputin%2Dzelensky%2Dor%2Dsouth"
+  ],
+  [
+   "Oracle, Micron, PPI and central bank hikes crowd the week (QUE.com)",
+   "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
+  ],
+  [
+   "What to watch in Oracle earnings (Morningstar)",
+   "https://www.morningstar.com/stocks/what%2Dwatch%2Doracle%2Dearnings%2Damid%2Dai%2Dfinancing%2Dworries"
+  ],
+  [
+   "A tech bounce and an oil plunge, week ahead (TheStreet)",
+   "https://pro.thestreet.com/market%2Dcommentary/a%2Dtech%2Dbounce%2Dand%2Dan%2Doil%2Dplunge%2Dstabilize%2Dindexes%2Dbut%2Dcant%2Drescue%2Da%2Drough%2Dweek%2Dfor%2Dstocks"
   ],
   [
    "Stocks close: Nasdaq rebounds as chip stocks rally (JBizNews)",
    "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
   ],
   [
-   "Stock market today, Dec 11 (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
+   "Perp prices (Hyperliquid)",
+   "https://app.hyperliquid.xyz/"
   ],
   [
-   "Stock market today, Dec 11 (TheStreet)",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D11"
-  ],
-  [
-   "Friday rebound faces Fed warning and energy slump (FXEmpire)",
-   "https://fxempire.com/news/article/nasdaq%2Dindex%2Dand%2Dsp500%2Dfriday%2Drebound%2Dfaces%2Dfed%2Dwarning%2Dand%2Denergy%2Dslump%2D1651782"
-  ],
-  [
-   "Chip stocks rebound as oil falls (Kalkine)",
-   "https://kalkine.com/news/general%2Dnews/chip%2Dstocks%2Drebound%2Dafter%2Dai%2Dled%2Dselloff%2Das%2Doil%2Dprices%2Dfall"
-  ],
-  [
-   "Senate inches closer on vote to avoid a shutdown (NPR via WUNC)",
-   "https://www.wunc.org/news/2026%2D12%2D11/senate%2Dinches%2Dcloser%2Don%2Dvote%2Dto%2Davoid%2Dan%2Dend%2Dof%2Dday%2Dgovernment%2Dshutdown"
-  ],
-  [
-   "Waller on further hikes (StockNow)",
-   "https://stocknow.ai/en/breaking%2Dnews/gjwzj4wn6odju10u7cz4hjhq/fed%2Ds%2Dwaller%2Dvoter%2Dasked%2Dwhy%2Dhe%2Dsupported%2Da%2D25bps%2Drate%2Dhike%2Dsays%2Dsep%2Dshows%2Dfed%2Dn"
-  ],
-  [
-   "FDIC bank failures data",
-   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
-  ],
-  [
-   "Unusual Whales options, closes and sector ETFs",
+   "KRE daily rows, options levels (Unusual Whales)",
    "https://unusualwhales.com/"
   ],
   [
-   "Wall St bounces back as oil slump powers AI recovery (Reuters via Korea Times)",
-   "https://www.koreatimes.co.kr/world/20261212/wall%2Dst%2Dbounces%2Dback%2Das%2Doil%2Dprice%2Dslump%2Dpowers%2Dai%2Drecovery"
-  ],
-  [
-   "Dell falls as Nvidia changes AI server model (Investing.com)",
-   "https://www.investing.com/news/stock%2Dmarket%2Dnews/dell%2Dfalls%2Das%2Dnvidia%2Dchanges%2Dai%2Dserver%2Dsales%2Dmodel%2D5081934"
-  ],
-  [
-   "Wall St seesaws as AI recovery meets oil weakness (Reuters via Business Recorder)",
-   "https://www.brecorder.com/news/40453194/wall%2Dst%2Dseesaws%2Das%2Dai%2Drecovery%2Dis%2Dmet%2Dwith%2Doil%2Dweakness%2Drate%2Dhike%2Dbets"
-  ],
-  [
-   "Chip index, airlines, oil afternoon (Company Chronicle)",
-   "https://thecompanychronicle.com/story/chip%2Dindex%2Dairlines%2Doil%2Dafternoon%2Dfade%2Ddecember%2D11%2D2026"
-  ],
-  [
-   "Wall Street halts a global selloff (AP)",
-   "https://www.whec.com/ap%2Dtop%2Dnews/wall%2Dstreet%2Dhalts%2Da%2Dglobal%2Dsell%2Doff%2Dafter%2Doil%2Dprices%2Dease%2Dand%2Dai%2Dstocks%2Dstabilize%2Dat%2Dleast%2Dfor%2Dnow/"
-  ],
-  [
-   "Cboe VIX history",
-   "https://www.cboe.com/tradable_products/vix/"
-  ],
-  [
-   "Hyperliquid perps",
-   "https://app.hyperliquid.xyz/"
+   "Stock market today, Dec 11 (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
   ]
  ],
  "top3": [
   [
-   "Perp firms after the close",
-   "The S&P perp was 7,090 at 8:21pm, +0.41% vs 4pm and above Friday's 7,066.17 close, with Micron +0.91% and Oracle +1.10% (Hyperliquid). No source gives a cause; cash markets reopen Monday."
+   "Senate passes the stopgap",
+   "The Senate voted 82 to 14 Friday night to fund most agencies through March 19 (FNN, The Hill). Trump is expected to sign; no page read confirms the signature or any lapse."
   ],
   [
-   "No new bank failure",
-   "FDIC failures data read at 8:13pm shows United Fidelity Bank, Nov 27, as the latest closing; news searches found no Friday closing."
+   "Iran claims a supertanker mine strike",
+   "The IRGC says a supertanker carrying over 2 million barrels hit mines south of the Strait of Hormuz Friday night (Xinhua); no independent confirmation. The WTI perp is 76.48, +0.15% vs Friday 4pm (Hyperliquid)."
   ],
   [
-   "A 3% week, hikes priced",
-   "The S&P fell 3.16% on the week (JBizNews). Waller said the projections show two or three more hikes in 2027 (Newsquawk via StockNow) and January hike pricing moved to about 75% (Yahoo Finance)."
+   "Perps firm into Monday",
+   "The S&P perp is 7,103, +0.52% vs Friday's 7,066.17 close and above both gamma flips; Micron +1.6% and Oracle +1.7% before Monday's report (Hyperliquid). No source gives a cause."
   ]
  ],
  "risks": [
   [
-   "Fri night",
-   "Final Senate passage of the stopgap is not confirmed; CNBC and The Hill say Scott lifted his hold. USA Today said a Saturday vote would end a very brief lapse."
-  ],
-  [
    "Weekend",
-   "Regulators can still announce closures; FDIC data at 8:13pm shows none since Nov 27. The Saturday run checks again."
-  ],
-  [
-   "7,065 to 7,046.57",
-   "Friday's put wall and Thursday's close; under them the 7,000 OI gamma magnet is next (Unusual Whales)."
-  ],
-  [
-   "Weekend",
-   "Oil's drop rests on the House Iran war vote and Netanyahu's ouster (Yahoo Finance); a reversal would lift oil and inflation worries."
+   "Hormuz: Iran's mine strike claim (Xinhua) and its 24 month ban on ships calling at Israeli ports from Jan 1 (HNGN); WTI fell 5.84% Friday and could reverse if a disruption is confirmed."
   ],
   [
    "Mon after close",
-   "Oracle earnings test AI spending after Nscale's paused data center hit neoclouds (Reuters); ±13.5% priced Thursday (Unusual Whales)."
+   "Oracle: about ±14% priced and the stock about 60% below its highs (CMC and CNBC via QUE.com); financing of the buildout is the focus (Morningstar)."
+  ],
+  [
+   "Regional banks",
+   "KRE fell 10 straight sessions to 62.54 (Unusual Whales). The FDIC list at 9:21am shows no failure since Nov 27."
+  ],
+  [
+   "7,065 to 7,046.57",
+   "Friday's put wall and Thursday's close; below them the 7,000 OI gamma magnet (Unusual Whales)."
+  ],
+  [
+   "Tue to Fri",
+   "PPI, retail sales, Micron, BoE, ECB and BoJ hikes expected (CMC via QUE.com) and Friday's quarterly expiration."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P reclaims the 7,089 to 7,093 gamma flips Monday and retests Friday's 7,105 midday high and the 7,100 call wall.",
-   "confirm": "Chip index holding Friday's 4.24% gain, RSP turning up, the stopgap signed, a constructive Trump Xi meeting.",
-   "risk": "Waller's hike path, January hike odds near 75%.",
-   "inval": "A close under 7,046.57."
+   "cond": "The S&P opens near the perp's 7,103 and holds over the 7,089 to 7,093 gamma flips, then takes Friday's 7,105 midday high toward 7,138.",
+   "confirm": "Stopgap signature reported, a constructive Trump Xi meeting, chips holding Friday's gains, a calm Oracle reaction.",
+   "risk": "A confirmed Hormuz disruption, January hike odds near 80%, regional bank weakness.",
+   "inval": "A close under 7,066.17."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds 7,046.57 to 7,093 into PPI on Tuesday, inside the ±1.02% Monday range.",
-   "confirm": "VIX settling in the low 20s, oil steady near $77 WTI.",
-   "risk": "Weekend headlines on Iran, a shutdown lapse or a bank closure.",
-   "inval": "A close over 7,100 or under 7,000."
+   "cond": "The S&P holds 7,046.57 to 7,100 into PPI on Tuesday, inside the ±1.02% Monday range.",
+   "confirm": "VIX in the low 20s, oil steady near $77 WTI, KRE stabilizing.",
+   "risk": "Oracle's ±14% move spilling into AI names.",
+   "inval": "A close over 7,138 or under 7,000."
   },
   {
    "n": "Bearish",
-   "cond": "The S&P loses the 7,065 put wall and Thursday's 7,046.57, heading to the 7,000 magnet.",
-   "confirm": "Chips giving back Friday's gain, neocloud weakness spreading, a shutdown lapse.",
-   "risk": "Lower oil eases inflation pressure; VIX fell 10% Friday.",
-   "inval": "A close over 7,093."
+   "cond": "The S&P loses the 7,065 put wall and 7,046.57, heading to the 7,000 magnet.",
+   "confirm": "Oil reversing Friday's drop on Hormuz news, KRE extending its losing streak, chips giving back Friday's gain.",
+   "risk": "The stopgap removed a funding lapse; perps are firm over the weekend.",
+   "inval": "A close over 7,105."
   }
  ],
  "events7": [
-  [
-   "2026-12-11",
-   "9:40am",
-   "Fed: Chicago Fed President Goolsbee speaks",
-   2,
-   "FED",
-   "",
-   "",
-   "Spoke: progress \"stalled out\", no rate forecast (Quartz)"
-  ],
-  [
-   "2026-12-11",
-   "2:00pm",
-   "Fed: Governor Waller speaks",
-   2,
-   "FED",
-   "",
-   "",
-   "Spoke 2:11pm: two or three further hikes in 2027 (Newsquawk via StockNow)"
-  ],
-  [
-   "2026-12-11",
-   "2:15pm",
-   "Fed: Governor Cook speaks at NYABE",
-   2,
-   "FED",
-   "",
-   "",
-   "No remarks found by 3:17pm"
-  ],
-  [
-   "2026-12-11",
-   "Evening",
-   "Senate vote on the House stopgap to Mar 19; funding expires at midnight",
-   2,
-   "MACRO",
-   "Thune set the vote for Friday evening; Congress on track to avoid a lapse (Yahoo News)",
-   "",
-   "Test vote 85 to 14; CNBC and The Hill say Scott lifted his hold; final passage not confirmed at 8:20pm"
-  ],
   [
    "2026-12-14",
    "All day",
    "Trump and Xi meet at the G20, Doral, Florida (through Tue)",
    3,
    "MACRO",
-   "Trade truce extension expected",
+   "Trump: \"We'll extend it\"; no terms or length given (AP)",
+   "",
+   ""
+  ],
+  [
+   "2026-12-14",
+   "Morning",
+   "House hearing on Fed Governor Cook's inquiry",
+   1,
+   "FED",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-14",
+   "Day",
+   "Fed: St. Louis Fed President Musalem on CNBC",
+   1,
+   "FED",
+   "",
    "",
    ""
   ],
@@ -818,7 +778,7 @@
    "Oracle Q2 FY2027 earnings",
    3,
    "EARN",
-   "EPS $1.56 (Unusual Whales); ±13.5% priced",
+   "EPS $1.89, revenue about $21.32B (TipRanks via QUE.com); $1.56 per Unusual Whales; about ±14% priced",
    "",
    ""
   ],
@@ -828,7 +788,7 @@
    "PPI (Nov)",
    3,
    "DATA",
-   "",
+   "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); flat per FactSet",
    "+0.3% m/m, 6.5% y/y",
    ""
   ],
@@ -840,6 +800,16 @@
    "DATA",
    "",
    "7.8",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "Day",
+   "Fed: Vice Chair for Supervision Bowman testifies to Senate Banking; Williams keynote in the afternoon",
+   2,
+   "FED",
+   "",
+   "",
    ""
   ],
   [
@@ -858,7 +828,7 @@
    "Retail sales (Nov)",
    3,
    "DATA",
-   "",
+   "Flat, control group +0.4% (Bloomberg via TheStreet)",
    "+0.2%",
    ""
   ],
@@ -868,7 +838,7 @@
    "Industrial production (Nov)",
    1,
    "DATA",
-   "",
+   "Flat (TheStreet)",
    "−0.4%",
    ""
   ],
@@ -898,8 +868,18 @@
    "Jobless claims, Philly Fed, housing starts",
    2,
    "DATA",
+   "Housing starts 1.26M (TheStreet)",
+   "Starts 1.31M; claims 193K; Philly Fed 6.3",
+   ""
+  ],
+  [
+   "2026-12-17",
+   "Day",
+   "BoE, ECB and BoJ decisions due Thu and Fri; all expected to hike",
+   2,
+   "MACRO",
+   "Hikes expected (CMC via QUE.com)",
    "",
-   "Philly Fed 6.3",
    ""
   ],
   [
@@ -908,7 +888,7 @@
    "Micron Q1 FY2027 earnings",
    3,
    "EARN",
-   "EPS $37.95 (Unusual Whales); ±11.6% priced",
+   "EPS $37.95 (Unusual Whales); ±11.6% priced Thursday",
    "",
    ""
   ],
@@ -929,12 +909,22 @@
    1,
    "DATA",
    "",
-   "51.5",
+   "55.7 preliminary (TheStreet)",
+   ""
+  ],
+  [
+   "2026-12-18",
+   "4:00pm",
+   "S&P 500 quarterly rebalance at the close",
+   1,
+   "MACRO",
+   "",
+   "",
    ""
   ]
  ],
  "priced": {
-  "asof": "Fri end of day options (Unusual Whales); January hike pricing (Yahoo Finance)",
+  "asof": "Fri end of day options (Unusual Whales); Fed odds and consensus from weekend previews (TheStreet, QUE.com)",
   "asofTs": "2026-12-11T16:15:00-05:00",
   "fed": [
    [
@@ -944,59 +934,72 @@
    ],
    [
     "Jan 27 FOMC",
-    "Pricing for a January hike moved from about 70% to about 75% after Waller (Yahoo Finance); CME FedWatch showed 73.5% at 11:49am (Quartz).",
+    "TheStreet puts January hike odds at 80%; Yahoo Finance said about 75% after Waller Friday; CME FedWatch showed 73.5% at 11:49am Friday (Quartz).",
+    "exp"
+   ],
+   [
+    "2027 path",
+    "Futures price two quarter point hikes in 2027, matching the Fed's projection (CNBC via QUE.com).",
     "exp"
    ],
    [
     "Treasuries",
-    "10 year 4.88% at the close, −4.6bp (Yahoo Finance); 4.93% Thursday.",
+    "10 year 4.88% Friday, −4.6bp (Yahoo Finance); 2 year 4.76% (TheStreet).",
     "conf"
    ]
   ],
   "data": [
    [
     "CPI (Nov)",
-    "Thu 8:30am",
+    "Thu Dec 10 8:30am",
     "−0.1% m/m, 3.7% y/y",
     "+0.4% m/m (Oct)",
     "−0.1% m/m, 3.7% y/y",
     "In line (Reuters)"
    ],
    [
-    "Core CPI (Nov)",
-    "Thu 8:30am",
-    "+0.2% to +0.3% m/m, 2.9% y/y",
-    "+0.3% m/m (Oct)",
-    "+0.2% m/m, 2.9% y/y",
-    "In line to a tenth soft"
+    "PPI (Nov)",
+    "Tue 8:30am",
+    "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); flat (FactSet via CNBC)",
+    "+0.3% m/m",
+    "",
+    "Due Tuesday; consensus sources differ"
    ],
    [
-    "Friday data",
-    "None",
+    "Retail sales (Nov)",
+    "Wed 8:30am",
+    "Flat, control +0.4% (TheStreet)",
+    "+0.2%",
     "",
+    "Due Wednesday"
+   ],
+   [
+    "Housing starts (Nov)",
+    "Thu 8:30am",
+    "1.26M (TheStreet)",
+    "1.31M",
     "",
-    "",
-    "No economic release today"
+    "Due Thursday"
    ]
   ],
   "earn": [
    [
-    "AVGO",
-    "Reported Wed after the close",
-    8.7,
-    "Closed 350.80, +8.7% vs Thursday's 322.66 (Unusual Whales); JBizNews: about +9% to near $351."
-   ],
-   [
     "ORCL",
     "Mon Dec 14 after the close",
-    13.5,
-    "EPS $1.56 consensus; ±13.5% priced Thursday (Unusual Whales). Closed 97.18, +0.4%."
+    14.0,
+    "About ±14% implied (CMC via QUE.com); ±13.5% Thursday (Unusual Whales). EPS consensus $1.89 (TipRanks) vs $1.56 (Unusual Whales). Closed 97.18; perp 98.85 Saturday."
    ],
    [
     "MU",
     "Thu Dec 17 after the close",
     11.6,
-    "EPS $37.95 consensus; ±11.6% priced Thursday (Unusual Whales). Closed 756.45, +6.6%."
+    "EPS $37.95 consensus; ±11.6% priced Thursday (Unusual Whales). Citi cut its target to $1,000 from $1,300, keeping buy (CNBC via QUE.com). Closed 756.45."
+   ],
+   [
+    "AVGO",
+    "Reported Wed after the close",
+    8.7,
+    "Closed 350.80, +8.7% Friday (Unusual Whales)."
    ]
   ],
   "other": [
@@ -1021,154 +1024,133 @@
     "conf"
    ],
    [
-    "Friday's realized move",
-    "Options priced ±1.14% for Friday at Thursday's close; the S&P closed +0.28% (Unusual Whales; JBizNews).",
-    "conf"
+    "Central banks",
+    "BoE, ECB and BoJ are all expected to raise rates Thursday and Friday (CMC via QUE.com).",
+    "exp"
    ]
   ]
  },
  "qa": [
   [
-   "What did markets do after the close?",
-   "The S&P perp rose from 7,060.7 at 4pm to 7,089.8 at 8:21pm (+0.41%), and the Nasdaq 100 perp 0.19% (Hyperliquid). Not established: no source gives a cause.",
-   "https://app.hyperliquid.xyz/"
+   "What happened over the weekend?",
+   "The Senate passed the stopgap 82 to 14 Friday night and the IRGC claims a supertanker hit mines south of Hormuz (FNN; Xinhua). The S&P perp is 7,103, +0.52% vs Friday's close, with no source giving a cause (Hyperliquid).",
+   "https://federalnewsnetwork.com/government%2Dshutdown/2026/12/senators%2Dare%2Don%2Dthe%2Dclock%2Das%2Dthey%2Dtry%2Dto%2Davert%2Da%2Dpossible%2Dgovernment%2Dshutdown%2D2/"
   ],
   [
-   "Why did stocks rise Friday?",
-   "JBizNews says chip stocks rebounded, lifting the Nasdaq more than 1%; Reuters and Kalkine say falling oil lifted risk appetite. The S&P 500 closed +0.28% at 7,066.17.",
-   "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
-  ],
-  [
-   "Why did the gain fade from midday?",
-   "Not established: no source states a cause. The S&P was near 7,105 (+0.8%) at 12:29pm (TheStreet) and closed at 7,066.17 on the 7,065 put wall.",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D11"
-  ],
-  [
-   "How bad was the week?",
-   "The S&P 500 fell 3.16%, the Dow 3.48% and the Nasdaq 2.48% vs Dec 4 closes (JBizNews). SPY fell 3.12% and SMH 3.11% on the week (Unusual Whales).",
-   "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
-  ],
-  [
-   "What did Waller say?",
-   "He said the Fed's projections show two or three further hikes in 2027 and core inflation is not making much progress. Yahoo Finance says January hike pricing moved from about 70% to about 75%.",
-   "https://stocknow.ai/en/breaking%2Dnews/gjwzj4wn6odju10u7cz4hjhq/fed%2Ds%2Dwaller%2Dvoter%2Dasked%2Dwhy%2Dhe%2Dsupported%2Da%2D25bps%2Drate%2Dhike%2Dsays%2Dsep%2Dshows%2Dfed%2Dn"
-  ],
-  [
-   "How did chips close?",
-   "The PHLX semiconductor index rose 4.24% to 9,167.84 and Broadcom about 9% (JBizNews). Micron closed +6.6%, AMD +3.2%, NVDA +1.5% (Unusual Whales).",
-   "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
-  ],
-  [
-   "Is breadth confirming?",
-   "No: RSP −0.18%, IWM −0.35% and the Dow −0.31% vs SPY +0.27% (Unusual Whales; JBizNews). Five of 11 sector ETFs fell, led by energy −4.8%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "Why did oil fall?",
-   "Yahoo Finance says oil fell to a four month low as the House voted to curb the Iran war and Netanyahu was ousted. WTI January closed at $77.13, −5.84%.",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
-  ],
-  [
-   "Will the government shut down tonight?",
-   "The Senate cleared the stopgap 85 to 14 on a procedural vote (NPR via WUNC), and CNBC and The Hill report Sen. Rick Scott lifted his hold. No page read confirms final passage or a signature at 8:20pm; USA Today said a Saturday vote would end a very brief lapse.",
-   "https://www.centraloregondaily.com/news/politics/senate%2Dpoised%2Dto%2Davert%2Dshutdown%2Dafter%2Dspending%2Dbill%2Dovercomes%2Dkey%2Dhurdle/article_9347d53c%2D7f0f%2D5a2c%2Da070%2D039d9f8ab899.html"
-  ],
-  [
-   "What do options price for Monday?",
-   "SPXW prices ±1.02% through Monday, about 6,994 to 7,138, and ±2.10% to next Friday (Unusual Whales). Friday's close sits on the 7,065 put wall under both gamma flips.",
-   "https://unusualwhales.com/"
+   "Is the shutdown off?",
+   "The Senate passed the House stopgap Friday night, funding most agencies through March 19, and Trump is expected to sign (The Hill). No page read confirms the signature or reports a lapse.",
+   "https://thehill.com/homenews/senate/6272839%2Dsenate%2Dapproves%2Dstopgap%2Dfunding/amp/"
   ],
   [
    "Any bank failures?",
-   "None new. FDIC failures data read at 8:13pm shows United Fidelity Bank, closed Nov 27, as the latest; news searches found no Friday closing.",
-   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
+   "None new. The FDIC failed bank list read at 9:21am Saturday shows United Fidelity Bank, closed Nov 27, as the latest.",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
+  ],
+  [
+   "What happened in the Strait of Hormuz?",
+   "The IRGC says a supertanker with over 2 million barrels hit mines and caught fire Friday night on a route south of the strait; no independent source confirms it (Xinhua). Iran also set a 24 month ban from Jan 1 on ships that call at Israeli ports (HNGN).",
+   "https://english.news.cn/20261212/22c6cdeaadb84887a3eb07b8c7025135/c.html"
+  ],
+  [
+   "Why are regional banks falling?",
+   "Not established: no source read states a cause. KRE fell 10 straight sessions to 62.54, −11.1% since Nov 27 (Unusual Whales).",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "What do options price for Monday?",
+   "SPXW prices ±1.02% through Monday, about 6,994 to 7,138, and ±2.10% to Friday (Unusual Whales, Friday end of day). The perp at 7,103 sits over the 7,089 and 7,093 gamma flips.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "What are the Fed odds?",
+   "TheStreet puts January hike odds at 80% after Waller backed about another half point early in 2027. Futures price two quarter point hikes in 2027 (CNBC via QUE.com).",
+   "https://pro.thestreet.com/market%2Dcommentary/a%2Dtech%2Dbounce%2Dand%2Dan%2Doil%2Dplunge%2Dstabilize%2Dindexes%2Dbut%2Dcant%2Drescue%2Da%2Drough%2Dweek%2Dfor%2Dstocks"
+  ],
+  [
+   "What is Oracle expected to report?",
+   "TipRanks consensus is EPS $1.89 and revenue about $21.32B, with options implying about ±14% (QUE.com). Morningstar says the financing plan and capacity ramp are the focus.",
+   "https://www.morningstar.com/stocks/what%2Dwatch%2Doracle%2Dearnings%2Damid%2Dai%2Dfinancing%2Dworries"
+  ],
+  [
+   "Will Trump and Xi extend the truce?",
+   "Trump said \"We'll extend it, yeah, and we'll do better\" but gave no length or terms; the truce expires Jan 10 (AP via Korea Times). They meet at the G20 in Doral Monday and Tuesday.",
+   "https://www.koreatimes.co.kr/world/20261211/trump%2Dsays%2Dus%2Dchina%2Dwill%2Dextend%2Dtrade%2Dtruce%2Dahead%2Dof%2Dxi%2Dmeeting"
+  ],
+  [
+   "What is on the calendar this week?",
+   "PPI Tuesday, retail sales Wednesday, housing starts and Micron Thursday, and Friday's quarterly expiration with the S&P rebalance (TheStreet). The BoE, ECB and BoJ are expected to hike Thursday and Friday (CMC via QUE.com).",
+   "https://pro.thestreet.com/market%2Dcommentary/a%2Dtech%2Dbounce%2Dand%2Dan%2Doil%2Dplunge%2Dstabilize%2Dindexes%2Dbut%2Dcant%2Drescue%2Da%2Drough%2Dweek%2Dfor%2Dstocks"
   ]
  ],
  "stories": [
   {
-   "t": "4:00pm",
-   "h": "Chip index +4.24% carries the S&P",
-   "what": "The PHLX semiconductor index closed at 9,167.84, +4.24%, Broadcom about +9% (JBizNews); Micron +6.6%, ASML +5.3%, AMAT +4.4% (Unusual Whales).",
-   "why": "Chips led Thursday's 2.91% drop; they recovered most of it while the rest of the market did not.",
-   "assets": "SMH, SOXX, AVGO, MU, NVDA",
+   "t": "8:58pm",
+   "h": "Senate passes stopgap to March 19",
+   "what": "The Senate voted 82 to 14 Friday night to adopt the House stopgap, funding most agencies through March 19 with full year money for veterans, military construction and the legislative branch (FNN, The Hill).",
+   "why": "Removes the funding lapse risk the past week's briefs flagged.",
+   "assets": "SPX, Treasuries",
    "impl": "bull",
    "material": false,
-   "changes": "Chips rebound, but SMH still fell 3.11% on the week.",
-   "read": "JBizNews and Unusual Whales read.",
-   "reacted": "SMH 427.08, +3.29%; SMH perp +2.49% since the open (Hyperliquid).",
+   "changes": "Removes a weekend risk; does not change the Fed path.",
+   "read": "The Hill, FNN (AP) and dpa via Yahoo read.",
+   "reacted": "S&P perp 7,090.7 at 8:21pm Friday to 7,102.7 Saturday (Hyperliquid); the rise began before the vote was reported and no source links them.",
    "known": "new",
-   "confirm": "Chip index holding over 9,000 Monday.",
-   "invalid": "SMH back under Thursday's 413.49.",
-   "src": "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
+   "confirm": "A reported signature and no lapse.",
+   "invalid": "A reported lapse or veto.",
+   "src": "https://thehill.com/homenews/senate/6272839%2Dsenate%2Dapproves%2Dstopgap%2Dfunding/amp/"
   },
   {
-   "t": "12:29pm",
-   "h": "Midday gain fades into the close",
-   "what": "The S&P was near 7,105 (+0.8%) at 12:29pm with nine of 11 sectors up (TheStreet), and closed at 7,066.17, +0.28% (JBizNews).",
-   "why": "The close sits on the 7,065 put wall and under the 7,089 and 7,093 gamma flips (Unusual Whales).",
-   "assets": "SPX, NDX, RSP, IWM",
-   "impl": "bear",
-   "material": false,
-   "changes": "Leaves Monday's setup below the gamma flips.",
-   "read": "TheStreet and JBizNews read.",
-   "reacted": "SPY 711.43 high at 11:30am to 705.37 close (Unusual Whales). No source gives a cause.",
-   "known": "new",
-   "confirm": "A Monday close under 7,046.57.",
-   "invalid": "A Monday close over 7,093.",
-   "src": "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D11"
-  },
-  {
-   "t": "2:11pm",
-   "h": "Waller: two or three hikes in 2027",
-   "what": "Waller said the projections show the Fed needs two or three further hikes in 2027, 25bp in December and January would equal 50bp in December, and core inflation is not making much progress (Newsquawk via StockNow).",
-   "why": "It backs the hike path priced for January (FedWatch 73.5% before he spoke).",
-   "assets": "Fed funds futures, Treasuries, SPX",
-   "impl": "bear",
-   "material": false,
-   "changes": "Confirms the hawkish outlook already priced.",
-   "read": "StockNow read.",
-   "reacted": "Yahoo Finance says January hike pricing moved from about 70% to about 75%; the S&P closed +0.28%.",
-   "known": "known",
-   "confirm": "FedWatch January odds over 80%.",
-   "invalid": "FedWatch January odds under 60%.",
-   "src": "https://stocknow.ai/en/breaking%2Dnews/gjwzj4wn6odju10u7cz4hjhq/fed%2Ds%2Dwaller%2Dvoter%2Dasked%2Dwhy%2Dhe%2Dsupported%2Da%2D25bps%2Drate%2Dhike%2Dsays%2Dsep%2Dshows%2Dfed%2Dn"
-  },
-  {
-   "t": "1:18pm",
-   "h": "Oil under $85 Brent",
-   "what": "Brent fell to about $83 and WTI 5.84% to $77.13, the lowest since August (Yahoo Finance); Yahoo ties it to the House vote to curb the Iran war and Netanyahu's ouster.",
-   "why": "Lower oil eases the inflation pressure behind the Fed's hikes.",
+   "t": "5:50am",
+   "h": "Iran claims supertanker mine strike",
+   "what": "The IRGC navy says a supertanker carrying over 2 million barrels hit naval mines and caught fire Friday night on a route south of the Strait of Hormuz (Xinhua). Iran will bar ships calling at Israeli ports from Jan 1 for 24 months (HNGN).",
+   "why": "Yahoo Finance tied oil's 5.84% Friday drop to the House vote to curb the Iran war and Netanyahu's ouster; a confirmed disruption would cut against that.",
    "assets": "Brent, WTI, XLE, airlines, Treasuries",
-   "impl": "mixed",
-   "material": true,
-   "changes": "Still the cited driver of the rebound; it has not stopped the afternoon fade.",
-   "read": "Yahoo Finance read.",
-   "reacted": "WTI January $77.13, −5.84% at the close (Yahoo Finance); XLE −4.81% (Unusual Whales).",
-   "known": "known",
-   "confirm": "WTI holding under $78.",
-   "invalid": "New Strait of Hormuz disruption.",
-   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dfriday%2Ddecember%2D11%2Ddow%2Dsp%2D500%2Dnasdaq%2D091820304.html"
+   "impl": "bear",
+   "material": false,
+   "changes": "Unconfirmed; it matters if UKMTO or a shipowner confirms and oil reverses.",
+   "read": "Xinhua, HNGN and Iran International read.",
+   "reacted": "WTI perp 76.48 (+0.15%) and Brent perp 83.03 (+0.17%) vs Friday 4pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Independent confirmation and oil futures up at Sunday's 6pm open.",
+   "invalid": "No confirmation and oil flat Sunday evening.",
+   "src": "https://english.news.cn/20261212/22c6cdeaadb84887a3eb07b8c7025135/c.html"
   },
   {
-   "t": "Fri pm",
-   "h": "Scott lifts hold; final vote unconfirmed",
-   "what": "CNBC: Sen. Scott relents on his daylight saving push, paving the way for the funding deal; The Hill: Scott lifts objection. The 85 to 14 procedural vote is the last tally found (Axios).",
-   "why": "Final passage ends the lapse risk; USA Today said a Saturday vote would end a very brief lapse.",
-   "assets": "SPX, Treasuries",
+   "t": "4:00pm",
+   "h": "Regional banks down 10 straight sessions",
+   "what": "KRE closed 62.54 Friday, −1.90%, its 10th straight decline and −11.1% from 70.35 on Nov 27, the day United Fidelity was closed (Unusual Whales). The FDIC list at 9:21am Saturday shows no new failure.",
+   "why": "Banks and credit are the channel the brief watches after the largest failure in two years.",
+   "assets": "KRE, regional banks, credit spreads",
+   "impl": "bear",
+   "material": false,
+   "changes": "A watch item; no new failure or regulator action found.",
+   "read": "FDIC failed bank list and Unusual Whales read.",
+   "reacted": "KRE −1.90% Friday while the S&P rose 0.28% (Unusual Whales; JBizNews). No source gives a cause.",
+   "known": "new",
+   "confirm": "An 11th down day Monday or a Friday evening closure.",
+   "invalid": "KRE back over 65.15, its Dec 9 close.",
+   "src": "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
+  },
+  {
+   "t": "Fri 7:33pm",
+   "h": "Oracle tests AI financing Monday",
+   "what": "Oracle reports Monday after the close; TipRanks consensus EPS $1.89 and revenue about $21.32B (+32%), capex seen at $21.5B (+78.6%) per CMC, and options imply about ±14% (QUE.com). Morningstar says Oracle needs $20B, half debt and half equity, to finish the buildout.",
+   "why": "Oracle is about 60% below its highs (CNBC via QUE.com) and a test of AI spending after Nscale's paused data center.",
+   "assets": "ORCL, NVDA, AMD, AVGO, CRWV, SMH",
    "impl": "mixed",
    "material": false,
-   "changes": "Lowers the shutdown risk; final passage not confirmed at 8:20pm.",
-   "read": "CNBC and The Hill headlines; USA Today via Central Oregon Daily and Axios read.",
-   "reacted": "S&P perp +0.41% since 4pm; no source links it to the vote.",
-   "known": "new",
-   "confirm": "A Senate passage vote and a signature.",
-   "invalid": "A lapse beyond the weekend.",
-   "src": "https://www.cnbc.com/2026/12/11/government%2Dshutdown%2Dsenate.html"
+   "changes": "No change yet; the report sets the AI tone into Micron Thursday.",
+   "read": "QUE.com and Morningstar read.",
+   "reacted": "ORCL perp 98.85, +1.73% vs Friday 4pm (Hyperliquid).",
+   "known": "known",
+   "confirm": "Capacity and financing on plan, the stock holding the implied range.",
+   "invalid": "A financing or demand warning.",
+   "src": "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
   }
  ],
  "semis": {
-  "asof": "Fri close",
-  "asofTs": "2026-12-11T16:00:00-05:00",
+  "asof": "Sat 9:23am",
+  "asofTs": "2026-12-12T09:23:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1189,6 +1171,21 @@
   "notes": [
    [
     "DEMAND",
+    "Weekend perps vs Friday 4pm: MU +1.60%, AVGO +1.09%, SMH +1.07%, AMD +0.93%, NVDA +0.40% (Hyperliquid). No source gives a cause.",
+    "https://app.hyperliquid.xyz/"
+   ],
+   [
+    "PRICING",
+    "Citi cut its Micron target to $1,000 from $1,300 and kept a buy, arguing contract pricing protects earnings as DRAM and NAND spot prices weaken (CNBC via QUE.com).",
+    "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
+   ],
+   [
+    "EXPORT",
+    "Under the US China truce the US agreed to pull back chip technology export curbs; draft 2027 defense bill language would tighten chipmaking equipment curbs and Beijing threatened countermeasures. Trump said \"We'll extend it\" before the G20 (AP via Korea Times).",
+    "https://www.koreatimes.co.kr/world/20261211/trump%2Dsays%2Dus%2Dchina%2Dwill%2Dextend%2Dtrade%2Dtruce%2Dahead%2Dof%2Dxi%2Dmeeting"
+   ],
+   [
+    "DEMAND",
     "Chip index closed 9,167.84, +4.24% (JBizNews); AVGO 350.80 +8.7%, MU 756.45 +6.6%, ASML +5.3%, AMAT +4.4%, AMD +3.2%, NVDA +1.5%; SMH 427.08, +3.29% (Unusual Whales).",
     "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
    ],
@@ -1196,11 +1193,6 @@
     "EARNINGS",
     "Broadcom quarterly revenue $35.4B, up 97% from a year earlier; shares about +9% Friday (JBizNews).",
     "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
-   ],
-   [
-    "PRICING",
-    "Micron climbed after shipping a new chip suited to AI powered automobiles (Motley Fool, 11:34am); MU perp +6.3% at 3:17pm.",
-    "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/11/stock%2Dmarket%2Dmidday%2Ddec%2D11%2Dtech%2Dshares%2Drebound%2Dslightly%2Dmicron%2Dclimbs/"
    ],
    [
     "CAPEX",
@@ -1216,69 +1208,69 @@
     "KOREA",
     "Kospi −5.4% to 5,064.32 (AP); SK hynix −8.1%, Samsung −5.6% (The Brief). SKHX perp −0.7% vs Thursday 4pm.",
     "https://www.thebrief.news/en/standard/article/52691/oil%2Dprices%2Dfall%2Dto%2Dlowest%2Dsince%2Daugust%2Don%2Dhopes%2Dof%2Deasing%2Diran%2Dconflict"
-   ],
-   [
-    "TAIWAN",
-    "Taiex −5.3% (AP); TSM perp +1.7% vs Thursday's close.",
-    "https://www.ksat.com/business/2026/12/11/asian%2Dshares%2Dsink%2Dafter%2Dinflation%2Dreport%2Dsends%2Dus%2Dstocks%2Dtumbling/"
    ]
   ]
  },
  "forecast": {
-  "dir": "down",
+  "dir": "up",
   "date": "2026-12-14",
   "ref": 7066.17,
   "regime": "",
-  "basis": "Friday closed on the 7,065 put wall and under both gamma flips (7,089 vol, 7,093 OI) after fading from 7,105, with breadth negative and January hike pricing near 75%. A Monday close above 7,066.17 makes it wrong."
+  "basis": "The S&P perp is 7,103 Saturday, over the 7,089 and 7,093 gamma flips, and the stopgap passed; a Monday close under 7,066.17 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-11T20:21:00-05:00",
-  "happened": "Since the 4pm close the S&P perp rose from 7,060.7 to 7,089.8 at 8:21pm (+0.41%), the Nasdaq 100 perp +0.19%, the Micron perp +0.91% and Oracle +1.10% (Hyperliquid). The S&P 500 closed at 7,066.17, +0.28% (JBizNews).",
-  "cause": "Not established: no source explains the after hours move.",
+  "asofTs": "2026-12-12T09:23:00-05:00",
+  "happened": "Markets are closed. Since Friday 4pm the S&P perp is 7,102.7 at 9:23am Saturday (+0.59% vs its 4pm level, +0.52% vs the 7,066.17 cash close), the Nasdaq 100 perp +0.46%, Micron +1.60%, Oracle +1.73%, SMH +1.07%, the WTI perp +0.15% and bitcoin +3.38% to 48,072 (Hyperliquid).",
+  "cause": "Not established: no source explains the weekend perp moves.",
   "causeSrc": "",
-  "since": "New: CNBC and The Hill report Scott lifted his hold on the stopgap; final passage not confirmed. Confirmed: no new bank failure (FDIC 8:13pm vs 4:14pm). Changed: the S&P perp moved from 7,061 at 4pm to 7,090, near the 7,089 and 7,093 gamma flips named in the close brief, against the down call for Monday. No data or earnings released since the 4:20pm brief.",
+  "since": "New since the Fri 8:22pm brief: the Senate passed the stopgap 82 to 14 Friday night, funding most agencies to March 19 (The Hill, FNN); the IRGC says a supertanker hit mines south of Hormuz Friday night (Xinhua), unconfirmed; Iran's 24 month Hormuz ban on ships calling at Israeli ports from Jan 1 (HNGN); TheStreet puts January hike odds at 80%. Confirmed: no new bank failure on the FDIC list at 9:21am. Changed: the S&P perp rose from 7,090 to 7,103, above the 7,089 and 7,093 gamma flips, against Friday's down call, so the forecast now points up. No data or earnings were released.",
   "expected": [],
   "affected": [
    [
-    "Micron and chips",
+    "Chips",
     "up",
-    "Perps vs 4pm: MU +0.91%, NVDA +0.52%, SMH +0.35% (Hyperliquid)."
+    "Perps vs Fri 4pm: MU +1.60%, AVGO +1.09%, SMH +1.07%, AMD +0.93%, NVDA +0.40% (Hyperliquid)."
    ],
    [
     "Oracle",
     "up",
-    "Perp 98.24, +1.10% vs 4pm ahead of Monday's report (Hyperliquid)."
+    "Perp 98.85, +1.73% vs 4pm before Monday's report; options imply about ±14% (CMC via QUE.com)."
    ],
    [
-    "S&P 500",
-    "up",
-    "Perp 7,089.8, +0.41% vs 4pm (Hyperliquid); no cause stated."
+    "Regional banks",
+    "down",
+    "KRE closed 62.54 Friday, a 10th straight daily drop and −11.1% from 70.35 on Nov 27 (Unusual Whales); no new failure on the FDIC list."
    ],
    [
     "Oil",
     "mixed",
-    "WTI perp 76.42, flat vs 4pm after a 5.84% futures drop Friday (Hyperliquid; Yahoo Finance)."
+    "WTI perp 76.48 (+0.15%) and Brent perp 83.03 (+0.17%) vs 4pm after Iran's tanker mine claim (Hyperliquid; Xinhua)."
+   ],
+   [
+    "Crypto",
+    "up",
+    "Bitcoin perp 48,072, +3.38% vs Friday 4pm (Hyperliquid); no cause stated."
    ]
   ],
-  "priced": "SPXW prices ±1.02% through Monday and ±2.10% to next Friday; Dec 18 SPX monthly ±1.99% (Unusual Whales, end of day). January hike pricing about 75% after Waller (Yahoo Finance).",
+  "priced": "SPXW prices ±1.02% through Monday and ±2.10% to Dec 18; the Dec 18 SPX monthly ±1.99% (Unusual Whales, Friday end of day). TheStreet puts January hike odds at 80%; Yahoo Finance said about 75% Friday afternoon.",
   "catalysts": [
    [
-    "Fri night or Sat",
-    "Senate final vote on the stopgap",
-    "Final passage ends the funding lapse risk; Scott lifted his hold (CNBC)."
+    "Mon after close",
+    "Oracle Q2 FY27 earnings",
+    "Tests AI financing; about ±14% priced (CMC via QUE.com)."
    ],
    [
     "Mon and Tue",
-    "Trump Xi G20 meeting; Oracle earnings Monday after the close",
-    "The truce covers chip export rules; Oracle tests AI spending (±13.5% priced Thursday)."
+    "Trump and Xi at the G20, Doral",
+    "The truce expires Jan 10; Trump said \"We'll extend it\" with no terms given (AP via Korea Times)."
    ],
    [
     "Tue 8:30am",
     "PPI (Nov)",
-    "Producer prices after an in line CPI and a 25bp hike; prior 6.5% y/y."
+    "Bloomberg consensus −0.2% m/m, core +0.2% (TheStreet); prior +0.3%."
    ]
   ],
-  "invalid": "A Monday close over 7,093 (the OI gamma flip) invalidates the down call; under 7,046.57 confirms it. The perp at 7,090 is testing that line."
+  "invalid": "A Monday close under Friday's 7,066.17 invalidates the up call; under 7,046.57 and the 7,000 OI magnet comes into play. A confirmed Hormuz disruption that lifts oil would challenge it."
  },
  "gaps": [],
  "internals": [

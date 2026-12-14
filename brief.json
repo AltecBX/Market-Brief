@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-13T09:17:00-05:00",
- "updatedLabel": "Sun 9:17am ET",
- "next": "Sun 8:12pm",
- "kicker": "WEEKEND BRIEF · SUN DEC 13 · MARKETS CLOSED · TRUMP SIGNS STOPGAP · NO NEW BANK FAILURE · IRAN CLAIMS 3 MORE TANKER MINE STRIKES · S&P PERP 7,102",
- "headline": "Trump signed the stopgap and FDIC data shows no new bank failure; the S&P perp holds 7,102, +0.50% vs Friday's close, as Iran claims three more tankers hit Hormuz mines.",
- "lede": "Trump signed the bill funding most agencies through March 19, saying \"There'll be no shutdown\" (Quartz, citing AP). The IRGC says three tankers hit mines and caught fire in Hormuz since Saturday evening, with no independent confirmation (Press TV, NewsCord); the WTI perp is 76.52, +0.21% vs Friday 4pm, and the S&P perp 7,101.6 at 9:15am, above Friday's 7,089 and 7,093 gamma flips (Hyperliquid, Unusual Whales).",
+ "updated": "2026-12-13T20:24:00-05:00",
+ "updatedLabel": "Sun 8:24pm ET",
+ "next": "Mon 7:12am",
+ "kicker": "SUNDAY EVENING BRIEF · SUN DEC 13 · FUTURES REOPEN HIGHER · CENTCOM CALLS IRAN MINE CLAIMS FALSE · KOSPI OPENS +1.95% · TANKAN 27 · S&P PERP 7,111",
+ "headline": "Futures reopened higher and Asia followed: the S&P perp is 7,111, +0.64% vs Friday's close, as CENTCOM called Iran's five tanker mine claim false.",
+ "lede": "S&P 500 futures were +0.45% and Nasdaq 100 futures +0.54% at 7:26pm after last week's 3.2% S&P drop (Investing.com); the Kospi opened +1.95% and the Nikkei +0.96% after a Tankan beat (Seoul Economic Daily; TradingKey; FXStreet). CENTCOM said \"This is FALSE\" of the IRGC's claim that five tankers hit mines (Middle East Eye); the WTI perp is +0.72% vs Friday 4pm (Hyperliquid).",
  "pills": [
   [
    "g",
-   "Stopgap signed · funded to Mar 19"
+   "Futures reopen higher · S&P perp 7,111"
+  ],
+  [
+   "g",
+   "CENTCOM: Iran mine claims false"
+  ],
+  [
+   "g",
+   "Kospi opens +1.95% · Tankan 27 vs 26"
   ],
   [
    "b",
-   "FDIC data 9:14am: no new failure"
-  ],
-  [
-   "g",
-   "S&P perp 7,102 · +0.50% vs Fri close"
-  ],
-  [
-   "r",
-   "IRGC claims 3 more tanker mine strikes"
+   "FDIC data 8:18pm: no new failure"
   ],
   [
    "a",
-   "Trump hosts Xi Tue night at Doral"
+   "Oracle Mon after close · about ±14% priced"
   ],
   [
    "g",
-   "MU perp +1.9% · ORCL +2.0%"
+   "MU perp +2.4% · SNDK +2.1%"
   ]
  ],
  "drivers": [
   [
    "g",
-   "SHUTDOWN AVERTED",
-   "Trump signed the stopgap Saturday; most agencies are funded through March 19, with twelve months of money for veterans, military construction and the legislative branch (Quartz, citing AP)."
+   "FUTURES AND ASIA UP",
+   "S&P futures +0.45% and Nasdaq 100 futures +0.54% at 7:26pm (Investing.com); Kospi +1.95% and Nikkei +0.96% at the open (Seoul Economic Daily; TradingKey)."
   ],
   [
-   "r",
-   "HORMUZ RISK",
-   "The IRGC claims a supertanker hit a mine Friday night and three more tankers since Saturday evening despite US air escorts (Dawn; Press TV). No independent confirmation; oil perps are flat (Hyperliquid)."
+   "a",
+   "HORMUZ CLAIMS",
+   "The IRGC says five tankers hit mines Sunday; CENTCOM calls it false and says the lanes are clear (Middle East Eye). No independent confirmation; oil perps +0.7% to +0.8% vs Friday 4pm (Hyperliquid)."
   ],
   [
    "a",
    "FED HIKE PATH",
-   "CME FedWatch showed 80.4% odds of a January hike (Stocktwits); Waller backed about another half point of hikes early in 2027 (TheStreet)."
+   "CME FedWatch showed 80.4% odds of a January hike (Stocktwits); the Fed raised to 4.00% to 4.25% on Dec 9 and Waller signaled another hike could follow in January (BeInCrypto via Yahoo Finance)."
   ],
   [
    "a",
@@ -55,70 +55,70 @@
  ],
  "picks": [
   [
-   "9:15am",
+   "8:20pm",
    "FUT",
    "up",
-   "Perps vs Friday 4pm: S&P 7,101.6 (+0.58%; +0.50% vs the 7,066.17 cash close), Nasdaq 100 +0.48%, MU +1.91%, SNDK +1.90%, ORCL +2.02%, SMH +1.31%, NVDA +0.40% (Hyperliquid). Little changed from 7,102.7 Saturday. No source gives a cause. CME futures reopen at 6:00pm. New."
+   "Perps vs Friday 4pm: S&P 7,111.05 (+0.71%; +0.64% vs the 7,066.17 cash close), Nasdaq 100 +0.63%, MU +2.36%, SNDK +2.11%, ORCL +2.20%, AMD +1.44%, SMH +1.17%, NVDA +0.96% (Hyperliquid). Up from 7,101.6 at 9:15am. No source gives a cause. New."
   ],
   [
-   "9:15am",
-   "FUT",
-   "up",
-   "Bitcoin perp 47,858, +2.92% vs Friday 4pm but below 48,072 Saturday; ETH +3.23% (Hyperliquid). No source gives a cause. New."
-  ],
-  [
-   "9:14am",
+   "8:18pm",
    "BANKS",
    "",
-   "FDIC failed bank data read at 9:14am Sunday: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, acquired by First Citizens; no Friday closing. Known."
+   "FDIC failure data read at 8:18pm: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets; no closing since. Known."
   ],
   [
-   "6:09am",
+   "8:13pm",
+   "FUT",
+   "up",
+   "BeInCrypto via Yahoo Finance: futures rose as much as 0.4% Sunday night, Dow futures +181 points; Oracle's report Monday tests faith in debt funded AI spending. New."
+  ],
+  [
+   "7:26pm",
+   "FUT",
+   "up",
+   "S&P 500 futures +0.45% and Nasdaq 100 futures +0.54% after last week's losses of 3.2% for the S&P, 2.5% for the Nasdaq and 3.5% for the Dow (Investing.com). New."
+  ],
+  [
+   "7:05pm",
+   "ASIA",
+   "up",
+   "Kospi opened 5,163.16, +1.95% (Seoul Economic Daily); Nikkei opened 58,118.90, +0.96%, then +2.15%; SK Hynix +3.00%, Samsung +1.53%, SoftBank +9.95%. TradingKey cites a chip rebound after US chip markets stabilized. New."
+  ],
+  [
+   "6:52pm",
+   "ASIA",
+   "up",
+   "BoJ Tankan: large manufacturers 27 vs 26 expected and 24 prior; large non manufacturers 36 vs 35 (FXStreet). New."
+  ],
+  [
+   "3:25pm",
+   "OIL",
+   "up",
+   "CENTCOM on the IRGC claim that five tankers hit mines: \"This is FALSE\"; routes \"remain clear today\" (Middle East Eye). The Joint Maritime Information Center calls the claims unconfirmed (Unbiased Headlines). WTI perp +0.72% vs Friday 4pm (Hyperliquid). New."
+  ],
+  [
+   "2:45pm",
    "OIL",
    "dn",
-   "Press TV: the IRGC navy says three tankers on \"unauthorized routes\" hit mines and caught fire since Saturday evening, one in the eastern strait and two north of Ghanam Island, despite US air escorts. No ship names and no independent confirmation (NewsCord). WTI perp +0.21% vs Friday 4pm (Hyperliquid). New."
+   "The IRGC raised its count to five tankers in two statements Sunday, adding one north of Qeshm Island and one in the eastern strait; no ships or flags named (MLQ, citing Reuters). Update to the morning report."
   ],
   [
    "4:38am",
    "FED",
    "dn",
-   "Stocktwits: CME FedWatch showed 80.4% odds of a quarter point January hike; Musalem speaks Monday and Bowman testifies to Senate Banking Tuesday. Odds known, schedule new."
-  ],
-  [
-   "Sat 6:40pm",
-   "OIL",
-   "dn",
-   "Dawn, citing IRGC statements on IRIB and Press TV: Friday night's supertanker blast wrecked its engine room and the crew abandoned it; TRT says it sank. No independent confirmation. Update to Saturday's report."
+   "Stocktwits: CME FedWatch showed 80.4% odds of a quarter point January hike; Musalem speaks Monday and Bowman testifies to Senate Banking Tuesday. Known."
   ],
   [
    "Sat 1:44pm",
    "MACRO",
    "up",
-   "Trump signed the stopgap funding most agencies through March 19: \"There'll be no shutdown\" (Quartz, citing AP). Confirms Friday's Senate vote. New."
+   "Trump signed the stopgap funding most agencies through March 19: \"There'll be no shutdown\" (Quartz, citing AP). Known."
   ],
   [
    "Sat 12:22pm",
    "MACRO",
    "",
-   "A White House official told Reuters Trump will host Xi for dinner Tuesday night at Doral to close the G20; extending the truce that expires Jan 10 is on the agenda, with Nvidia chip limits a point of tension (Chip Dispatch). New."
-  ],
-  [
-   "Sat 6:07am",
-   "OIL",
-   "dn",
-   "HNGN: Iran will bar ships that call at Israeli ports from passing Hormuz for 24 months from Jan 1 2027. Known."
-  ],
-  [
-   "Sat 5:50am",
-   "OIL",
-   "dn",
-   "IRGC navy says a supertanker carrying over 2 million barrels hit mines and caught fire Friday night south of the Strait of Hormuz (Xinhua). Known."
-  ],
-  [
-   "Fri 8:58pm",
-   "MACRO",
-   "up",
-   "The Senate passed the House stopgap 82 to 14 (The Hill, FNN). Known."
+   "A White House official told Reuters Trump will host Xi for dinner Tuesday night at Doral to close the G20; extending the truce that expires Jan 10 is on the agenda, with Nvidia chip limits a point of tension (Chip Dispatch). Known."
   ],
   [
    "Fri 4:00pm",
@@ -129,16 +129,16 @@
  ],
  "planTitle": "INTO MONDAY",
  "means": [
-  "The S&P closed at <b>7,066.17</b>; the perp is <b>7,102</b> Sunday, over the <b>7,089</b> vol and <b>7,093</b> OI gamma flips and near the <b>7,100</b> call wall.",
+  "The S&P closed at <b>7,066.17</b>; the perp is <b>7,111</b> Sunday evening, over the <b>7,089</b> vol and <b>7,093</b> OI gamma flips and the <b>7,100</b> call wall.",
   "Options price <b>±1.02%</b> through Monday, about <b>6,994</b> to <b>7,138</b>, and <b>±1.38%</b> through Tuesday's PPI.",
-  "The stopgap is <b>signed</b> and FDIC data shows <b>no new failure</b>; unconfirmed Hormuz claims and regional banks are the open risks. Oil at the <b>6pm</b> reopen is the first test.",
+  "CENTCOM calls Iran's mine claims <b>false</b> and FDIC data shows <b>no new failure</b>; Asia opened <b>higher</b> on chips.",
   "Monday: G20 opens, Oracle after the close; Tuesday: PPI and the Trump Xi dinner; Wednesday retail sales; Thursday Micron and the BoE and ECB."
  ],
  "calTitle": "WEEKEND AND NEXT WEEK · ET",
  "calendar": [
   [
-   "Sun 6:00pm",
-   "CME futures reopen; Japan Tankan at 6:50pm (TheStreet)"
+   "Sun 6:50pm",
+   "Japan Tankan: large manufacturers 27 vs 26 expected, prior 24 (FXStreet)"
   ],
   [
    "Mon",
@@ -169,7 +169,7 @@
    "Quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps vs 4:00pm Friday at 9:15am Sunday; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX and implied moves are Unusual Whales end of day readings from Friday at 4:15pm; skew from SPX chains with a last trade at 5:45pm Friday. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; Friday VIX closed 23.51 (Yahoo Finance). WTI in text is front month futures; the tiles are perps. FDIC failed bank data read at 9:14am Sunday.",
+ "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps vs 4:00pm Friday at 8:20pm Sunday; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX and implied moves are Unusual Whales end of day readings from Friday at 4:15pm; skew from SPX chains with a last trade at 5:45pm Friday. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; Friday VIX closed 23.51 (Yahoo Finance). WTI in text is front month futures; the tiles are perps. FDIC failure data read at 8:18pm Sunday.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-11T16:00:00-05:00",
@@ -395,8 +395,8 @@
     1
    ]
   ],
-  "bullText": "The perp is 7,102, over the 7,089 and 7,093 gamma flips; a Monday hold there puts Friday's 7,105 midday high and the 7,138 top of the implied range next.",
-  "rangeText": "Friday closed at 7,066.17 on the 7,065 put wall; the perp is 7,102 Sunday. Options price ±1.02% through Monday, about 6,994 to 7,138.",
+  "bullText": "The perp is 7,111, over the 7,089 and 7,093 gamma flips and the 7,100 call wall; a Monday hold there puts Friday's 7,105 midday high behind it and 7,138, the top of the implied range, next.",
+  "rangeText": "Friday closed at 7,066.17 on the 7,065 put wall; the perp is 7,111 Sunday evening. Options price ±1.02% through Monday, about 6,994 to 7,138.",
   "riskText": "Under 7,065 and Thursday's 7,046.57, the 7,000 OI magnet and the Nov 20 correction low close of 6,910.39 come next."
  },
  "chart": {
@@ -404,8 +404,8 @@
   "start": "2026-12-11T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-11T20:58:00-05:00",
-   "Senate passes stopgap 82 to 14"
+   "2026-12-13T18:00:00-05:00",
+   "CME futures reopen"
   ]
  },
  "opt": {
@@ -630,6 +630,46 @@
  "recapLabel": "Fri recap",
  "sources": [
   [
+   "Stock futures rise as Oracle earnings put AI debt fears to the test (Yahoo Finance, BeInCrypto)",
+   "https://finance.yahoo.com/markets/stocks/articles/stock%2Dfutures%2Drise%2Doracle%2Dearnings%2D011304656.html"
+  ],
+  [
+   "US stock futures rise as Wall St nurses weekly losses (Investing.com)",
+   "https://uk.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dfutures%2Drise%2Das%2Dwall%2Dst%2Dnurses%2Dweekly%2Dlosses%2Don%2Dai%2Drate%2Djitters%2D5034326"
+  ],
+  [
+   "KOSPI opens 1.95% higher at 5,163.16 (Seoul Economic Daily)",
+   "https://en.sedaily.com/market/2026/12/14/kospi%2Dopens%2D195%2Dpercent%2Dhigher%2Dat%2D516316"
+  ],
+  [
+   "Japan, South Korea stocks open higher (TradingKey)",
+   "https://www.tradingkey.com/analysis/stocks/more/262347051%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+  ],
+  [
+   "Japan's Tankan large manufacturing index rises to 27 (FXStreet)",
+   "https://www.fxstreet.com/news/japans%2Dtankan%2Dlarge%2Dmanufacturing%2Dindex%2Drises%2Dto%2D27%2Din%2Dq4%2Dvs%2D26%2Dexpected%2D202612132352"
+  ],
+  [
+   "US CENTCOM refutes IRGC claims five tankers hit mines (Middle East Eye)",
+   "https://www.middleeasteye.net/live%2Dblog/live%2Dblog%2Dupdate/us%2Dcentcom%2Drefutes%2Dirgc%2Dclaims%2Dfive%2Dtankers%2Dhit%2Dnaval%2Dmines%2Dhormuz%2Dtoday"
+  ],
+  [
+   "CENTCOM calls Iran's claim that five tankers hit Hormuz mines false (MLQ)",
+   "https://mlq.ai/news/centcom%2Dcalls%2Dirans%2Dclaim%2Dthat%2Dfive%2Dtankers%2Dhit%2Dhormuz%2Dmines%2Dfalse/"
+  ],
+  [
+   "CENTCOM rejects Iran's claim five tankers hit mines (Unbiased Headlines)",
+   "https://unbiasedheadlines.com/article/centcom%2Drejects%2Dirans%2Dclaim%2Dthat%2Dfive%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Dup%2Dfrom%2Dthree"
+  ],
+  [
+   "US says Iran's five tanker mine claim false (The Company Chronicle)",
+   "https://thecompanychronicle.com/story/us%2Dsays%2Diran%2Dfive%2Dtanker%2Dmine%2Dclaim%2Dfalse%2Dcentcom%2Ddecember%2D13%2D2026"
+  ],
+  [
+   "FDIC bank failures data (api.fdic.gov)",
+   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=5"
+  ],
+  [
    "Trump signs bill averting shutdown (Quartz, AP)",
    "https://qz.com/trump-signs-stopgap-bill-averts-shutdown-march-19-121226"
   ],
@@ -732,30 +772,30 @@
  ],
  "top3": [
   [
-   "Stopgap signed",
-   "Trump signed the bill funding most agencies through March 19: \"There'll be no shutdown\" (Quartz, citing AP). The next funding deadline is in March."
+   "Futures reopen higher",
+   "S&P 500 futures +0.45% and Nasdaq 100 futures +0.54% at 7:26pm (Investing.com); the S&P perp is 7,111 at 8:20pm, +0.64% vs Friday's 7,066.17 close and over both gamma flips (Hyperliquid). No source gives a cause."
   ],
   [
-   "Iran claims three more tanker strikes",
-   "The IRGC says three tankers hit mines and caught fire since Saturday evening despite US air escorts, after Friday night's supertanker blast (Press TV; Dawn). No independent confirmation; the WTI perp is +0.21% vs Friday 4pm (Hyperliquid)."
+   "CENTCOM: mine claims false",
+   "The IRGC said five tankers hit mines Sunday; CENTCOM said \"This is FALSE\" and that the main transit routes \"remain clear today\" (Middle East Eye). No shipowner, insurer or flag state has identified a damaged tanker (Unbiased Headlines)."
   ],
   [
-   "Perps hold gains into Monday",
-   "The S&P perp is 7,102, +0.50% vs Friday's 7,066.17 close and over both gamma flips; Micron +1.9% and Oracle +2.0% before Monday's report (Hyperliquid). No source gives a cause."
+   "Asia opens higher on chips",
+   "Kospi +1.95% at the open, Nikkei +0.96% then +2.15%, SK Hynix +3.00% (Seoul Economic Daily; TradingKey); the Tankan large manufacturers index rose to 27 vs 26 expected (FXStreet)."
   ]
  ],
  "risks": [
   [
-   "Sun 6pm",
-   "Hormuz: the IRGC claims four tanker mine strikes since Friday night (Press TV; Dawn), unconfirmed. WTI fell 5.84% Friday and could reverse at the reopen if a disruption is confirmed."
+   "Hormuz",
+   "The IRGC claims five tanker mine strikes Sunday after a supertanker blast Friday night; CENTCOM calls the claims false (Middle East Eye). Oil perps are +0.7% to +0.8% vs Friday 4pm (Hyperliquid); an independent confirmation could lift oil."
   ],
   [
    "Mon after close",
-   "Oracle: about ±14% priced and the stock about 60% below its highs (CMC and CNBC via QUE.com); financing of the buildout is the focus (Morningstar)."
+   "Oracle: about ±14% priced and the stock about 60% below its highs (CMC and CNBC via QUE.com); the report tests faith in debt funded AI spending (BeInCrypto via Yahoo Finance)."
   ],
   [
    "Regional banks",
-   "KRE fell 10 straight sessions to 62.54 (Unusual Whales). FDIC data at 9:14am Sunday shows no failure since Nov 27."
+   "KRE fell 10 straight sessions to 62.54 (Unusual Whales); its perp is 61.57 Sunday evening (Hyperliquid). FDIC data at 8:18pm shows no failure since Nov 27."
   ],
   [
    "7,065 to 7,046.57",
@@ -769,9 +809,9 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P opens near the perp's 7,103 and holds over the 7,089 to 7,093 gamma flips, then takes Friday's 7,105 midday high toward 7,138.",
-   "confirm": "Oil calm at the 6pm reopen, chips holding Friday's gains, a calm Oracle reaction, a truce extension at Tuesday's Trump Xi dinner.",
-   "risk": "A confirmed Hormuz disruption, January hike odds at 80.4%, regional bank weakness.",
+   "cond": "The S&P opens near the perp's 7,111 and holds over the 7,089 to 7,093 gamma flips, then takes Friday's 7,105 midday high toward 7,138.",
+   "confirm": "Oil calm after CENTCOM's denial, chips holding Friday's gains with Asia, a calm Oracle reaction, a truce extension at Tuesday's Trump Xi dinner.",
+   "risk": "An independently confirmed Hormuz strike, January hike odds at 80.4%, regional bank weakness.",
    "inval": "A close under 7,066.17."
   },
   {
@@ -1008,6 +1048,14 @@
   ],
   "data": [
    [
+    "BoJ Tankan large manufacturers (Q4)",
+    "Sun 6:50pm",
+    "26",
+    "24",
+    "27",
+    "Beat by 1; non manufacturers 36 vs 35 (FXStreet)"
+   ],
+   [
     "CPI (Nov)",
     "Thu Dec 10 8:30am",
     "−0.1% m/m, 3.7% y/y",
@@ -1090,24 +1138,29 @@
  },
  "qa": [
   [
-   "What happened over the weekend?",
-   "Trump signed the stopgap and the IRGC claims four tanker mine strikes near Hormuz since Friday night, none independently confirmed (Quartz; Press TV). The S&P perp is 7,102, +0.50% vs Friday's close, with no source giving a cause (Hyperliquid).",
-   "https://www.presstv.co.uk/Detail/2026/12/13/783059/us%2Dmilitary%2Descort%2Dfails%2Dagain%2Das%2D3%2Dmore%2Dviolating%2Dtankers%2Dsuffer%2Dblasts%2Din%2Dstrait%2Dof%2Dhormuz%2Dirgc"
+   "How did futures open Sunday?",
+   "Higher: S&P 500 futures +0.45% and Nasdaq 100 futures +0.54% at 7:26pm (Investing.com), and the S&P perp 7,111 at 8:20pm, +0.64% vs Friday's close (Hyperliquid). No source gives a cause beyond last week's losses.",
+   "https://uk.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dfutures%2Drise%2Das%2Dwall%2Dst%2Dnurses%2Dweekly%2Dlosses%2Don%2Dai%2Drate%2Djitters%2D5034326"
+  ],
+  [
+   "What happened in the Strait of Hormuz?",
+   "The IRGC says five tankers hit mines Sunday; CENTCOM says \"This is FALSE\" and that the main routes remain clear (Middle East Eye). No shipowner, insurer or flag state has identified a damaged tanker (Unbiased Headlines).",
+   "https://www.middleeasteye.net/live%2Dblog/live%2Dblog%2Dupdate/us%2Dcentcom%2Drefutes%2Dirgc%2Dclaims%2Dfive%2Dtankers%2Dhit%2Dnaval%2Dmines%2Dhormuz%2Dtoday"
+  ],
+  [
+   "How is Asia trading?",
+   "The Kospi opened +1.95% at 5,163.16 (Seoul Economic Daily) and the Nikkei +0.96%, later +2.15%, with SK Hynix +3.00% (TradingKey). Japan's Tankan large manufacturers index rose to 27 vs 26 expected (FXStreet).",
+   "https://www.tradingkey.com/analysis/stocks/more/262347051%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+  ],
+  [
+   "Any bank failures?",
+   "None new. FDIC failure data read at 8:18pm Sunday shows United Fidelity Bank, closed Nov 27, as the latest.",
+   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
    "Is the shutdown off?",
    "Yes for now: Trump signed the bill funding most agencies through March 19 and said \"There'll be no shutdown\" (Quartz, citing AP). Funding for the rest of the government expires in March.",
    "https://qz.com/trump%2Dsigns%2Dstopgap%2Dbill%2Daverts%2Dshutdown%2Dmarch%2D19%2D121226"
-  ],
-  [
-   "Any bank failures?",
-   "None new. FDIC failed bank data read at 9:14am Sunday shows United Fidelity Bank, closed Nov 27, as the latest.",
-   "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
-  ],
-  [
-   "What happened in the Strait of Hormuz?",
-   "The IRGC says three tankers hit mines and caught fire since Saturday evening, after a supertanker blast Friday night whose crew abandoned ship (Press TV; Dawn). No ship names and no independent confirmation (NewsCord).",
-   "https://newscord.org/article/irgc%2Dsays%2Dthree%2Doil%2Dtankers%2Dhit%2Dmines%2Dand%2Dcaught%2Dfire%2Din%2Dstrait%2Dof%2Dhormuz%2D%2DStory_20261213_IRGCThreeViolatingOi7c2400d3"
   ],
   [
    "Why are regional banks falling?",
@@ -1147,36 +1200,36 @@
  ],
  "stories": [
   {
-   "t": "Sat 1:44pm",
-   "h": "Trump signs stopgap to March 19",
-   "what": "Trump signed the bill that funds most agencies through March 19, with twelve months of money for veterans, military construction and the legislative branch, saying \"There'll be no shutdown\" (Quartz, citing AP). The Senate passed it 82 to 14 Friday night.",
-   "why": "Removes the funding lapse risk the past week's briefs flagged; funding for most agencies runs out again in March.",
-   "assets": "SPX, Treasuries",
-   "impl": "bull",
+   "t": "3:25pm",
+   "h": "CENTCOM calls Iran's mine claims false",
+   "what": "The IRGC said five tankers hit mines Sunday in two statements, after a supertanker blast Friday night (MLQ, citing Reuters). CENTCOM replied \"This is FALSE\": no ships have hit mines in recognized traffic lanes, and the main routes \"remain clear today\" (Middle East Eye).",
+   "why": "A confirmed disruption would cut against Friday's 5.8% oil drop; the US denial lowers that risk, though no independent party has checked the IRGC claims either way.",
+   "assets": "Brent, WTI, XLE, airlines, Treasuries",
+   "impl": "mixed",
    "material": false,
-   "changes": "Confirms Saturday's read; does not change the Fed path.",
-   "read": "Quartz read; The Hill and FNN read Saturday.",
-   "reacted": "S&P perp 7,102.7 Saturday to 7,101.6 Sunday (Hyperliquid); no measurable move.",
+   "changes": "Reduces the Hormuz risk flagged this morning; it would matter again only with independent confirmation.",
+   "read": "Middle East Eye, MLQ, Unbiased Headlines and The Company Chronicle read.",
+   "reacted": "WTI perp 76.91 (+0.72%) and Brent perp 83.57 (+0.82%) vs Friday 4pm at 8:20pm (Hyperliquid); no source links the move to the claims.",
    "known": "new",
-   "confirm": "No lapse; agencies open Monday.",
-   "invalid": "A reported lapse.",
-   "src": "https://qz.com/trump%2Dsigns%2Dstopgap%2Dbill%2Daverts%2Dshutdown%2Dmarch%2D19%2D121226"
+   "confirm": "No UKMTO alert, no named vessel, oil flat into Monday.",
+   "invalid": "A shipowner, insurer or UKMTO confirms a strike.",
+   "src": "https://www.middleeasteye.net/live%2Dblog/live%2Dblog%2Dupdate/us%2Dcentcom%2Drefutes%2Dirgc%2Dclaims%2Dfive%2Dtankers%2Dhit%2Dnaval%2Dmines%2Dhormuz%2Dtoday"
   },
   {
-   "t": "6:09am",
-   "h": "Iran claims three more tanker mine strikes",
-   "what": "The IRGC navy says three tankers on unauthorized routes hit mines and caught fire since Saturday evening, one in the eastern strait and two north of Ghanam Island, despite US air escorts (Press TV). Friday night's supertanker blast wrecked its engine room and the crew abandoned it (Dawn); TRT says it sank.",
-   "why": "A confirmed disruption would cut against Friday's 5.84% WTI drop; no ship names or independent confirmation so far (NewsCord).",
-   "assets": "Brent, WTI, XLE, airlines, Treasuries",
-   "impl": "bear",
+   "t": "7:26pm",
+   "h": "Futures reopen higher, Asia follows",
+   "what": "S&P 500 futures +0.45% and Nasdaq 100 futures +0.54% at 7:26pm (Investing.com); the Kospi opened +1.95% at 5,163.16 (Seoul Economic Daily) and the Nikkei +0.96%, later +2.15%, with SK Hynix +3.00% (TradingKey). The Tankan large manufacturers index rose to 27 vs 26 expected (FXStreet).",
+   "why": "Monday opens with the S&P perp over Friday's gamma flips and chips extending Friday's rebound ahead of Oracle and Micron.",
+   "assets": "SPX, NDX, SMH, Nikkei, Kospi",
+   "impl": "bull",
    "material": false,
-   "changes": "Unconfirmed; it matters if UKMTO, CENTCOM or a shipowner confirms and oil rises at the reopen.",
-   "read": "Press TV, NewsCord, Dawn and TRT read.",
-   "reacted": "WTI perp 76.52 (+0.21%) and Brent perp 83.03 (+0.17%) vs Friday 4pm (Hyperliquid).",
+   "changes": "Supports the up call for Monday; no new data on rates or earnings.",
+   "read": "Investing.com, Yahoo Finance, Seoul Economic Daily, TradingKey and FXStreet read.",
+   "reacted": "S&P perp 7,101.6 at 9:15am to 7,111.05 at 8:20pm (Hyperliquid); the rise began before the reopen.",
    "known": "new",
-   "confirm": "Independent confirmation and oil futures up at the 6pm open.",
-   "invalid": "No confirmation and oil flat Sunday evening.",
-   "src": "https://www.presstv.co.uk/Detail/2026/12/13/783059/us%2Dmilitary%2Descort%2Dfails%2Dagain%2Das%2D3%2Dmore%2Dviolating%2Dtankers%2Dsuffer%2Dblasts%2Din%2Dstrait%2Dof%2Dhormuz%2Dirgc"
+   "confirm": "S&P cash holds over 7,093 Monday.",
+   "invalid": "A Monday close under 7,066.17.",
+   "src": "https://uk.investing.com/news/stock%2Dmarket%2Dnews/us%2Dstock%2Dfutures%2Drise%2Das%2Dwall%2Dst%2Dnurses%2Dweekly%2Dlosses%2Don%2Dai%2Drate%2Djitters%2D5034326"
   },
   {
    "t": "Sat 12:22pm",
@@ -1188,8 +1241,8 @@
    "material": false,
    "changes": "Sets the date; the outlook changes only with terms.",
    "read": "Chip Dispatch read; the Reuters and The Hill pages could not be read.",
-   "reacted": "NVDA perp +0.40%, SMH +1.31% vs Friday 4pm (Hyperliquid); no source links them.",
-   "known": "new",
+   "reacted": "NVDA perp +0.96%, SMH +1.17% vs Friday 4pm (Hyperliquid); no source links them.",
+   "known": "known",
    "confirm": "An announced extension with chip terms.",
    "invalid": "No extension or new curbs.",
    "src": "https://chipdispatch.com/articles/trump%2Dxi%2Ddinner%2Dat%2Ddoral%2Dcomes%2Dwith%2D25%2Dday%2Dclock%2Don%2Dchip%2Dtruce"
@@ -1197,39 +1250,39 @@
   {
    "t": "4:00pm",
    "h": "Regional banks down 10 straight sessions",
-   "what": "KRE closed 62.54 Friday, −1.90%, its 10th straight decline and −11.1% from 70.35 on Nov 27, the day United Fidelity was closed (Unusual Whales). FDIC data at 9:14am Sunday shows no new failure.",
+   "what": "KRE closed 62.54 Friday, −1.90%, its 10th straight decline and −11.1% from 70.35 on Nov 27, the day United Fidelity was closed (Unusual Whales). FDIC data at 8:18pm Sunday shows no new failure.",
    "why": "Banks and credit are the channel the brief watches after the largest failure in two years.",
    "assets": "KRE, regional banks, credit spreads",
    "impl": "bear",
    "material": false,
    "changes": "A watch item; no new failure or regulator action found.",
    "read": "FDIC failed bank data and Unusual Whales read.",
-   "reacted": "KRE −1.90% Friday while the S&P rose 0.28% (Unusual Whales; JBizNews). No source gives a cause.",
+   "reacted": "KRE −1.90% Friday while the S&P rose 0.28% (Unusual Whales; JBizNews); its perp is 61.57 Sunday evening (Hyperliquid). No source gives a cause.",
    "known": "known",
    "confirm": "An 11th down day Monday or a Friday evening closure.",
    "invalid": "KRE back over 65.15, its Dec 9 close.",
    "src": "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   },
   {
-   "t": "Fri 7:33pm",
-   "h": "Oracle tests AI financing Monday",
-   "what": "Oracle reports Monday after the close; TipRanks consensus EPS $1.89 and revenue about $21.32B (+32%), capex seen at $21.5B (+78.6%) per CMC, and options imply about ±14% (QUE.com). Morningstar says Oracle needs $20B, half debt and half equity, to finish the buildout.",
-   "why": "Oracle is about 60% below its highs (CNBC via QUE.com) and a test of AI spending after Nscale's paused data center.",
-   "assets": "ORCL, NVDA, AMD, AVGO, CRWV, SMH",
-   "impl": "mixed",
+   "t": "Sat 1:44pm",
+   "h": "Trump signs stopgap to March 19",
+   "what": "Trump signed the bill that funds most agencies through March 19, with twelve months of money for veterans, military construction and the legislative branch, saying \"There'll be no shutdown\" (Quartz, citing AP). The Senate passed it 82 to 14 Friday night.",
+   "why": "Removes the funding lapse risk the past week's briefs flagged; funding for most agencies runs out again in March.",
+   "assets": "SPX, Treasuries",
+   "impl": "bull",
    "material": false,
-   "changes": "No change yet; the report sets the AI tone into Micron Thursday.",
-   "read": "QUE.com and Morningstar read.",
-   "reacted": "ORCL perp 99.14, +2.02% vs Friday 4pm (Hyperliquid).",
+   "changes": "Confirms Saturday's read; does not change the Fed path.",
+   "read": "Quartz read; The Hill and FNN read Saturday.",
+   "reacted": "S&P perp 7,102.7 Saturday to 7,101.6 Sunday (Hyperliquid); no measurable move.",
    "known": "known",
-   "confirm": "Capacity and financing on plan, the stock holding the implied range.",
-   "invalid": "A financing or demand warning.",
-   "src": "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
+   "confirm": "No lapse; agencies open Monday.",
+   "invalid": "A reported lapse.",
+   "src": "https://qz.com/trump%2Dsigns%2Dstopgap%2Dbill%2Daverts%2Dshutdown%2Dmarch%2D19%2D121226"
   }
  ],
  "semis": {
-  "asof": "Sun 9:15am",
-  "asofTs": "2026-12-13T09:15:00-05:00",
+  "asof": "Sun 8:20pm",
+  "asofTs": "2026-12-13T20:20:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1250,8 +1303,13 @@
   "notes": [
    [
     "DEMAND",
-    "Weekend perps vs Friday 4pm: MU +1.91%, SNDK +1.90%, SMH +1.31%, AVGO +1.20%, AMD +1.09%, NVDA +0.40% (Hyperliquid). No source gives a cause.",
+    "Perps vs Friday 4pm at 8:20pm Sunday: MU +2.36%, SNDK +2.11%, AVGO +1.52%, WDC +1.49%, AMD +1.44%, SMH +1.17%, NVDA +0.96% (Hyperliquid). No source gives a cause.",
     "https://app.hyperliquid.xyz/"
+   ],
+   [
+    "KOREA",
+    "SK Hynix +3.00% to 1.2 million won and Samsung +1.53% early Monday; Kioxia +2.17% in Tokyo. TradingKey cites a chip rebound after US chip markets stabilized.",
+    "https://www.tradingkey.com/analysis/stocks/more/262347051%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
    ],
    [
     "EARNINGS",
@@ -1282,11 +1340,6 @@
     "CAPEX",
     "Nscale paused a West Virginia data center build, reviving AI debt concerns (Reuters); CoreWeave perp −5.4%, Nebius −6.5%, IREN −10.0% vs Thursday's close.",
     "https://www.brecorder.com/news/40453194/wall%2Dst%2Dseesaws%2Das%2Dai%2Drecovery%2Dis%2Dmet%2Dwith%2Doil%2Dweakness%2Drate%2Dhike%2Dbets"
-   ],
-   [
-    "SUPPLY",
-    "Nvidia will keep ownership of AI systems it supplies rather than sell chips to server makers (WSJ via Investing.com). DELL perp −9.4%.",
-    "https://www.investing.com/news/stock%2Dmarket%2Dnews/dell%2Dfalls%2Das%2Dnvidia%2Dchanges%2Dai%2Dserver%2Dsales%2Dmodel%2D5081934"
    ]
   ]
  },
@@ -1295,48 +1348,61 @@
   "date": "2026-12-14",
   "ref": 7066.17,
   "regime": "",
-  "basis": "The S&P perp is 7,102 Sunday, over the 7,089 and 7,093 gamma flips, and the stopgap is signed; a Monday close under 7,066.17 makes it wrong."
+  "basis": "Futures reopened higher and the S&P perp is 7,111 Sunday evening, over the 7,089 and 7,093 gamma flips; a Monday close under 7,066.17 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-13T09:15:00-05:00",
-  "happened": "Markets are closed. Since Friday 4pm the S&P perp is 7,101.6 at 9:15am Sunday (+0.58% vs its 4pm level, +0.50% vs the 7,066.17 cash close), the Nasdaq 100 perp +0.48%, Micron +1.91%, Oracle +2.02%, SMH +1.31%, the WTI perp +0.21% and bitcoin +2.92% to 47,858 (Hyperliquid).",
-  "cause": "Not established: no source explains the weekend perp moves.",
+  "asofTs": "2026-12-13T20:20:00-05:00",
+  "happened": "CME futures reopened at 6pm and rose: S&P 500 futures +0.45% and Nasdaq 100 futures +0.54% at 7:26pm (Investing.com). At 8:20pm the S&P perp is 7,111.05 (+0.71% vs its Friday 4pm level, +0.64% vs the 7,066.17 cash close), Nasdaq 100 perp +0.63%, Micron +2.36%, Oracle +2.20%, SMH +1.17%, WTI perp +0.72% (Hyperliquid).",
+  "cause": "Not established for US futures: Investing.com says they rose after last week's heavy tech and AI losses, which describes timing, not a cause. TradingKey ties Asia's open to a chip rebound after US chip markets stabilized.",
   "causeSrc": "",
-  "since": "New since the Sat 9:25am brief: Trump signed the stopgap (Quartz, citing AP), confirming the Senate vote; the IRGC claims three more tankers hit mines since Saturday evening (Press TV), unconfirmed; a White House official says Trump hosts Xi for dinner Tuesday night at Doral (Reuters via Chip Dispatch); CME FedWatch January hike odds 80.4% (Stocktwits). Confirmed: no new bank failure in FDIC data at 9:14am. Unchanged: the S&P perp is 7,102 vs 7,103 Saturday, still over the gamma flips, so the up call stands. No data or earnings were released.",
-  "expected": [],
+  "since": "New since the Sun 9:17am brief: CENTCOM called the IRGC claim false after the IRGC raised its count to five tankers in two statements (Middle East Eye; MLQ, citing Reuters); futures reopened higher and the S&P perp rose to 7,111 from 7,102; the Kospi opened +1.95% and the Nikkei +0.96% (Seoul Economic Daily; TradingKey); the Tankan large manufacturers index printed 27 vs 26 expected (FXStreet). Confirmed: no new bank failure in FDIC data at 8:18pm. Nothing reversed; the up call stands.",
+  "expected": [
+   [
+    "BoJ Tankan large manufacturers (Q4)",
+    "26 (prior 24)",
+    "27",
+    "https://www.fxstreet.com/news/japans%2Dtankan%2Dlarge%2Dmanufacturing%2Dindex%2Drises%2Dto%2D27%2Din%2Dq4%2Dvs%2D26%2Dexpected%2D202612132352"
+   ],
+   [
+    "BoJ Tankan large non manufacturers (Q4)",
+    "35 (prior 35)",
+    "36",
+    "https://www.fxstreet.com/news/japans%2Dtankan%2Dlarge%2Dmanufacturing%2Dindex%2Drises%2Dto%2D27%2Din%2Dq4%2Dvs%2D26%2Dexpected%2D202612132352"
+   ]
+  ],
   "affected": [
    [
     "Chips",
     "up",
-    "Perps vs Fri 4pm: MU +1.91%, SNDK +1.90%, SMH +1.31%, AVGO +1.20%, AMD +1.09%, NVDA +0.40% (Hyperliquid)."
+    "Perps vs Fri 4pm: MU +2.36%, SNDK +2.11%, AVGO +1.52%, WDC +1.49%, AMD +1.44%, SMH +1.17%, NVDA +0.96% (Hyperliquid). SK Hynix +3.00% and Samsung +1.53% in Seoul (TradingKey)."
    ],
    [
     "Oracle",
     "up",
-    "Perp 99.14, +2.02% vs 4pm before Monday's report; options imply about ±14% (CMC via QUE.com)."
-   ],
-   [
-    "Regional banks",
-    "down",
-    "KRE closed 62.54 Friday, a 10th straight daily drop and −11.1% from 70.35 on Nov 27 (Unusual Whales); no new failure in FDIC data."
+    "Perp 99.31, +2.20% vs Friday 4pm before Monday's report; options imply about ±14% (CMC via QUE.com)."
    ],
    [
     "Oil",
     "mixed",
-    "WTI perp 76.52 (+0.21%) and Brent perp 83.03 (+0.17%) vs 4pm after Iran's unconfirmed tanker claims (Hyperliquid; Press TV)."
+    "WTI perp 76.91 (+0.72%) and Brent perp 83.57 (+0.82%) vs Friday 4pm despite CENTCOM's denial of Iran's mine claims (Hyperliquid; Middle East Eye)."
    ],
    [
-    "Crypto",
+    "Regional banks",
+    "down",
+    "KRE perp 61.57 vs Friday's 62.54 close after 10 straight daily drops (Hyperliquid; Unusual Whales); no new failure in FDIC data."
+   ],
+   [
+    "Japan and Korea",
     "up",
-    "Bitcoin perp 47,858, +2.92% vs Friday 4pm, below Saturday's 48,072 (Hyperliquid); no cause stated."
+    "Kospi opened 5,163.16, +1.95% (Seoul Economic Daily); Nikkei opened 58,118.90, +0.96%, then +2.15%; SoftBank +9.95% (TradingKey)."
    ]
   ],
-  "priced": "SPXW prices ±1.02% through Monday and ±1.38% through Tuesday's PPI; the Dec 18 SPX monthly ±1.99% (Unusual Whales, Friday end of day). CME FedWatch showed 80.4% odds of a January hike (Stocktwits).",
+  "priced": "SPXW prices ±1.02% through Monday, about 6,994 to 7,138, and ±1.38% through Tuesday's PPI; the Dec 18 SPX monthly ±1.99% (Unusual Whales, Friday end of day). CME FedWatch showed 80.4% odds of a January hike (Stocktwits, Sunday morning).",
   "catalysts": [
    [
     "Mon after close",
     "Oracle Q2 FY27 earnings",
-    "Tests AI financing; about ±14% priced (CMC via QUE.com)."
+    "A test of debt funded AI spending (BeInCrypto via Yahoo Finance); about ±14% priced (CMC via QUE.com)."
    ],
    [
     "Tue 8:30am",
@@ -1349,7 +1415,7 @@
     "The truce expires Jan 10; no terms or length disclosed (Reuters via Chip Dispatch)."
    ]
   ],
-  "invalid": "A Monday close under Friday's 7,066.17 invalidates the up call; under 7,046.57 and the 7,000 OI magnet comes into play. A confirmed Hormuz disruption that lifts oil at the 6pm reopen would challenge it."
+  "invalid": "A Monday close under Friday's 7,066.17 invalidates the up call; under 7,046.57 the 7,000 OI magnet comes into play. An independently confirmed Hormuz strike that lifts oil would challenge it."
  },
  "gaps": [],
  "internals": [

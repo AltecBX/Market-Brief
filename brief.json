@@ -1,144 +1,144 @@
 {
- "updated": "2026-12-14T09:22:00-05:00",
- "updatedLabel": "Mon 9:22am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · MON DEC 14 · FUTURES MODESTLY HIGHER · NO US DATA TODAY · ORACLE AFTER THE CLOSE · BRENT PERP +1%",
- "headline": "Futures hold small gains into the open: the S&P perp is 7,083, +0.24% vs Friday's close, still under the gamma flips, with Oracle tonight.",
- "lede": "S&P 500 futures were +0.59% and Nasdaq 100 futures +0.39% in early trading (The Boston Report, 8:50am), and AP had S&P futures +0.2% before the bell; the S&P perp is 7,083 at 9:20am, flat vs 7am (Hyperliquid). Oracle is +2.8% premarket before its report tonight (TradingKey); Anthropic −3.5% as its lockup nears (AP; CoinCentral). No US economic data is due today.",
+ "updated": "2026-12-14T13:24:00-05:00",
+ "updatedLabel": "Mon 1:24pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · MON DEC 14 · EARLY GAINS GONE · S&P −0.6% · CHIP EQUIPMENT AND META LOWER · ORACLE AFTER THE CLOSE",
+ "headline": "The early rally is gone: the S&P perp is 7,020, −0.66% vs Friday's close, under the 7,034 vol gamma flip, with chip equipment and Meta leading the slide before Oracle tonight.",
+ "lede": "The S&P rose as much as 0.9% in the morning and was down 0.4% by about 12:15pm (AP); TheStreet says the slide picked up after 11:30am as the early chip rally faded, with no specific cause given. The perp is 7,020 at 1:18pm, −0.89% since the 9:30am open (Hyperliquid); Oracle is up about 3% before its report after the close (AP).",
  "pills": [
   [
+   "r",
+   "S&P perp 7,020 · −0.66% vs close"
+  ],
+  [
+   "r",
+   "Under the 7,034 vol flip"
+  ],
+  [
+   "r",
+   "LRCX −3.6% · AMAT −3.5% · META −3.7%"
+  ],
+  [
    "g",
-   "S&P perp 7,083 · +0.24% vs close"
+   "WDC +4.4% · SNDK +3.7% · MU +1.7%"
   ],
   [
    "a",
-   "Under the 7,089 to 7,093 flips"
-  ],
-  [
-   "g",
-   "Oracle +2.8% premarket · reports tonight"
-  ],
-  [
-   "r",
-   "Anthropic −3.5% · lockup"
-  ],
-  [
-   "r",
-   "Brent perp +1.0% vs Fri 4pm"
+   "Oracle +2.6% · reports tonight"
   ],
   [
    "b",
-   "FDIC data 9:15am: no new failure"
+   "FDIC data 1:14pm: no new failure"
   ]
  ],
  "drivers": [
   [
-   "g",
-   "FUTURES FIRMER",
-   "S&P futures +0.59%, Nasdaq 100 +0.39%, Dow +0.64% in early trading (The Boston Report, 8:50am); AP had S&P +0.2%. The S&P perp is 7,083 at 9:20am, up from 7,075 at 7:14am. The Boston Report says Wall Street \"tried to recover from a losing week\"."
+   "r",
+   "EARLY GAINS GONE",
+   "The S&P rose as much as 0.9% and was 7,113.13 (+0.66%) at 10:17am (Reuters), then turned to −0.4% by about 12:15pm (AP). TheStreet: \"the slide picked up after 11:30 a.m.\" No source names a specific cause. Perp 7,020 at 1:18pm."
+  ],
+  [
+   "r",
+   "CHIPS SPLIT",
+   "Perps vs Friday: LRCX −3.55%, AMAT −3.47%, ASML −1.9%, NVDA −1.83%, SMH −1.48%; memory and storage up, WDC +4.38%, SNDK +3.71%, MU +1.70% (Hyperliquid). Broadcom was up as much as 4.4% and was +0.9% at midday (AP)."
+  ],
+  [
+   "a",
+   "HIKE TALK",
+   "Musalem: \"I see a few more rate increases\" (TheStreet, citing CNBC and Bloomberg) and financial conditions \"were not restrictive\" (Reuters). CME FedWatch 82.7% for a January hike (Benzinga). The 10 year eased to 4.84% from 4.88% (AP)."
   ],
   [
    "a",
    "ORACLE TONIGHT",
-   "Oracle +2.8% premarket to $99.90 (TradingKey); perp 99.23, +2.11% vs the 97.18 close. Consensus about $1.89 EPS on $21.3B revenue, call around 5pm (Money Morning); ±12.6% priced through Friday (Unusual Whales, Friday end of day)."
-  ],
-  [
-   "r",
-   "OIL FIRMER",
-   "Brent futures +1.3% to $85.88 and WTI +1.4% to $78.25 (AP); the Brent perp is 83.73, +1.01% vs Friday 4pm (Hyperliquid). The National cites Hormuz and Houthi attacks; AP links the rise to BP ending North Sea operations."
-  ],
-  [
-   "a",
-   "HIKE WEEK",
-   "CME FedWatch showed 80.4% January hike odds Sunday (Stocktwits); the 10 year was 4.899%, +1bp, early Monday (CNBC via The Boston Report). PPI Tuesday, retail sales Wednesday, ECB, BoE and BoJ hikes expected (MLQ)."
+   "Oracle +3.4% before the report (AP); perp 99.70, +2.59% vs the 97.18 close. Consensus about $1.89 EPS on $21.3B (Money Morning); ±12.6% priced through Friday (Unusual Whales, Friday)."
   ]
  ],
  "picks": [
   [
-   "9:20am",
+   "1:18pm",
    "FUT",
-   "up",
-   "Perps vs Friday's cash close: S&P 7,083 (+0.24%), Nasdaq 100 +0.16%, Oracle +2.11%, Tesla +1.57%, MU +1.40%, AVGO +0.66%, SMH +0.13%, NVDA −0.09% (Hyperliquid). S&P flat vs 7am. New."
+   "dn",
+   "Perps vs Friday's close: S&P 7,020 (−0.66%), Nasdaq 100 −0.67%, LRCX −3.55%, AMAT −3.47%, Meta −3.65%, MSFT −1.90%, NVDA −1.83%; WDC +4.38%, Tesla +3.83%, SNDK +3.71%, Oracle +2.59% (Hyperliquid). New."
   ],
   [
-   "9:15am",
+   "1:14pm",
    "BANKS",
    "",
-   "FDIC failure data read at 9:15am: the latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets, acquired by First Citizens; no closing since. Known."
+   "FDIC failure data read at 1:14pm: latest closing is still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets; no closing since. Known."
   ],
   [
-   "8:50am",
-   "FUT",
-   "up",
-   "S&P 500 futures +0.59%, Nasdaq 100 +0.39%, Dow +316 points (+0.64%) in early trading; 10 year 4.899%, +1bp; Brent about $85.36 in Asian hours (The Boston Report, citing CNBC). New."
-  ],
-  [
-   "8:33am",
-   "OIL",
+   "12:39pm",
+   "MACRO",
    "dn",
-   "AP: Brent +1.3% to $85.88, US crude +1.4% to $78.25, \"as BP PLC ends its oil and gas operations in the North Sea\"; BP +1.6% after agreeing to sell its UK North Sea business to Serica for up to $3.6B (CoinCentral). New."
+   "AP: \"early gains for the U.S. stock market disappeared\"; S&P −0.4% after rising as much as 0.9%; JPMorgan −2.4%, banks pressured by worries that high rates will slow the economy; 10 year 4.84%. New."
   ],
   [
-   "8:33am",
+   "12:35pm",
+   "MACRO",
+   "dn",
+   "TheStreet: S&P about −0.5% near 7,030, \"on track for its lowest close since Nov. 20\"; the slide \"picked up after 11:30 a.m.\" and \"the early chip rally faded\". About 38% of S&P stocks higher (StockCharts). New."
+  ],
+  [
+   "12:15pm",
    "AI",
-   "dn",
-   "Anthropic down more than 3.5% premarket \"as the first lockup period for early investors expires\" (AP); up to 303M shares eligible Tuesday (CoinCentral). New."
-  ],
-  [
-   "Premarket",
-   "EARN",
    "up",
-   "Oracle +2.8% to $99.90 before its report tonight; Tesla +1.5% to $354.41 after its website added China to regions supporting FSD Supervised subscriptions (TradingKey). New."
+   "Anthropic \"swung from an early loss to a gain of 3.8 per cent\" (AP); Reuters cites bullish ratings from Morgan Stanley and Jefferies as the quiet period ended. Lockup Tuesday. New."
   ],
   [
-   "7:20am",
+   "11:33am",
    "MACRO",
-   "",
-   "Meta −0.3% premarket after user reported outages, service restored (CoinCentral). New."
-  ],
-  [
-   "7:00am",
-   "BANKS",
    "dn",
-   "Money Morning: the S&P bank index has kept sliding and is more than 20% under its mid August high. KRE perp 62.73 vs the 62.54 close (Hyperliquid; Unusual Whales). Known."
+   "Meta lower after a weekend outage across Instagram, Facebook and WhatsApp; Meta called it an internal technical issue, not a cyberattack. No source ties the drop to the outage (Nacionale); Tickeron says it looks like profit taking. Perp −3.65%. New."
   ],
   [
-   "6:10am",
-   "MACRO",
-   "",
-   "Europe flat at midday: Stoxx 600 +0.02%, DAX +0.03%, FTSE 100 −0.03% (MLQ). ASML +1.40%; Puma −13.7% on a profit warning. Known."
-  ],
-  [
-   "5:30am",
+   "10:17am",
    "FED",
    "dn",
-   "Reuters: money markets amplified bets on Fed rate hikes next year after last week's hike; Musalem speaks today (Yahoo Finance). Known."
+   "Musalem on CNBC: \"I see a few more rate increases\" and more work \"through the spring\" (TheStreet); financial conditions \"were not restrictive\" (Reuters). Known stance."
   ],
   [
-   "4:41am",
+   "10:17am",
+   "EARN",
+   "up",
+   "Reuters at 10:17am: S&P +0.66% to 7,113.13, Micron +6%, Broadcom +3%, Tesla +4.5%; bank ETFs +0.5% and +0.6% after 10 straight down sessions. Since faded. Known."
+  ],
+  [
+   "8:33am",
    "OIL",
    "dn",
-   "Iran's navy says more tankers caught fire after hitting mines east of the strait; CENTCOM rejects the mine claims. Not independently confirmed (IntelliNews; PiQ). Known."
+   "Brent futures +1.3% to $85.88 early (AP); by midday +0.2% to $84.96 (AP) and WTI +1% to $77.93 (TheStreet). Known."
+  ],
+  [
+   "8:26am",
+   "FED",
+   "dn",
+   "CME FedWatch shows 82.7% odds of a January hike (Benzinga). Known."
+  ],
+  [
+   "8:03am",
+   "EARN",
+   "",
+   "Bristol Myers Squibb −7.8% premarket after a trial missed its primary endpoint (Stocktitan); −8.7% at 12:21pm (TheStreet). New."
   ],
   [
    "1:58am",
    "ASIA",
    "up",
-   "Closes: Nikkei 58,683.56 (+1.94%), Kospi 5,131.25 (+1.32%); SK Hynix +2.23%, Samsung −0.23% (TradingKey). Known."
+   "Closes: Nikkei 58,683.56 (+1.94%), Kospi 5,131.25 (+1.32%) (TradingKey). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "INTO THE AFTERNOON",
  "means": [
-  "The S&P closed Friday at <b>7,066.17</b>; the perp is <b>7,083</b>, just under the <b>7,089</b> vol and <b>7,093</b> OI gamma flips and the <b>7,100</b> call wall.",
-  "Options price <b>±1.02%</b> through today, about <b>6,994</b> to <b>7,138</b>; today's expiry is put heavy, largest at <b>7,100</b> and <b>7,075</b> (Unusual Whales, Friday).",
-  "No US data today. <b>Oracle</b> after the close is the event: <b>±12.6%</b> priced through Friday, and it is a read on AI data center financing.",
+  "The perp is <b>7,020</b>, under the <b>7,034</b> vol gamma flip and the <b>7,040</b> vol call wall, above the <b>7,000</b> put wall and magnet (Unusual Whales, 1:13pm).",
+  "The rest of today prices <b>±0.32%</b>, about <b>6,998</b> to <b>7,042</b>; today's expiry is put heavy at <b>7,030</b>, <b>7,010</b> and <b>7,000</b>.",
+  "A close under <b>7,046.57</b> would be the lowest since Nov 20 (TheStreet). <b>Oracle</b> after the close carries <b>±12.6%</b> through Friday.",
   "Tuesday PPI and the Trump Xi dinner; Thursday Micron, the BoE and ECB; Friday the BoJ and quarterly expiration."
  ],
  "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
    "Mon",
-   "G20 opens at Doral; Musalem speaks; House hearing on Governor Cook (Reuters via Yahoo Finance; Stocktwits)"
+   "Musalem: \"a few more rate increases\" (TheStreet); G20 at Doral; House hearing on Governor Cook"
   ],
   [
    "Mon after close",
@@ -149,8 +149,8 @@
    "PPI (Nov): −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet); prior +0.3%. Empire State; Bowman testifies, Williams speaks"
   ],
   [
-   "Tue night",
-   "Trump hosts Xi for dinner at Doral as the G20 closes; truce expires Jan 10 (Reuters via Chip Dispatch)"
+   "Tue",
+   "Anthropic lockup: up to 303M shares eligible (AP); Trump hosts Xi for dinner at Doral at night"
   ],
   [
    "Wed 8:30am",
@@ -165,7 +165,7 @@
    "Quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps at 9:20am Monday; the Since column is 7:00am Monday. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX, implied moves and today's expiry positioning are Unusual Whales end of day readings from Friday at 4:15pm; skew from SPX chains with a last trade at 5:45pm Friday; no Monday options data yet. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; Friday VIX closed 23.51 (Yahoo Finance). Brent in text is front month futures ($85.88, AP); the Brent tile is the perp (83.73), more than 2% apart. FDIC failure data read at 9:15am Monday.",
+ "impNote": "Base is Friday's S&P 500 close 7,066.17 (JBizNews, Yahoo Finance). Moves are Hyperliquid perps at 1:18pm Monday; the Since column is the 9:30am open. Stock and ETF closes are Unusual Whales daily rows for Dec 11. Options levels, GEX, implied moves, skew and today's expiry positioning are Unusual Whales intraday readings at 1:13pm to 1:15pm. The VIX panel shows Thursday Cboe index closes and Tuesday futures settlements; VIX 24.01 (+0.76) at about 12:47pm, delayed (Cboe). Brent in text is front month futures ($84.96, AP); the Brent tile is the perp (83.56). FDIC failure data read at 1:14pm Monday.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-11T16:00:00-05:00",
@@ -273,109 +273,109 @@
   "prevChg": -2.91
  },
  "anchor": {
-  "label": "Since 7am",
-  "ts": "2026-12-14T07:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-14T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7087.3,
-   "xyz:XYZ100": 26342.0,
-   "xyz:JP225": 58672.0,
-   "xyz:KR200": 785.68,
-   "xyz:NVDA": 127.88,
-   "xyz:AMD": 419.47,
-   "xyz:MU": 763.2,
-   "xyz:SNDK": 85.758,
-   "xyz:WDC": 304.41,
-   "xyz:STX": 509.14,
-   "xyz:AVGO": 350.77,
-   "xyz:TSM": 330.89,
-   "xyz:ASML": 1320.9,
-   "xyz:LRCX": 181.72,
-   "xyz:AMAT": 309.01,
-   "xyz:SMH": 427.58,
-   "xyz:SKHX": 903.94,
-   "xyz:SMSN": 132.97,
-   "xyz:KIOXIA": 54.674,
-   "xyz:ORCL": 99.157,
-   "xyz:AAPL": 339.2,
-   "xyz:MSFT": 439.91,
-   "xyz:GOOGL": 270.42,
-   "xyz:AMZN": 253.66,
-   "xyz:META": 685.6,
-   "xyz:TSLA": 354.98,
-   "xyz:GOLD": 3691.0,
-   "xyz:SILVER": 42.88,
-   "xyz:BRENTOIL": 84.15,
-   "xyz:CL": 77.431,
-   "xyz:COPPER": 5.3818,
-   "xyz:JPY": 161.83,
-   "xyz:EUR": 1.076,
-   "BTC": 46886.0,
-   "ETH": 1452.3,
-   "SOL": 57.154,
-   "xyz:HOOD": 67.784,
-   "xyz:INTC": 54.652,
-   "xyz:PLTR": 180.05,
-   "xyz:COIN": 98.709,
-   "xyz:MSTR": 60.813,
-   "xyz:CRCL": 44.722,
-   "xyz:NFLX": 62.22,
-   "xyz:COST": 1045.6,
-   "xyz:LLY": 1377.0,
-   "xyz:RIVN": 12.114,
-   "xyz:BABA": 87.094,
-   "xyz:CRWV": 40.76,
-   "xyz:GME": 20.795,
-   "xyz:HIMS": 12.743,
-   "xyz:DKNG": 16.639,
-   "xyz:LITE": 580.15,
-   "xyz:BX": 114.49,
-   "xyz:MRVL": 151.56,
-   "xyz:RKLB": 56.079,
-   "xyz:ZM": 87.084,
-   "xyz:EBAY": 106.75,
-   "xyz:ARM": 157.51,
-   "xyz:DELL": 303.17,
-   "xyz:IBM": 276.57,
-   "xyz:NOW": 76.533,
-   "xyz:NBIS": 84.598,
-   "xyz:NOK": 7.5781,
-   "xyz:BE": 177.21,
-   "xyz:QCOM": 155.69,
-   "xyz:GEV": 703.96,
-   "xyz:IREN": 12.226,
-   "xyz:NET": 312.39,
-   "xyz:CRWD": 229.8,
-   "xyz:RDDT": 95.44,
-   "xyz:AAOI": 34.834,
-   "xyz:MRNA": 235.54,
-   "xyz:CVX": 199.8,
-   "xyz:UMC": 12.63,
-   "xyz:GLW": 102.31,
-   "xyz:TTWO": 229.67,
-   "xyz:ICE": 180.28,
-   "xyz:PANW": 437.08,
-   "xyz:SMCI": 21.688,
-   "xyz:RBLX": 75.614,
-   "xyz:SNOW": 264.39
+   "xyz:SP500": 7082.6,
+   "xyz:XYZ100": 26338.0,
+   "xyz:JP225": 58609.0,
+   "xyz:KR200": 786.6,
+   "xyz:NVDA": 127.36,
+   "xyz:AMD": 417.61,
+   "xyz:MU": 765.36,
+   "xyz:SNDK": 86.709,
+   "xyz:WDC": 304.64,
+   "xyz:STX": 510.36,
+   "xyz:AVGO": 353.37,
+   "xyz:TSM": 330.47,
+   "xyz:ASML": 1310.0,
+   "xyz:LRCX": 180.21,
+   "xyz:AMAT": 307.55,
+   "xyz:SMH": 427.38,
+   "xyz:SKHX": 906.69,
+   "xyz:SMSN": 133.5,
+   "xyz:KIOXIA": 54.828,
+   "xyz:ORCL": 99.912,
+   "xyz:AAPL": 339.61,
+   "xyz:MSFT": 440.3,
+   "xyz:GOOGL": 269.97,
+   "xyz:AMZN": 253.07,
+   "xyz:META": 687.55,
+   "xyz:TSLA": 357.15,
+   "xyz:GOLD": 3697.6,
+   "xyz:SILVER": 42.719,
+   "xyz:BRENTOIL": 83.545,
+   "xyz:CL": 77.008,
+   "xyz:COPPER": 5.3588,
+   "xyz:JPY": 161.7,
+   "xyz:EUR": 1.0763,
+   "BTC": 46812.0,
+   "ETH": 1455.2,
+   "SOL": 57.456,
+   "xyz:HOOD": 67.157,
+   "xyz:INTC": 54.353,
+   "xyz:PLTR": 179.07,
+   "xyz:COIN": 97.761,
+   "xyz:MSTR": 60.637,
+   "xyz:CRCL": 44.511,
+   "xyz:NFLX": 62.222,
+   "xyz:COST": 1048.8,
+   "xyz:LLY": 1376.2,
+   "xyz:RIVN": 12.159,
+   "xyz:BABA": 87.058,
+   "xyz:CRWV": 40.391,
+   "xyz:GME": 20.723,
+   "xyz:HIMS": 12.577,
+   "xyz:DKNG": 16.63,
+   "xyz:LITE": 576.92,
+   "xyz:BX": 114.1,
+   "xyz:MRVL": 151.76,
+   "xyz:RKLB": 58.1,
+   "xyz:ZM": 87.654,
+   "xyz:EBAY": 104.8,
+   "xyz:ARM": 156.35,
+   "xyz:DELL": 300.71,
+   "xyz:IBM": 274.08,
+   "xyz:NOW": 76.493,
+   "xyz:NBIS": 83.834,
+   "xyz:NOK": 7.5469,
+   "xyz:BE": 176.29,
+   "xyz:QCOM": 155.18,
+   "xyz:GEV": 705.53,
+   "xyz:IREN": 12.017,
+   "xyz:NET": 312.98,
+   "xyz:CRWD": 227.49,
+   "xyz:RDDT": 95.801,
+   "xyz:AAOI": 34.494,
+   "xyz:MRNA": 233.14,
+   "xyz:CVX": 199.35,
+   "xyz:UMC": 12.622,
+   "xyz:GLW": 100.97,
+   "xyz:TTWO": 230.44,
+   "xyz:ICE": 181.15,
+   "xyz:PANW": 428.46,
+   "xyz:SMCI": 21.599,
+   "xyz:RBLX": 73.738,
+   "xyz:SNOW": 269.42
   }
  },
  "ladder": {
-  "bull": 7093,
+  "bull": 7040,
   "floor": 7000,
   "marks": [
    [
     7000,
-    "OI gamma magnet 7,000",
+    "Put wall, magnet 7,000",
     0
    ],
    [
-    7046.57,
-    "Thu close 7,046.57",
+    7008.3,
+    "12:30pm low 7,008",
     1
    ],
    [
-    7065,
-    "Put wall 7,065",
+    7034.03,
+    "Vol flip 7,034",
     0
    ],
    [
@@ -384,50 +384,50 @@
     1
    ],
    [
-    7089.43,
-    "Vol flip 7,089",
+    7091.82,
+    "OI flip 7,092",
     0
    ],
    [
-    7100,
-    "Vol call wall 7,100",
+    7104.9,
+    "10:15am high 7,105",
     1
    ]
   ],
-  "bullText": "A reclaim of the 7,089 and 7,093 gamma flips and the 7,100 call wall puts Friday's 7,105 midday high and 7,138, the top of today's implied range, next.",
-  "rangeText": "The perp is 7,075, between Friday's 7,066.17 close on the 7,065 put wall and the 7,089 to 7,093 flips. Options price ±1.02% today, about 6,994 to 7,138.",
-  "riskText": "Under 7,065 and Thursday's 7,046.57, the 7,000 OI magnet and the Nov 20 correction low close of 6,910.39 come next."
+  "bullText": "Back over the 7,034 vol flip and the 7,040 call wall puts Friday's 7,066.17 close and the 7,092 OI flip next; the 10:15am perp high was 7,105.",
+  "rangeText": "The perp is 7,020, between the 7,000 put wall and the 7,034 vol flip. The rest of today prices ±0.32%, about 6,998 to 7,042.",
+  "riskText": "Under 7,000 and the 12:30pm low of 7,008, dealers sit short gamma below the put wall; the Nov 20 correction low close of 6,910.39 is the next reference."
  },
  "chart": {
   "title": "PATH · SINCE FRI 4PM CLOSE",
   "start": "2026-12-11T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-13T18:00:00-05:00",
-   "CME futures reopen"
+   "2026-12-14T11:30:00-05:00",
+   "11:30am: slide picks up"
   ]
  },
  "opt": {
-  "asof": "Fri end of day 4:15pm (Unusual Whales)",
-  "base": 7066.17,
+  "asof": "Mon 1:13pm intraday (Unusual Whales)",
+  "base": 7020,
   "em": [
    [
-    "Through Monday",
-    1.017,
+    "Rest of today",
+    0.321,
     "Dec 14 expiry",
     "SPXW",
     "2026-12-14"
    ],
    [
     "Through PPI Tuesday",
-    1.381,
+    0.949,
     "Dec 15 expiry",
     "SPXW",
     "2026-12-15"
    ],
    [
     "December monthly",
-    1.99,
+    1.68,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
@@ -488,37 +488,32 @@
      22.18
     ]
    ],
-   "asof": "VIX9D, VIX and VIX3M are Thursday Cboe closes; futures are Tue Dec 8 settlements (Cboe), later settlements not found. Friday VIX closed 23.51, −10.4% (Yahoo Finance); Friday VIX9D and VIX3M not yet published",
+   "asof": "VIX9D, VIX and VIX3M are Thursday Cboe closes; futures are Tue Dec 8 settlements (Cboe), later settlements not found. Monday VIX 24.01, +0.76 (+3.27%) vs a 23.25 prior close at about 12:47pm, delayed (Cboe); Yahoo Finance had Friday's close at 23.51",
    "asofTs": "2026-12-10T16:15:00-05:00"
   },
   "levels": [
    [
     "Dec max pain",
-    7350,
+    7345,
     "a"
    ],
    [
+    "OI gamma flip",
+    7091.82,
+    "b"
+   ],
+   [
     "Vol call wall",
-    7100,
+    7040,
     "g"
    ],
    [
-    "OI gamma flip",
-    7093.19,
-    "b"
-   ],
-   [
     "Vol gamma flip",
-    7089.43,
+    7034.03,
     "b"
    ],
    [
-    "Put wall (OI and vol) and vol magnet",
-    7065,
-    "r"
-   ],
-   [
-    "OI gamma magnet",
+    "Put wall (vol), gamma magnet (OI and vol)",
     7000,
     "r"
    ]
@@ -526,155 +521,199 @@
   "gex": [
    [
     6800,
-    2882,
-    -9330
+    3515,
+    -11147
+   ],
+   [
+    6850,
+    3555,
+    -7671
    ],
    [
     6900,
-    4236,
-    -12781
+    5149,
+    -16176
    ],
    [
     7000,
-    118230,
-    -130996
+    140611,
+    -157825
    ],
    [
     7050,
-    2116,
-    -8223
-   ],
-   [
-    7075,
-    3167,
-    -11140
+    4802,
+    -11630
    ],
    [
     7100,
-    6611,
-    -18045
+    9016,
+    -17267
    ],
    [
     7150,
-    4169,
-    -9423
+    8501,
+    -13132
    ],
    [
     7200,
-    9767,
-    -15447
+    9126,
+    -13503
    ],
    [
     7250,
-    8134,
-    -16222
+    6016,
+    -12547
    ],
    [
     7300,
-    6696,
-    -14633
+    4789,
+    -10671
    ]
   ],
   "emSpy": [
    [
-    "Through Monday",
-    1.049,
+    "Rest of today",
+    0.368,
     "Dec 14 expiry"
    ],
    [
     "Through PPI Tuesday",
-    1.403,
+    0.958,
     "Dec 15 expiry"
    ],
    [
     "December monthly",
-    2.143,
+    1.871,
     "Dec 18 expiry"
    ]
   ],
-  "spyBase": 705.37,
-  "emSrc": "Unusual Whales implied moves, end of day Fri Dec 11, measured from the S&P 500 close 7,066.17 and SPY 705.37. SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
-  "asofTs": "2026-12-11T16:15:00-05:00",
+  "spyBase": 701.45,
+  "emSrc": "Unusual Whales implied moves, intraday Mon 1:13pm, measured from the S&P near 7,020 (Hyperliquid perp) and SPY 701.45 (1:15pm bar). SPX rows use SPXW dailies and the SPX monthly; SPY rows use SPY options. Dec 18 SPXW weekly ±1.84%.",
+  "asofTs": "2026-12-14T13:13:00-05:00",
   "skew": {
-   "asof": "Fri chains, last trade 5:45pm (Unusual Whales)",
-   "asofTs": "2026-12-11T17:45:00-05:00",
+   "asof": "Mon chains, last trade 1:15pm (Unusual Whales)",
+   "asofTs": "2026-12-14T13:15:00-05:00",
    "rows": [
     [
      "Dec 18 weekly",
-     25.1,
-     22.1,
-     19.6
+     27.9,
+     24.8,
+     22.4
     ],
     [
      "Dec 18 monthly",
-     24.2,
-     21.4,
-     19.0
+     26.9,
+     23.9,
+     21.5
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 18 weekly ATM",
-    22.1,
-    22.3
+    24.8,
+    22.1
    ],
    [
     "Dec 18 monthly ATM",
-    21.4,
-    21.6
+    23.9,
+    21.4
    ]
   ],
   "zero": {
-   "asof": "Fri end of day 4:15pm (Unusual Whales)",
+   "asof": "Mon 1:13pm intraday (Unusual Whales)",
    "expiry": "Dec 14 SPXW",
-   "note": "Largest strikes within 2% of spot; put gamma dominates every strike, heaviest at 7,100 and 7,075.",
+   "note": "Largest strikes within 2% of spot; put gamma dominates every strike, heaviest at 7,030, 7,010 and 7,000; the largest call gamma is 7,050.",
    "rows": [
     [
+     6990,
+     23.5,
+     -2125.4
+    ],
+    [
      7000,
-     13.6,
-     -377.2
+     117.1,
+     -2764.4
+    ],
+    [
+     7010,
+     221.2,
+     -2784.4
+    ],
+    [
+     7020,
+     104.6,
+     -953.8
+    ],
+    [
+     7025,
+     105.4,
+     -1561.4
+    ],
+    [
+     7030,
+     114.1,
+     -3115.8
+    ],
+    [
+     7040,
+     123.0,
+     -1210.8
     ],
     [
      7050,
-     62.7,
-     -381.7
-    ],
-    [
-     7060,
-     46.4,
-     -373.4
-    ],
-    [
-     7070,
-     115.0,
-     -180.7
-    ],
-    [
-     7075,
-     137.6,
-     -458.1
-    ],
-    [
-     7100,
-     222.4,
-     -965.6
-    ],
-    [
-     7125,
-     36.7,
-     -345.3
-    ],
-    [
-     7150,
-     75.3,
-     -301.4
+     1013.6,
+     -2073.4
     ]
    ]
   }
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "Wall Street wobbles as bank stocks fall, tech stocks swing (AP via BNN Bloomberg)",
+   "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+  ],
+  [
+   "Stock market today, Dec 14 (TheStreet)",
+   "https://pro.thestreet.com/stock-market-today/2026-12-14"
+  ],
+  [
+   "Wall Street up as megacaps, chip stocks recoup losses (Reuters via GV Wire)",
+   "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
+  ],
+  [
+   "Wall St opens muted as AI sector seesaws (Reuters via Yahoo Finance)",
+   "https://finance.yahoo.com/technology/ai/articles/wall-st-opens-muted-ai-143608768.html"
+  ],
+  [
+   "Stock market midday, Dec 14 (Motley Fool via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
+  ],
+  [
+   "Stock market today: futures rise (Benzinga)",
+   "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+  ],
+  [
+   "Why is METU down today (Tickeron)",
+   "https://tickeron.com/blogs/why-is-direxion-daily-meta-bull-2x-etf-metu-stock-down-7-83-today-64042/"
+  ],
+  [
+   "Did Meta stock fall after the outage (Nacionale)",
+   "https://www.nacionale.com/en/articles/did-meta-stock-fall-after-outage-instagram-whatsapp-december-14-shares"
+  ],
+  [
+   "Meta stocks move lower after global outage (GuruFocus)",
+   "https://www.gurufocus.com/news/9255130/meta-stocks-move-lower-after-global-instagram-facebook-and-whatsapp-outage"
+  ],
+  [
+   "Stock market today live, Dec 14 (Stocktitan)",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+  ],
+  [
+   "VIX index (Cboe)",
+   "https://www.cboe.com/tradable_products/vix/"
+  ],
   [
    "Before the bell: US futures tick higher (AP via 94.7 QDR)",
    "https://www.947qdr.com/2026/12/14/before-the-bell-us-futures-tick-higher-ahead-of-busy-week-for-wall-street/"
@@ -810,61 +849,61 @@
  ],
  "top3": [
   [
-   "Futures firm into the open",
-   "S&P futures +0.59% and Nasdaq 100 +0.39% in early trading (The Boston Report, 8:50am); the S&P perp is 7,083 at 9:20am, +0.24% vs Friday's close but under the 7,089 to 7,093 gamma flips (Hyperliquid; Unusual Whales). No source gives a cause beyond recovering from a losing week."
+   "Early rally reverses",
+   "The S&P rose as much as 0.9% and was down 0.4% by about 12:15pm (AP); TheStreet says the slide picked up after 11:30am as the early chip rally faded. The perp is 7,020 at 1:18pm, −0.66% vs Friday, under the 7,034 vol flip (Hyperliquid; Unusual Whales). No specific cause is established."
   ],
   [
-   "Oracle tonight",
-   "Oracle +2.8% premarket to $99.90 (TradingKey); consensus about $1.89 EPS on $21.3B, call around 5pm (Money Morning); ±12.6% priced through Friday (Unusual Whales). It is the week's first test of AI financing fears (Reuters)."
+   "Chips split, Meta and banks lower",
+   "Chip equipment perps LRCX −3.55% and AMAT −3.47%, NVDA −1.83%, while WDC +4.38%, SNDK +3.71% and MU +1.70% (Hyperliquid). Meta −3.65% after a weekend outage, with no source tying the drop to it; JPMorgan −2.4% (AP)."
   ],
   [
-   "Oil and lockups",
-   "Brent futures +1.3% to $85.88 (AP) on Gulf attacks per The National; Anthropic −3.5% premarket as its first lockup expires, up to 303M shares eligible Tuesday (AP; CoinCentral)."
+   "Oracle tonight, hikes in view",
+   "Oracle +3.4% before its report (AP); ±12.6% priced through Friday (Unusual Whales). Musalem sees \"a few more rate increases\" (TheStreet); FedWatch 82.7% for January (Benzinga)."
   ]
  ],
  "risks": [
   [
+   "7,000",
+   "The vol put wall and the OI and vol gamma magnet; the 12:30pm perp low was 7,008. Today's expiry is put heavy at 7,030, 7,010 and 7,000 (Unusual Whales, 1:13pm)."
+  ],
+  [
    "Mon after close",
-   "Oracle: ±12.6% priced through Friday (Unusual Whales); a large miss could reopen last week's AI financing selloff (Reuters via Yahoo Finance)."
+   "Oracle: ±12.6% priced through Friday (Unusual Whales); a large miss could reopen last week's AI financing selloff (Reuters)."
   ],
   [
-   "7,065 to 7,046.57",
-   "Friday's put wall and Thursday's close; below them the 7,000 OI gamma magnet (Unusual Whales). Today's expiry is put heavy. The perp is 7,083."
+   "Close under 7,046.57",
+   "Would be the S&P's lowest close since Nov 20 (TheStreet), with breadth weak: about 38% of S&P stocks higher at noon (StockCharts via TheStreet)."
   ],
   [
-   "Gulf",
-   "Brent futures +1.3% (AP); The National cites Hormuz and Houthi attacks. UKMTO reported a tanker hit by a projectile off Oman; Iran's mine claims unconfirmed."
-  ],
-  [
-   "Regional banks",
-   "The S&P bank index is more than 20% under its mid August high (Money Morning); KRE fell 10 straight sessions to 62.54 (Unusual Whales). FDIC data at 9:15am shows no failure since Nov 27."
+   "Banks",
+   "JPMorgan −2.4% (AP); KRE perp 61.82 vs the 62.54 close after early gains (Hyperliquid; Reuters). FDIC data at 1:14pm shows no failure since Nov 27."
   ],
   [
    "Tue",
-   "PPI 8:30am and about 303M Anthropic shares eligible for sale (CoinCentral); Trump Xi dinner at night."
+   "PPI 8:30am, about 303M Anthropic shares eligible for sale (AP), Trump Xi dinner at night."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P reclaims the 7,089 to 7,093 gamma flips and the 7,100 call wall after the open, then takes Friday's 7,105 midday high toward 7,138.",
-   "confirm": "Chips holding premarket gains (MU, AVGO), oil easing back, Oracle holding its premarket gain into the report.",
-   "risk": "Oil extending on Gulf attacks, January hike odds near 80%, regional bank weakness.",
-   "inval": "A close under 7,066.17."
+   "cond": "The S&P reclaims the 7,034 vol flip and 7,040 call wall into the close and holds there into Oracle, then retakes Friday's 7,066.17.",
+   "confirm": "Chip equipment and NVDA trimming losses, Meta stabilizing, VIX back under 23.25, KRE back over 62.54.",
+   "risk": "Hike talk (FedWatch 82.7% January), Oracle after the close.",
+   "inval": "A close under 7,000."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds 7,046.57 to 7,100 into Oracle and Tuesday's PPI, inside the ±1.02% range for today.",
-   "confirm": "VIX in the low 20s, Brent futures holding near $85 to $86, KRE stabilizing.",
+   "cond": "The S&P holds 7,000 to 7,040 into the close, inside the ±0.32% left for today, and waits for Oracle and PPI.",
+   "confirm": "VIX near 24, breadth stabilizing near 40% advancing, Brent futures near $85.",
    "risk": "Oracle's ±12.6% move spilling into AI names after the close.",
-   "inval": "A close over 7,138 or under 7,000."
+   "inval": "A close over 7,066.17 or under 6,998."
   },
   {
    "n": "Bearish",
-   "cond": "The S&P loses the 7,065 put wall and 7,046.57, heading to the 7,000 magnet.",
-   "confirm": "Futures gains fading at the open, Brent extending, AI infrastructure names (CoreWeave, Nebius) and Anthropic extending losses, KRE making an 11th down day.",
-   "risk": "Futures are above Friday's close and Asia closed higher.",
-   "inval": "A close over 7,105."
+   "cond": "The S&P loses the 7,000 put wall and the 7,008 low, closing at the lowest since Nov 20 and heading toward 6,910.39.",
+   "confirm": "Chip equipment and megacaps extending losses, VIX over 25, banks weaker into the close, Oracle disappointing after hours.",
+   "risk": "Memory and storage strength, Oracle and Anthropic up on the day.",
+   "inval": "A close over 7,040."
   }
  ],
  "events7": [
@@ -896,7 +935,7 @@
    "FED",
    "",
    "",
-   ""
+   "Sees \"a few more rate increases\" (TheStreet)"
   ],
   [
    "2026-12-14",
@@ -1057,30 +1096,40 @@
    "",
    "",
    ""
+  ],
+  [
+   "2026-12-21",
+   "Before open",
+   "Anthropic joins the Nasdaq 100",
+   2,
+   "AI",
+   "",
+   "",
+   ""
   ]
  ],
  "priced": {
-  "asof": "Fri end of day options (Unusual Whales); Fed odds from Sunday (Stocktwits); Monday premarket from AP, TradingKey and The Boston Report",
-  "asofTs": "2026-12-11T16:15:00-05:00",
+  "asof": "Mon 1:13pm options (Unusual Whales); Fed odds Mon 8:26am (Benzinga, CME FedWatch); yields and oil at midday (AP, TheStreet)",
+  "asofTs": "2026-12-14T13:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
-    "Raised 25bp to 4.00% to 4.25%; officials see two more hikes in 2027 (Around Prague; Upstox).",
+    "Raised 25bp to 4.00% to 4.25% (TheStreet).",
     "conf"
    ],
    [
     "Jan 27 FOMC",
-    "CME FedWatch showed 80.4% odds of a quarter point hike (Stocktwits, Sunday); Reuters says money markets amplified bets on hikes next year (Monday).",
+    "CME FedWatch 82.7% odds of a hike (Benzinga, Monday 8:26am).",
     "exp"
    ],
    [
-    "2027 path",
-    "Futures price two quarter point hikes in 2027, matching the Fed's projection (CNBC via QUE.com).",
-    "exp"
+    "Musalem",
+    "\"I see a few more rate increases\"; more work \"through the spring\" (TheStreet, citing CNBC); conditions \"not restrictive\" (Reuters).",
+    "conf"
    ],
    [
     "Treasuries",
-    "10 year 4.899%, +1bp early Monday (CNBC via The Boston Report); 4.88% Friday (Yahoo Finance).",
+    "10 year 4.84%, from 4.88% Friday (AP, 12:39pm); TheStreet had 4.85% at 12:21pm.",
     "conf"
    ]
   ],
@@ -1131,180 +1180,175 @@
     "ORCL",
     "Mon Dec 14 after the close",
     12.6,
-    "±12.6% through the Dec 18 expiry (Unusual Whales, Friday end of day); CNBC cited 15% (CryptoBriefing). EPS about $1.89 on $21.3B revenue (Money Morning). Closed 97.18; +2.8% premarket to $99.90 (TradingKey)."
+    "±12.6% through the Dec 18 expiry (Unusual Whales, Friday end of day). EPS about $1.89 on $21.3B revenue (Money Morning). +3.4% before the report (AP); perp 99.70."
    ],
    [
     "MU",
     "Thu Dec 17 after the close",
     11.6,
-    "EPS $38.29, revenue $61.94B (Stocktwits); guidance $61.5B ±$1.5B (MLQ). ±11.6% priced Thursday (Unusual Whales). Closed 756.45; perp 767.06 at 9:20am."
+    "EPS $38.29, revenue $61.94B (Stocktwits); ±11.6% priced Thursday (Unusual Whales). +2.1% at midday (AP); perp 769.30."
    ],
    [
     "AVGO",
     "Reported Wed after the close",
     8.7,
-    "Closed 350.80, +8.7% Friday (Unusual Whales)."
+    "Closed 350.80, +8.7% Friday (Unusual Whales); up as much as 4.4% Monday, +0.9% at midday (AP)."
    ]
   ],
   "other": [
    [
-    "Through today",
-    "SPXW ±1.02%, about 6,994 to 7,138 from 7,066.17; Dec 18 weekly ±2.10%, SPX monthly ±1.99% (Unusual Whales, Friday end of day).",
+    "Rest of today",
+    "SPXW ±0.32%, about 6,998 to 7,042 from 7,020; Tuesday ±0.95%; SPX monthly ±1.68%, Dec 18 weekly ±1.84% (Unusual Whales, 1:13pm).",
     "exp"
    ],
    [
     "Gamma",
-    "OI flip 7,093.19, vol flip 7,089.43, vol call wall 7,100, put wall 7,065 (OI and vol), OI magnet 7,000; Dec max pain 7,350 (Unusual Whales, 4:15pm).",
+    "Vol flip 7,034.03, vol call wall 7,040, vol put wall and magnet 7,000; OI flip 7,091.82, OI magnet 7,000; Dec max pain 7,345 (Unusual Whales, 1:13pm).",
     "conf"
    ],
    [
     "Today's expiry",
-    "SPXW Dec 14 gamma is put heavy at every strike near spot, largest 7,100 (−966 put vs +222 call) and 7,075 (Unusual Whales, Friday end of day).",
+    "SPXW Dec 14 gamma is put heavy near spot, largest at 7,030, 7,010 and 7,000 (Unusual Whales, 1:13pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 18 SPX monthly 25 delta puts 24.0% vs calls 18.9%, ATM 21.6%, from 21.7% at 3:15pm (Unusual Whales chains, 4:16pm).",
+    "Dec 18 SPX monthly 25 delta puts 26.9% vs calls 21.5%, ATM 23.9%, from 21.4% Friday (Unusual Whales chains, 1:15pm).",
     "conf"
    ],
    [
     "VIX",
-    "Closed 23.51, −10.4% (Yahoo Finance), from 26.23 Thursday (Cboe).",
+    "24.01, +0.76 (+3.27%) at about 12:47pm, delayed (Cboe).",
     "conf"
    ],
    [
-    "Central banks",
-    "ECB and BoE Thursday, BoJ Friday, all expected to raise rates (MLQ, citing CMC).",
-    "exp"
-   ],
-   [
     "Oil",
-    "Brent futures $85.88, +1.3%, WTI $78.25, +1.4% (AP), after a 6% Brent drop Friday (The Boston Report).",
+    "Brent futures +0.2% to $84.96 (AP, 12:39pm); WTI +1% to $77.93 (TheStreet, 12:21pm).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "How are futures trading?",
-   "Higher: S&P futures +0.59%, Nasdaq 100 +0.39%, Dow +0.64% in early trading (The Boston Report, 8:50am). The S&P perp is 7,083 at 9:20am, +0.24% vs Friday's close (Hyperliquid).",
-   "https://thebostonreport.com/2026/12/14/stock%2Dfutures%2Dasia%2Drebound%2Ddecember%2D14%2D2026"
+   "Why did stocks turn lower?",
+   "Not established: AP says early gains \"disappeared\" and TheStreet says the slide picked up after 11:30am as the early chip rally faded, without naming a trigger. The S&P perp is 7,020, −0.66% vs Friday.",
+   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
   ],
   [
-   "Why are futures up?",
-   "Not established beyond The Boston Report's \"Wall Street tried to recover from a losing week\". The S&P fell about 3.2% last week (Money Morning).",
-   "https://thebostonreport.com/2026/12/14/stock%2Dfutures%2Dasia%2Drebound%2Ddecember%2D14%2D2026"
+   "How far did it reverse?",
+   "The S&P rose as much as 0.9% (AP) and was 7,113.13 at 10:17am (Reuters). The perp went from 7,105 at 10:15am to a 7,008 low at 12:30pm (Hyperliquid).",
+   "https://www.bnnbloomberg.ca/markets/2026/12/14/us%2Dstocks%2Dremain%2Drelatively%2Dsteady%2Dfollowing%2Dlast%2Dweeks%2Dsell%2Doff/"
   ],
   [
-   "Why is Oracle up premarket?",
-   "TradingKey gives no direct cause; Oracle is +2.8% to $99.90 ahead of results after the close. Consensus is about $1.89 EPS on $21.3B revenue (Money Morning).",
-   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262347816%2Dstock%2Dus%2Dvix%2Dorcl%2Dant%2Dtsla%2Dtrump%2Ddjt%2Dtradingkey"
+   "Why are chip equipment stocks down?",
+   "Not established; no source today explains it. LRCX perp −3.55% and AMAT −3.47% vs Friday, while WDC +4.38% and SNDK +3.71% (Hyperliquid).",
+   "https://app.hyperliquid.xyz/"
   ],
   [
-   "Why is Anthropic down?",
-   "AP says it fell more than 3.5% \"as the first lockup period for early investors expires\". CoinCentral says up to 303M shares become eligible Tuesday.",
-   "https://www.947qdr.com/2026/12/14/before%2Dthe%2Dbell%2Dus%2Dfutures%2Dtick%2Dhigher%2Dahead%2Dof%2Dbusy%2Dweek%2Dfor%2Dwall%2Dstreet/"
+   "Why is Meta down?",
+   "Meta had a weekend outage it called an internal technical issue, not a cyberattack; Nacionale found no one tying the dip to it, and Tickeron calls it profit taking. The perp is −3.65% vs Friday.",
+   "https://www.nacionale.com/en/articles/did%2Dmeta%2Dstock%2Dfall%2Dafter%2Doutage%2Dinstagram%2Dwhatsapp%2Ddecember%2D14%2Dshares"
   ],
   [
-   "Why is oil up?",
-   "The National cites renewed supply concerns from Hormuz attacks and Houthi strikes on Saudi energy sites; AP links the rise to BP ending North Sea operations. Brent futures +1.3% to $85.88 (AP).",
-   "https://www.947qdr.com/2026/12/14/before%2Dthe%2Dbell%2Dus%2Dfutures%2Dtick%2Dhigher%2Dahead%2Dof%2Dbusy%2Dweek%2Dfor%2Dwall%2Dstreet/"
+   "Why is Anthropic up?",
+   "Reuters cites largely bullish ratings from Morgan Stanley and Jefferies as the quiet period ended. AP says it swung from an early loss to +3.8%, a day before its lockup.",
+   "https://gvwire.com/2026/12/14/wall%2Dstreet%2Dup%2Das%2Dmegacaps%2Dchip%2Dstocks%2Drecoup%2Dlosses/"
   ],
   [
-   "Is there US data today?",
-   "No release is scheduled Monday; PPI is Tuesday 8:30am, retail sales Wednesday (Money Morning). Musalem speaks today (Reuters via Yahoo Finance).",
-   "https://moneymorning.com/2026/12/14/monday%2Dmarket%2Dpulse%2Ddecember%2D14%2D2026"
+   "What did the Fed say today?",
+   "Musalem said \"I see a few more rate increases\" and more work is needed \"through the spring\" (TheStreet). CME FedWatch shows 82.7% odds of a January hike (Benzinga).",
+   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
   ],
   [
-   "What do options price today?",
-   "SPXW prices ±1.02% through today, about 6,994 to 7,138, and ±1.38% through Tuesday's PPI (Unusual Whales, Friday end of day). Today's expiry gamma is put heavy, largest at 7,100.",
+   "What do options price now?",
+   "The rest of today prices ±0.32% and Tuesday ±0.95%; the vol gamma flip is 7,034 and the put wall 7,000 (Unusual Whales, 1:13pm). Dec 18 ATM IV rose to 23.9% from 21.4% Friday.",
    "https://unusualwhales.com/"
   ],
   [
-   "What are the Fed odds?",
-   "CME FedWatch showed 80.4% odds of a quarter point January hike (Stocktwits, Sunday); Reuters says money markets amplified hike bets Monday. The 10 year is 4.899% (CNBC via The Boston Report).",
-   "https://stocktwits.com/news%2Darticles/markets/equity/what%2Dto%2Dexpect%2Dmarkets%2Dthis%2Dweek%2Ddec%2D13%2D2026/cN5tjQcR9zw"
+   "Where is the VIX?",
+   "24.01, +0.76 (+3.27%) vs a 23.25 prior close at about 12:47pm, delayed (Cboe).",
+   "https://www.cboe.com/tradable_products/vix/"
   ],
   [
    "Any bank failures?",
-   "None new. FDIC failure data read at 9:15am Monday shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest.",
+   "None new. FDIC failure data read at 1:14pm Monday shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest.",
    "https://www.fdic.gov/bank%2Dfailures/failed%2Dbank%2Dlist"
   ],
   [
-   "How did Asia close?",
-   "Nikkei 58,683.56 (+1.94%) and Kospi 5,131.25 (+1.32%); SK Hynix +2.23%, Samsung −0.23% (TradingKey).",
-   "https://www.hkmoneyclub.com/en/2026/12/14/japan%2Dsouth%2Dkorea%2Dstocks%2Dclose%2Dhigher%2Dkospi%2Dgains%2D1%2D32%2Dnikkei%2D225%2Drises%2Dnearly%2D2%2Dsoftbank%2Djumps%2Dnearly%2D6/"
+   "Why are banks down?",
+   "AP: banks are pressured by \"worries that high interest rates meant to get inflation under control will slow the overall U.S. economy\"; JPMorgan −2.4%.",
+   "https://www.bnnbloomberg.ca/markets/2026/12/14/us%2Dstocks%2Dremain%2Drelatively%2Dsteady%2Dfollowing%2Dlast%2Dweeks%2Dsell%2Doff/"
   ]
  ],
  "stories": [
   {
-   "t": "8:50am",
-   "h": "Futures firm before the open",
-   "what": "S&P 500 futures +0.59%, Nasdaq 100 +0.39%, Dow +0.64% in early trading (The Boston Report); AP had S&P +0.2%, Nasdaq +0.1%. The S&P perp is 7,083 at 9:20am vs 7,075 at 7:14am (Hyperliquid).",
-   "why": "Monday opens slightly above Friday's 7,066.17 close but under the gamma flips, with Oracle tonight the next test of AI financing fears (Reuters).",
-   "assets": "SPX, NDX, SMH, ORCL",
-   "impl": "bull",
+   "t": "12:39pm",
+   "h": "Early gains disappear",
+   "what": "The S&P rose as much as 0.9% and was −0.4% by about 12:15pm; Dow −245, Nasdaq −0.2% (AP). TheStreet at 12:21pm: S&P near 7,030, Nasdaq 100 −0.6% after up to +1.5%; about 38% of S&P stocks higher.",
+   "why": "A failed rebound after last week's 3% drop leaves the S&P near its lowest close since Nov 20 going into Oracle and PPI.",
+   "assets": "SPX, NDX, SMH",
+   "impl": "bear",
    "material": false,
-   "changes": "Restores part of Sunday evening's gain; the up call stands while the S&P holds over 7,066.17.",
-   "read": "The Boston Report, AP via 94.7 QDR and TradingKey read.",
-   "reacted": "S&P perp 7,075 at 7:14am to 7,083 at 9:20am, flat vs 7am (Hyperliquid). The Boston Report cites recovery from a losing week; no other cause given.",
+   "changes": "Contradicts this morning's up call: the S&P is under Friday's 7,066.17 and the vol flip; the call is now down for today.",
+   "read": "AP via BNN Bloomberg, TheStreet and Reuters read.",
+   "reacted": "S&P perp 7,105 at 10:15am, 7,083 at 11:30am, 7,008 at 12:30pm, 7,020 at 1:18pm (Hyperliquid). No source names a trigger.",
    "known": "new",
-   "confirm": "Cash holds over 7,066 after the open and reclaims 7,093.",
-   "invalid": "A move under 7,065.",
-   "src": "https://thebostonreport.com/2026/12/14/stock%2Dfutures%2Dasia%2Drebound%2Ddecember%2D14%2D2026"
+   "confirm": "A close under 7,046.57.",
+   "invalid": "A move back over 7,040.",
+   "src": "https://www.bnnbloomberg.ca/markets/2026/12/14/us%2Dstocks%2Dremain%2Drelatively%2Dsteady%2Dfollowing%2Dlast%2Dweeks%2Dsell%2Doff/"
   },
   {
-   "t": "8:33am",
-   "h": "Anthropic lockup weighs",
-   "what": "Anthropic fell more than 3.5% premarket \"as the first lockup period for early investors expires\" (AP); up to 303M shares become eligible Tuesday (CoinCentral). TradingKey had −2.2% to $118.97.",
-   "why": "A large supply of newly tradable AI shares lands in a week already testing AI financing.",
-   "assets": "Anthropic, AI infrastructure",
+   "t": "10:17am",
+   "h": "Musalem sees more hikes",
+   "what": "Musalem on CNBC: \"I see a few more rate increases\" and \"we need to do more work through the spring\" (TheStreet); financial conditions \"were not restrictive\" (Reuters). FedWatch 82.7% for January (Benzinga).",
+   "why": "Keeps the hike path in place before PPI Tuesday; AP tied Thursday's 2.9% drop to worries about higher rates and the AI economy.",
+   "assets": "Treasuries, banks, SPX",
    "impl": "bear",
    "material": false,
-   "changes": "Scheduled supply; not an index level shock on its own.",
-   "read": "AP via 94.7 QDR, CoinCentral and TradingKey read.",
-   "reacted": "−2.2% to −3.5% premarket across sources; CoreWeave perp −0.90% and Nebius −0.75% vs Friday 4pm (Hyperliquid), no source links them.",
+   "changes": "Repeats the Fed's stated path; no change to the outlook.",
+   "read": "TheStreet, Reuters via GV Wire and Benzinga read.",
+   "reacted": "Markets took it \"in stride\" (TheStreet); the 10 year fell to 4.84% (AP).",
    "known": "known",
-   "confirm": "Weakness spreading to other recent AI listings at the open.",
-   "invalid": "Anthropic recovering Friday's close.",
-   "src": "https://www.947qdr.com/2026/12/14/before%2Dthe%2Dbell%2Dus%2Dfutures%2Dtick%2Dhigher%2Dahead%2Dof%2Dbusy%2Dweek%2Dfor%2Dwall%2Dstreet/"
+   "confirm": "January odds rising after PPI.",
+   "invalid": "A soft PPI pulling January odds down.",
+   "src": "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
   },
   {
-   "t": "8:33am",
-   "h": "Oil firmer on Gulf attacks",
-   "what": "Brent futures +1.3% to $85.88 and US crude +1.4% to $78.25 (AP), after a 6% Brent drop Friday (The Boston Report). The National cites Hormuz attacks and Houthi strikes on Saudi energy sites; AP links the rise to BP ending North Sea operations.",
-   "why": "Oil feeds the inflation and hike story into PPI and three central bank meetings; Friday's drop had helped stocks.",
-   "assets": "Brent, WTI, XLE, airlines, Treasuries",
+   "t": "11:33am",
+   "h": "Meta slides after outage",
+   "what": "Meta fell after a weekend outage across Instagram, Facebook and WhatsApp that it called an internal technical issue, not a cyberattack (GuruFocus). Nacionale found no source tying the dip to the outage; Tickeron calls it profit taking after a 10% weekly gain.",
+   "why": "Meta is a large index weight and a leading AI spender.",
+   "assets": "META, XLC",
    "impl": "bear",
    "material": false,
-   "changes": "Partly reverses Friday's oil relief; not yet a shock.",
-   "read": "AP via 94.7 QDR, The National and The Boston Report read.",
-   "reacted": "Brent perp 83.73 and WTI perp 77.14, +1.01% vs Friday 4pm at 9:20am, but −0.50% and −0.38% since 7am (Hyperliquid).",
-   "known": "known",
-   "confirm": "Brent futures over $86 into the US open.",
-   "invalid": "Brent back under $84.77, Friday's settle (AP).",
-   "src": "https://www.947qdr.com/2026/12/14/before%2Dthe%2Dbell%2Dus%2Dfutures%2Dtick%2Dhigher%2Dahead%2Dof%2Dbusy%2Dweek%2Dfor%2Dwall%2Dstreet/"
+   "changes": "Single stock; not an index level shock.",
+   "read": "GuruFocus, Nacionale and Tickeron read.",
+   "reacted": "Meta perp 684.34 at 10:15am, 658.39 at 12:30pm, 662.25 at 1:18pm, −3.65% vs Friday (Hyperliquid). The outage came before the session.",
+   "known": "new",
+   "confirm": "Meta closing near its lows.",
+   "invalid": "Meta back over 687.34.",
+   "src": "https://tickeron.com/blogs/why%2Dis%2Ddirexion%2Ddaily%2Dmeta%2Dbull%2D2x%2Detf%2Dmetu%2Dstock%2Ddown%2D7%2D83%2Dtoday%2D64042/"
   },
   {
    "t": "Mon after close",
    "h": "Oracle reports tonight",
-   "what": "Oracle +2.8% premarket to $99.90 (TradingKey). Consensus about $1.89 EPS on $21.3B revenue, call around 5pm (Money Morning); ±12.6% priced through Friday's expiry (Unusual Whales, Friday end of day).",
-   "why": "Oracle is a bellwether for debt funded AI data center spending; Reuters says it and Micron are closely watched after last week's selloff.",
+   "what": "Oracle +3.4% before its report (AP). Consensus about $1.89 EPS on $21.3B revenue, call around 5pm (Money Morning); ±12.6% priced through Friday (Unusual Whales, Friday).",
+   "why": "A bellwether for debt funded AI data center spending after last week's AI financing selloff (Reuters).",
    "assets": "ORCL, NVDA, AMD, CRWV, SMH",
    "impl": "mixed",
    "material": false,
-   "changes": "Scheduled; becomes material only if guidance or capex changes the AI spending picture.",
-   "read": "TradingKey, Money Morning, CryptoBriefing read.",
-   "reacted": "Oracle perp 99.23, +2.11% vs the 97.18 close at 9:20am (Hyperliquid); TradingKey gives no cause for the premarket gain.",
+   "changes": "Scheduled; material only if guidance or capex changes the AI spending picture.",
+   "read": "AP, Money Morning, Reuters read.",
+   "reacted": "Oracle perp 99.70, +2.59% vs the 97.18 close, flat since the open (Hyperliquid).",
    "known": "known",
    "confirm": "A move inside ±12.6% after the report.",
-   "invalid": "A move beyond the implied range in either direction.",
-   "src": "https://cryptobriefing.com/oracle%2Doptions%2D15%2Dpercent%2Dearnings%2Dmove/"
+   "invalid": "A move beyond the implied range.",
+   "src": "https://www.bnnbloomberg.ca/markets/2026/12/14/us%2Dstocks%2Dremain%2Drelatively%2Dsteady%2Dfollowing%2Dlast%2Dweeks%2Dsell%2Doff/"
   }
  ],
  "semis": {
-  "asof": "Mon 9:20am",
-  "asofTs": "2026-12-14T09:20:00-05:00",
+  "asof": "Mon 1:18pm",
+  "asofTs": "2026-12-14T13:18:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1325,23 +1369,28 @@
   "notes": [
    [
     "DEMAND",
-    "Perps vs Friday's close at 9:20am: MU +1.40%, SNDK +0.68%, AVGO +0.66%, TSM +0.12%, SMH +0.13%, AMD +0.06%, NVDA −0.09% (Hyperliquid). No source gives a cause.",
+    "Perps vs Friday at 1:18pm: LRCX −3.55%, AMAT −3.47%, ASML −1.9%, NVDA −1.83%, TSM −1.65%, SMH −1.48%; WDC +4.38%, SNDK +3.71%, MU +1.70%, AVGO +0.63% (Hyperliquid). No source gives a cause.",
     "https://app.hyperliquid.xyz/"
    ],
    [
+    "EARNINGS",
+    "Micron +2.1% at midday ahead of Thursday's report; Broadcom +0.9% after being up as much as 4.4% (AP). TheStreet: the early chip rally faded.",
+    "https://www.bnnbloomberg.ca/markets/2026/12/14/us%2Dstocks%2Dremain%2Drelatively%2Dsteady%2Dfollowing%2Dlast%2Dweeks%2Dsell%2Doff/"
+   ],
+   [
     "EXPORT",
-    "CoinCentral says Nvidia faces mounting scrutiny over the diversion of its chips to China; Lutnick faces lawmakers Thursday over chip export controls.",
-    "https://coincentral.com/todays%2Dmarket%2Dmovers%2Dwhy%2Danthropic%2Doracle%2Dmeta%2Dand%2Dmicrosoft%2Dstocks%2Dare%2Din%2Dfocus%2Dmonday/"
+    "Reuters: Nvidia little changed early as export control concerns lingered; Nvidia flagged AI financing risks for the first time in a delayed filing last week.",
+    "https://gvwire.com/2026/12/14/wall%2Dstreet%2Dup%2Das%2Dmegacaps%2Dchip%2Dstocks%2Drecoup%2Dlosses/"
+   ],
+   [
+    "CAPEX",
+    "Reuters: Nvidia backed Nscale paused a West Virginia data center due to a funding crunch.",
+    "https://gvwire.com/2026/12/14/wall%2Dstreet%2Dup%2Das%2Dmegacaps%2Dchip%2Dstocks%2Drecoup%2Dlosses/"
    ],
    [
     "KOREA",
-    "SK Hynix closed +2.23% at 1.191 million won, Samsung −0.23% at 175,500 won; Kioxia +0.80% in Tokyo (TradingKey).",
+    "SK Hynix closed +2.23%, Samsung −0.23%; Kioxia +0.80% in Tokyo (TradingKey). SK Hynix perp −1.3% vs Friday's close.",
     "https://www.hkmoneyclub.com/en/2026/12/14/japan%2Dsouth%2Dkorea%2Dstocks%2Dclose%2Dhigher%2Dkospi%2Dgains%2D1%2D32%2Dnikkei%2D225%2Drises%2Dnearly%2D2%2Dsoftbank%2Djumps%2Dnearly%2D6/"
-   ],
-   [
-    "SUPPLY",
-    "ASML +1.40% in Amsterdam at midday (MLQ).",
-    "https://mlq.ai/news/european%2Dstocks%2Dedge%2Dup%2Dat%2Dthe%2Dopen%2Das%2Decb%2Dboe%2Dand%2Dboj%2Drate%2Dweek%2Dbegins/"
    ],
    [
     "EARNINGS",
@@ -1349,137 +1398,121 @@
     "https://mlq.ai/news/week%2Dahead%2Doracle%2Dmicron%2Dus%2Dretail%2Dsales%2Dand%2Dthree%2Drate%2Ddecisions/"
    ],
    [
-    "PRICING",
-    "Citi cut its Micron target to $1,000 from $1,300 and kept a buy, arguing contract pricing protects earnings as DRAM and NAND spot prices weaken (CNBC via QUE.com).",
-    "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
-   ],
-   [
     "EXPORT",
-    "Trump hosts Xi Tuesday night at Doral; US limits on Nvidia AI chips and rare earths are points of tension and the truce expires Jan 10 (Reuters via Chip Dispatch). Lutnick faces Senate Banking on Nvidia exports Thursday (MLQ).",
+    "Trump hosts Xi Tuesday night at Doral; US limits on Nvidia AI chips are a point of tension and the truce expires Jan 10 (Reuters via Chip Dispatch). Lutnick faces Senate Banking Thursday.",
     "https://chipdispatch.com/articles/trump%2Dxi%2Ddinner%2Dat%2Ddoral%2Dcomes%2Dwith%2D25%2Dday%2Dclock%2Don%2Dchip%2Dtruce"
-   ],
-   [
-    "EARNINGS",
-    "Broadcom quarterly revenue $35.4B, up 97% from a year earlier; shares about +9% Friday (JBizNews).",
-    "https://jbiznews.com/nasdaq%2Drebounds%2Das%2Dchip%2Dstocks%2Drally%2Dbut%2Ddow%2Dslips/"
-   ],
-   [
-    "CAPEX",
-    "Nscale paused a West Virginia data center build, reviving AI debt concerns (Reuters); CoreWeave perp −5.4%, Nebius −6.5%, IREN −10.0% vs Thursday's close.",
-    "https://www.brecorder.com/news/40453194/wall%2Dst%2Dseesaws%2Das%2Dai%2Drecovery%2Dis%2Dmet%2Dwith%2Doil%2Dweakness%2Drate%2Dhike%2Dbets"
    ]
   ]
  },
  "forecast": {
-  "dir": "up",
+  "dir": "down",
   "date": "2026-12-14",
   "ref": 7066.17,
   "regime": "",
-  "basis": "Futures are higher and the S&P perp is 7,083, above Friday's 7,066.17 close though under the 7,089 and 7,093 gamma flips; a close under 7,066.17 makes it wrong."
+  "basis": "The S&P perp is 7,020 at 1:18pm, under Friday's 7,066.17 close and the 7,034 vol flip, with ±0.32% priced for the rest of today; a close over 7,066.17 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-14T09:20:00-05:00",
-  "happened": "Since 7am the S&P perp is flat at 7,083 (+0.24% vs the 7,066.17 close); S&P futures +0.59%, Nasdaq 100 +0.39% and Dow +0.64% in early trading (The Boston Report, 8:50am). Oracle +2.8% and Tesla +1.5% premarket, Anthropic −2.2% to −3.5% (TradingKey; AP); Brent futures +1.3% to $85.88 (AP).",
-  "cause": "Not established for futures beyond The Boston Report's \"Wall Street tried to recover from a losing week\". Anthropic: AP cites its first lockup expiring. Tesla: TradingKey cites China added to FSD Supervised subscription regions.",
-  "causeSrc": "https://thebostonreport.com/2026/12/14/stock%2Dfutures%2Dasia%2Drebound%2Ddecember%2D14%2D2026",
-  "since": "New since the 7:16am brief: the S&P perp recovered to 7,083 from 7,075, and later reports put futures higher (S&P +0.59%, The Boston Report) after Reuters had S&P +0.19% at 5:30am. Confirmed: Oracle up before its report, now +2.8% premarket (TradingKey); oil firmer, Brent +1.3% (AP); no new FDIC failure at 9:15am. New: Anthropic −3.5% on its lockup (AP), BP +1.6% on its North Sea sale (CoinCentral). No US data released today; the up call holds with more margin.",
+  "asofTs": "2026-12-14T13:18:00-05:00",
+  "happened": "Since the 9:30am open the S&P perp fell 0.89% to 7,020 (−0.66% vs Friday) after a 7,105 high at 10:15am and a 7,008 low at 12:30pm (Hyperliquid). AP: S&P −0.4%, Dow −245 points, Nasdaq −0.2% at about 12:15pm after the S&P rose as much as 0.9%.",
+  "cause": "Not established. AP says early gains \"disappeared\" and TheStreet that \"the slide picked up after 11:30 a.m.\" as \"the early chip rally faded\", without naming a trigger. Banks: AP cites worries that high rates will slow the economy.",
+  "causeSrc": "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14",
+  "since": "Reversed since the 9:22am brief: the up call is now wrong at midday, the perp at 7,020 vs 7,083 premarket and under Friday's 7,066.17. New: Musalem sees \"a few more rate increases\" (TheStreet), Anthropic +3.8% after an early loss (AP), Meta −3.7% and chip equipment −3.5% (Hyperliquid). Confirmed: Oracle up before its report; no new FDIC failure at 1:14pm. No US data released today.",
   "expected": [],
   "affected": [
    [
-    "Chips",
-    "up",
-    "Perps vs Friday's close: MU +1.40%, AVGO +0.66%, SNDK +0.68%, SMH +0.13%, NVDA −0.09% (Hyperliquid). No source gives a cause."
-   ],
-   [
-    "Oracle",
-    "up",
-    "+2.8% premarket to $99.90 before tonight's report (TradingKey); ±12.6% priced through Friday (Unusual Whales)."
-   ],
-   [
-    "Tesla",
-    "up",
-    "+1.5% premarket after China was added to FSD Supervised subscription regions (TradingKey)."
-   ],
-   [
-    "Anthropic and AI infrastructure",
+    "Chip equipment",
     "down",
-    "Anthropic −3.5% on its lockup (AP); CoreWeave perp −0.90%, Nebius −0.75% vs Friday 4pm (Hyperliquid)."
+    "LRCX −3.55%, AMAT −3.47%, ASML −1.9% perps vs Friday (Hyperliquid); no source gives a cause."
    ],
    [
-    "Oil",
+    "Memory and storage",
     "up",
-    "Brent futures +1.3% to $85.88 (AP); The National cites Gulf attacks."
+    "WDC +4.38%, SNDK +3.71%, MU +1.70% perps (Hyperliquid); Micron +2.1% ahead of Thursday's report (AP)."
+   ],
+   [
+    "Nvidia and megacaps",
+    "down",
+    "NVDA −1.83%, MSFT −1.90%, AAPL −1.74% perps (Hyperliquid)."
+   ],
+   [
+    "Meta",
+    "down",
+    "−3.65% perp after a weekend outage; no source ties the drop to it (Nacionale)."
+   ],
+   [
+    "Banks",
+    "down",
+    "JPMorgan −2.4% on worries high rates slow the economy (AP)."
+   ],
+   [
+    "Oracle and Anthropic",
+    "up",
+    "Oracle +3.4% before its report; Anthropic +3.8% (AP), on bullish ratings per Reuters."
    ]
   ],
-  "priced": "SPXW prices ±1.02% through today, about 6,994 to 7,138, and ±1.38% through Tuesday's PPI; Oracle ±12.6% through Friday (Unusual Whales, Friday end of day). CME FedWatch showed 80.4% January hike odds (Stocktwits, Sunday).",
+  "priced": "The rest of today prices ±0.32% and Tuesday ±0.95% (SPXW); Oracle ±12.6% through Friday (Unusual Whales). CME FedWatch 82.7% for a January hike (Benzinga); VIX 24.01 (Cboe).",
   "catalysts": [
    [
     "Mon after close",
     "Oracle Q2 FY27 earnings",
-    "A test of AI financing fears after last week's selloff (Reuters); ±12.6% priced (Unusual Whales)."
+    "A test of AI financing fears (Reuters); ±12.6% priced (Unusual Whales)."
    ],
    [
     "Tue 8:30am",
     "PPI (Nov)",
-    "Bloomberg consensus −0.2% m/m, core +0.2% (TheStreet); prior +0.3%."
+    "Bloomberg consensus −0.2% m/m, core +0.2% (TheStreet); prior +0.3%; hike odds 82.7%."
    ],
    [
-    "Tue night",
-    "Trump hosts Xi at Doral",
-    "The truce expires Jan 10; Nvidia chip limits a point of tension (Reuters via Chip Dispatch)."
+    "Thu after close",
+    "Micron Q1 FY27",
+    "EPS $38.29 expected (Stocktwits); ±11.6% priced (Unusual Whales)."
    ]
   ],
-  "invalid": "A close under Friday's 7,066.17 invalidates the up call; under 7,046.57 the 7,000 OI magnet comes into play. A large Oracle miss after the close would challenge it for Tuesday."
+  "invalid": "A close over Friday's 7,066.17 invalidates the down call; back over the 7,034 vol flip and 7,040 call wall the decline loses its options support. Under 7,000 the slide likely extends."
  },
  "gaps": [],
  "internals": [
   [
    "Indexes",
-   "S&P 500 7,066.17 (+0.28%), Nasdaq 100 +1.28%, Dow −0.31%; chip index +4.24%",
-   "JBizNews",
-   "2026-12-11T16:00:00-05:00"
+   "S&P −0.4%, Dow −245 points, Nasdaq −0.2% at about 12:15pm; S&P had risen as much as 0.9%",
+   "AP via BNN Bloomberg",
+   "2026-12-14T12:15:00-05:00"
   ],
   [
-   "Russell 2000",
-   "2,647.75 (−0.20%)",
-   "Yahoo Finance",
-   "2026-12-11T16:00:00-05:00"
+   "Indexes, 12:21pm",
+   "S&P about −0.5% near 7,030, Nasdaq 100 −0.6%, Dow −0.6%, Russell 2000 −0.5%, equal weight S&P −0.3%",
+   "TheStreet",
+   "2026-12-14T12:21:00-05:00"
   ],
   [
-   "Equal weight, small caps, Nasdaq 100",
-   "RSP −0.18% (211.86), IWM −0.35% (263.21), QQQ +1.23% (640.39)",
-   "Unusual Whales",
-   "2026-12-11T16:00:00-05:00"
-  ],
-  [
-   "Sector ETFs",
-   "6 of 11 up: XLC +1.32%, XLK +1.21%, XLY +0.80%; XLE −4.81%, XLU −2.50%, XLP −0.70%",
-   "Unusual Whales",
-   "2026-12-11T16:00:00-05:00"
+   "Breadth",
+   "About 38% of S&P 500 stocks higher; 2.6% at 52 week lows vs 0.4% at highs; about 41% of NYSE stocks advancing",
+   "StockCharts via TheStreet",
+   "2026-12-14T12:00:00-05:00"
   ],
   [
    "SPY range",
-   "701.80 (10am) to 711.43 (11:30am), close 705.37 (+0.27%)",
+   "Open bar 707.55, high 711.64 (9:45am bar), low 699.22 (12:30pm bar), last 701.45 (−0.56% vs 705.37)",
    "Unusual Whales",
-   "2026-12-11T16:00:00-05:00"
-  ],
-  [
-   "NYSE and Nasdaq breadth",
-   "Advancers led 1.49 to 1 on the NYSE at 11:53am; NYSE 22 new highs, 309 new lows (no closing reading found)",
-   "Reuters via Korea Times",
-   "2026-12-11T11:53:00-05:00"
+   "2026-12-14T13:15:00-05:00"
   ],
   [
    "VIX",
-   "23.51 (−2.72, −10.4%)",
-   "Yahoo Finance",
-   "2026-12-11T16:15:00-05:00"
+   "24.01 (+0.76, +3.27%), delayed",
+   "Cboe",
+   "2026-12-14T12:47:00-05:00"
   ],
   [
    "10 year yield",
-   "4.88% (−4.6bp)",
-   "Yahoo Finance",
-   "2026-12-11T16:00:00-05:00"
+   "4.84%, from 4.88% Friday",
+   "AP via BNN Bloomberg",
+   "2026-12-14T12:39:00-05:00"
+  ],
+  [
+   "Dollar and gold",
+   "Dollar index 105.92 (+0.4%); gold about $3,682 (−1.7%)",
+   "TheStreet",
+   "2026-12-14T12:21:00-05:00"
   ],
   [
    "VIX term structure",

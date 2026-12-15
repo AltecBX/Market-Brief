@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-14T20:20:00-05:00",
- "updatedLabel": "Mon 8:20pm ET",
- "next": "7:12am",
- "kicker": "EVENING · MON DEC 14 · S&P 500 CLOSED 6,984.58 (−1.15%) · PERP 6,998 (+0.19% SINCE 4PM) · ORACLE +1.4% AFTER HOURS, BACKLOG −$26B · KOSPI −1.3% · NO NEW BANK FAILURE",
- "headline": "Oracle's after hours pop fades to +1.4% as its backlog falls $26B; the S&P perp holds 6,998, +0.19%, while Korea opens lower on chips.",
- "lede": "Oracle traded 98.20 to 105.74 after its beat and was 99.95 at 8pm, +1.4% vs the 98.60 close; RPO fell to $638B from $664B, which the CFO tied to contracts removed under new US chip rules (Unusual Whales; IUX24; Stocktwits). The KOSPI was −1.32% at 9:06am Seoul time after Monday's 3.07% chip index drop (Edaily).",
+ "updated": "2026-12-15T07:26:00-05:00",
+ "updatedLabel": "Tue 7:26am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · TUE DEC 15 · S&P 500 CLOSED 6,984.58 (−1.15%) · PERP 7,030 (+0.65% SINCE 4PM) · ORACLE +3.0% PREMARKET · KOSPI −2.36% · NVIDIA HALTS SOME CHINA CHIP SHIPMENTS · PPI 8:30AM",
+ "headline": "US futures rebound 0.6% on Oracle while Asia and Europe fall and Nvidia halts shipments of several AI chips to China; PPI is at 8:30am.",
+ "lede": "S&P futures are +0.56% at 7:13am (Yahoo Finance) and Reuters says Oracle's results eased some AI spending concerns. Overnight the KOSPI closed −2.36% after dipping under 5,000, and Reuters reported that Nvidia suspended China shipments of chips it is allowed to sell there, with no reason given.",
  "pills": [
   [
    "g",
-   "S&P perp 6,998 · +0.19% since 4pm"
+   "S&P perp 7,030 · +0.65% since 4pm"
   ],
   [
-   "a",
-   "ORCL 99.95 · +1.4% after hours"
-  ],
-  [
-   "r",
-   "Oracle RPO $638B · −$26B q/q"
+   "g",
+   "ORCL 101.60 · +3.0% premarket"
   ],
   [
    "r",
-   "KOSPI −1.3% · SK hynix −1.5%"
+   "Nvidia halts 4 China AI chips (Reuters)"
   ],
   [
-   "b",
-   "No new bank failure (FDIC 8:14pm)"
+   "r",
+   "KOSPI −2.36% · SK hynix −3.0%"
+  ],
+  [
+   "r",
+   "STOXX 600 −0.7%"
   ],
   [
    "a",
@@ -33,120 +33,120 @@
  ],
  "drivers": [
   [
-   "a",
-   "ORACLE FADES",
-   "Oracle hit 105.74 right after the release and was 99.95 at 8pm, +1.4% vs 98.60 (Unusual Whales). Stocktwits: shares pared gains on heavy capex and rising debt; the CFO sees near term margin pressure."
-  ],
-  [
-   "r",
-   "BACKLOG DOWN",
-   "RPO fell to $638B from $664B despite about $42B of new deals; the CFO tied it to contracts removed under new US rules on remote access to advanced chips (investingLive; Stocktwits; IUX24)."
-  ],
-  [
-   "r",
-   "KOREA LOWER",
-   "KOSPI opened −0.51% at 5,105.12 and was −1.32% at 5,063.53 at 9:06am Seoul time; SK hynix −1.51%, Samsung −0.97% (AJU Press; Edaily). Edaily cites the US chip slump."
-  ],
-  [
    "g",
-   "PERP STEADY",
-   "S&P perp 6,998.05 at 8:17pm, +0.19% vs 4pm; Nasdaq 100 perp +0.21%, Micron +0.70%, NVDA +0.30% (Hyperliquid). No source gives a cause."
+   "ORACLE LIFTS FUTURES",
+   "S&P futures +0.56%, Nasdaq 100 +0.62%, Dow +0.48% at 7:13am; Oracle 101.60, +3.0% premarket (Yahoo Finance). Reuters: the results \"eased some concerns about AI infrastructure spending\"."
+  ],
+  [
+   "r",
+   "NVIDIA HALTS CHINA CHIPS",
+   "Nvidia suspended China shipments of four export compliant products including the L20, RTX Pro 5000 and RTX Pro 6000D; sources gave no reason or duration (Reuters). NVDA is +0.3% premarket."
+  ],
+  [
+   "r",
+   "ASIA AND KOREAN BANKS",
+   "KOSPI −2.36% to 5,010.04 and Taiwan −1.93%; Korean banks fell about 7% as the yield curve flattened and foreigners sold 2.8 trillion won (Korea Times; Yahoo Finance; Seoul Economic Daily)."
+  ],
+  [
+   "a",
+   "PPI AT 8:30AM",
+   "Consensus −0.2% m/m and core +0.2% (Bloomberg via TheStreet); prior +0.3%. January hike odds are about 80% (CME FedWatch via Investing.com)."
   ]
  ],
  "picks": [
   [
-   "8:17pm",
+   "7:24am",
    "FUT",
    "up",
-   "S&P perp 6,998.05, +0.19% vs 4pm (6,984.8); Nasdaq 100 perp 26,002.5, +0.21%; MU +0.70%, NVDA +0.30%; SK hynix perp −3.06%, KOSPI 200 perp −1.50% (Hyperliquid). No source gives a cause. New."
+   "S&P perp 7,030, +0.65% vs 4pm, after a 7,057 high at about 2:15am and a 7,010 low at about 5:45am; Nasdaq 100 perp +0.81%, MU +1.74%, AVGO +1.61%, NVDA +0.30% (Hyperliquid). Reuters ties the futures rebound to Oracle. New."
   ],
   [
-   "8:14pm",
+   "7:24am",
    "MACRO",
    "",
-   "FDIC failures data read 8:14pm: latest closing still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets; news searches found no new closing. Known."
+   "FDIC failures data read again at 7:24am: latest closing still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets; the data file itself is dated Dec 7, and news searches found no later closing. Known."
   ],
   [
-   "8:00pm",
-   "EARN",
+   "7:13am",
+   "OIL",
+   "up",
+   "Brent futures $82.62 and WTI $77.00, −0.7% (Yahoo Finance); Brent was $84.83 at 2:48am (Reuters). Newsquawk: supply glut concerns outweigh Middle East headlines. New."
+  ],
+  [
+   "7:09am",
+   "MACRO",
    "dn",
-   "Oracle 99.95 at 8pm, +1.4% vs the 98.60 close, down from 105.74 at the 4:05pm high (Unusual Whales 15 minute bars). New."
+   "STOXX 600 −0.71%, DAX −0.61%, FTSE 100 −0.73% (Yahoo Finance); tech and banks lead losses (Reuters). New."
   ],
   [
-   "7:07pm",
+   "5:43am",
    "EARN",
-   "dn",
-   "Stocktwits: Oracle pares gains on heavy capex and rising debt; quarter capex about $31B, FY27 capex $90B to $95B, free cash flow −$24.4B; the CFO expects near term margin pressure in Q3 and Q4. New."
+   "up",
+   "Reuters: Wall Street futures rebound as Oracle's results ease AI nervousness; $42B of new contracts with hyperscalers including Google and Meta. Results are known, the rebound is new."
   ],
   [
-   "7:06pm",
+   "5:00am",
+   "MACRO",
+   "dn",
+   "German ZEW expectations 24.0 vs 31 expected; euro area ZEW 21.6 vs 23.3 (Newsquawk). UK unemployment was 4.7% vs 4.6% expected. New."
+  ],
+  [
+   "1:30am",
    "ASIA",
    "dn",
-   "KOSPI −1.32% at 5,063.53 at 9:06am Seoul time after a 5,105.12 open (−0.51%); SK hynix −1.51%, Samsung −0.97%; foreigners net sellers for an 8th day (Edaily; AJU Press). Edaily: down \"following the sharp decline in U.S. semiconductor stocks\". New."
+   "KOSPI −2.36% to 5,010.04 after a 4,899.99 low; SK hynix −3.02%, Samsung −2.17%; foreigners sold 2.8 trillion won (Korea Times; Yahoo Finance). Nikkei −0.83%, Taiwan −1.93%, TSMC −2.44% (Yahoo Finance). New."
   ],
   [
-   "5:05pm",
-   "EARN",
+   "1:30am",
+   "MACRO",
    "dn",
-   "Oracle RPO $638B vs $664B last quarter despite about $42B of new deals; CFO Maxson tied the drop to contracts removed under a new US rule on AI chips for overseas data centers (IUX24; investingLive). New."
+   "Korean banks slump: KB −7.14%, Hana −7.77%, Shinhan −7.4%, Woori −6.57% (Korea Times). Seoul Economic Daily cites recession fears from flattening US and Korean yield curves. New."
   ],
   [
-   "4:34pm",
-   "EARN",
-   "up",
-   "Oracle Q3 guidance: revenue +36% to 40%, cloud +75% to 81%, adjusted EPS $2.03 to $2.11 vs $2.02 expected (Stocktwits); investingLive calls it above expectations. New."
-  ],
-  [
-   "4:05pm",
-   "EARN",
-   "up",
-   "Oracle Q2 FY27: revenue $22.1B, +38%; cloud $14.3B, +80%; non GAAP EPS $2.04; RPO $638B (Oracle). Consensus $1.89 on $21.32B (TheStreet). New."
-  ],
-  [
-   "4:00pm",
-   "FUT",
-   "dn",
-   "S&P 500 6,984.58 (−81.59, −1.15%), Nasdaq 100 25,951.63 (−1.37%), Nasdaq 23,308.75 (−1.18%), Dow 48,499.55 (−494.33, −1.01%), Russell 2000 2,620.58 (−0.97%); lowest S&P close since Nov 20 (Yahoo Finance). New."
-  ],
-  [
-   "4:00pm",
+   "12:09am",
    "AI",
    "dn",
-   "Chip index −3.07% to 8,886.08 (Yahoo Finance); LRCX −4.21%, AMAT −4.07%, ASML −3.16%, NVDA −2.97%, AMD −2.83%, MU −2.22% after +6.6% at its high; WDC +3.77% (Unusual Whales). New."
+   "Reuters exclusive: Nvidia suspended China shipments of four AI products it is permitted to sell there and cancelled December RTX Pro 5500 shipments, per two people. No reason or duration given; Nvidia did not respond immediately. New."
   ],
   [
-   "4:00pm",
+   "Overnight",
    "MACRO",
    "dn",
-   "KRE −1.61% and KBE −1.52% (Yahoo Finance), an 11th straight loss; 2 of 11 sector ETFs rose, utilities +0.81%, communication services −1.92% (Unusual Whales). New."
+   "China November data missed: industrial output +4.6% vs 5.0% expected, retail sales +0.5% vs 0.7% (Newsquawk; Saxo). New."
   ],
   [
-   "4:00pm",
+   "Overnight",
    "MACRO",
-   "",
-   "FDIC failures data read 4:20pm: latest closing still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets. No new failure. Known."
+   "dn",
+   "Bitcoin fell to 43,633 and is 45,478 at 7:24am, −2.20% vs 4pm (Yahoo Finance; Hyperliquid). Yahoo Finance cites a more hawkish Fed and a strong dollar. New."
+  ],
+  [
+   "4:00pm Mon",
+   "FUT",
+   "dn",
+   "S&P 500 6,984.58 (−1.15%), 10.7% below its Oct 6 record and down 4.9% in December's first 10 sessions; 142 members rose and 359 fell (TheStreet). Known."
   ]
  ],
- "planTitle": "INTO TUESDAY AND PPI",
+ "planTitle": "INTO PPI",
  "means": [
-  "The S&P closed at <b>6,984.58</b> on the <b>6,985</b> vol put wall; the perp is <b>6,998</b> at 8:17pm, under the <b>7,014</b> vol gamma flip (Unusual Whales, 5pm).",
-  "SPXW prices <b>±0.96%</b> through PPI Tuesday, about <b>6,918</b> to <b>7,052</b>; the Nov 20 close of <b>6,910.39</b> is the next reference below.",
-  "Oracle's after hours gain shrank to <b>+1.4%</b> as its backlog fell <b>$26B</b>; Korea opened lower with SK hynix <b>−1.5%</b>.",
-  "Tuesday: PPI 8:30am, the Anthropic lockup, Bowman and Williams, and the Trump Xi dinner at night. Thursday Micron, Friday quarterly expiration."
+  "The S&P perp is <b>7,030</b>, back over Monday's <b>7,014</b> vol gamma flip; the vol call wall at <b>7,050</b> sits by Tuesday's implied high of about <b>7,052</b> (Unusual Whales, Monday evening).",
+  "The rebound is a US story: Korea closed <b>−2.36%</b> and the STOXX 600 is <b>−0.7%</b>. A cash open that cannot hold <b>7,014</b> would put the <b>6,985</b> close back in play.",
+  "PPI at 8:30am is the first test: consensus <b>−0.2%</b> m/m, core <b>+0.2%</b>. January hike odds are about <b>80%</b>.",
+  "For chips, Oracle helps and the Nvidia China halt hurts: customers based in China and Hong Kong were <b>$11.05B</b> of Nvidia's last quarter revenue (Reuters)."
  ],
- "calTitle": "THIS WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Mon after close",
-   "Oracle beat: EPS $2.04 vs $1.89; RPO $638B vs $664B; 99.95 at 8pm, +1.4% (Oracle; IUX24; Unusual Whales)"
+   "Tue 8:30am",
+   "PPI (Nov): −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet); Investing.com shows −0.1%; prior +0.3%. Empire State: 10.7 expected (TheStreet), prior 7.8"
   ],
   [
-   "Tue 8:30am",
-   "PPI (Nov): −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet); prior +0.3%. Empire State; Bowman testifies, Williams speaks"
+   "Tue 10:00am",
+   "Fed's Bowman testifies to Senate Banking; Williams keynote 1:15pm with Q&A (TheStreet)"
   ],
   [
    "Tue",
-   "Anthropic lockup: up to 303M shares eligible (AP); Trump hosts Xi for dinner at Doral at night"
+   "Anthropic lockup: about 303M shares eligible (TradingKey). Trump press conference 4:00pm, dinner with Xi 5:30pm (TheStreet)"
   ],
   [
    "Wed 8:30am",
@@ -154,14 +154,14 @@
   ],
   [
    "Thu",
-   "Housing starts, claims, Philly Fed; Micron after the close; BoE and ECB decisions, BoJ Friday, all expected to hike (MLQ)"
+   "Housing starts, claims, Philly Fed; Micron after the close; BoE and ECB decisions; Lutnick at Senate Banking"
   ],
   [
    "Fri",
-   "Quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
+   "BoJ decision; quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
   ]
  ],
- "impNote": "Base is Monday's S&P 500 close 6,984.58 (Yahoo Finance; TipRanks −1.16%). Moves are Hyperliquid perps vs the 4:00pm perp prints; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 14. Gamma levels are Unusual Whales readings at 5:00pm; implied moves, strike GEX and skew are end of day readings at about 4:20pm. VIX9D, VIX and VIX3M are Monday closes (Yahoo Finance); VIX futures are Tue Dec 8 settlements (Cboe). Brent in text is front month futures; the tile is the perp. FDIC failures data read at 8:14pm.",
+ "impNote": "Base is Monday's S&P 500 close 6,984.58 (Yahoo Finance). Moves are Hyperliquid perps at 7:24am vs the 4:00pm perp prints; the Since column is also 4:00pm. Premarket stock quotes and futures are Yahoo Finance, futures about 10 minutes delayed. Unusual Whales was not available this run, so gamma levels (Monday 5:00pm), implied moves, strike GEX and skew (Monday about 4:20pm) are kept with their own times. VIX9D, VIX and VIX3M are Monday closes (Yahoo Finance); VIX futures are Tue Dec 8 settlements (Cboe). Brent in text is front month futures; the tile is the perp. FDIC failures data read at 7:24am; its file is dated Dec 7.",
  "base": {
   "label": "Mon close",
   "ts": "2026-12-14T16:00:00-05:00",
@@ -360,7 +360,7 @@
   }
  },
  "ladder": {
-  "bull": 7014.13,
+  "bull": 7050,
   "floor": 6985,
   "marks": [
    [
@@ -370,17 +370,7 @@
    ],
    [
     6985,
-    "Vol put wall 6,985",
-    0
-   ],
-   [
-    6984.58,
-    "Close 6,984.58",
-    1
-   ],
-   [
-    7000,
-    "OI magnet 7,000",
+    "Close and vol put wall 6,985",
     0
    ],
    [
@@ -389,22 +379,32 @@
     1
    ],
    [
+    7050,
+    "Vol call wall 7,050",
+    0
+   ],
+   [
     7066.17,
     "Fri close 7,066",
+    1
+   ],
+   [
+    7091.78,
+    "OI flip 7,092",
     0
    ]
   ],
-  "bullText": "Back over the 7,000 OI magnet and the 7,014 vol flip puts Friday's 7,066.17 close next; the OI flip is 7,091.78 and Tuesday's implied high is about 7,052.",
-  "rangeText": "The S&P closed at 6,984.58 on the 6,985 vol put wall and the perp is 6,998; SPXW prices ±0.96% through PPI Tuesday, about 6,918 to 7,052.",
-  "riskText": "Under 6,985 and Tuesday's implied low near 6,918, the Nov 20 close of 6,910.39 is the next reference."
+  "bullText": "Over the 7,050 vol call wall and Tuesday's implied high near 7,052, Friday's 7,066.17 close is next, then the 7,091.78 OI flip.",
+  "rangeText": "The perp is 7,030 between the 6,985 close and the 7,050 vol call wall; SPXW priced ±0.96% through PPI Tuesday, about 6,918 to 7,052 (Unusual Whales, Monday close).",
+  "riskText": "Back under the 7,014 vol flip and 6,985, Tuesday's implied low near 6,918 and the Nov 20 close of 6,910.39 are next."
  },
  "chart": {
   "title": "PATH · SINCE MON 4PM CLOSE",
   "start": "2026-12-14T16:00:00-05:00",
   "startLabel": "Mon 4pm",
   "marker": [
-   "2026-12-14T16:05:00-05:00",
-   "4:05pm: Oracle beats, then fades"
+   "2026-12-15T00:09:00-05:00",
+   "12:09am: Nvidia China halt report"
   ]
  },
  "opt": {
@@ -629,76 +629,116 @@
  "recapLabel": "Mon recap",
  "sources": [
   [
+   "Wall St futures rebound as Oracle results ease AI nervousness (Reuters via WTAQ)",
+   "https://wtaq.com/2026/12/15/wall%2Dst%2Dfutures%2Drebound%2Das%2Doracle%2Dresults%2Dease%2Dai%2Dnervousness/"
+  ],
+  [
+   "Nvidia halts China shipments of several AI chips (Reuters via Euronext)",
+   "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources"
+  ],
+  [
+   "Nvidia halts China shipments (Reuters via Yahoo Finance)",
+   "https://finance.yahoo.com/technology/ai/articles/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2D050918960.html"
+  ],
+  [
+   "Asia stocks hit three week low (Reuters via Euronext)",
+   "https://live.euronext.com/en/financial%2Dnews/asia%2Dstocks%2Dhit%2Dthree%2Dweek%2Dlow%2Dnvidia%2Doracle%2Dadd%2Dai%2Dworries"
+  ],
+  [
+   "Asian stocks slide in broad selloff: markets wrap (Bloomberg via swissinfo)",
+   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Dslide%2Din%2Dbroad%2Dselloff,%2Dbitcoin%2Dfalls:%2Dmarkets%2Dwrap/92541958"
+  ],
+  [
+   "KOSPI barely holds 5,000 (Korea Times)",
+   "https://www.koreatimes.co.kr/economy/20261215/kospi%2Dbarely%2Dholds%2D5000%2Das%2Dsk%2Dhynix%2Dbuyback%2Dwinds%2Ddown"
+  ],
+  [
+   "Bank shares slump 8% as yield curve flattens (Seoul Economic Daily)",
+   "https://en.sedaily.com/news/2026/12/15/bank%2Dshares%2Dslump%2D8%2Dpercent%2Das%2Dyield%2Dcurve%2Dflattens%2Din"
+  ],
+  [
+   "European shares slip as tech and banks drag (Reuters via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/world%2Dindices/articles/european%2Dshares%2Dopen%2Dlower%2Dtech%2D082326480.html"
+  ],
+  [
+   "Oil little changed on surplus concerns (Reuters via Express Tribune)",
+   "https://tribune.com.pk/story/2645691/oil%2Dlittle%2Dchanged%2Don%2Dsurplus%2Dconcerns%2Deven%2Das%2Dsaudi%2Darabia%2Dcuts%2Doutput"
+  ],
+  [
+   "Oracle cloud sales jump; PPI ahead; Bitcoin drops (Investing.com via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/articles/oracle%2Dcloud%2Dsales%2Djump%2Dppi%2D093200714.html"
+  ],
+  [
+   "Stock market today, Dec 15 (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dtuesday%2Ddecember%2D15%2Ddow%2Dsp%2D500%2Dnasdaq%2D093033322.html"
+  ],
+  [
+   "Producer prices expected to drop 0.2% (TipRanks)",
+   "https://tipranks.com/news/u%2Ds%2Dproducer%2Dprices%2Dare%2Dexpected%2Dto%2Ddrop%2D0%2D2%2Dtoday%2Dwhile%2Dcore%2Dinflation%2Drises%2Dto%2D5%2D1"
+  ],
+  [
+   "The day ahead: producer prices, Bowman and Williams (TheStreet)",
+   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/the%2Dday%2Dahead%2Dproducer%2Dprices%2Dand%2Dthe%2Dfeds%2Dbowman%2Dand%2Dwilliams%2Dheadline%2Dtuesday"
+  ],
+  [
+   "S&P 500 extends its worst December start since 2018 (TheStreet)",
+   "https://pro.thestreet.com/market%2Dcommentary/an%2Dearly%2Drally%2Dfades%2Dand%2Dthe%2Dsp%2D500%2Dextends%2Dits%2Dworst%2Ddecember%2Dstart%2Dsince%2D2018"
+  ],
+  [
+   "Before the bell, Dec 15 (Company Chronicle)",
+   "https://thecompanychronicle.com/story/before%2Dthe%2Dbell%2Ddecember%2D15%2D2026"
+  ],
+  [
+   "Newsquawk European opening news, Dec 15",
+   "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Deuropean%2Dopening%2Dnews%2D%2D%2D15th%2Ddecember%2D2026"
+  ],
+  [
+   "Newsquawk US opening news, Dec 15 (via StockNow)",
+   "https://stocknow.ai/en/breaking%2Dnews/f5bzqychqpduefhv3uff16eo/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D15th%2Ddecember%2D2026"
+  ],
+  [
+   "Market quick take, Dec 15 (Saxo)",
+   "https://www.home.saxo/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Drisk%2Dsentiment%2Dbrightens%2Don%2Doracle%2Dearnings%2D%2D%2D15%2Ddecember%2D2026%2D15122026"
+  ],
+  [
+   "US premarket: Oracle, Anthropic lockup (TradingKey)",
+   "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262349594%2Dstock%2Dppi%2Dorcl%2Dspacex%2Dpre%2Dant%2Dtsla%2Dtradingkey"
+  ],
+  [
+   "Stocks fall on AI and bank worries, Dec 14 (ETF.net)",
+   "https://etf.net/news/stocks%2Dfall%2Don%2Dai%2Dbank%2Dworries%2D2026%2D12%2D14"
+  ],
+  [
+   "DDR5 spot prices fall nearly 10% (BigGo Finance)",
+   "https://finance.biggo.com/news/3198cbb8%2D4701%2D44b8%2Dbc29%2D66cc802f9707"
+  ],
+  [
+   "Futures, index and premarket quotes (Yahoo Finance)",
+   "https://finance.yahoo.com/quote/ES%3DF/"
+  ],
+  [
+   "Micron vs Nvidia ahead of Thursday (TipRanks)",
+   "https://www.tipranks.com/news/mu%2Dvs%2Dnvda"
+  ],
+  [
+   "Perp prices (Hyperliquid)",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "Options levels and implied moves, Monday close (Unusual Whales)",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "FDIC failures data (read 7:24am)",
+   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
+  ],
+  [
    "ORCL pares after hours gains on heavy capex, rising debt (Stocktwits)",
    "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
   ],
   [
-   "Oracle backlog falls despite new deals due to AI chip rules (IUX24)",
-   "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
-  ],
-  [
-   "Four things Oracle's results tell markets (investingLive)",
-   "https://investinglive.com/stocks/four%2Dthings%2Doracle%2Ds%2Dresults%2Dtell%2Dmarkets%2Dabout%2Da%2Dbruised%2Dai%2Dtrade/"
-  ],
-  [
-   "KOSPI falls over 1% amid US semiconductor slump (Edaily)",
-   "https://en.edaily.co.kr/news/eda202612155148/"
-  ],
-  [
-   "KOSPI opens lower as chipmakers slip (AJU Press)",
-   "https://www.ajupress.com/view/20261215090332927"
-  ],
-  [
-   "G20 summit opens; Trump to host Xi dinner (ANI via Tribune)",
-   "https://www.tribuneindia.com/news/usa%2Dnews/g20%2Dsummit%2Dopens%2Din%2Dflorida%2Das%2Dworld%2Dleaders%2Darrive%2Din%2Dmiami%2Dtrump%2Dto%2Dhost%2Dxi%2Ddinner%2Dand%2Dsign%2Dtrade%2Ddeals"
-  ],
-  [
-   "US stock futures advance; Oracle rises (Investing.com via Yahoo Finance)",
-   "https://finance.yahoo.com/markets/stocks/articles/u%2Dstock%2Dfutures%2Dadvance%2Dtech%2D005018842.html"
-  ],
-  [
-   "S&P 500 and index quotes (Yahoo Finance)",
-   "https://finance.yahoo.com/quote/%5EGSPC/history/"
-  ],
-  [
-   "U.S. market closes lower as comeback rally fails (TipRanks)",
-   "https://www.tipranks.com/news/u%2Ds%2Dmarket%2Dcloses%2Dlower%2Das%2Dcomeback%2Drally%2Dfails"
-  ],
-  [
    "Oracle announces strong Q2 results (Oracle via PR Newswire)",
    "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html"
-  ],
-  [
-   "Stocks drop ahead of Oracle results; dollar gains: markets wrap (Bloomberg via swissinfo)",
-   "https://www.swissinfo.ch/eng/stocks%2Ddrop%2Dahead%2Dof%2Doracle%2Dresults;%2Ddollar%2Dgains:%2Dmarkets%2Dwrap/92535621"
-  ],
-  [
-   "Stock market today, Dec 14 (TheStreet)",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
-  ],
-  [
-   "Stock market today: Wall Street slips as Oracle earnings and Anthropic lockup loom (Eurasia Business News)",
-   "https://eurasiabusinessnews.com/2026/12/14/stock%2Dmarket%2Dtoday%2Ddecember%2D14%2D2026%2Dwall%2Dstreet%2Dslips%2Das%2Doracle%2Dearnings%2Dand%2Danthropic%2Dlockup%2Dloom/"
-  ],
-  [
-   "Early rally fades as banks and tech stocks fall (FXEmpire)",
-   "https://www.fxempire.com/forecasts/article/nasdaq%2Dindex%2Dand%2Dsp500%2Dearly%2Drally%2Dfades%2Das%2Dbanks%2Dand%2Dtech%2Dstocks%2Dfall%2D1652271"
-  ],
-  [
-   "S&P 500 today, Dec 14 (Eastern Herald)",
-   "https://easternherald.com/market/sp%2D500%2Dtoday%2Ddecember%2D14%2D2026/"
-  ],
-  [
-   "Why is the US stock market falling today (Stocks Down Under)",
-   "https://stocksdownunder.com/why%2Dus%2Dstock%2Dmarket%2Dfalling%2Dtoday%2Ddecember%2D14"
-  ],
-  [
-   "FDIC failures data (read 8:14pm)",
-   "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
-  ],
-  [
-   "FDIC failed bank list",
-   "https://www.fdic.gov/bank-failures/failed-bank-list"
   ],
   [
    "Federal regulators close United Fidelity (OPB)",
@@ -707,30 +747,6 @@
   [
    "Stock market today: futures rise, FedWatch (Benzinga)",
    "https://www.benzinga.com/markets/equities/26/12/64108475/stock%2Dmarket%2Dtoday%2Ddow%2Djones%2Dsp%2D500%2Dfutures%2Drise%2Das%2Dtrump%2Dhints%2Dat%2Drenewed%2Dus%2Doffensive%2Dagainst%2Diran%2Drytm%2Dxpro%2Dvnda%2Din%2Dfocus"
-  ],
-  [
-   "Perp prices (Hyperliquid)",
-   "https://app.hyperliquid.xyz/"
-  ],
-  [
-   "Options levels, implied moves, daily rows, sector ETFs, bars (Unusual Whales)",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "Wall Street wobbles as bank stocks fall, tech stocks swing (AP via BNN Bloomberg)",
-   "https://www.bnnbloomberg.ca/markets/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
-  ],
-  [
-   "European stocks edge up at the open (MLQ)",
-   "https://mlq.ai/news/european-stocks-edge-up-at-the-open-as-ecb-boe-and-boj-rate-week-begins/"
-  ],
-  [
-   "ORCL earnings Dec 14, $1.89 EPS on deck (Tradestie)",
-   "https://tradestie.com/news/orcl-earnings-dec-14-67-expected-move-189-eps-on-deck-20261214/"
-  ],
-  [
-   "CENTCOM calls Iran's claim that five tankers hit Hormuz mines false (MLQ)",
-   "https://mlq.ai/news/centcom%2Dcalls%2Dirans%2Dclaim%2Dthat%2Dfive%2Dtankers%2Dhit%2Dhormuz%2Dmines%2Dfalse/"
   ],
   [
    "Trump Xi dinner at Doral (Chip Dispatch, citing Reuters)",
@@ -747,89 +763,75 @@
   [
    "Samsung raises 4Q DRAM prices about 20% (TrendForce)",
    "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
-  ],
-  [
-   "Oracle, Micron, PPI and central bank hikes crowd the week (QUE.com)",
-   "https://que.com/oracle%2Dfaces%2Da%2Dmake%2Dor%2Dbreak%2Dearnings%2Dtest%2D60%2Dbelow%2Dits%2Dhighs%2Das%2Dmicron%2Dwholesale%2Dinflation%2Dand%2Dthree%2Dcentral%2Dbank%2Dhikes%2Dcrowd%2Dwall%2Dstreets%2Dlast%2Dfull%2Dweek%2Dbefore%2Dchristmas/"
   ]
  ],
  "top3": [
   [
-   "Oracle's pop fades",
-   "Oracle hit 105.74 after beating on revenue and EPS, then slipped to 99.95 by 8pm, +1.4% (Unusual Whales). Stocktwits ties the fade to heavy capex, $90B to $95B this fiscal year, and rising debt."
+   "Futures rebound on Oracle",
+   "S&P futures +0.56% and Nasdaq 100 +0.62% at 7:13am, Oracle +3.0% premarket (Yahoo Finance). Reuters says the results eased some concerns about AI infrastructure spending."
   ],
   [
-   "Backlog falls $26B",
-   "RPO fell to $638B from $664B despite about $42B of new deals; the CFO tied it to contracts removed under new US rules on advanced chip access (investingLive; IUX24; Stocktwits)."
+   "Nvidia halts some China chips",
+   "Reuters: Nvidia suspended China shipments of four AI products it is permitted to sell there, with no reason or duration given. Customers based in China and Hong Kong were $11.05B of revenue last quarter."
   ],
   [
-   "Korea lower, S&P perp firm",
-   "KOSPI −1.32% at 9:06am Seoul time, SK hynix −1.51% (Edaily), while the S&P perp holds 6,998, +0.19% vs 4pm (Hyperliquid). PPI is at 8:30am."
+   "Asia and Europe fall",
+   "KOSPI −2.36% after trading under 5,000, Korean banks down about 7%, STOXX 600 −0.7% (Korea Times; Yahoo Finance). US PPI is at 8:30am."
   ]
  ],
  "risks": [
   [
-   "Tue 8:30am",
-   "PPI: −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet); FedWatch had 82.7% for a January hike Monday morning (Benzinga). SPXW prices ±0.96% through Tuesday (Unusual Whales)."
+   "8:30am",
+   "PPI: −0.2% m/m, core +0.2% consensus (Bloomberg via TheStreet). January hike odds about 80% (CME FedWatch via Investing.com). SPXW priced ±0.96% through today (Unusual Whales, Monday close)."
   ],
   [
-   "6,985 and 6,910",
-   "The close sits on the 6,985 vol put wall; under Tuesday's implied low near 6,918, the Nov 20 close of 6,910.39 is next (Unusual Whales; Yahoo Finance)."
+   "Nvidia and China",
+   "The halt has no stated reason or end date (Reuters). Trump dines with Xi at 5:30pm and Lutnick faces Senate Banking on Thursday; the trade truce runs to Jan 10 (Company Chronicle)."
   ],
   [
-   "AI spending",
-   "Oracle's RPO fell $26B on contracts removed under new US chip rules; FY27 capex is $90B to $95B and free cash flow was −$24.4B last quarter (IUX24; Stocktwits)."
+   "Flat yield curve",
+   "The US 2 year to 10 year gap is about 14bp, 4.72% vs 4.86%, the flattest since December 2024 (Reuters). Korean banks fell about 7% on it; KRE has lost 11 sessions in a row and is +0.5% premarket (Yahoo Finance)."
   ],
   [
-   "Korea and chips",
-   "KOSPI −1.32% early Tuesday with foreigners selling an 8th day (Edaily); the chip index fell 3.07% Monday (Yahoo Finance). Micron reports Thursday."
+   "7,014 and 6,985",
+   "A fade under the 7,014 vol flip and the 6,985 close would repeat Monday's failed rally; 6,918 and 6,910.39 are next (Unusual Whales; Yahoo Finance)."
   ],
   [
-   "Banks",
-   "KRE −1.61%, an 11th straight loss (Yahoo Finance; TheStreet). No new failure in FDIC data read at 8:14pm."
+   "Anthropic lockup",
+   "About 303M shares become eligible for sale today; the stock is +1.0% premarket at 124.39 (TradingKey; Yahoo Finance)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Oracle holds a gain and PPI comes in at or under −0.2%; the S&P retakes 7,000 and the 7,014 vol flip and heads for Friday's 7,066.17.",
-   "confirm": "Korea recovering, chip equipment and Micron firming, KRE snapping the streak, VIX back under 23.25.",
-   "risk": "Hike pricing after Musalem; the Anthropic lockup.",
-   "inval": "A close under 6,910.39."
+   "cond": "PPI at or under −0.2% and the S&P holds over 7,014, clears the 7,050 call wall and closes over Friday's 7,066.17.",
+   "confirm": "Oracle over 102, Micron and chip equipment holding gains, KRE ending its streak, VIX under 23.25.",
+   "risk": "Monday's early rally also failed; the Nvidia China halt.",
+   "inval": "A close under 6,984.58."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between about 6,918 and 7,052, the ±0.96% priced through Tuesday, around the 7,000 OI magnet.",
-   "confirm": "PPI near consensus, VIX near 24.5, Oracle holding a small gain.",
-   "risk": "A hot PPI print or a chip selloff spilling over.",
-   "inval": "A close over 7,066.17 or under 6,910.39."
+   "cond": "The S&P stays between about 6,985 and 7,052 after PPI, the upper half of the ±0.96% range priced for today.",
+   "confirm": "PPI near consensus, VIX near 24, Oracle up 1% to 3%.",
+   "risk": "Williams or Bowman shifting January hike odds.",
+   "inval": "A close over 7,066.17 or under 6,984.58."
   },
   {
    "n": "Bearish",
-   "cond": "A hot PPI or Oracle under its 98.60 close; the S&P breaks the 6,985 put wall and closes under 6,918, toward the Nov 20 close of 6,910.39.",
-   "confirm": "Chips extending losses, KRE under $61, VIX over 26.",
-   "risk": "Oracle strength lifting AI names; a soft PPI.",
-   "inval": "A close over 7,014."
+   "cond": "A hot PPI or chips turning lower takes the S&P under 7,014 and 6,985, toward the 6,918 implied low and the Nov 20 close of 6,910.39.",
+   "confirm": "NVDA under 123, KRE under $61, VIX over 26.",
+   "risk": "A soft PPI print; Oracle strength spreading to AI names.",
+   "inval": "A close over 7,066.17."
   }
  ],
  "events7": [
-  [
-   "2026-12-14",
-   "After close",
-   "Oracle Q2 FY2027 earnings",
-   3,
-   "EARN",
-   "EPS $1.89, revenue $21.32B (TheStreet)",
-   "",
-   "EPS $2.04, revenue $22.1B, cloud +80%, RPO $638B from $664B (Oracle; IUX24)"
-  ],
   [
    "2026-12-15",
    "8:30am",
    "PPI (Nov)",
    3,
    "DATA",
-   "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); flat per FactSet",
+   "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); 5.9% y/y (TipRanks); −0.1% m/m (Investing.com)",
    "+0.3% m/m, 6.5% y/y",
    ""
   ],
@@ -839,14 +841,24 @@
    "Empire State manufacturing (Dec)",
    1,
    "DATA",
-   "",
+   "10.7 (TheStreet); 9.5 (TipRanks)",
    "7.8",
    ""
   ],
   [
    "2026-12-15",
-   "Day",
-   "Fed: Vice Chair for Supervision Bowman testifies to Senate Banking; Williams keynote in the afternoon",
+   "10:00am",
+   "Fed's Bowman testifies to Senate Banking",
+   2,
+   "FED",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "1:15pm",
+   "Fed's Williams keynote, Q&A expected",
    2,
    "FED",
    "",
@@ -856,7 +868,7 @@
   [
    "2026-12-15",
    "Open",
-   "About 303M Anthropic shares eligible for sale, about 21% of float",
+   "About 303M Anthropic shares eligible for sale",
    2,
    "AI",
    "",
@@ -865,9 +877,9 @@
   ],
   [
    "2026-12-15",
-   "Night",
-   "Trump Xi bilateral dinner at the G20 in Florida",
-   2,
+   "5:30pm",
+   "Trump Xi dinner at the G20 in Florida; Trump press conference 4:00pm",
+   3,
    "MACRO",
    "",
    "",
@@ -926,10 +938,10 @@
   [
    "2026-12-17",
    "Day",
-   "BoE, ECB and BoJ decisions due Thu and Fri; all expected to hike",
+   "BoE and ECB decisions; hikes expected (about 70% for the BoE)",
    2,
    "MACRO",
-   "Hikes expected (CMC via QUE.com)",
+   "BoE to 4.25%, ECB to 2.75% (Saxo)",
    "",
    ""
   ],
@@ -939,7 +951,7 @@
    "Micron Q1 FY2027 earnings",
    3,
    "EARN",
-   "EPS $38.29, revenue $61.94B (Stocktwits); guidance $61.5B ±$1.5B, EPS $38.15 ±$1.00 (MLQ); ±11.6% priced Thursday (Unusual Whales)",
+   "EPS $38.27, revenue about $61.8B (TipRanks); guidance $61.5B ±$1.5B (MLQ); ±11.6% priced last Thursday (Unusual Whales)",
    "",
    ""
   ],
@@ -960,6 +972,16 @@
    2,
    "AI",
    "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-18",
+   "Overnight",
+   "BoJ decision",
+   2,
+   "MACRO",
+   "Hike to 1.50% fully priced (Saxo)",
    "",
    ""
   ],
@@ -995,7 +1017,7 @@
   ]
  ],
  "priced": {
-  "asof": "Mon end of day options 4:20pm, gamma levels 5:00pm (Unusual Whales); Fed odds Mon 8:26am (Benzinga, CME FedWatch); closes Yahoo Finance",
+  "asof": "Options: Mon end of day 4:20pm, gamma 5:00pm (Unusual Whales, not refreshed this run); Fed odds Tue about 4:30am (CME FedWatch via Investing.com); premarket Yahoo Finance 7:24am",
   "asofTs": "2026-12-14T17:00:00-05:00",
   "fed": [
    [
@@ -1005,17 +1027,17 @@
    ],
    [
     "Jan 27 FOMC",
-    "CME FedWatch 82.7% odds of a hike (Benzinga, Monday 8:26am); no later reading found.",
+    "About 80% odds of a hike (CME FedWatch via Investing.com, Tuesday), vs 82.7% Monday morning (Benzinga).",
     "exp"
    ],
    [
-    "Musalem",
-    "\"I see a few more rate increases\" (TheStreet, citing CNBC).",
+    "Musalem and Cook",
+    "Musalem: \"I see a few more rate increases\". Cook: \"two or three more hikes are in order\" (ETF.net).",
     "conf"
    ],
    [
     "Treasuries",
-    "10 year 4.86% (Yahoo Finance), down from 4.88% Friday.",
+    "10 year 4.86%, 2 year 4.72%, a gap of about 14bp, the flattest since December 2024 (Reuters).",
     "conf"
    ]
   ],
@@ -1030,11 +1052,19 @@
    ],
    [
     "PPI (Nov)",
-    "Tue 8:30am",
-    "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); flat (FactSet via CNBC)",
+    "Today 8:30am",
+    "−0.2% m/m, core +0.2% (Bloomberg via TheStreet); −0.1% (Investing.com)",
     "+0.3% m/m",
     "",
-    "Due Tuesday; consensus sources differ"
+    "Due today; consensus sources differ"
+   ],
+   [
+    "Empire State (Dec)",
+    "Today 8:30am",
+    "10.7 (TheStreet); 9.5 (TipRanks)",
+    "7.8",
+    "",
+    "Due today"
    ],
    [
     "Retail sales (Nov)",
@@ -1058,19 +1088,24 @@
     "ORCL",
     "Reported Mon after the close",
     11.0,
-    "Beat: EPS $2.04 vs $1.89; Q3 EPS guide $2.03 to $2.11 vs $2.02; RPO $638B from $664B (Oracle; Stocktwits; IUX24). UW expected move ±11.0%; realized so far 98.20 to 105.74, 99.95 at 8pm, +1.4% (Unusual Whales)."
+    "Beat: EPS $2.04 vs $1.89; RPO $638B from $664B. 101.60 at 7:23am, +3.0% premarket, range 99.53 to 102.34 (Yahoo Finance), well inside the ±11.0% priced (Unusual Whales)."
    ],
    [
     "MU",
     "Thu Dec 17 after the close",
     11.6,
-    "EPS $38.29, revenue $61.94B (Stocktwits); ±11.6% priced last Thursday (Unusual Whales). Closed 739.65, −2.22%, after 806.34 at the high."
+    "EPS $38.27 on about $61.8B of revenue (TipRanks); ±11.6% priced last Thursday (Unusual Whales). 752.30 premarket, +1.7% (Yahoo Finance)."
    ]
   ],
   "other": [
    [
     "Through Tuesday",
-    "SPXW ±0.96%, about 6,918 to 7,052 from 6,984.58; Dec 18 weekly ±1.86%, SPX monthly ±1.77% (Unusual Whales, end of day; SPXW rows unchanged on an evening recheck).",
+    "SPXW ±0.96%, about 6,918 to 7,052 from 6,984.58; Dec 18 weekly ±1.86%, SPX monthly ±1.77% (Unusual Whales, Monday end of day).",
+    "exp"
+   ],
+   [
+    "Today and Friday",
+    "Saxo puts the options implied move at about 1.1% today and 2.2% by Friday.",
     "exp"
    ],
    [
@@ -1085,207 +1120,217 @@
    ],
    [
     "VIX",
-    "24.54, +1.29 (+5.55%); VIX9D 25.13 above VIX, VIX3M 25.04 (Yahoo Finance).",
+    "23.80 at 7:09am, from 24.54 at the close (Yahoo Finance); VIX9D 25.13 and VIX3M 25.04 at Monday's close.",
+    "conf"
+   ],
+   [
+    "Credit",
+    "High yield spread 378bp, a new cycle high since early 2025 (Saxo).",
     "conf"
    ],
    [
     "Oil",
-    "WTI $77.61 and Brent $84.83 futures late (Yahoo Finance); Brent perp 83.20 at 4pm (Hyperliquid).",
+    "Brent $82.62 and WTI $77.00 futures at 7:13am (Yahoo Finance); Brent perp 82.70 (Hyperliquid).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why did Oracle give back its after hours gain?",
-   "Stocktwits says shares pared gains on heavy capex and rising debt, with the CFO warning of near term margin pressure as a new campus ramps. Oracle hit 105.74 and was 99.95 at 8pm, +1.4% (Unusual Whales).",
-   "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+   "Why are US futures up?",
+   "Reuters says Oracle's results eased some concerns about AI infrastructure spending. S&P futures were +0.56% and Nasdaq 100 futures +0.62% at 7:13am, with Oracle +3.0% premarket (Yahoo Finance).",
+   "https://wtaq.com/2026/12/15/wall%2Dst%2Dfutures%2Drebound%2Das%2Doracle%2Dresults%2Dease%2Dai%2Dnervousness/"
   ],
   [
-   "Why did Oracle's backlog fall?",
-   "RPO fell to $638B from $664B despite about $42B of new deals (investingLive). The CFO tied it to contracts removed under new US rules on remote access to advanced chips (Stocktwits; IUX24).",
-   "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+   "What did Nvidia halt?",
+   "Reuters says Nvidia suspended China shipments of four products it is permitted to sell, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December RTX Pro 5500 shipments. The two sources gave no reason or duration, and Nvidia did not respond immediately.",
+   "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources"
   ],
   [
-   "What is Asia doing?",
-   "The KOSPI was −1.32% at 9:06am Seoul time with SK hynix −1.51% and Samsung −0.97%; Edaily ties it to the US chip slump. The Japan 225 perp was +0.36% vs 4pm at 8:17pm (Hyperliquid).",
-   "https://en.edaily.co.kr/news/eda202612155148/"
+   "How much is at stake for Nvidia?",
+   "Customers headquartered in China and Hong Kong were $11.05B of revenue in the quarter ended Oct 25, up from $2.97B a year earlier. Reuters did not say how much of that comes from the suspended chips.",
+   "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources"
   ],
   [
-   "How did Oracle do?",
-   "Revenue $22.1B (+38%), non GAAP EPS $2.04 and Q3 EPS guidance of $2.03 to $2.11, vs $1.89 and $2.02 expected (Oracle; Stocktwits). Shares hit 105.74, then were 99.95 at 8pm, +1.4% (Unusual Whales).",
-   "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+   "Why did Korea fall?",
+   "Korea Times cites foreign selling of 2.8 trillion won, the end of SK hynix's buyback, the US AI selloff and rate hike fears. The KOSPI closed −2.36% at 5,010.04 after a 4,899.99 low (Yahoo Finance).",
+   "https://www.koreatimes.co.kr/economy/20261215/kospi%2Dbarely%2Dholds%2D5000%2Das%2Dsk%2Dhynix%2Dbuyback%2Dwinds%2Ddown"
   ],
   [
-   "Why did stocks fall?",
-   "TipRanks says an early comeback rally failed as tech and financial stocks \"lost steam throughout the day\"; Bloomberg says investors braced for Oracle and this week's inflation data, and Eurasia Business News cites AI valuation doubts and the Fed's hawkish outlook. No single trigger is named for the slide.",
-   "https://www.tipranks.com/news/u%2Ds%2Dmarket%2Dcloses%2Dlower%2Das%2Dcomeback%2Drally%2Dfails"
+   "Why are Korean banks down about 7%?",
+   "Seoul Economic Daily cites recession fears as the US and Korean yield curves flatten. KB closed −7.14% and Hana −7.77% (Korea Times).",
+   "https://en.sedaily.com/news/2026/12/15/bank%2Dshares%2Dslump%2D8%2Dpercent%2Das%2Dyield%2Dcurve%2Dflattens%2Din"
   ],
   [
-   "How big was the reversal?",
-   "The S&P rose to 7,126.60 (+0.86%) in the first 15 minutes and closed at the 6,984.58 low (−1.15%), a 2% range (Yahoo Finance). It is the lowest close since Nov 20's 6,910.39.",
-   "https://finance.yahoo.com/quote/%5EGSPC/history/"
-  ],
-  [
-   "Why did chips reverse?",
-   "Not established. Micron rose 6.6% to 806.34 before closing −2.22%, and the chip index fell 3.07% (Unusual Whales; Yahoo Finance); TheStreet only says \"the early chip rally faded\".",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
-  ],
-  [
-   "Why are banks down again?",
-   "KRE fell 1.61% for an 11th straight loss (Yahoo Finance; TheStreet); AP earlier cited worries that high rates slow the economy. FDIC data shows no new failure since Nov 27.",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
+   "What is expected from PPI?",
+   "−0.2% m/m and core +0.2% per the Bloomberg consensus (TheStreet), after +0.3% in October; TipRanks shows 5.9% y/y, down from 6.5%. Investing.com shows −0.1% m/m, so the bar differs by source.",
+   "https://tipranks.com/news/u%2Ds%2Dproducer%2Dprices%2Dare%2Dexpected%2Dto%2Ddrop%2D0%2D2%2Dtoday%2Dwhile%2Dcore%2Dinflation%2Drises%2Dto%2D5%2D1"
   ],
   [
    "What does the Fed look like?",
-   "Musalem said \"I see a few more rate increases\" (TheStreet); FedWatch had 82.7% for a January hike Monday morning (Benzinga). PPI is Tuesday at 8:30am.",
-   "https://www.benzinga.com/markets/equities/26/12/64108475/stock%2Dmarket%2Dtoday%2Ddow%2Djones%2Dsp%2D500%2Dfutures%2Drise%2Das%2Dtrump%2Dhints%2Dat%2Drenewed%2Dus%2Doffensive%2Dagainst%2Diran%2Drytm%2Dxpro%2Dvnda%2Din%2Dfocus"
+   "CME FedWatch shows about an 80% chance of another hike in January (Investing.com), vs 82.7% Monday morning. Bowman testifies at 10:00am and Williams speaks at 1:15pm.",
+   "https://finance.yahoo.com/markets/articles/oracle%2Dcloud%2Dsales%2Djump%2Dppi%2D093200714.html"
+  ],
+  [
+   "Why is oil lower?",
+   "Reuters analysts say an expected 2027 surplus outweighs tanker attacks near Hormuz, even as Saudi Arabia cut November output by more than 10%. Brent futures are $82.62 vs $84.83 at 2:48am (Yahoo Finance; Reuters).",
+   "https://tribune.com.pk/story/2645691/oil%2Dlittle%2Dchanged%2Don%2Dsurplus%2Dconcerns%2Deven%2Das%2Dsaudi%2Darabia%2Dcuts%2Doutput"
+  ],
+  [
+   "Why did Bitcoin drop?",
+   "Investing.com cites worries over cooling economic activity and jitters about the safety of digital assets; Yahoo Finance cites a more hawkish Fed and a strong dollar. It fell to 43,633 and is back near 45,478 (Yahoo Finance; Hyperliquid).",
+   "https://finance.yahoo.com/markets/articles/oracle%2Dcloud%2Dsales%2Djump%2Dppi%2D093200714.html"
   ],
   [
    "What do options price now?",
-   "SPXW prices ±0.96% through Tuesday, about 6,918 to 7,052, and ±1.86% to Friday; the close sits on the 6,985 vol put wall under the 7,014 vol flip at 5pm (Unusual Whales).",
+   "Monday's closing read was ±0.96% through today, about 6,918 to 7,052, with the vol flip at 7,014 and the call wall at 7,050 (Unusual Whales). No fresher reading was available this run.",
    "https://unusualwhales.com/"
   ],
   [
+   "What changed since yesterday?",
+   "Oracle's gain rebuilt from +1.4% to +3.0%, the S&P perp went from 6,998 to 7,030, and Nvidia's China halt is new. Korea's loss widened from −1.32% to −2.36%.",
+   "https://wtaq.com/2026/12/15/wall%2Dst%2Dfutures%2Drebound%2Das%2Doracle%2Dresults%2Dease%2Dai%2Dnervousness/"
+  ],
+  [
    "Any bank failures?",
-   "None new. FDIC failures data read at 8:14pm shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest.",
+   "None found. FDIC failures data read at 7:24am still shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest; that file is dated Dec 7 and news searches show no later closing.",
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ]
  ],
  "stories": [
   {
-   "t": "8:00pm",
-   "h": "Oracle's gain fades as backlog falls",
-   "what": "RPO $638B vs $664B last quarter despite about $42B of new deals; FY27 capex $90B to $95B; Q2 free cash flow −$24.4B; Q3 EPS guide $2.03 to $2.11 vs $2.02 (IUX24; Stocktwits).",
-   "why": "Oracle is the test of debt funded AI spending; a smaller backlog tied to US chip rules touches both AI demand and export policy.",
-   "assets": "ORCL, AI infrastructure, chips, S&P futures",
-   "impl": "mixed",
-   "read": "The CFO tied the RPO drop to contracts removed under new US rules on remote access to advanced chips (Stocktwits; IUX24); Oracle says it is fully funded through fiscal 2030.",
-   "reacted": "ORCL 105.74 high in the first 15 minutes, 99.95 at 8pm, +1.4% vs 98.60 (Unusual Whales). The S&P perp eased from 7,000.8 at 4:26pm to 6,998.05 at 8:17pm (Hyperliquid); no source ties the two.",
+   "t": "12:09am",
+   "h": "Nvidia halts China shipments of several AI chips",
+   "what": "Four export compliant products, including the L20, RTX Pro 5000 and RTX Pro 6000D, are suspended and December RTX Pro 5500 shipments cancelled, per two people (Reuters).",
+   "why": "Customers based in China and Hong Kong were $11.05B of Nvidia's revenue last quarter; the RTX Pro 5500 had orders worth over $35B at sticker price, Reuters reported in October.",
+   "assets": "NVDA, AMD, TSM, SMH, China cloud names",
+   "impl": "bear",
+   "read": "The sources did not say why or for how long. Nvidia faces bipartisan scrutiny in Washington (Reuters).",
+   "reacted": "NVDA perp 124.20 at midnight, 123.40 low near 5:45am and 124.07 at 7:24am, +0.30% vs 4pm (Hyperliquid). NVDA fell 3.07% in Monday's session, before the report.",
    "known": "new",
-   "confirm": "ORCL under 98.60 at the open.",
-   "invalid": "ORCL back over 103.",
-   "src": "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG",
+   "confirm": "Nvidia confirms the halt or cuts its China outlook.",
+   "invalid": "Shipments resume or a deal comes out of the Trump Xi dinner.",
+   "src": "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources",
    "material": true,
-   "changes": "Tempers the beat: AI demand reads strong, but backlog and cash burn keep AI financing risk alive; the S&P outlook still hinges on PPI."
+   "changes": "Adds a China revenue risk to the largest chip name; it caps the Oracle relief for chips until the reason and length are known."
   },
   {
-   "t": "7:06pm",
-   "h": "Korea opens lower on the US chip slump",
-   "what": "KOSPI 5,063.53, −1.32%, at 9:06am Seoul time after a −0.51% open; SK hynix −1.51%, Samsung −0.97% (Edaily; AJU Press).",
-   "why": "Korean memory makers track Micron and the chip index ahead of Micron's Thursday report.",
+   "t": "5:43am",
+   "h": "Wall Street futures rebound on Oracle",
+   "what": "S&P futures +0.36%, Nasdaq 100 +0.33%, Dow +0.33% at 5:43am (Reuters); +0.56%, +0.62% and +0.48% at 7:13am (Yahoo Finance).",
+   "why": "Oracle is the test of whether AI building can be financed without new capital; it says it is funded through 2030.",
+   "assets": "ORCL, MU, AVGO, S&P futures",
+   "impl": "bull",
+   "read": "Reuters: the results \"eased some concerns about AI infrastructure spending\", with $42B of new contracts.",
+   "reacted": "ORCL 101.60 premarket at 7:23am, +3.0%, range 99.53 to 102.34; MU +1.7%, AVGO +1.6% (Yahoo Finance). The S&P perp began rising before this story, reaching 7,057 near 2:15am (Hyperliquid).",
+   "known": "new",
+   "confirm": "S&P over 7,050 after PPI.",
+   "invalid": "ORCL under 98.60.",
+   "src": "https://wtaq.com/2026/12/15/wall%2Dst%2Dfutures%2Drebound%2Das%2Doracle%2Dresults%2Dease%2Dai%2Dnervousness/"
+  },
+  {
+   "t": "1:30am",
+   "h": "KOSPI closes −2.36% after dipping under 5,000",
+   "what": "KOSPI 5,010.04; SK hynix −3.02%, Samsung −2.17%; foreigners sold 2.8 trillion won (Korea Times). Low 4,899.99 (Yahoo Finance).",
+   "why": "SK hynix and Samsung set the tone for memory before Micron on Thursday.",
    "assets": "KOSPI, SK hynix, Samsung, MU",
    "impl": "bear",
-   "read": "Edaily ties it to the 3.07% US chip index drop and notes SK hynix's buyback is ending; foreigners sold for an 8th day.",
-   "reacted": "KOSPI 200 perp 764.49 at 8:17pm, −1.50% vs 4pm; SK hynix perp −3.06% (Hyperliquid).",
+   "read": "Korea Times cites foreign selling, SK hynix's buyback ending and the US AI selloff; Reuters adds Nvidia's halt for Asia broadly.",
+   "reacted": "KOSPI 200 perp 766.27, −1.27% vs 4pm; SK hynix perp 861.83, −2.61%, up from a 834.6 low near 11:45pm (Hyperliquid).",
    "known": "new",
-   "confirm": "KOSPI under 5,000.",
-   "invalid": "KOSPI back over its 5,131.24 prior close.",
-   "src": "https://en.edaily.co.kr/news/eda202612155148/"
+   "confirm": "KOSPI closing under 5,000.",
+   "invalid": "KOSPI back over 5,131.24.",
+   "src": "https://www.koreatimes.co.kr/economy/20261215/kospi%2Dbarely%2Dholds%2D5000%2Das%2Dsk%2Dhynix%2Dbuyback%2Dwinds%2Ddown"
   },
   {
-   "t": "4:00pm",
-   "h": "Early rally fails, S&P at a three week low",
-   "what": "S&P 500 6,984.58, −1.15%, after 7,126.60 early; Nasdaq 100 −1.37%, Dow −494.33 (Yahoo Finance).",
-   "why": "Lowest close since Nov 20; the down call for Monday was right.",
-   "assets": "SPX, NDX, chips, banks",
+   "t": "12:48am",
+   "h": "Korean banks slump as yield curves flatten",
+   "what": "Hana −7.77%, Shinhan −7.4%, KB −7.14%, Woori −6.57% at the close (Korea Times).",
+   "why": "A flat curve squeezes lending margins; US bank ETFs have fallen 11 sessions in a row.",
+   "assets": "KRE, KBE, XLF, Korean and Japanese banks",
    "impl": "bear",
-   "read": "TipRanks: tech and financial stocks lost steam throughout the day; Bloomberg cites caution before Oracle and inflation data.",
-   "reacted": "SPY slid from 711.64 in the 9:45am bar to 697.44, the session low, at 4pm (Unusual Whales).",
+   "read": "Seoul Economic Daily cites recession fears; Bloomberg says banks in Japan and Korea tracked US financials on flattening curves.",
+   "reacted": "KRE 61.85 premarket at 7:05am, +0.5% vs 61.55 (Yahoo Finance); no spillover so far.",
    "known": "new",
-   "confirm": "A Tuesday close under 6,985.",
-   "invalid": "A close back over 7,028.",
-   "src": "https://www.tipranks.com/news/u%2Ds%2Dmarket%2Dcloses%2Dlower%2Das%2Dcomeback%2Drally%2Dfails"
-  },
-  {
-   "t": "4:00pm",
-   "h": "Chips reverse from early gains",
-   "what": "Chip index −3.07% (Yahoo Finance); MU +6.6% at the high, −2.22% at the close; LRCX −4.21%, AMAT −4.07%, NVDA −2.97% (Unusual Whales).",
-   "why": "Chips lead the index; Micron reports Thursday.",
-   "assets": "SOX, SMH, MU, NVDA, LRCX, AMAT",
-   "impl": "bear",
-   "read": "TheStreet: \"the early chip rally faded\"; no cause given.",
-   "reacted": "SMH 435.69 high to 414.88 close (Unusual Whales).",
-   "known": "new",
-   "confirm": "SMH under 414 Tuesday.",
-   "invalid": "SMH back over 427.08.",
-   "src": "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
-  },
-  {
-   "t": "4:00pm",
-   "h": "Bank ETFs fall an 11th straight day",
-   "what": "KRE −1.61% to $61.53, KBE −1.52% to $56.91 (Yahoo Finance), extending a streak TheStreet put at 10 into Monday.",
-   "why": "Financials weigh on the index; regional banks track credit stress.",
-   "assets": "KRE, KBE, XLF, JPM",
-   "impl": "bear",
-   "read": "TheStreet calls it a streak of record losses; no new FDIC failure since Nov 27.",
-   "reacted": "KRE hit $63.36 early and closed at $61.53, near its $61.51 low (Yahoo Finance).",
-   "known": "known",
-   "confirm": "A 12th loss or a new failure.",
+   "confirm": "A 12th KRE loss or an inverted 2 year to 10 year gap.",
    "invalid": "KRE back over $62.54.",
-   "src": "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
+   "src": "https://en.sedaily.com/news/2026/12/15/bank%2Dshares%2Dslump%2D8%2Dpercent%2Das%2Dyield%2Dcurve%2Dflattens%2Din"
+  },
+  {
+   "t": "7:13am",
+   "h": "Oil gives back overnight gains",
+   "what": "Brent futures $82.62 and WTI $77.00 (Yahoo Finance), from $84.83 and $77.49 at 2:48am (Reuters).",
+   "why": "Cheaper oil eases inflation pressure ahead of PPI.",
+   "assets": "Brent, WTI, XLE, Treasuries",
+   "impl": "mixed",
+   "read": "Reuters analysts cite an expected 2027 surplus outweighing tanker attacks near Hormuz; an OPEC report shows Saudi output down more than 10% in November.",
+   "reacted": "Brent perp 82.70, −0.60% vs 4pm (Hyperliquid).",
+   "known": "known",
+   "confirm": "Brent under $82.03, the overnight low.",
+   "invalid": "Brent back over $85.",
+   "src": "https://tribune.com.pk/story/2645691/oil%2Dlittle%2Dchanged%2Don%2Dsurplus%2Dconcerns%2Deven%2Das%2Dsaudi%2Darabia%2Dcuts%2Doutput"
   }
  ],
  "semis": {
-  "asof": "Mon evening",
-  "asofTs": "2026-12-14T20:17:00-05:00",
+  "asof": "Tue morning",
+  "asofTs": "2026-12-15T07:24:00-05:00",
   "memory": [
    [
     "DRAM",
-    "Samsung reportedly raised 4Q DRAM contract prices about 20% QoQ, with increases from 15% to over 20% and HBM and server DRAM leading (ETNews via TrendForce, Dec 8); DDR4 spot −2.66% in the week to Dec 1 (TrendForce). No newer pricing.",
-    "https://www.trendforce.com/news/2026/12/08/news%2Dsamsung%2Dreportedly%2Draises%2D4q%2Ddram%2Dprices%2Dby%2Daround%2D20%2Dqoq%2Dwith%2Dhbm%2Dand%2Dserver%2Ddram%2Dleading%2Dgains/"
+    "DDR5 chip average spot $54.83, down about 10.6% since late October; TrendForce's Wu sees conventional DRAM contracts +3% to +8% QoQ in 1Q27 (BigGo, Dec 14). Samsung reportedly raised 4Q contracts about 20% (TrendForce, Dec 8).",
+    "https://finance.biggo.com/news/3198cbb8%2D4701%2D44b8%2Dbc29%2D66cc802f9707"
    ],
    [
     "NAND",
-    "512Gb TLC wafer spot −8.18% in the week to Nov 30, outlook pessimistic (TrendForce, Dec 2); TrendForce cut its 4Q26 NAND contract forecast to +8% to +13% and sees 1Q27 flat to −5% (XenoSpectrum, Nov 19).",
+    "No new pricing since Dec 2: 512Gb TLC wafer spot −8.18% in the week to Nov 30 (TrendForce); TrendForce's 4Q26 NAND contract forecast is +8% to +13% and 1Q27 flat to −5% (XenoSpectrum, Nov 19).",
     "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
    ],
    [
     "HBM",
-    "No HBM price figure since Dec 1: HBM led Samsung's reported 4Q increases with no % given (TrendForce, Dec 8); TrendForce sees HBM prices +121% to +122% in 2027 (TradingKey).",
+    "No new HBM price since Dec 8: HBM led Samsung's reported 4Q increases with no % given (TrendForce); TrendForce sees HBM prices +121% to +122% in 2027 (TradingKey).",
     "https://www.trendforce.com/news/2026/12/08/news%2Dsamsung%2Dreportedly%2Draises%2D4q%2Ddram%2Dprices%2Dby%2Daround%2D20%2Dqoq%2Dwith%2Dhbm%2Dand%2Dserver%2Ddram%2Dleading%2Dgains/"
    ]
   ],
   "notes": [
    [
     "EXPORT",
-    "Oracle's RPO fell $26B to $638B; the CFO tied it to contracts removed under a new Commerce rule requiring licenses for advanced AI chips at overseas data centers serving major Chinese customers (IUX24).",
-    "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+    "Nvidia suspended China shipments of four export compliant products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December RTX Pro 5500 shipments; no reason or duration given (Reuters).",
+    "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources"
    ],
    [
     "KOREA",
-    "KOSPI −1.32% at 9:06am Seoul time; SK hynix −1.51% as its buyback nears completion, Samsung −0.97% (Edaily).",
-    "https://en.edaily.co.kr/news/eda202612155148/"
+    "SK hynix −3.02% and Samsung −2.17% at the close; SK hynix's buyback is about 99% done after offsetting foreign selling since Oct 29 (Korea Times).",
+    "https://www.koreatimes.co.kr/economy/20261215/kospi%2Dbarely%2Dholds%2D5000%2Das%2Dsk%2Dhynix%2Dbuyback%2Dwinds%2Ddown"
    ],
    [
-    "CAPEX",
-    "Oracle guides FY27 capex to $90B to $95B after about $31B last quarter; the CFO says Q3 and Q4 capex will be lighter (Stocktwits).",
-    "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+    "TAIWAN",
+    "Taiwan's index closed −1.93% and TSMC −2.44% (Yahoo Finance); Bloomberg lists TSMC among the biggest drags on Asia.",
+    "https://www.swissinfo.ch/eng/asian%2Dstocks%2Dslide%2Din%2Dbroad%2Dselloff,%2Dbitcoin%2Dfalls:%2Dmarkets%2Dwrap/92541958"
    ],
    [
     "DEMAND",
-    "Closes vs Friday: LRCX −4.21%, AMAT −4.07%, ASML −3.16%, NVDA −2.97%, AMD −2.83%, SMH −2.86%, TSM −2.35%, MU −2.22%, AVGO −0.76%; WDC +3.77%, SNDK +0.78% (Unusual Whales). Chip index −3.07% (Yahoo Finance).",
-    "https://unusualwhales.com/"
-   ],
-   [
-    "EXPORT",
-    "Reuters: Nvidia little changed early as export control concerns lingered; Nvidia flagged AI financing risks for the first time in a delayed filing last week.",
-    "https://gvwire.com/2026/12/14/wall%2Dstreet%2Dup%2Das%2Dmegacaps%2Dchip%2Dstocks%2Drecoup%2Dlosses/"
+    "Premarket vs Monday: MU +1.7%, AVGO +1.6%, SNDK +1.6%, AMD +1.2%, AMAT +1.2%, LRCX +1.0%, NVDA +0.3%, TSM −0.1% (Yahoo Finance, 7:23am).",
+    "https://finance.yahoo.com/quote/SMH/"
    ],
    [
     "CAPEX",
-    "Reuters: Nvidia backed Nscale paused a West Virginia data center due to a funding crunch.",
-    "https://gvwire.com/2026/12/14/wall%2Dstreet%2Dup%2Das%2Dmegacaps%2Dchip%2Dstocks%2Drecoup%2Dlosses/"
+    "Nvidia gave Amazon 364 days and Meta 90 days to pay for AI chips (FT via Newsquawk). Oracle guides FY27 capex to $90B to $95B (Stocktwits).",
+    "https://stocknow.ai/en/breaking%2Dnews/f5bzqychqpduefhv3uff16eo/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D15th%2Ddecember%2D2026"
+   ],
+   [
+    "DEMAND",
+    "European chip stocks fell: ASML, Aixtron and BESI −1.8% to −3.4%, STMicro −3.1%, Soitec −6.7% at 5:06am (Reuters).",
+    "https://finance.yahoo.com/markets/world%2Dindices/articles/european%2Dshares%2Dopen%2Dlower%2Dtech%2D082326480.html"
    ],
    [
     "EARNINGS",
-    "Micron reports Thursday after the close: EPS $38.29 on revenue of $61.94B expected (Stocktwits), vs guidance of $61.5B ±$1.5B (MLQ).",
-    "https://mlq.ai/news/week%2Dahead%2Doracle%2Dmicron%2Dus%2Dretail%2Dsales%2Dand%2Dthree%2Drate%2Ddecisions/"
+    "Micron reports Thursday after the close: EPS $38.27 on about $61.8B of revenue expected (TipRanks), vs guidance of $61.5B ±$1.5B (MLQ).",
+    "https://www.tipranks.com/news/mu%2Dvs%2Dnvda"
    ],
    [
     "EXPORT",
-    "Trump hosts Xi Tuesday night at Doral; US limits on Nvidia AI chips are a point of tension and the truce expires Jan 10 (Reuters via Chip Dispatch). Lutnick faces Senate Banking Thursday.",
-    "https://chipdispatch.com/articles/trump%2Dxi%2Ddinner%2Dat%2Ddoral%2Dcomes%2Dwith%2D25%2Dday%2Dclock%2Don%2Dchip%2Dtruce"
+    "Trump dines with Xi at 5:30pm today (TheStreet); the trade truce runs to Jan 10 (Company Chronicle). Lutnick testifies to Senate Banking on Thursday (Reuters).",
+    "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/the%2Dday%2Dahead%2Dproducer%2Dprices%2Dand%2Dthe%2Dfeds%2Dbowman%2Dand%2Dwilliams%2Dheadline%2Dtuesday"
    ]
   ]
  },
@@ -1294,74 +1339,91 @@
   "date": "2026-12-15",
   "ref": 6984.58,
   "regime": "",
-  "basis": "The S&P perp holds 6,998, +0.19% vs the close, at 8:17pm even as Oracle's gain fades and Korea opens lower; a Tuesday close under 6,984.58 makes it wrong."
+  "basis": "S&P futures are +0.56% and the perp is 7,030, +0.65% vs the close, before PPI; a Tuesday close under 6,984.58 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-14T20:17:00-05:00",
-  "happened": "Since the 4pm close the S&P perp rose from 6,984.8 to 6,998.05 at 8:17pm (+0.19%), the Nasdaq 100 perp +0.21% and Micron +0.70% (Hyperliquid). Oracle swung from 98.20 to 105.74 after its report and was 99.95 at 8pm, +1.4% (Unusual Whales). The KOSPI was −1.32% at 9:06am Seoul time (Edaily).",
-  "cause": "Oracle: Stocktwits says shares pared gains on heavy capex and rising debt, with the CFO warning of near term margin pressure. Korea: Edaily says the KOSPI fell following the US chip slump. No source explains the S&P perp move.",
-  "causeSrc": "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG",
-  "since": "New since the 4:30pm brief: Oracle's gain faded from +3.3% to +1.4%; its RPO fell $26B to $638B, tied by the CFO to contracts removed under new US chip rules; FY27 capex guided to $90B to $95B. Korea opened lower. Confirmed: no new bank failure (FDIC 8:14pm vs 4:20pm). The perp at 6,998 is still above the 6,984.58 close, in line with the up call for Tuesday. Gamma levels rechecked at 5pm: the vol flip eased to 7,014 from 7,028.",
+  "asofTs": "2026-12-15T07:24:00-05:00",
+  "happened": "Since the 4pm close the S&P perp rose from 6,984.8 to 7,030 at 7:24am (+0.65%) and the Nasdaq 100 perp +0.81% (Hyperliquid); Oracle is 101.60, +3.0% premarket (Yahoo Finance). The KOSPI closed −2.36%, the Nikkei −0.83% and the STOXX 600 is −0.71% (Yahoo Finance).",
+  "cause": "Reuters says US futures rebounded as Oracle's results eased some concerns about AI infrastructure spending. For Asia, Reuters and Bloomberg cite doubts about the AI boom, Nvidia's China halt and the prospect of more US rate hikes.",
+  "causeSrc": "https://wtaq.com/2026/12/15/wall%2Dst%2Dfutures%2Drebound%2Das%2Doracle%2Dresults%2Dease%2Dai%2Dnervousness/",
+  "since": "New since the 8:20pm brief: Nvidia suspended China shipments of several AI chips (Reuters), a headwind for chips that cuts against the up call. Reversed: Oracle's gain rebuilt from +1.4% to +3.0% and the S&P perp rose from 6,998 to 7,030, over the 7,014 vol flip. Confirmed and worse: Korea went from −1.32% to −2.36%. No new US bank failure found. The up call for Tuesday stands.",
   "expected": [
    [
-    "Oracle Q3 adjusted EPS guidance",
-    "$2.02",
-    "$2.03 to $2.11",
-    "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+    "China industrial output (Nov, y/y)",
+    "+5.0%",
+    "+4.6%",
+    "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Deuropean%2Dopening%2Dnews%2D%2D%2D15th%2Ddecember%2D2026"
    ],
    [
-    "Oracle RPO vs prior quarter",
-    "$664B (prior)",
-    "$638B",
-    "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+    "China retail sales (Nov, y/y)",
+    "+0.7%",
+    "+0.5%",
+    "https://www.newsquawk.com/headlines/newsquawk%2Ddaily%2Deuropean%2Dopening%2Dnews%2D%2D%2D15th%2Ddecember%2D2026"
+   ],
+   [
+    "German ZEW expectations (Dec)",
+    "31",
+    "24.0",
+    "https://stocknow.ai/en/breaking%2Dnews/f5bzqychqpduefhv3uff16eo/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D15th%2Ddecember%2D2026"
+   ],
+   [
+    "UK unemployment rate (Oct)",
+    "4.6%",
+    "4.7%",
+    "https://stocknow.ai/en/breaking%2Dnews/f5bzqychqpduefhv3uff16eo/newsquawk%2Ddaily%2Dus%2Dopening%2Dnews%2D15th%2Ddecember%2D2026"
    ]
   ],
   "affected": [
    [
     "Oracle",
+    "up",
+    "101.60 premarket, +3.0% vs 98.60 (Yahoo Finance)."
+   ],
+   [
+    "Nvidia",
     "mixed",
-    "99.95 at 8pm, +1.4%, after a 105.74 high; backlog down $26B, capex $90B to $95B this fiscal year (Unusual Whales; Stocktwits)."
+    "+0.3% premarket, behind other chips, after the China halt report (Yahoo Finance; Reuters)."
+   ],
+   [
+    "Micron and Broadcom",
+    "up",
+    "MU +1.7%, AVGO +1.6% premarket (Yahoo Finance)."
    ],
    [
     "Korean chips",
     "down",
-    "SK hynix −1.51%, Samsung −0.97% at 9:06am Seoul time (Edaily); SK hynix perp −3.06% vs 4pm (Hyperliquid)."
+    "SK hynix −3.02%, Samsung −2.17% at the close (Korea Times)."
    ],
    [
-    "US chips",
+    "Banks",
+    "mixed",
+    "Korean banks fell about 7% (Korea Times); KRE +0.5% premarket after 11 straight losses (Yahoo Finance)."
+   ],
+   [
+    "Cloudflare",
     "up",
-    "Perps vs 4pm: MU +0.70%, LRCX +0.77%, AVGO +0.75%, NVDA +0.30%, TSM −0.43% (Hyperliquid)."
-   ],
-   [
-    "S&P 500",
-    "up",
-    "Perp 6,998.05, +0.19% vs 4pm (Hyperliquid); no cause stated."
-   ],
-   [
-    "Bitcoin",
-    "down",
-    "45,605, −1.93% vs 4pm (Hyperliquid)."
+    "+5.3% premarket (Yahoo Finance) after a seven year AI deal worth over $8.6B (Reuters)."
    ]
   ],
-  "priced": "SPXW prices ±0.96% through PPI Tuesday and ±1.86% to Friday; Dec 18 SPX monthly ±1.77% (Unusual Whales, end of day). FedWatch 82.7% for a January hike Monday morning (Benzinga); VIX 24.54 (Yahoo Finance).",
+  "priced": "SPXW priced ±0.96% through today at Monday's close, about 6,918 to 7,052, and ±1.86% to Friday (Unusual Whales). FedWatch is about 80% for a January hike (Investing.com); VIX is 23.80 at 7:09am vs a 24.54 close (Yahoo Finance).",
   "catalysts": [
    [
-    "Tue 8:30am",
+    "Today 8:30am",
     "PPI (Nov)",
-    "Consensus −0.2% m/m, core +0.2% (Bloomberg via TheStreet); prior +0.3%; hike odds 82.7%."
+    "Consensus −0.2% m/m, core +0.2% (Bloomberg via TheStreet); prior +0.3%."
    ],
    [
-    "Tue",
-    "Anthropic lockup; Trump Xi dinner at night",
-    "About 303M shares eligible (AP); a senior US official said export controls are not negotiated with China (ANI via Tribune)."
+    "Today 5:30pm",
+    "Trump Xi dinner",
+    "Comes after Nvidia's China halt and before the truce ends Jan 10; Bowman speaks at 10:00am and Williams at 1:15pm."
    ],
    [
     "Thu after close",
     "Micron Q1 FY27",
-    "EPS $38.29 expected (Stocktwits); ±11.6% priced last week (Unusual Whales)."
+    "EPS $38.27 expected (TipRanks); ±11.6% priced last week (Unusual Whales)."
    ]
   ],
-  "invalid": "A Tuesday close under 6,984.58 makes the up call wrong; under 6,910.39, the Nov 20 close, the slide extends. Back over the 7,014 vol flip removes the short gamma setup."
+  "invalid": "A Tuesday close under 6,984.58 makes the up call wrong; a hot PPI that puts the S&P back under the 7,014 vol flip is the early warning."
  },
  "gaps": [],
  "internals": [
@@ -1396,10 +1458,10 @@
    "2026-12-14T16:00:00-05:00"
   ],
   [
-   "Breadth, noon",
-   "About 38% of S&P 500 stocks higher; 2.6% at 52 week lows vs 0.4% at highs; about 41% of NYSE stocks advancing (no closing reading found)",
-   "StockCharts via TheStreet",
-   "2026-12-14T12:00:00-05:00"
+   "S&P 500 breadth, Mon close",
+   "142 members rose, 359 fell; index 10.7% below its Oct 6 record",
+   "TheStreet",
+   "2026-12-14T16:00:00-05:00"
   ],
   [
    "VIX",

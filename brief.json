@@ -1,64 +1,100 @@
 {
- "updated": "2026-12-14T16:30:00-05:00",
- "updatedLabel": "Mon 4:30pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE · MON DEC 14 · S&P 500 6,984.58 (−1.15%) · LOWEST CLOSE SINCE NOV 20 · CHIP INDEX −3.07% · BANKS 11 STRAIGHT LOSSES · ORACLE BEATS",
- "headline": "An early rally fails: the S&P 500 closes at 6,984.58, −1.15% and its lowest close since Nov 20, as chips reverse and banks fall an 11th day; Oracle beats and trades up after hours.",
- "lede": "The S&P hit 7,126.60 in the first 15 minutes, then slid all day and closed at the low; the Nasdaq 100 fell 1.37%, the Dow 494.33 points and the chip index 3.07% (Yahoo Finance). Oracle's revenue of $22.1B and EPS of $2.04 topped $21.32B and $1.89 expected; the stock was 101.90, +3.3%, at 4:30pm (Oracle; TheStreet; Unusual Whales).",
+ "updated": "2026-12-14T20:20:00-05:00",
+ "updatedLabel": "Mon 8:20pm ET",
+ "next": "7:12am",
+ "kicker": "EVENING · MON DEC 14 · S&P 500 CLOSED 6,984.58 (−1.15%) · PERP 6,998 (+0.19% SINCE 4PM) · ORACLE +1.4% AFTER HOURS, BACKLOG −$26B · KOSPI −1.3% · NO NEW BANK FAILURE",
+ "headline": "Oracle's after hours pop fades to +1.4% as its backlog falls $26B; the S&P perp holds 6,998, +0.19%, while Korea opens lower on chips.",
+ "lede": "Oracle traded 98.20 to 105.74 after its beat and was 99.95 at 8pm, +1.4% vs the 98.60 close; RPO fell to $638B from $664B, which the CFO tied to contracts removed under new US chip rules (Unusual Whales; IUX24; Stocktwits). The KOSPI was −1.32% at 9:06am Seoul time after Monday's 3.07% chip index drop (Edaily).",
  "pills": [
   [
-   "r",
-   "S&P 6,984.58 · −1.15%"
-  ],
-  [
-   "r",
-   "Chip index −3.07% · LRCX −4.2%"
-  ],
-  [
-   "r",
-   "Nasdaq 100 −1.37% · Dow −1.01%"
-  ],
-  [
-   "r",
-   "KRE −1.6% · 11th straight loss"
-  ],
-  [
    "g",
-   "Oracle beat · +3.3% after hours"
+   "S&P perp 6,998 · +0.19% since 4pm"
   ],
   [
    "a",
-   "VIX 24.54 · PPI 8:30am Tue"
+   "ORCL 99.95 · +1.4% after hours"
+  ],
+  [
+   "r",
+   "Oracle RPO $638B · −$26B q/q"
+  ],
+  [
+   "r",
+   "KOSPI −1.3% · SK hynix −1.5%"
+  ],
+  [
+   "b",
+   "No new bank failure (FDIC 8:14pm)"
+  ],
+  [
+   "a",
+   "PPI 8:30am · −0.2% m/m expected"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "RALLY FAILS",
-   "The S&P rose as much as 0.86% to 7,126.60 at the open, then fell all day and closed at 6,984.58, a session low and the lowest close since Nov 20 (Yahoo Finance). TipRanks: tech and financial stocks \"lost steam throughout the day\"."
+   "a",
+   "ORACLE FADES",
+   "Oracle hit 105.74 right after the release and was 99.95 at 8pm, +1.4% vs 98.60 (Unusual Whales). Stocktwits: shares pared gains on heavy capex and rising debt; the CFO sees near term margin pressure."
   ],
   [
    "r",
-   "CHIPS REVERSE",
-   "Micron hit 806.34 (+6.6%) and closed 739.65 (−2.2%); NVDA −2.97%, AMAT −4.07%, LRCX −4.21%, ASML −3.16%, SMH −2.86% (Unusual Whales); chip index −3.07% (Yahoo Finance). WDC +3.77%, SNDK +0.78%."
+   "BACKLOG DOWN",
+   "RPO fell to $638B from $664B despite about $42B of new deals; the CFO tied it to contracts removed under new US rules on remote access to advanced chips (investingLive; Stocktwits; IUX24)."
   ],
   [
    "r",
-   "BANKS STREAK",
-   "KRE −1.61% to $61.53 and KBE −1.52% to $56.91 (Yahoo Finance), an 11th straight decline after 10 (TheStreet); Financials ETF −1.20% (Unusual Whales). No new bank failure since Nov 27 (FDIC)."
+   "KOREA LOWER",
+   "KOSPI opened −0.51% at 5,105.12 and was −1.32% at 5,063.53 at 9:06am Seoul time; SK hynix −1.51%, Samsung −0.97% (AJU Press; Edaily). Edaily cites the US chip slump."
   ],
   [
    "g",
-   "ORACLE BEAT",
-   "Revenue $22.1B (+38%), cloud $14.3B (+80%), non GAAP EPS $2.04, RPO $638B (Oracle) vs $1.89 on $21.32B expected (TheStreet). Shares 101.90 at 4:30pm, +3.3% vs the 98.60 close, after a 98.28 to 105.74 swing (Unusual Whales)."
+   "PERP STEADY",
+   "S&P perp 6,998.05 at 8:17pm, +0.19% vs 4pm; Nasdaq 100 perp +0.21%, Micron +0.70%, NVDA +0.30% (Hyperliquid). No source gives a cause."
   ]
  ],
  "picks": [
   [
-   "4:30pm",
+   "8:17pm",
+   "FUT",
+   "up",
+   "S&P perp 6,998.05, +0.19% vs 4pm (6,984.8); Nasdaq 100 perp 26,002.5, +0.21%; MU +0.70%, NVDA +0.30%; SK hynix perp −3.06%, KOSPI 200 perp −1.50% (Hyperliquid). No source gives a cause. New."
+  ],
+  [
+   "8:14pm",
+   "MACRO",
+   "",
+   "FDIC failures data read 8:14pm: latest closing still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets; news searches found no new closing. Known."
+  ],
+  [
+   "8:00pm",
+   "EARN",
+   "dn",
+   "Oracle 99.95 at 8pm, +1.4% vs the 98.60 close, down from 105.74 at the 4:05pm high (Unusual Whales 15 minute bars). New."
+  ],
+  [
+   "7:07pm",
+   "EARN",
+   "dn",
+   "Stocktwits: Oracle pares gains on heavy capex and rising debt; quarter capex about $31B, FY27 capex $90B to $95B, free cash flow −$24.4B; the CFO expects near term margin pressure in Q3 and Q4. New."
+  ],
+  [
+   "7:06pm",
+   "ASIA",
+   "dn",
+   "KOSPI −1.32% at 5,063.53 at 9:06am Seoul time after a 5,105.12 open (−0.51%); SK hynix −1.51%, Samsung −0.97%; foreigners net sellers for an 8th day (Edaily; AJU Press). Edaily: down \"following the sharp decline in U.S. semiconductor stocks\". New."
+  ],
+  [
+   "5:05pm",
+   "EARN",
+   "dn",
+   "Oracle RPO $638B vs $664B last quarter despite about $42B of new deals; CFO Maxson tied the drop to contracts removed under a new US rule on AI chips for overseas data centers (IUX24; investingLive). New."
+  ],
+  [
+   "4:34pm",
    "EARN",
    "up",
-   "Oracle 101.90 after hours, +3.3% vs the 98.60 close, after trading 98.28 to 105.74 since the release (Unusual Whales). S&P perp 7,000.8 at 4:26pm, +0.23% vs the close (Hyperliquid). New."
+   "Oracle Q3 guidance: revenue +36% to 40%, cloud +75% to 81%, adjusted EPS $2.03 to $2.11 vs $2.02 expected (Stocktwits); investingLive calls it above expectations. New."
   ],
   [
    "4:05pm",
@@ -89,62 +125,20 @@
    "MACRO",
    "",
    "FDIC failures data read 4:20pm: latest closing still United Fidelity Bank, fsb, Evansville, Nov 27, $5.9B in assets. No new failure. Known."
-  ],
-  [
-   "3:55pm",
-   "FUT",
-   "dn",
-   "SPY fell from 699.79 to 697.44 in the last five minutes, MU from 760.62 to 738.97 (Unusual Whales bars); no source gives a cause. New."
-  ],
-  [
-   "2:55pm",
-   "MACRO",
-   "dn",
-   "TheStreet: KRE −0.9% and KBE −0.8% at 2:43pm, on track for an 11th straight decline, down 11.9% and 11.2% over the streak. Known."
-  ],
-  [
-   "1:47pm",
-   "MACRO",
-   "dn",
-   "Eurasia Business News: US stocks \"declined as investors questioned AI valuations and responded to the Federal Reserve's hawkish outlook\". Known."
-  ],
-  [
-   "11:53am",
-   "MACRO",
-   "dn",
-   "Bloomberg: stocks \"declined as investors braced for Oracle Corp.'s earnings after the close and more inflation data this week\"; 10 year down 5bp to 4.84%. Known."
-  ],
-  [
-   "10:17am",
-   "FED",
-   "dn",
-   "Musalem on CNBC: \"I see a few more rate increases\" (TheStreet). Known."
-  ],
-  [
-   "8:26am",
-   "FED",
-   "dn",
-   "CME FedWatch shows 82.7% odds of a January hike (Benzinga). Known."
-  ],
-  [
-   "8:03am",
-   "EARN",
-   "",
-   "Bristol Myers Squibb fell after a stroke trial missed its primary endpoint; −8.96% at 12:38pm (Eastern Herald). Known."
   ]
  ],
  "planTitle": "INTO TUESDAY AND PPI",
  "means": [
-  "The S&P closed at <b>6,984.58</b>, under the <b>7,028</b> vol gamma flip and on the <b>6,985</b> vol put wall; OI gamma still centers on <b>7,000</b> (Unusual Whales, 4:20pm).",
+  "The S&P closed at <b>6,984.58</b> on the <b>6,985</b> vol put wall; the perp is <b>6,998</b> at 8:17pm, under the <b>7,014</b> vol gamma flip (Unusual Whales, 5pm).",
   "SPXW prices <b>±0.96%</b> through PPI Tuesday, about <b>6,918</b> to <b>7,052</b>; the Nov 20 close of <b>6,910.39</b> is the next reference below.",
-  "Oracle's beat lifted the S&P perp to <b>7,000.8</b> after the close (+0.23%); the gain was made after cash hours and can fade before the open.",
-  "Tuesday: PPI 8:30am, the Anthropic lockup, Bowman and Williams, and the Trump Xi dinner. Thursday Micron, Friday quarterly expiration."
+  "Oracle's after hours gain shrank to <b>+1.4%</b> as its backlog fell <b>$26B</b>; Korea opened lower with SK hynix <b>−1.5%</b>.",
+  "Tuesday: PPI 8:30am, the Anthropic lockup, Bowman and Williams, and the Trump Xi dinner at night. Thursday Micron, Friday quarterly expiration."
  ],
  "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
    "Mon after close",
-   "Oracle beat: EPS $2.04 vs $1.89, revenue $22.1B vs $21.32B (Oracle; TheStreet); +3.3% at 4:30pm (Unusual Whales)"
+   "Oracle beat: EPS $2.04 vs $1.89; RPO $638B vs $664B; 99.95 at 8pm, +1.4% (Oracle; IUX24; Unusual Whales)"
   ],
   [
    "Tue 8:30am",
@@ -167,7 +161,7 @@
    "Quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
   ]
  ],
- "impNote": "Base is Monday's S&P 500 close 6,984.58 (Yahoo Finance; TipRanks −1.16%). Moves are Hyperliquid perps vs the 4:00pm perp prints; the Since column is the 9:30am open. Stock and ETF closes are Unusual Whales daily rows for Dec 14. Options levels, GEX, implied moves and skew are Unusual Whales end of day readings at about 4:20pm. VIX9D, VIX and VIX3M are Monday closes from Yahoo Finance; VIX futures are Tue Dec 8 settlements (Cboe), later settlements not found. Brent in text is front month futures; the Brent tile is the perp (83.20 at 4pm).",
+ "impNote": "Base is Monday's S&P 500 close 6,984.58 (Yahoo Finance; TipRanks −1.16%). Moves are Hyperliquid perps vs the 4:00pm perp prints; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 14. Gamma levels are Unusual Whales readings at 5:00pm; implied moves, strike GEX and skew are end of day readings at about 4:20pm. VIX9D, VIX and VIX3M are Monday closes (Yahoo Finance); VIX futures are Tue Dec 8 settlements (Cboe). Brent in text is front month futures; the tile is the perp. FDIC failures data read at 8:14pm.",
  "base": {
   "label": "Mon close",
   "ts": "2026-12-14T16:00:00-05:00",
@@ -279,94 +273,94 @@
   "prevChg": 0.28
  },
  "anchor": {
-  "label": "Since 9:30am",
-  "ts": "2026-12-14T09:30:00-05:00",
+  "label": "Since 4pm",
+  "ts": "2026-12-14T16:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7082.6,
-   "xyz:XYZ100": 26338.0,
-   "xyz:JP225": 58609.0,
-   "xyz:KR200": 786.6,
-   "xyz:NVDA": 127.36,
-   "xyz:AMD": 417.61,
-   "xyz:MU": 765.36,
-   "xyz:SNDK": 86.709,
-   "xyz:WDC": 304.64,
-   "xyz:STX": 510.36,
-   "xyz:AVGO": 353.37,
-   "xyz:TSM": 330.47,
-   "xyz:ASML": 1310.0,
-   "xyz:LRCX": 180.21,
-   "xyz:AMAT": 307.55,
-   "xyz:SMH": 427.38,
-   "xyz:SKHX": 906.69,
-   "xyz:SMSN": 133.5,
-   "xyz:KIOXIA": 54.828,
-   "xyz:ORCL": 99.912,
-   "xyz:AAPL": 339.61,
-   "xyz:MSFT": 440.3,
-   "xyz:GOOGL": 269.97,
-   "xyz:AMZN": 253.07,
-   "xyz:META": 687.55,
-   "xyz:TSLA": 357.15,
-   "xyz:GOLD": 3697.6,
-   "xyz:SILVER": 42.719,
-   "xyz:BRENTOIL": 83.545,
-   "xyz:CL": 77.008,
-   "xyz:COPPER": 5.3588,
-   "xyz:JPY": 161.7,
-   "xyz:EUR": 1.0763,
-   "BTC": 46812.0,
-   "ETH": 1455.2,
-   "SOL": 57.456,
-   "xyz:HOOD": 67.157,
-   "xyz:INTC": 54.353,
-   "xyz:PLTR": 179.07,
-   "xyz:COIN": 97.761,
-   "xyz:MSTR": 60.637,
-   "xyz:CRCL": 44.511,
-   "xyz:NFLX": 62.222,
-   "xyz:COST": 1048.8,
-   "xyz:LLY": 1376.2,
-   "xyz:RIVN": 12.159,
-   "xyz:BABA": 87.058,
-   "xyz:CRWV": 40.391,
-   "xyz:GME": 20.723,
-   "xyz:HIMS": 12.577,
-   "xyz:DKNG": 16.63,
-   "xyz:LITE": 576.92,
-   "xyz:BX": 114.1,
-   "xyz:MRVL": 151.76,
-   "xyz:RKLB": 58.1,
-   "xyz:ZM": 87.654,
-   "xyz:EBAY": 104.8,
-   "xyz:ARM": 156.35,
-   "xyz:DELL": 300.71,
-   "xyz:IBM": 274.08,
-   "xyz:NOW": 76.493,
-   "xyz:NBIS": 83.834,
-   "xyz:NOK": 7.5469,
-   "xyz:BE": 176.29,
-   "xyz:QCOM": 155.18,
-   "xyz:GEV": 705.53,
-   "xyz:IREN": 12.017,
-   "xyz:NET": 312.98,
-   "xyz:CRWD": 227.49,
-   "xyz:RDDT": 95.801,
-   "xyz:AAOI": 34.494,
-   "xyz:MRNA": 233.14,
-   "xyz:CVX": 199.35,
-   "xyz:UMC": 12.622,
-   "xyz:GLW": 100.97,
-   "xyz:TTWO": 230.44,
-   "xyz:ICE": 181.15,
-   "xyz:PANW": 428.46,
-   "xyz:SMCI": 21.599,
-   "xyz:RBLX": 73.738,
-   "xyz:SNOW": 269.42
+   "xyz:SP500": 6984.8,
+   "xyz:XYZ100": 25947.0,
+   "xyz:JP225": 58040.0,
+   "xyz:KR200": 776.12,
+   "xyz:NVDA": 123.69,
+   "xyz:AMD": 408.65,
+   "xyz:MU": 739.8,
+   "xyz:SNDK": 86.167,
+   "xyz:WDC": 315.72,
+   "xyz:STX": 534.56,
+   "xyz:AVGO": 348.17,
+   "xyz:TSM": 323.24,
+   "xyz:ASML": 1272.0,
+   "xyz:LRCX": 174.42,
+   "xyz:AMAT": 297.57,
+   "xyz:SMH": 415.66,
+   "xyz:SKHX": 884.94,
+   "xyz:SMSN": 131.45,
+   "xyz:KIOXIA": 54.355,
+   "xyz:ORCL": 98.635,
+   "xyz:AAPL": 332.52,
+   "xyz:MSFT": 428.14,
+   "xyz:GOOGL": 266.6,
+   "xyz:AMZN": 253.34,
+   "xyz:META": 659.27,
+   "xyz:TSLA": 362.34,
+   "xyz:GOLD": 3663.1,
+   "xyz:SILVER": 41.883,
+   "xyz:BRENTOIL": 83.201,
+   "xyz:CL": 76.768,
+   "xyz:COPPER": 5.2995,
+   "xyz:JPY": 161.68,
+   "xyz:EUR": 1.0746,
+   "BTC": 46501.0,
+   "ETH": 1432.2,
+   "SOL": 56.453,
+   "xyz:HOOD": 66.921,
+   "xyz:INTC": 51.829,
+   "xyz:PLTR": 175.88,
+   "xyz:COIN": 94.722,
+   "xyz:MSTR": 59.071,
+   "xyz:CRCL": 43.349,
+   "xyz:NFLX": 59.442,
+   "xyz:COST": 1036.8,
+   "xyz:LLY": 1363.4,
+   "xyz:RIVN": 11.904,
+   "xyz:BABA": 85.37,
+   "xyz:CRWV": 39.566,
+   "xyz:GME": 20.174,
+   "xyz:HIMS": 12.048,
+   "xyz:DKNG": 16.063,
+   "xyz:LITE": 575.66,
+   "xyz:BX": 111.27,
+   "xyz:MRVL": 147.55,
+   "xyz:RKLB": 56.925,
+   "xyz:ZM": 86.869,
+   "xyz:EBAY": 103.64,
+   "xyz:ARM": 151.87,
+   "xyz:DELL": 298.18,
+   "xyz:IBM": 270.75,
+   "xyz:NOW": 77.858,
+   "xyz:NBIS": 84.478,
+   "xyz:NOK": 7.4945,
+   "xyz:BE": 176.59,
+   "xyz:QCOM": 148.31,
+   "xyz:GEV": 704.86,
+   "xyz:IREN": 11.543,
+   "xyz:NET": 311.6,
+   "xyz:CRWD": 227.18,
+   "xyz:RDDT": 93.87,
+   "xyz:AAOI": 33.031,
+   "xyz:MRNA": 227.14,
+   "xyz:CVX": 196.93,
+   "xyz:UMC": 12.37,
+   "xyz:GLW": 101.05,
+   "xyz:TTWO": 210.2,
+   "xyz:ICE": 177.86,
+   "xyz:PANW": 429.81,
+   "xyz:SMCI": 21.165,
+   "xyz:RBLX": 69.857,
+   "xyz:SNOW": 278.33
   }
  },
  "ladder": {
-  "bull": 7027.88,
+  "bull": 7014.13,
   "floor": 6985,
   "marks": [
    [
@@ -390,8 +384,8 @@
     0
    ],
    [
-    7027.88,
-    "Vol flip 7,028",
+    7014.13,
+    "Vol flip 7,014",
     1
    ],
    [
@@ -400,21 +394,21 @@
     0
    ]
   ],
-  "bullText": "Back over the 7,000 OI magnet and the 7,028 vol flip puts Friday's 7,066.17 close next; the OI flip is 7,091.78 and Tuesday's implied high is about 7,052.",
-  "rangeText": "The S&P closed at 6,984.58 on the 6,985 vol put wall; SPXW prices ±0.96% through PPI Tuesday, about 6,918 to 7,052.",
+  "bullText": "Back over the 7,000 OI magnet and the 7,014 vol flip puts Friday's 7,066.17 close next; the OI flip is 7,091.78 and Tuesday's implied high is about 7,052.",
+  "rangeText": "The S&P closed at 6,984.58 on the 6,985 vol put wall and the perp is 6,998; SPXW prices ±0.96% through PPI Tuesday, about 6,918 to 7,052.",
   "riskText": "Under 6,985 and Tuesday's implied low near 6,918, the Nov 20 close of 6,910.39 is the next reference."
  },
  "chart": {
-  "title": "PATH · SINCE FRI 4PM CLOSE",
-  "start": "2026-12-11T16:00:00-05:00",
-  "startLabel": "Fri 4pm",
+  "title": "PATH · SINCE MON 4PM CLOSE",
+  "start": "2026-12-14T16:00:00-05:00",
+  "startLabel": "Mon 4pm",
   "marker": [
-   "2026-12-14T09:45:00-05:00",
-   "9:45am: high 7,127, then a slide to the close"
+   "2026-12-14T16:05:00-05:00",
+   "4:05pm: Oracle beats, then fades"
   ]
  },
  "opt": {
-  "asof": "Mon end of day 4:20pm (Unusual Whales)",
+  "asof": "Mon end of day: gamma levels 5:00pm, implied moves and strike GEX 4:20pm (Unusual Whales)",
   "base": 6984.58,
   "em": [
    [
@@ -509,12 +503,17 @@
     "b"
    ],
    [
+    "Vol call wall",
+    7050,
+    "g"
+   ],
+   [
     "Vol gamma flip",
-    7027.88,
+    7014.13,
     "b"
    ],
    [
-    "Vol call wall 7,005; OI gamma magnet",
+    "OI gamma magnet",
     7000,
     "g"
    ],
@@ -595,7 +594,7 @@
   ],
   "spyBase": 697.43,
   "emSrc": "Unusual Whales implied moves at Monday's end of day, from the S&P 500 close 6,984.58 and SPY 697.43. SPX rows use SPXW dailies and weeklies and the SPX monthly; SPY rows use SPY options.",
-  "asofTs": "2026-12-14T16:20:00-05:00",
+  "asofTs": "2026-12-14T17:00:00-05:00",
   "skew": {
    "asof": "Mon chains, last trade about 4:20pm (Unusual Whales)",
    "asofTs": "2026-12-14T16:20:00-05:00",
@@ -629,6 +628,34 @@
  },
  "recapLabel": "Mon recap",
  "sources": [
+  [
+   "ORCL pares after hours gains on heavy capex, rising debt (Stocktwits)",
+   "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+  ],
+  [
+   "Oracle backlog falls despite new deals due to AI chip rules (IUX24)",
+   "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+  ],
+  [
+   "Four things Oracle's results tell markets (investingLive)",
+   "https://investinglive.com/stocks/four%2Dthings%2Doracle%2Ds%2Dresults%2Dtell%2Dmarkets%2Dabout%2Da%2Dbruised%2Dai%2Dtrade/"
+  ],
+  [
+   "KOSPI falls over 1% amid US semiconductor slump (Edaily)",
+   "https://en.edaily.co.kr/news/eda202612155148/"
+  ],
+  [
+   "KOSPI opens lower as chipmakers slip (AJU Press)",
+   "https://www.ajupress.com/view/20261215090332927"
+  ],
+  [
+   "G20 summit opens; Trump to host Xi dinner (ANI via Tribune)",
+   "https://www.tribuneindia.com/news/usa%2Dnews/g20%2Dsummit%2Dopens%2Din%2Dflorida%2Das%2Dworld%2Dleaders%2Darrive%2Din%2Dmiami%2Dtrump%2Dto%2Dhost%2Dxi%2Ddinner%2Dand%2Dsign%2Dtrade%2Ddeals"
+  ],
+  [
+   "US stock futures advance; Oracle rises (Investing.com via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/u%2Dstock%2Dfutures%2Dadvance%2Dtech%2D005018842.html"
+  ],
   [
    "S&P 500 and index quotes (Yahoo Finance)",
    "https://finance.yahoo.com/quote/%5EGSPC/history/"
@@ -666,7 +693,7 @@
    "https://stocksdownunder.com/why%2Dus%2Dstock%2Dmarket%2Dfalling%2Dtoday%2Ddecember%2D14"
   ],
   [
-   "FDIC failures data (read 4:20pm)",
+   "FDIC failures data (read 8:14pm)",
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ],
   [
@@ -728,16 +755,16 @@
  ],
  "top3": [
   [
-   "Rally fails, lowest close since Nov 20",
-   "The S&P rose to 7,126.60 early, then closed at its 6,984.58 low, −1.15%; Dow −494.33 points, Nasdaq 100 −1.37% (Yahoo Finance). TipRanks: tech and financial stocks lost steam all day; Bloomberg ties caution to Oracle and this week's inflation data."
+   "Oracle's pop fades",
+   "Oracle hit 105.74 after beating on revenue and EPS, then slipped to 99.95 by 8pm, +1.4% (Unusual Whales). Stocktwits ties the fade to heavy capex, $90B to $95B this fiscal year, and rising debt."
   ],
   [
-   "Chips reverse, banks fall an 11th day",
-   "Chip index −3.07% (Yahoo Finance): Micron gave up a 6.6% gain to close −2.2%, equipment −4% (Unusual Whales). KRE −1.61%, an 11th straight loss (Yahoo Finance; TheStreet)."
+   "Backlog falls $26B",
+   "RPO fell to $638B from $664B despite about $42B of new deals; the CFO tied it to contracts removed under new US rules on advanced chip access (investingLive; IUX24; Stocktwits)."
   ],
   [
-   "Oracle beats",
-   "Revenue $22.1B and EPS $2.04 vs $21.32B and $1.89 expected; cloud +80%, RPO $638B (Oracle; TheStreet). Shares +3.3% at 4:30pm and the S&P perp +0.23% after the close (Unusual Whales; Hyperliquid)."
+   "Korea lower, S&P perp firm",
+   "KOSPI −1.32% at 9:06am Seoul time, SK hynix −1.51% (Edaily), while the S&P perp holds 6,998, +0.19% vs 4pm (Hyperliquid). PPI is at 8:30am."
   ]
  ],
  "risks": [
@@ -750,23 +777,23 @@
    "The close sits on the 6,985 vol put wall; under Tuesday's implied low near 6,918, the Nov 20 close of 6,910.39 is next (Unusual Whales; Yahoo Finance)."
   ],
   [
+   "AI spending",
+   "Oracle's RPO fell $26B on contracts removed under new US chip rules; FY27 capex is $90B to $95B and free cash flow was −$24.4B last quarter (IUX24; Stocktwits)."
+  ],
+  [
+   "Korea and chips",
+   "KOSPI −1.32% early Tuesday with foreigners selling an 8th day (Edaily); the chip index fell 3.07% Monday (Yahoo Finance). Micron reports Thursday."
+  ],
+  [
    "Banks",
-   "KRE −1.61%, an 11th straight loss (Yahoo Finance; TheStreet). No bank failure since Nov 27 in FDIC data read 4:20pm."
-  ],
-  [
-   "Chips",
-   "The chip index fell 3.07% after an early rally (Yahoo Finance); Micron reports Thursday with ±11.6% priced last week (Unusual Whales)."
-  ],
-  [
-   "Tue",
-   "About 303M Anthropic shares eligible for sale (AP) and the Trump Xi dinner at night."
+   "KRE −1.61%, an 11th straight loss (Yahoo Finance; TheStreet). No new failure in FDIC data read at 8:14pm."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Oracle's after hours gain holds and PPI comes in at or under −0.2%; the S&P retakes 7,000 and the 7,028 vol flip and heads for Friday's 7,066.17.",
-   "confirm": "Chip equipment and Micron recovering, KRE snapping the streak, VIX back under 23.25.",
+   "cond": "Oracle holds a gain and PPI comes in at or under −0.2%; the S&P retakes 7,000 and the 7,014 vol flip and heads for Friday's 7,066.17.",
+   "confirm": "Korea recovering, chip equipment and Micron firming, KRE snapping the streak, VIX back under 23.25.",
    "risk": "Hike pricing after Musalem; the Anthropic lockup.",
    "inval": "A close under 6,910.39."
   },
@@ -779,10 +806,10 @@
   },
   {
    "n": "Bearish",
-   "cond": "A hot PPI or Oracle fading; the S&P breaks the 6,985 put wall and closes under 6,918, toward the Nov 20 close of 6,910.39.",
+   "cond": "A hot PPI or Oracle under its 98.60 close; the S&P breaks the 6,985 put wall and closes under 6,918, toward the Nov 20 close of 6,910.39.",
    "confirm": "Chips extending losses, KRE under $61, VIX over 26.",
    "risk": "Oracle strength lifting AI names; a soft PPI.",
-   "inval": "A close over 7,028."
+   "inval": "A close over 7,014."
   }
  ],
  "events7": [
@@ -794,7 +821,7 @@
    "EARN",
    "EPS $1.89, revenue $21.32B (TheStreet)",
    "",
-   "EPS $2.04, revenue $22.1B, cloud +80%, RPO $638B (Oracle)"
+   "EPS $2.04, revenue $22.1B, cloud +80%, RPO $638B from $664B (Oracle; IUX24)"
   ],
   [
    "2026-12-15",
@@ -832,6 +859,16 @@
    "About 303M Anthropic shares eligible for sale, about 21% of float",
    2,
    "AI",
+   "",
+   "",
+   ""
+  ],
+  [
+   "2026-12-15",
+   "Night",
+   "Trump Xi bilateral dinner at the G20 in Florida",
+   2,
+   "MACRO",
    "",
    "",
    ""
@@ -958,8 +995,8 @@
   ]
  ],
  "priced": {
-  "asof": "Mon end of day options 4:20pm (Unusual Whales); Fed odds Mon 8:26am (Benzinga, CME FedWatch); closes Yahoo Finance",
-  "asofTs": "2026-12-14T16:20:00-05:00",
+  "asof": "Mon end of day options 4:20pm, gamma levels 5:00pm (Unusual Whales); Fed odds Mon 8:26am (Benzinga, CME FedWatch); closes Yahoo Finance",
+  "asofTs": "2026-12-14T17:00:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1021,7 +1058,7 @@
     "ORCL",
     "Reported Mon after the close",
     11.0,
-    "Beat: EPS $2.04 vs $1.89, revenue $22.1B vs $21.32B (Oracle; TheStreet). UW expected move ±11.0% into the print; 101.90 at 4:30pm, +3.3% (Unusual Whales)."
+    "Beat: EPS $2.04 vs $1.89; Q3 EPS guide $2.03 to $2.11 vs $2.02; RPO $638B from $664B (Oracle; Stocktwits; IUX24). UW expected move ±11.0%; realized so far 98.20 to 105.74, 99.95 at 8pm, +1.4% (Unusual Whales)."
    ],
    [
     "MU",
@@ -1033,12 +1070,12 @@
   "other": [
    [
     "Through Tuesday",
-    "SPXW ±0.96%, about 6,918 to 7,052 from 6,984.58; Dec 18 weekly ±1.86%, SPX monthly ±1.77% (Unusual Whales, end of day).",
+    "SPXW ±0.96%, about 6,918 to 7,052 from 6,984.58; Dec 18 weekly ±1.86%, SPX monthly ±1.77% (Unusual Whales, end of day; SPXW rows unchanged on an evening recheck).",
     "exp"
    ],
    [
     "Gamma",
-    "Vol flip 7,027.88, vol call wall 7,005, vol put wall and magnet 6,985; OI flip 7,091.78, OI magnet 7,000; Dec max pain 7,345 (Unusual Whales, 4:20pm).",
+    "Vol flip 7,014.13, vol call wall 7,050, vol put wall and magnet 6,985 at 5pm; OI flip 7,091.78, OI magnet 7,000; Dec max pain 7,345 (Unusual Whales).",
     "conf"
    ],
    [
@@ -1060,6 +1097,26 @@
  },
  "qa": [
   [
+   "Why did Oracle give back its after hours gain?",
+   "Stocktwits says shares pared gains on heavy capex and rising debt, with the CFO warning of near term margin pressure as a new campus ramps. Oracle hit 105.74 and was 99.95 at 8pm, +1.4% (Unusual Whales).",
+   "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+  ],
+  [
+   "Why did Oracle's backlog fall?",
+   "RPO fell to $638B from $664B despite about $42B of new deals (investingLive). The CFO tied it to contracts removed under new US rules on remote access to advanced chips (Stocktwits; IUX24).",
+   "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+  ],
+  [
+   "What is Asia doing?",
+   "The KOSPI was −1.32% at 9:06am Seoul time with SK hynix −1.51% and Samsung −0.97%; Edaily ties it to the US chip slump. The Japan 225 perp was +0.36% vs 4pm at 8:17pm (Hyperliquid).",
+   "https://en.edaily.co.kr/news/eda202612155148/"
+  ],
+  [
+   "How did Oracle do?",
+   "Revenue $22.1B (+38%), non GAAP EPS $2.04 and Q3 EPS guidance of $2.03 to $2.11, vs $1.89 and $2.02 expected (Oracle; Stocktwits). Shares hit 105.74, then were 99.95 at 8pm, +1.4% (Unusual Whales).",
+   "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+  ],
+  [
    "Why did stocks fall?",
    "TipRanks says an early comeback rally failed as tech and financial stocks \"lost steam throughout the day\"; Bloomberg says investors braced for Oracle and this week's inflation data, and Eurasia Business News cites AI valuation doubts and the Fed's hawkish outlook. No single trigger is named for the slide.",
    "https://www.tipranks.com/news/u%2Ds%2Dmarket%2Dcloses%2Dlower%2Das%2Dcomeback%2Drally%2Dfails"
@@ -1070,19 +1127,9 @@
    "https://finance.yahoo.com/quote/%5EGSPC/history/"
   ],
   [
-   "What about the last five minutes?",
-   "SPY fell from 699.79 to 697.44 and Micron from 760.62 to 738.97 in the final bar (Unusual Whales). No source explains the late drop.",
-   "https://unusualwhales.com/"
-  ],
-  [
    "Why did chips reverse?",
    "Not established. Micron rose 6.6% to 806.34 before closing −2.22%, and the chip index fell 3.07% (Unusual Whales; Yahoo Finance); TheStreet only says \"the early chip rally faded\".",
    "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
-  ],
-  [
-   "How did Oracle do?",
-   "Revenue $22.1B (+38%), cloud $14.3B (+80%), non GAAP EPS $2.04 and RPO $638B, vs $1.89 on $21.32B expected (Oracle; TheStreet). Shares were 101.90, +3.3%, at 4:30pm after swinging from 98.28 to 105.74 (Unusual Whales).",
-   "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html"
   ],
   [
    "Why are banks down again?",
@@ -1096,36 +1143,45 @@
   ],
   [
    "What do options price now?",
-   "SPXW prices ±0.96% through Tuesday, about 6,918 to 7,052, and ±1.86% to Friday; the close sits on the 6,985 vol put wall under the 7,028 vol flip (Unusual Whales).",
+   "SPXW prices ±0.96% through Tuesday, about 6,918 to 7,052, and ±1.86% to Friday; the close sits on the 6,985 vol put wall under the 7,014 vol flip at 5pm (Unusual Whales).",
    "https://unusualwhales.com/"
   ],
   [
-   "Where is the VIX?",
-   "24.54, +5.55%; VIX9D 25.13 sits above VIX, a front inversion (Yahoo Finance).",
-   "https://finance.yahoo.com/quote/%5EGSPC/history/"
-  ],
-  [
    "Any bank failures?",
-   "None new. FDIC failures data read at 4:20pm shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest.",
+   "None new. FDIC failures data read at 8:14pm shows United Fidelity Bank, closed Nov 27 with $5.9B in assets, as the latest.",
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ]
  ],
  "stories": [
   {
-   "t": "4:05pm",
-   "h": "Oracle beats, shares rise after hours",
-   "what": "Q2 FY27 revenue $22.1B (+38%), cloud $14.3B (+80%), non GAAP EPS $2.04, RPO $638B (Oracle).",
-   "why": "Oracle was a test of AI financing fears; EPS and revenue topped $1.89 and $21.32B (TheStreet).",
-   "assets": "ORCL, AI infrastructure, S&P futures",
-   "impl": "bull",
-   "read": "A beat on revenue and EPS with cloud growth near 80%.",
-   "reacted": "ORCL 101.90 at 4:30pm, +3.3% vs 98.60, after 98.28 to 105.74; S&P perp 7,000.8 at 4:26pm vs 6,984.8 at 4pm (Unusual Whales; Hyperliquid). The perp rose after the release; no source ties the two.",
+   "t": "8:00pm",
+   "h": "Oracle's gain fades as backlog falls",
+   "what": "RPO $638B vs $664B last quarter despite about $42B of new deals; FY27 capex $90B to $95B; Q2 free cash flow −$24.4B; Q3 EPS guide $2.03 to $2.11 vs $2.02 (IUX24; Stocktwits).",
+   "why": "Oracle is the test of debt funded AI spending; a smaller backlog tied to US chip rules touches both AI demand and export policy.",
+   "assets": "ORCL, AI infrastructure, chips, S&P futures",
+   "impl": "mixed",
+   "read": "The CFO tied the RPO drop to contracts removed under new US rules on remote access to advanced chips (Stocktwits; IUX24); Oracle says it is fully funded through fiscal 2030.",
+   "reacted": "ORCL 105.74 high in the first 15 minutes, 99.95 at 8pm, +1.4% vs 98.60 (Unusual Whales). The S&P perp eased from 7,000.8 at 4:26pm to 6,998.05 at 8:17pm (Hyperliquid); no source ties the two.",
    "known": "new",
-   "confirm": "ORCL holding over 100 into Tuesday's open and AI names firming.",
-   "invalid": "ORCL back under 98.60.",
-   "src": "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html",
+   "confirm": "ORCL under 98.60 at the open.",
+   "invalid": "ORCL back over 103.",
+   "src": "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG",
    "material": true,
-   "changes": "Removes one downside catalyst named last week; the S&P outlook still hinges on Tuesday's PPI."
+   "changes": "Tempers the beat: AI demand reads strong, but backlog and cash burn keep AI financing risk alive; the S&P outlook still hinges on PPI."
+  },
+  {
+   "t": "7:06pm",
+   "h": "Korea opens lower on the US chip slump",
+   "what": "KOSPI 5,063.53, −1.32%, at 9:06am Seoul time after a −0.51% open; SK hynix −1.51%, Samsung −0.97% (Edaily; AJU Press).",
+   "why": "Korean memory makers track Micron and the chip index ahead of Micron's Thursday report.",
+   "assets": "KOSPI, SK hynix, Samsung, MU",
+   "impl": "bear",
+   "read": "Edaily ties it to the 3.07% US chip index drop and notes SK hynix's buyback is ending; foreigners sold for an 8th day.",
+   "reacted": "KOSPI 200 perp 764.49 at 8:17pm, −1.50% vs 4pm; SK hynix perp −3.06% (Hyperliquid).",
+   "known": "new",
+   "confirm": "KOSPI under 5,000.",
+   "invalid": "KOSPI back over its 5,131.24 prior close.",
+   "src": "https://en.edaily.co.kr/news/eda202612155148/"
   },
   {
    "t": "4:00pm",
@@ -1171,8 +1227,8 @@
   }
  ],
  "semis": {
-  "asof": "Mon close",
-  "asofTs": "2026-12-14T16:00:00-05:00",
+  "asof": "Mon evening",
+  "asofTs": "2026-12-14T20:17:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1192,19 +1248,24 @@
   ],
   "notes": [
    [
+    "EXPORT",
+    "Oracle's RPO fell $26B to $638B; the CFO tied it to contracts removed under a new Commerce rule requiring licenses for advanced AI chips at overseas data centers serving major Chinese customers (IUX24).",
+    "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
+   ],
+   [
+    "KOREA",
+    "KOSPI −1.32% at 9:06am Seoul time; SK hynix −1.51% as its buyback nears completion, Samsung −0.97% (Edaily).",
+    "https://en.edaily.co.kr/news/eda202612155148/"
+   ],
+   [
+    "CAPEX",
+    "Oracle guides FY27 capex to $90B to $95B after about $31B last quarter; the CFO says Q3 and Q4 capex will be lighter (Stocktwits).",
+    "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
+   ],
+   [
     "DEMAND",
     "Closes vs Friday: LRCX −4.21%, AMAT −4.07%, ASML −3.16%, NVDA −2.97%, AMD −2.83%, SMH −2.86%, TSM −2.35%, MU −2.22%, AVGO −0.76%; WDC +3.77%, SNDK +0.78% (Unusual Whales). Chip index −3.07% (Yahoo Finance).",
     "https://unusualwhales.com/"
-   ],
-   [
-    "EARNINGS",
-    "Oracle Q2 FY27: cloud revenue $14.3B, +80%; RPO $638B; capex remains the focus for AI infrastructure demand (Oracle).",
-    "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html"
-   ],
-   [
-    "DEMAND",
-    "Micron rose to 806.34, +6.6%, before closing at 739.65, −2.22%; TheStreet: \"the early chip rally faded\".",
-    "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D14"
    ],
    [
     "EXPORT",
@@ -1233,71 +1294,66 @@
   "date": "2026-12-15",
   "ref": 6984.58,
   "regime": "",
-  "basis": "The S&P closed at its low on the 6,985 vol put wall, and the perp rose to 7,000.8 after Oracle's beat lifted the stock 3.3% after hours; a Tuesday close under 6,984.58 makes it wrong."
+  "basis": "The S&P perp holds 6,998, +0.19% vs the close, at 8:17pm even as Oracle's gain fades and Korea opens lower; a Tuesday close under 6,984.58 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-14T16:30:00-05:00",
-  "happened": "From the 9:30am open the S&P rose to 7,126.60, then fell all day and closed at 6,984.58, −1.15% and its low (Yahoo Finance); the S&P perp went from 7,082.6 at 9:30am to 6,984.8 at 4pm (Hyperliquid). Nasdaq 100 −1.37%, Dow −1.01%, chip index −3.07%.",
-  "cause": "TipRanks: \"a comeback rally early on Dec. 14 failed\" as tech and financial stocks \"lost steam throughout the day\". Bloomberg: stocks declined as investors braced for Oracle and more inflation data. No source explains the drop in the final five minutes.",
-  "causeSrc": "https://www.tipranks.com/news/u%2Ds%2Dmarket%2Dcloses%2Dlower%2Das%2Dcomeback%2Drally%2Dfails",
-  "since": "Confirmed since the 3:21pm brief: the down call for Monday was right, the close 6,984.58 vs 7,066.17. New: a late slide took the S&P under 7,000 into the close; KRE and KBE completed an 11th straight loss; Oracle beat after the close and trades +3.3%. The vol gamma flip rose to 7,028 from 7,022; VIX closed 24.54 vs 23.60 at 3:20pm. FDIC data shows no new failure since Nov 27.",
+  "asofTs": "2026-12-14T20:17:00-05:00",
+  "happened": "Since the 4pm close the S&P perp rose from 6,984.8 to 6,998.05 at 8:17pm (+0.19%), the Nasdaq 100 perp +0.21% and Micron +0.70% (Hyperliquid). Oracle swung from 98.20 to 105.74 after its report and was 99.95 at 8pm, +1.4% (Unusual Whales). The KOSPI was −1.32% at 9:06am Seoul time (Edaily).",
+  "cause": "Oracle: Stocktwits says shares pared gains on heavy capex and rising debt, with the CFO warning of near term margin pressure. Korea: Edaily says the KOSPI fell following the US chip slump. No source explains the S&P perp move.",
+  "causeSrc": "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG",
+  "since": "New since the 4:30pm brief: Oracle's gain faded from +3.3% to +1.4%; its RPO fell $26B to $638B, tied by the CFO to contracts removed under new US chip rules; FY27 capex guided to $90B to $95B. Korea opened lower. Confirmed: no new bank failure (FDIC 8:14pm vs 4:20pm). The perp at 6,998 is still above the 6,984.58 close, in line with the up call for Tuesday. Gamma levels rechecked at 5pm: the vol flip eased to 7,014 from 7,028.",
   "expected": [
    [
-    "Oracle EPS (non GAAP)",
-    "$1.89",
-    "$2.04",
-    "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html"
+    "Oracle Q3 adjusted EPS guidance",
+    "$2.02",
+    "$2.03 to $2.11",
+    "https://stocktwits.com/news%2Darticles/markets/equity/orcl%2Dpares%2Dsome%2Dafter%2Dhours%2Dgains%2Don%2Dheavy%2Dcapex%2Drising%2Ddebt%2Dcfo%2Dwarns%2Dmargins%2Dwill%2Dface%2Dnear%2Dterm%2Dpressure%2Ddespite%2Dstrong%2Ddemand/cN5UjhWRaGG"
    ],
    [
-    "Oracle revenue",
-    "$21.32B",
-    "$22.1B",
-    "https://www.prnewswire.com/news%2Dreleases/oracle%2Dannounces%2Dstrong%2Dq2%2Dresults%2Dbeating%2Drevenue%2Dguidance%2Dby%2Dnearly%2D1%2Dbillion%2D302966986.html"
+    "Oracle RPO vs prior quarter",
+    "$664B (prior)",
+    "$638B",
+    "https://www.iux24.com/news/oracle%2Dbacklog%2Dfalls%2Ddespite%2Dnew%2Ddeals%2Ddue%2Dto%2Dai%2Dchip%2Drules%2D20261214/"
    ]
   ],
   "affected": [
    [
-    "Chip equipment",
-    "down",
-    "LRCX −4.21%, AMAT −4.07%, ASML −3.16% (Unusual Whales); no source gives a cause."
-   ],
-   [
-    "Micron and Nvidia",
-    "down",
-    "MU −2.22% after +6.6% at its high, NVDA −2.97% (Unusual Whales); the early chip rally faded (TheStreet)."
-   ],
-   [
-    "Storage",
-    "up",
-    "WDC +3.77%, SNDK +0.78% (Unusual Whales)."
-   ],
-   [
-    "Banks",
-    "down",
-    "KRE −1.61%, KBE −1.52%, an 11th straight loss (Yahoo Finance; TheStreet)."
-   ],
-   [
-    "Meta and Microsoft",
-    "down",
-    "META −4.10%, MSFT −2.66% (Unusual Whales)."
-   ],
-   [
     "Oracle",
+    "mixed",
+    "99.95 at 8pm, +1.4%, after a 105.74 high; backlog down $26B, capex $90B to $95B this fiscal year (Unusual Whales; Stocktwits)."
+   ],
+   [
+    "Korean chips",
+    "down",
+    "SK hynix −1.51%, Samsung −0.97% at 9:06am Seoul time (Edaily); SK hynix perp −3.06% vs 4pm (Hyperliquid)."
+   ],
+   [
+    "US chips",
     "up",
-    "+1.46% to 98.60, then +3.3% after hours on the beat (Unusual Whales; Oracle)."
+    "Perps vs 4pm: MU +0.70%, LRCX +0.77%, AVGO +0.75%, NVDA +0.30%, TSM −0.43% (Hyperliquid)."
+   ],
+   [
+    "S&P 500",
+    "up",
+    "Perp 6,998.05, +0.19% vs 4pm (Hyperliquid); no cause stated."
+   ],
+   [
+    "Bitcoin",
+    "down",
+    "45,605, −1.93% vs 4pm (Hyperliquid)."
    ]
   ],
-  "priced": "SPXW prices ±0.96% through PPI Tuesday and ±1.86% to Friday (Unusual Whales). FedWatch 82.7% for a January hike Monday morning (Benzinga); VIX 24.54 (Yahoo Finance).",
+  "priced": "SPXW prices ±0.96% through PPI Tuesday and ±1.86% to Friday; Dec 18 SPX monthly ±1.77% (Unusual Whales, end of day). FedWatch 82.7% for a January hike Monday morning (Benzinga); VIX 24.54 (Yahoo Finance).",
   "catalysts": [
    [
     "Tue 8:30am",
     "PPI (Nov)",
-    "Bloomberg consensus −0.2% m/m, core +0.2% (TheStreet); prior +0.3%; hike odds 82.7%."
+    "Consensus −0.2% m/m, core +0.2% (Bloomberg via TheStreet); prior +0.3%; hike odds 82.7%."
    ],
    [
     "Tue",
-    "Anthropic lockup, Trump Xi dinner",
-    "About 303M shares eligible (AP); chip export limits are a point of tension (Reuters via Chip Dispatch)."
+    "Anthropic lockup; Trump Xi dinner at night",
+    "About 303M shares eligible (AP); a senior US official said export controls are not negotiated with China (ANI via Tribune)."
    ],
    [
     "Thu after close",
@@ -1305,7 +1361,7 @@
     "EPS $38.29 expected (Stocktwits); ±11.6% priced last week (Unusual Whales)."
    ]
   ],
-  "invalid": "A Tuesday close under 6,984.58 invalidates the up call; under 6,910.39, the Nov 20 close, the slide extends. Back over 7,028 removes the short gamma setup."
+  "invalid": "A Tuesday close under 6,984.58 makes the up call wrong; under 6,910.39, the Nov 20 close, the slide extends. Back over the 7,014 vol flip removes the short gamma setup."
  },
  "gaps": [],
  "internals": [

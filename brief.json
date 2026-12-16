@@ -1,173 +1,181 @@
 {
- "updated": "2026-12-15T20:19:03-05:00",
- "updatedLabel": "Tue 8:19pm ET",
- "next": "7:12am",
- "kicker": "EVENING · TUE DEC 15 · S&P 500 CLOSED 6,893.46 (−1.30%) · PERP 6,870 (−0.35% SINCE 4PM) · KOSPI OPENS −2.5%, UNDER 5,000 · NVIDIA LOWER AFTER HOURS · NO WORD YET FROM THE XI DINNER",
- "headline": "The selloff reaches Asia: the KOSPI opens 2.5% lower and under 5,000, Nvidia slips to 117.89 after hours, and the S&P perp is 6,870, −0.35% since the close.",
- "lede": "Bloomberg ties the drop in Asian stocks to Fed and AI worries. The S&P perp fell as low as 6,864 at about 7:15pm, under the Apr 13 close of 6,886.24 (Hyperliquid). No outcome from the Trump and Xi dinner was found.",
+ "updated": "2026-12-16T07:27:41-05:00",
+ "updatedLabel": "Wed 7:27am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · WED DEC 16 · S&P 500 CLOSED 6,893.46 (−1.30%) · PERP 6,933 (+0.57% SINCE 4PM) · CHIPS LEAD · KOSPI CLOSES +0.59% · BEIJING SAYS TRUMP OPEN TO MORE CHIP EXPORTS · RETAIL SALES 8:30AM",
+ "headline": "The overnight selloff reverses: S&P perp 6,933, +0.57% since the close, chips lead, and Beijing says Trump is willing to export more chips to China; retail sales at 8:30am.",
+ "lede": "The KOSPI opened 2.5% lower and closed 0.59% higher. The White House has not confirmed the chip remark, Europe is down a fifth day, and early strength was sold on both Monday and Tuesday.",
  "pills": [
   [
-   "r",
-   "S&P perp 6,870 · −0.35% since 4pm"
+   "g",
+   "S&P perp 6,933 · +0.57% since 4pm"
+  ],
+  [
+   "g",
+   "NVDA 121.00 · +1.40%"
+  ],
+  [
+   "g",
+   "MU +3.87% · AMD +3.63%"
+  ],
+  [
+   "g",
+   "KOSPI closed 5,039.69 · +0.59%"
   ],
   [
    "r",
-   "KOSPI opened 4,883 · −2.5%"
-  ],
-  [
-   "r",
-   "NVDA 117.89 · −1.21%"
-  ],
-  [
-   "r",
-   "Nikkei −1.9% early"
-  ],
-  [
-   "b",
-   "No new bank failure found"
+   "STOXX 600 −0.4% · fifth daily drop"
   ],
   [
    "a",
-   "Retail sales Wed 8:30am"
+   "Retail sales 8:30am · flat expected"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "ASIA SELLS OFF",
-   "The KOSPI opened at 4,883.31, −2.53%, and the Nikkei fell 1.9% early (Seoul Economic Daily; MLQ). Bloomberg has MSCI Asia Pacific −1.3% on Fed and AI worries."
-  ],
-  [
-   "r",
-   "NVIDIA LOWER AFTER HOURS",
-   "Nvidia traded as low as 117.06 after the close vs the 119.22 close (Unusual Whales) and the perp is 117.89. No new company statement was found."
+   "g",
+   "CHIPS REBOUND",
+   "Perps vs 4pm: Nvidia +1.40%, AMD +3.63%, Micron +3.87%, the SMH chip ETF +2.46% (Hyperliquid). Yahoo Finance says the selloff \"took a breather\"."
   ],
   [
    "a",
-   "FED PATH UNCHANGED",
-   "CME FedWatch had a January hike at 85% (CBNC, published 5:25pm). The 10 year is 4.82% in Asia, down 1bp (Bloomberg)."
+   "CHIP EXPORT SIGNAL, UNCONFIRMED",
+   "Beijing's readout says Trump is willing to export more chips to China. It names no products, and no US statement was found (Forbes; Seoul Economic Daily)."
+  ],
+  [
+   "r",
+   "EUROPE AND RATES LAG",
+   "The STOXX 600 is −0.39% at 632.24 (FXStreet) on AI debt and rate worries. The 10 year is 4.85%, up 2bp (Bloomberg), and the dollar index is +0.58% (MLQ)."
   ],
   [
    "a",
-   "TRUMP AND XI AT DINNER",
-   "Trump said AI guardrails would come up (CBS News). NPR says the trade truce ending Jan 10 is expected to be extended; no outcome was found."
+   "RETAIL SALES AT 8:30AM",
+   "Flat expected after +0.2%, control group +0.4% (FXStreet). Futures put a January hike at about 80% (Saxo)."
   ]
  ],
  "picks": [
   [
-   "8:19pm",
+   "7:27am",
    "FUT",
-   "dn",
-   "S&P perp 6,870, −0.35% vs 4pm, after a 6,864 low at about 7:15pm; Nasdaq 100 perp −0.38% (Hyperliquid). Bloomberg had S&P futures −0.2% at 7:06pm. New."
+   "up",
+   "S&P perp 6,933, +0.57% vs 4pm; Nasdaq 100 perp +1.20% (Hyperliquid). S&P futures were +0.52% at 6,996 and Nasdaq 100 futures +0.92% at 6:12am (MLQ, from CNBC). New."
   ],
   [
-   "7:35pm",
-   "ASIA",
-   "dn",
-   "KOSPI 4,904.14, −2.11%, after opening −2.53% at 4,883.31; foreigners are net sellers for a 9th session (Aju Press). New."
-  ],
-  [
-   "7:20pm",
-   "ASIA",
-   "dn",
-   "SK hynix opened −3.55% and widened to about −4%; Samsung −2.39% to 167,600 won. Cited: core PPI, Williams, Nvidia, the SK hynix buyback nearing its end and caution before Micron (Seoul Economic Daily). New."
-  ],
-  [
-   "7:10pm",
-   "AI",
-   "dn",
-   "Nvidia touched 117.06 after hours, under the regular session low of 119.11 (Unusual Whales). No new statement found. New."
-  ],
-  [
-   "7:00pm",
-   "ASIA",
-   "dn",
-   "Nikkei −1.9% and Topix down more than 2% early; Kioxia −4.8%, Advantest −2.5%, SoftBank +2.3%. Japan exports rose 11.5% in November, chip exports 47.2% (MLQ). New."
-  ],
-  [
-   "6:46pm",
+   "7:00am",
    "MACRO",
    "",
-   "Trump on chips: \"a chip today is our modern day machine gun\". NPR says the US and China are expected to extend the truce that ends in January. New."
+   "US mortgage applications −0.9% last week after −0.8% (Breaking The News). New, minor."
   ],
   [
-   "5:07pm",
+   "6:15am",
    "AI",
    "",
-   "Trump said he and Xi would discuss AI and whether to set \"mutual guardrails\" over dinner (CBS News). ABC News had officials expecting no announcements. New."
+   "TSMC picked Brazos County, Texas for a $22.6B chip plant; its shares fell 2% early in Taipei (Briefs). New."
+  ],
+  [
+   "5:36am",
+   "MACRO",
+   "dn",
+   "Euro area flash PMI composite 52.1 vs 52.9 expected, UK 50.5 vs 52.8. UK CPI 3.6% vs 3.7%. STOXX 600 −0.39% (FXStreet). New."
+  ],
+  [
+   "4:41am",
+   "AI",
+   "up",
+   "Nvidia was +1.8% premarket at 4:40am (StockAnalysis) and +0.77% in Forbes at 6:15am; the perp is 121.00. TipRanks cites Trump's praise of its CEO. New."
+  ],
+  [
+   "3:41am",
+   "OIL",
+   "",
+   "Brent futures $84.01, about +1% from the $83.17 settlement, a four month low, after API showed a crude draw (Political.org). New."
+  ],
+  [
+   "1:52am",
+   "ASIA",
+   "up",
+   "KOSPI closed 5,039.69, +0.59%, after opening −2.53%; SK hynix +1.82%, Samsung +1.34%. Foreigners sold for a 9th session (Seoul Economic Daily). The Nikkei closed −0.28% (HK MoneyClub). New."
+  ],
+  [
+   "1:13am",
+   "ASIA",
+   "",
+   "Bloomberg ties Asia's rebound to speculation that authorities in some markets stepped in to support equities. One strategist there calls it a technical rebound. New."
+  ],
+  [
+   "11:53pm",
+   "AI",
+   "up",
+   "China's readout of the Xi dinner: Trump is willing to export more chips to China. No products named; no US confirmation found (Seoul Economic Daily; Forbes). Earliest report read. New."
   ],
   [
    "4:58pm",
    "OIL",
    "",
-   "API: US crude stocks −1.43M barrels vs a +0.5M build expected; gasoline +0.5M, Cushing −0.7M (Oilprice). New."
+   "API: US crude stocks −1.43M barrels vs a +0.5M build expected (Oilprice). Official data are due today. Known."
   ],
   [
    "4:07pm",
    "FUT",
    "dn",
-   "Closes: S&P 500 6,893.46 (−1.30%), Dow 47,713.51 (−1.62%), Nasdaq 23,106.43 (−0.87%), Russell 2000 2,585.55 (−1.34%) (AP); Nasdaq 100 about 25,728 (−0.86%) (TheStreet). Known."
+   "Closes: S&P 500 6,893.46 (−1.30%), Dow 47,713.51 (−1.62%), Nasdaq 23,106.43 (−0.87%), Russell 2000 2,585.55 (−1.34%) (AP). Known."
   ],
   [
    "4:00pm",
    "MACRO",
    "dn",
-   "KRE −2.1% and KBE −2.0%, a 12th straight loss (Unusual Whales; TheStreet). No new bank failure was found. Known."
-  ],
-  [
-   "2:39pm",
-   "MACRO",
-   "dn",
-   "American Express fell on worries about rising credit card charge offs (Investing.com) and closed −3.5% (Kiplinger). Known."
+   "KRE −2.1%, a 12th straight loss (Unusual Whales; TheStreet). High yield spread 382bp, a new cycle high (Saxo). No new bank failure found. Known."
   ],
   [
    "1:17pm",
    "FED",
    "dn",
    "Williams: \"some further tightening of the stance of policy will likely be appropriate next year\" (Investing.com). Known."
-  ],
-  [
-   "8:30am",
-   "MACRO",
-   "dn",
-   "Core PPI +0.4% vs +0.2% expected; headline −0.1% vs −0.2% (FXStreet; BLS). Known."
   ]
  ],
- "planTitle": "INTO WEDNESDAY AND RETAIL SALES",
+ "planTitle": "INTO RETAIL SALES",
  "means": [
-  "The S&P closed at <b>6,893.46</b> and the perp is <b>6,870</b>, under the Apr 13 close of <b>6,886.24</b>. A cash close there would be the lowest since Apr 10.",
-  "The 2025 close is <b>6,845.50</b>: Bloomberg notes the index is 0.7% from erasing its 2026 gain. The Dow and Nasdaq already have.",
-  "Options price <b>±1.01%</b> through Wednesday, about <b>6,824 to 6,963</b> (Unusual Whales).",
-  "Next: any word from the Xi dinner, then retail sales at <b>8:30am</b>, flash PMIs at <b>9:45am</b> and Micron on Thursday."
+  "The perp is <b>6,933</b>, back over Tuesday's <b>6,893.46</b> close and the <b>6,913</b> vol flip from Tuesday.",
+  "Options priced <b>±1.01%</b> for today at the close, about <b>6,824 to 6,963</b> (Unusual Whales). The top of that range is the test for the rebound.",
+  "The overnight low is <b>6,864</b>; the 2025 close is <b>6,845.50</b>, where the 2026 gain is gone.",
+  "Next: retail sales at <b>8:30am</b>, Bowman at <b>9:00am</b>, flash PMIs at <b>9:45am</b>, Micron on Thursday."
  ],
- "calTitle": "TONIGHT AND THIS WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Tonight",
-   "Trump and Xi dinner at Doral; no outcome found yet. Tokyo and Seoul close at 1:30am"
+   "8:30am",
+   "Retail sales (Nov): flat expected, prior +0.2%; ex auto −0.1%, prior +0.6%; control +0.4% (FXStreet)"
   ],
   [
-   "Wed 8:30am",
-   "Retail sales (Nov): flat, control +0.4% consensus (TheStreet); prior +0.2%. Industrial production 9:15am, flash PMIs 9:45am"
+   "9:00am",
+   "Fed's Bowman speaks (FXStreet)"
   ],
   [
-   "Wed",
-   "December VIX futures settle in the morning; official weekly crude stocks (API showed −1.43M vs +0.5M expected); Jabil before the open, Lennar after the close"
+   "9:15am",
+   "Industrial production (Nov): +0.1% expected on FXStreet, flat on Yahoo Finance; prior −0.4%"
+  ],
+  [
+   "9:45am",
+   "Flash PMIs (Dec): manufacturing 54.0, services 54.5 expected; prior 53.8 for both (FXStreet)"
+  ],
+  [
+   "10:00am",
+   "NAHB housing index (Dec): 25 expected, prior 25 (FXStreet)"
+  ],
+  [
+   "Today",
+   "Jabil before the open, EPS $4.05 expected (AlphaStreet); Lennar after the close; December VIX futures settle; official weekly crude stocks"
   ],
   [
    "Thu",
-   "Housing starts 1.30M expected, claims 195K, Philly Fed 10 (Unusual Whales); Micron after the close; BoE and ECB decisions; Lutnick at Senate Banking"
+   "Claims, Philly Fed, housing starts 8:30am; BoE and ECB decisions; Lutnick at Senate Banking; Micron after the close"
   ],
   [
    "Fri",
    "BoJ decision; quarterly options expiration and S&P 500 rebalance at the close (TheStreet)"
-  ],
-  [
-   "Released Tue",
-   "PPI (Nov): −0.1% m/m vs −0.2% expected, core +0.4% vs +0.2%, 5.7% y/y vs 5.9% (FXStreet). Empire State 15.9 vs about 10.5"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close 6,893.46 (AP). Moves are Hyperliquid perps at 8:19pm vs the 4:00pm perp prints; the Since column is also 4:00pm. Stock and ETF closes are Unusual Whales daily rows for Dec 15; the Nasdaq 100 close of 25,728 is rounded, from TheStreet. Implied moves and gamma levels were rechecked tonight and are unchanged from the close; skew and strike GEX are from about 4:20pm. The VIX panel shows Monday's Cboe closes and settlements. VIX closed at 25.32 on Yahoo Finance and 25.39 in TheStreet. The FDIC failures data file is dated Dec 7.",
+ "impNote": "Base is Tuesday's S&P 500 close 6,893.46 (AP). Moves are Hyperliquid perps at 7:27am vs the 4:00pm perp prints; the Since column is also 4:00pm. Index futures are from CNBC via MLQ at 6:12am. Unusual Whales was not available this run, so gamma levels (Tuesday 5:00pm), implied moves, strike GEX and skew (Tuesday about 4:20pm) are kept with their own times. Oil in text is front month futures unless it says perp. The FDIC failed bank page could not be read; its data file, read this morning, is dated Dec 7.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-15T16:00:00-05:00",
@@ -373,7 +381,7 @@
   "marks": [
    [
     6824,
-    "Wed implied low 6,824",
+    "Implied low 6,824",
     0
    ],
    [
@@ -382,8 +390,8 @@
     1
    ],
    [
-    6886.24,
-    "Apr 13 close 6,886",
+    6864,
+    "Overnight low 6,864",
     0
    ],
    [
@@ -398,29 +406,29 @@
    ],
    [
     6963,
-    "Wed implied high 6,963",
+    "Implied high 6,963",
     1
    ]
   ],
-  "bullText": "Back over Tuesday's 6,893.46 close and the 6,913 vol flip, the next step is 6,963, the top of Wednesday's priced range; Monday's 6,984.58 close and the 7,000 gamma strike come after that.",
-  "rangeText": "Options price ±1.01% through retail sales Wednesday, about 6,824 to 6,963 from the 6,893.46 close (Unusual Whales). The perp is 6,870 at 8:19pm.",
-  "riskText": "The perp is already under the Apr 13 close of 6,886.24. The 2025 close of 6,845.50 and the 6,850 put gamma strike are next, then 6,824, the bottom of the priced range."
+  "bullText": "Over 6,963, the top of today's priced range, Monday's 6,984.58 close and the 7,000 gamma strike come next.",
+  "rangeText": "SPXW priced ±1.01% for today, about 6,824 to 6,963 from the 6,893.46 close (Unusual Whales, Tuesday). The perp is 6,933 at 7:27am.",
+  "riskText": "Back under 6,893.46, the overnight low of 6,864 is next, then the 2025 close of 6,845.50, the 6,850 put gamma strike and 6,824."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
   "start": "2026-12-15T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-15T19:00:00-05:00",
-   "7:00pm: Seoul and Tokyo open lower"
+   "2026-12-15T23:53:00-05:00",
+   "11:53pm: Trump chip export report"
   ]
  },
  "opt": {
-  "asof": "Tue end of day: implied moves, strike GEX and skew about 4:20pm; gamma levels 5:00pm (Unusual Whales)",
+  "asof": "Tue end of day: implied moves, strike GEX and skew about 4:20pm; gamma levels 5:00pm (Unusual Whales). Not refreshed this run",
   "base": 6893.46,
   "em": [
    [
-    "Through retail sales Wednesday",
+    "Through today, retail sales",
     1.012,
     "Dec 16 expiry",
     "SPXW",
@@ -463,40 +471,40 @@
     [
      "Dec",
      1,
-     24.07
+     24.74
     ],
     [
      "Jan",
      36,
-     23.16
+     23.75
     ],
     [
      "Feb",
      64,
-     23.14
+     23.54
     ],
     [
      "Mar",
      92,
-     23.08
+     23.45
     ],
     [
      "Apr",
      127,
-     23.19
+     23.55
     ],
     [
      "May",
      154,
-     23.04
+     23.4
     ],
     [
      "Jun",
      183,
-     23.05
+     23.37
     ]
    ],
-   "asof": "All Monday Dec 14: VIX9D, VIX and VIX3M closes (Cboe) and Cboe futures settlements (thetrading.tools). Tuesday VIX closed at 25.32, +2.89% (Yahoo Finance); Tuesday settlements and the 9 day and 3 month closes were not out yet",
+   "asof": "VIX futures are Tue Dec 15 settlements (Cboe via thetrading.tools). VIX9D, VIX and VIX3M are Monday closes, because no Tuesday VIX9D was found; on Tuesday VIX closed at 25.32 and VIX3M at 25.74 (thetrading.tools; Saxo has 25.40 and 25.83)",
    "asofTs": "2026-12-14T16:15:00-05:00"
   },
   "levels": [
@@ -585,7 +593,7 @@
   ],
   "emSpy": [
    [
-    "Through retail sales Wednesday",
+    "Through today, retail sales",
     1.029,
     "Dec 16 expiry"
    ],
@@ -637,28 +645,120 @@
  "recapLabel": "Tue recap",
  "sources": [
   [
-   "Asian stocks decline on Fed, AI trade concerns: markets wrap (Bloomberg via swissinfo)",
-   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Ddecline%2Don%2Dfed,%2Dai%2Dtrade%2Dconcerns:%2Dmarkets%2Dwrap/92549032"
+   "Tech leads rebound in stocks as Treasuries slip: markets wrap (Bloomberg via swissinfo)",
+   "https://www.swissinfo.ch/eng/tech-leads-rebound-in-stocks-as-treasuries-slip:-markets-wrap/92549032"
   ],
   [
-   "Samsung slips, SK hynix down 4% at the open (Seoul Economic Daily)",
-   "https://en.sedaily.com/market/2026/12/16/samsung%2Dslips%2Dbelow%2D170000%2Dwon%2Dsk%2Dhynix%2Ddown%2D4%2Dpercent"
+   "Stock market today, Dec 16 (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
   ],
   [
-   "KOSPI slips below 5,000 again (Aju Press)",
-   "https://www.ajupress.com/view/20261216093830258"
+   "Futures rise as chip stocks rally ahead of retail sales (TipRanks)",
+   "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
   ],
   [
-   "Nikkei falls 1.9% and KOSPI 2.4% (MLQ)",
-   "https://mlq.ai/news/nikkei%2Dfalls%2D19%2Dand%2Dkospi%2D24%2Das%2Dnvidias%2Dslide%2Dhits%2Dasian%2Dchip%2Dstocks/"
+   "US futures rise 0.5% as Nvidia steadies (MLQ)",
+   "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
   ],
   [
-   "Takeaways from the G20 summit (NPR via KLCC)",
-   "https://www.klcc.org/npr%2Dnews/2026%2D12%2D15/takeaways%2Dfrom%2Dthe%2Dtrump%2Dhosted%2Dg20%2Dsummit"
+   "Trump told Xi he was willing to export more chips, Beijing says (Forbes)",
+   "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/"
   ],
   [
-   "Trump holds press conference following G20 (CBS News via Yahoo)",
-   "https://www.yahoo.com/news/politics/articles/trump%2Dset%2Dhold%2Dpress%2Dconference%2D201136842.html"
+   "Trump says US willing to export more chips to China (ABC Australia)",
+   "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+  ],
+  [
+   "Chip win win uncertain as US tightens export rules (Seoul Economic Daily)",
+   "https://en.sedaily.com/world/2026/12/16/chip-win-win-uncertain-as-us-tightens-export-rules"
+  ],
+  [
+   "Xinhua readout of the Doral dinner (GSM Global News)",
+   "https://gsmglobalnews.com/article/d20261215-trumpwatch-xireadout1.html"
+  ],
+  [
+   "Trump and Xi semiconductor pledge (Chip Dispatch)",
+   "https://chipdispatch.com/articles/trump-xi-pledge-semiconductor-cooperation-at-florida-dinner"
+  ],
+  [
+   "KOSPI reclaims 5,040 after Trump signal (Seoul Economic Daily)",
+   "https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports"
+  ],
+  [
+   "KOSPI defends 5,000 (Seoul Economic Daily)",
+   "https://en.sedaily.com/market/2026/12/16/kospi-defends-5000-as-samsung-holds-1000-trillion-won"
+  ],
+  [
+   "KOSPI narrowly holds 5,000 (Korea Times)",
+   "https://www.koreatimes.co.kr/economy/20261216/kospi-narrowly-holds-5000-as-foreign-investors-extend-selling-streak"
+  ],
+  [
+   "Japan and South Korea closes (HK MoneyClub)",
+   "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/"
+  ],
+  [
+   "Morning wrap (XTB)",
+   "https://www.xtb.com/cy/market-analysis/news-and-research/morning-wrap-s-p-500-lowest-since-april-asia-recovers-morning-losses-16-12-2026"
+  ],
+  [
+   "Market quick take, Dec 16 (Saxo)",
+   "https://home.saxo/en-sg/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+  ],
+  [
+   "European shares slide for a fifth session (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html"
+  ],
+  [
+   "PMIs disappoint, data calendar and consensus (FXStreet)",
+   "https://www.fxstreet.com/analysis/pmis-disappoint-202612161036"
+  ],
+  [
+   "Retail sales and PMIs awaited (Investing.com)",
+   "https://www.investing.com/analysis/us-retail-sales-and-pmis-awaited-as-traders-assess-fed-rate-path-200693679"
+  ],
+  [
+   "US mortgage applications down 0.9% (Breaking The News)",
+   "https://breakingthenews.net/Article/US-mortgage-applications-down-0.9/67787046"
+  ],
+  [
+   "Oil rebounds slightly from four month lows (Political.org)",
+   "https://political.org/2026/12/16/oil-rebounds-slightly-from-four-month-lows-as-u-s-stockpiles-unexpectedly-fall/"
+  ],
+  [
+   "TSMC picks Brazos County for a $22.6B plant (Briefs)",
+   "https://www.briefs.co/news/tsmc-picks-brazos-county-for-22-6-billion-texas-plant/"
+  ],
+  [
+   "Nvidia has halved from its October record (StockAnalysis)",
+   "https://stockanalysis.com/news/nvidia-stock-halves-from-october-record/"
+  ],
+  [
+   "Nvidia rises premarket as Trump praises its CEO (TipRanks)",
+   "https://www.tipranks.com/news/nvidia-stock-is-rising-premarket-as-trump-calls-jensen-huang-10-years-ahead-and-teases-two-new-chips"
+  ],
+  [
+   "VIX futures settlements, Dec 15 (thetrading.tools)",
+   "https://www.thetrading.tools/vix-term-structure"
+  ],
+  [
+   "Micron earnings preview (Gotrade)",
+   "https://www.heygotrade.com/en/news/micron-earnings-preview-revenue-margin-guidance/"
+  ],
+  [
+   "Micron's margin guide takes center stage (Ad Hoc News)",
+   "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/micron-s-margin-guide-takes-center-stage-as-server-demand-and-spot-weakness-pull-in-opposite/70677748"
+  ],
+  [
+   "Micron earnings preview (Admirals)",
+   "https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026"
+  ],
+  [
+   "DRAM contract prices and Micron (The Inference)",
+   "https://theinference.org/article/micron-pulls-back-from-mobile-dram-as-dram-contract-prices-rise-15-to-20-before-its-dec-17-print"
+  ],
+  [
+   "Jabil Q1 2027 preview (AlphaStreet)",
+   "https://news.alphastreet.com/jabil-jbl-q1-2027-preview-eps-est-4-05-reports-december-16/"
   ],
   [
    "US crude inventories drop despite expected build (Oilprice)",
@@ -677,60 +777,24 @@
    "https://cbnc.com/dow%2Dfalls%2D786%2Dpoints%2Derases%2D2026%2Dgain%2Dnvidia%2Drate%2Dhike%2Dodds/"
   ],
   [
-   "Companies reporting after the close, Dec 15 (Earnings Whispers)",
-   "https://www.earningswhispers.com/calendar/20261215/3"
-  ],
-  [
    "How major US stock indexes fared Tuesday (AP via Yahoo Finance)",
    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D211621873.html"
-  ],
-  [
-   "Dow dives 786 points as American Express, Visa slide (Kiplinger)",
-   "https://www.kiplinger.com/investing/stocks/dow%2Ddives%2D786%2Dpoints%2Das%2Damerican%2Dexpress%2Dvisa%2Dslide%2Dstock%2Dmarket%2Dtoday"
   ],
   [
    "Dow falls 786 points (JBizNews)",
    "https://jbiznews.com/dow%2Dfalls%2D786%2Dpoints%2Das%2Dwall%2Dstreet%2Dgives%2Dup%2Dgains/"
   ],
   [
-   "American Express falls amid weakness in financials (Investing.com)",
-   "https://www.investing.com/news/stock%2Dmarket%2Dnews/american%2Dexpress%2Dfalls%2D28%2Damid%2Dweakness%2Din%2Dfinancial%2Dstocks%2D5088108"
-  ],
-  [
    "FT: Nvidia gives key customers more time to pay (Oninvest)",
    "https://en.oninvest.com/article/ft%2Dnvidia%2Dgives%2Dkey%2Dcustomers%2Dmore%2Dtime%2Dto%2Dpay%2Dfor%2Dai%2Dchips"
-  ],
-  [
-   "How long Nvidia customers take to pay (AI Stock Wire)",
-   "https://aistockwire.com/blog/how%2Dlong%2Dnvidia%2Dnvda%2Dcustomers%2Dtake%2Dto%2Dpay%2Damazon%2D364%2Ddays%2Ddecember%2D2026"
   ],
   [
    "Trump set to hold press conference after G20 (CBS News)",
    "https://www.cbsnews.com/live%2Dupdates/trump%2Dg20%2Dpress%2Dconference%2Dmiami/"
   ],
   [
-   "Trump closes G20 summit with press conference (Washington Examiner)",
-   "https://www.washingtonexaminer.com/news/world/4835151/watch%2Dlive%2Dtrump%2Dcloses%2Dg20%2Dsummit%2Dwith%2Dpress%2Dconference/"
-  ],
-  [
-   "Trump Xi dinner planned (ABC News)",
-   "https://abcnews.com/Politics/trump%2Dxi%2Dbilateral%2Ddinner%2Dplanned%2D2nd%2Dday%2Dg20/story?id=138940363"
-  ],
-  [
-   "Trump and Xi dine tonight (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/article/trump%2Dand%2Dxi%2Ddine%2Dtonight%2Dtrade%2Dtruce%2Drare%2Dearth%2Dexports%2Dand%2Dchip%2Dregulations%2Dmay%2Dnot%2Dbe%2Don%2Dthe%2Dmenu%2D161144114.html"
-  ],
-  [
-   "VIX futures settlements, Dec 14 (thetrading.tools)",
-   "https://www.thetrading.tools/vix%2Dterm%2Dstructure"
-  ],
-  [
    "VIX index history (Cboe)",
    "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
-  ],
-  [
-   "US stocks decline as Fed, AI concerns persist (Bloomberg via swissinfo)",
-   "https://www.swissinfo.ch/eng/us%2Dstocks%2Ddecline%2Das%2Dfed,%2Dai%2Dconcerns%2Dpersist:%2Dmarkets%2Dwrap/92541958"
   ],
   [
    "Closing options, stock and ETF data, Tue 4:20pm (Unusual Whales)",
@@ -741,72 +805,24 @@
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ],
   [
-   "Dow down 640 points as Nvidia slips (Briefs, 2:02pm)",
-   "https://www.briefs.co/news/dow%2Ddrops%2D640%2Dpoints%2Das%2Dnvidia%2Dslip%2Dweighs%2Don%2Dblue%2Dchips/"
-  ],
-  [
-   "Brent settles at $83.17, a four month low (MLQ)",
-   "https://mlq.ai/news/brent%2Dfalls%2Dbelow%2D83%2Da%2Dfour%2Dmonth%2Dlow%2Das%2Ddemand%2Dworries%2Dbuild/"
-  ],
-  [
-   "Oil falls to a four month low (Reuters via WTVB)",
-   "https://wtvbam.com/2026/12/15/oil%2Dprices%2Dfall%2Dto%2Dfour%2Dmonth%2Dlow%2Das%2Ddemand%2Dworries%2Doutweigh%2Dshipping%2Dthreats/"
-  ],
-  [
    "Breadth, sectors and S&P 500 target cuts, Dec 15 (TheStreet)",
    "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/2026%2D12%2D15"
-  ],
-  [
-   "US 10 year and 2 year yields (Trading Economics)",
-   "https://tradingeconomics.com/united%2Dstates/government%2Dbond%2Dyield"
-  ],
-  [
-   "Trump hosts day 2 of the G20, with Xi dinner (The Hill)",
-   "https://thehill.com/homenews/administration/6280536%2Dlive%2Dupdates%2Dtrump%2Dg20%2Dhouse%2Dsenate/amp/"
-  ],
-  [
-   "Trump on selling AI chips to China (24/7 Wall St)",
-   "https://247wallst.com/investing/2026/12/15/trump%2Dmakes%2Dhis%2Dcase%2Dfor%2Dselling%2Dai%2Dchips%2Dto%2Dchina/"
   ],
   [
    "Williams calls for more rate hikes to tame inflation (Investing.com)",
    "https://za.investing.com/news/economy%2Dnews/feds%2Dwilliams%2Dcalls%2Dfor%2Dmore%2Drate%2Dhikes%2Dto%2Dtame%2Dinflation%2D4629820"
   ],
   [
-   "New York Fed's Williams signals more hikes in 2027 (ROIC)",
-   "https://www.roic.ai/news/new%2Dyork%2Dfeds%2Dwilliams%2Dsignals%2Dmore%2Drate%2Dhikes%2Din%2D2027%2D12%2D15%2D2026"
-  ],
-  [
    "Stock market today: comeback fizzles (Yahoo Finance)",
    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dtuesday%2Ddecember%2D15%2Ddow%2Dsp%2D500%2Dnasdaq%2D093033322.html"
-  ],
-  [
-   "Nvidia stock hits new 2026 low (Yahoo Finance)",
-   "https://finance.yahoo.com/markets/article/nvidia%2Dstock%2Dfalls%2D2%2Dstock%2Dhits%2Dnew%2D2026%2Dlow%2Das%2Dheadwinds%2Dmount%2D162034358.html"
   ],
   [
    "PPI disappointment pulls rate expectations (TheStreet)",
    "https://pro.thestreet.com/portfolio/ppi%2Ddisappointment%2Dpulls%2Dinterest%2Drate%2Dexpectations"
   ],
   [
-   "Dollar shrugs off hot core PPI (ActionForex)",
-   "https://www.actionforex.com/action%2Dinsight/market%2Doverview/664264%2Ddollar%2Dshrugs%2Doff%2Dhot%2Dcore%2Dppi%2Dsterling%2Dlooks%2Dto%2Dcpi%2Das%2Dboe%2Ddecision%2Dremains%2Dopen/"
-  ],
-  [
    "Banks are on a record losing streak (TheStreet)",
    "https://pro.thestreet.com/trade%2Dideas/banks%2Dare%2Don%2Da%2Drecord%2Dlosing%2Dstreak%2Dheres%2Dwhat%2Dthats%2Dmeant%2Dfor%2Dthe%2Dsp%2D500"
-  ],
-  [
-   "Greer dampens hopes for a truce extension (ROIC)",
-   "https://www.roic.ai/news/us%2Dtrade%2Drepresentative%2Dgreer%2Ddampens%2Dhopes%2Dfor%2Dextended%2Dchina%2Dtruce%2Dat%2Dg20%2D12%2D15%2D2026"
-  ],
-  [
-   "Greer on the China truce (Newsquawk)",
-   "https://www.newsquawk.com/headlines/ustr%2Dgreer%2Dsays%2Dan%2Dextension%2Dof%2Dthe%2Dchina%2Dtruce%2Dis%2Dnot%2Dexpected%2Dat%2Dthe%2Dg20"
-  ],
-  [
-   "Nvidia slumps to a 2026 low (BigGo Finance)",
-   "https://finance.biggo.com/news/6071a556%2Dc41a%2D4f15%2D80bc%2Dbab613ea9a97"
   ],
   [
    "Producer Price Index, November 2026 (BLS)",
@@ -817,14 +833,6 @@
    "https://www.fxstreet.com/news/us%2Dproducer%2Dprice%2Dindex%2Drises%2D57%2Dyoy%2Din%2Dnovember%2Dvs%2D59%2Dexpected%2D202612151335"
   ],
   [
-   "November PPI falls less than forecast (Unusual Whales)",
-   "https://unusualwhales.com/news/november%2Dppi%2Dfalls%2Dless%2Dthan%2Dforecast%2D2026%2D12%2D15"
-  ],
-  [
-   "US producer prices fall by 0.1% in November (Investing.com)",
-   "https://www.investing.com/news/economic%2Dindicators/us%2Dproducer%2Dprices%2Dfall%2Dby%2D01%2Din%2Dnovember%2D5087500"
-  ],
-  [
    "Empire State index rises to 15.9 (StockAnalysis)",
    "https://stockanalysis.com/news/empire%2Dstate%2Dmanufacturing%2Dindex%2Ddecember%2D2026/"
   ],
@@ -833,68 +841,12 @@
    "https://unusualwhales.com/news/oracle%2Dstock%2Drises%2Dpremarket%2Dearnings%2Dguidance%2D2026%2D12%2D15"
   ],
   [
-   "Nvidia halts China shipment of export compliant chips (The Information)",
-   "https://www.theinformation.com/briefings/nvidia%2Dhalts%2Dchina%2Dshipment%2Dexport%2Dcompliant%2Dai%2Dchips"
-  ],
-  [
-   "Bowman testimony on supervision (Federal Reserve)",
-   "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
-  ],
-  [
-   "Doug's Daily Diary, Dec 15 (TheStreet)",
-   "https://pro.thestreet.com/dougs%2Ddaily%2Ddiary/2026%2D12%2D15"
-  ],
-  [
-   "Nvidia halts China shipments of several AI chips (Reuters via Euronext)",
-   "https://live.euronext.com/en/financial%2Dnews/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2Dseveral%2Dai%2Dchips%2Dmeet%2Dus%2Dexport%2Drules%2Dsources"
-  ],
-  [
-   "Nvidia halts China shipments (Reuters via Yahoo Finance)",
-   "https://finance.yahoo.com/technology/ai/articles/exclusive%2Dnvidia%2Dhalts%2Dchina%2Dshipments%2D050918960.html"
-  ],
-  [
-   "Asia stocks hit three week low (Reuters via Euronext)",
-   "https://live.euronext.com/en/financial%2Dnews/asia%2Dstocks%2Dhit%2Dthree%2Dweek%2Dlow%2Dnvidia%2Doracle%2Dadd%2Dai%2Dworries"
-  ],
-  [
-   "Asian stocks slide in broad selloff: markets wrap (Bloomberg via swissinfo)",
-   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Dslide%2Din%2Dbroad%2Dselloff,%2Dbitcoin%2Dfalls:%2Dmarkets%2Dwrap/92541958"
-  ],
-  [
-   "KOSPI barely holds 5,000 (Korea Times)",
-   "https://www.koreatimes.co.kr/economy/20261215/kospi%2Dbarely%2Dholds%2D5000%2Das%2Dsk%2Dhynix%2Dbuyback%2Dwinds%2Ddown"
-  ],
-  [
-   "Bank shares slump 8% as yield curve flattens (Seoul Economic Daily)",
-   "https://en.sedaily.com/news/2026/12/15/bank%2Dshares%2Dslump%2D8%2Dpercent%2Das%2Dyield%2Dcurve%2Dflattens%2Din"
-  ],
-  [
-   "Oil little changed on surplus concerns (Reuters via Express Tribune)",
-   "https://tribune.com.pk/story/2645691/oil%2Dlittle%2Dchanged%2Don%2Dsurplus%2Dconcerns%2Deven%2Das%2Dsaudi%2Darabia%2Dcuts%2Doutput"
-  ],
-  [
-   "The day ahead: producer prices, Bowman and Williams (TheStreet)",
-   "https://pro.thestreet.com/stock%2Dmarket%2Dtoday/the%2Dday%2Dahead%2Dproducer%2Dprices%2Dand%2Dthe%2Dfeds%2Dbowman%2Dand%2Dwilliams%2Dheadline%2Dtuesday"
-  ],
-  [
-   "S&P 500 extends its worst December start since 2018 (TheStreet)",
-   "https://pro.thestreet.com/market%2Dcommentary/an%2Dearly%2Drally%2Dfades%2Dand%2Dthe%2Dsp%2D500%2Dextends%2Dits%2Dworst%2Ddecember%2Dstart%2Dsince%2D2018"
-  ],
-  [
-   "Market quick take, Dec 15 (Saxo)",
-   "https://www.home.saxo/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Drisk%2Dsentiment%2Dbrightens%2Don%2Doracle%2Dearnings%2D%2D%2D15%2Ddecember%2D2026%2D15122026"
-  ],
-  [
    "Stocks fall on AI and bank worries, Dec 14 (ETF.net)",
    "https://etf.net/news/stocks%2Dfall%2Don%2Dai%2Dbank%2Dworries%2D2026%2D12%2D14"
   ],
   [
    "DDR5 spot prices fall nearly 10% (BigGo Finance)",
    "https://finance.biggo.com/news/3198cbb8%2D4701%2D44b8%2Dbc29%2D66cc802f9707"
-  ],
-  [
-   "Micron vs Nvidia ahead of Thursday (TipRanks)",
-   "https://www.tipranks.com/news/mu%2Dvs%2Dnvda"
   ],
   [
    "Perp prices (Hyperliquid)",
@@ -909,10 +861,6 @@
    "https://www.opb.org/article/2026/11/29/federal%2Dregulators%2Dclose%2Dunited%2Dfidelity%2Din%2Dbiggest%2Du%2Ds%2Dbank%2Dclosure%2Dsince%2D2024/"
   ],
   [
-   "Trump Xi dinner at Doral (Chip Dispatch, citing Reuters)",
-   "https://chipdispatch.com/articles/trump-xi-dinner-at-doral-comes-with-25-day-clock-on-chip-truce"
-  ],
-  [
    "Week ahead: Oracle, Micron, retail sales, three rate decisions (MLQ)",
    "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
   ],
@@ -923,91 +871,71 @@
  ],
  "top3": [
   [
-   "Asia follows Wall Street down",
-   "The KOSPI opened 2.53% lower at 4,883.31, under 5,000, and the Nikkei fell 1.9% early (Seoul Economic Daily; MLQ). Bloomberg cites Fed and AI worries."
+   "The overnight selloff reversed",
+   "The S&P perp is 6,933, +0.57% since the close, after a 6,864 low, and Nasdaq 100 futures lead (Hyperliquid; MLQ)."
   ],
   [
-   "The S&P perp slips under April support",
-   "It is 6,870, −0.35% since the close, after a 6,864 low (Hyperliquid). The next marks are the 2025 close of 6,845.50 and the 6,824 implied low."
+   "Beijing: Trump is open to more chip exports",
+   "China's readout gives no products or numbers (Forbes), and Seoul Economic Daily found no US statement and no deal to extend the truce ending Jan 10."
   ],
   [
-   "Trump and Xi meet with the truce running out",
-   "Trump said AI guardrails would come up (CBS News), and NPR says an extension of the truce ending Jan 10 is expected. No outcome was found yet."
+   "Retail sales decide the open",
+   "Flat is expected, with the control group +0.4% (FXStreet), and a January hike is about 80% priced (Saxo)."
   ]
  ],
  "risks": [
   [
-   "Tonight",
-   "A readout from the Xi dinner. Officials expected no announcements (ABC News) and NPR expects a truce extension, so a surprise either way can move futures and chips."
+   "8:30am",
+   "Retail sales. A strong number adds to hike pressure with January about 80% priced (Saxo); a weak one feeds growth worry after European PMI misses (FXStreet)."
   ],
   [
-   "6,845 and 6,824",
-   "6,845.50 is the 2025 close, where the 2026 gain is gone, and it sits by the large 6,850 put gamma strike. 6,824 is the bottom of the priced range (Unusual Whales)."
+   "Any time",
+   "A US denial or narrowing of the chip remark. It rests on China's account alone, and export rules tightened in November (Seoul Economic Daily)."
   ],
   [
-   "Wed 8:30am",
-   "Retail sales: flat expected, control +0.4% (TheStreet). With a January hike about 85% priced, a strong number keeps rates pressure on and a weak one feeds growth worry."
+   "6,893 and 6,864",
+   "6,893.46 is Tuesday's close and 6,864 the overnight low; under it sit the 2025 close of 6,845.50 and the 6,824 implied low."
   ],
   [
-   "Korea selling",
-   "Foreigners are net sellers of KOSPI stocks for a 9th session (Aju Press) while the SK hynix buyback nears its end (Seoul Economic Daily)."
+   "After the open",
+   "Early strength faded on both Monday and Tuesday, and foreigners are still selling Korea, a 9th session (Korea Times)."
   ],
   [
    "Thu after close",
-   "Micron reports with ±7.9% priced to Friday (Unusual Whales), the next test for memory and chips."
+   "Micron reports with ±7.9% priced to Friday (Unusual Whales, Tue 4:20pm)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P retakes 6,893.46 and the 6,913 vol flip, then moves over 6,963, the top of the priced range, after retail sales.",
-   "confirm": "Nvidia back over 119.22, the KOSPI back over 5,000, a truce extension out of the Xi dinner, KRE turning up after 12 losses.",
+   "cond": "The S&P opens over 6,913, Tuesday's vol flip, and closes over 6,963, the top of the priced range, after retail sales.",
+   "confirm": "Nvidia holding over 119.22, flash PMIs near 54, a US statement that backs the chip remark, KRE ending its 12 day losing streak.",
    "risk": "Early strength was sold on both Monday and Tuesday.",
-   "inval": "A close under 6,886.24."
+   "inval": "A close under 6,893.46."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 6,824 and 6,963, the ±1.01% range priced through Wednesday, and waits for Micron and Friday expiration.",
-   "confirm": "Retail sales near flat, the S&P perp holding its 6,864 evening low, VIX staying near 25.",
-   "risk": "Large put gamma at 6,900 and below can speed up a break.",
+   "cond": "The S&P gives back part of the gap and stays between 6,864 and 6,963 into Micron on Thursday.",
+   "confirm": "Retail sales near flat, the 10 year near 4.85%, VIX near 24.",
+   "risk": "Put gamma at 6,900 can speed up a break; that reading is from Tuesday.",
    "inval": "A move outside 6,824 to 6,963."
   },
   {
    "n": "Bearish",
-   "cond": "The S&P opens under 6,886.24 and trades to the 2025 close of 6,845.50 and the 6,824 implied low.",
-   "confirm": "Nvidia under 117, the KOSPI closing under 5,000, KRE under 60.21, VIX over 27.",
-   "risk": "The index has fallen 2.4% in two days, so a bounce on the data is possible.",
+   "cond": "The S&P loses 6,893.46 and then 6,864, opening the way to the 2025 close of 6,845.50 and the 6,824 implied low.",
+   "confirm": "Nvidia back under 119.11, Washington denying the chip remark, the 10 year over 4.85%, VIX over 25.57.",
+   "risk": "The index fell 2.4% in two days, so dips may draw buyers.",
    "inval": "A close over 6,963."
   }
  ],
  "events7": [
-  [
-   "2026-12-15",
-   "8:30am",
-   "PPI (Nov)",
-   3,
-   "DATA",
-   "−0.2% m/m, core +0.2%, 5.9% y/y (FXStreet)",
-   "+0.3% m/m (revised to +0.1%), core +0.3%, 6.5% y/y",
-   "−0.1% m/m, core +0.4%, 5.7% y/y"
-  ],
-  [
-   "2026-12-15",
-   "Evening",
-   "Trump and Xi dinner at Doral",
-   3,
-   "MACRO",
-   "No announcements expected (ABC News)",
-   "",
-   "No outcome found by 8:19pm"
-  ],
   [
    "2026-12-16",
    "Before open",
    "Jabil earnings",
    1,
    "EARN",
-   "",
+   "EPS $4.05 (AlphaStreet)",
    "",
    ""
   ],
@@ -1017,8 +945,18 @@
    "Retail sales (Nov)",
    3,
    "DATA",
-   "Flat, control group +0.4% (Bloomberg via TheStreet)",
-   "+0.2%",
+   "Flat, ex auto −0.1%, control +0.4% (FXStreet)",
+   "+0.2%, ex auto +0.6%",
+   ""
+  ],
+  [
+   "2026-12-16",
+   "9:00am",
+   "Fed's Bowman speaks",
+   2,
+   "FED",
+   "",
+   "",
    ""
   ],
   [
@@ -1027,7 +965,7 @@
    "Industrial production (Nov)",
    1,
    "DATA",
-   "Flat (TheStreet)",
+   "+0.1% (FXStreet) or flat (Yahoo Finance)",
    "−0.4%",
    ""
   ],
@@ -1037,8 +975,18 @@
    "S&P Global flash PMIs (Dec)",
    2,
    "DATA",
-   "Mfg 54.0, services 54.5 (Unusual Whales)",
-   "Mfg 54.5, services 54.7",
+   "Mfg 54.0, services 54.5 (FXStreet)",
+   "Mfg 53.8, services 53.8",
+   ""
+  ],
+  [
+   "2026-12-16",
+   "10:00am",
+   "NAHB housing index (Dec)",
+   1,
+   "DATA",
+   "25 (FXStreet)",
+   "25",
    ""
   ],
   [
@@ -1064,10 +1012,10 @@
   [
    "2026-12-17",
    "Day",
-   "BoE and ECB decisions; hikes expected (about 70% for the BoE)",
+   "BoE and ECB decisions; hikes expected (about 74% for the BoE)",
    2,
    "MACRO",
-   "BoE to 4.25%, ECB to 2.75% (Saxo)",
+   "BoE to 4.25% (FXStreet), ECB to 2.75% (Saxo)",
    "",
    ""
   ],
@@ -1077,7 +1025,7 @@
    "Micron Q1 FY2027 earnings",
    3,
    "EARN",
-   "EPS $38.27, revenue about $61.8B (TipRanks); guidance $61.5B ±$1.5B (MLQ); ±7.9% priced to Friday (Unusual Whales, Tue 4:20pm)",
+   "EPS $38.29, revenue $61.83B (TipRanks via Gotrade); guidance $61.5B ±$1.5B; ±7.9% priced to Friday (Unusual Whales, Tue 4:20pm)",
    "",
    ""
   ],
@@ -1173,7 +1121,7 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Tue end of day (Unusual Whales); Fed odds: CME FedWatch via CBNC, published 5:25pm",
+  "asof": "Options: Tue end of day (Unusual Whales, not refreshed); Fed odds: Saxo, about 1:40am ET Wed, and CME FedWatch via CBNC, Tue 5:25pm",
   "asofTs": "2026-12-15T16:20:00-05:00",
   "fed": [
    [
@@ -1183,27 +1131,27 @@
    ],
    [
     "Jan 27 FOMC",
-    "CME FedWatch had a hike at 85% (CBNC, published 5:25pm; reading time not stated). Futures put it at about 80% at 3:24pm (Bloomberg via TheStreet); the methods differ.",
+    "Futures put a hike at about 80% (Saxo, about 1:40am ET; Investing.com agrees); XTB has about 70%. CME FedWatch had 85% Tuesday evening (CBNC). The methods differ.",
     "exp"
    ],
    [
     "March FOMC",
-    "Better than even odds of another hike (Bloomberg via TheStreet, 3:24pm); about 61% on CME FedWatch at 11:45am.",
+    "Better than even odds of another hike (Bloomberg via TheStreet, Tue 3:24pm). No newer reading was found.",
+    "exp"
+   ],
+   [
+    "By June",
+    "Another hike is fully priced by June (Investing.com).",
     "exp"
    ],
    [
     "Williams, Tuesday",
-    "\"Some further tightening of the stance of policy will likely be appropriate next year\"; inflation risks are tilted up. No timing or size (Investing.com).",
-    "conf"
-   ],
-   [
-    "Musalem and Cook",
-    "Musalem: \"I see a few more rate increases\". Cook: \"two or three more hikes are in order\" (ETF.net).",
+    "\"Some further tightening of the stance of policy will likely be appropriate next year\" (Investing.com). No timing or size.",
     "conf"
    ],
    [
     "Treasuries",
-    "10 year 4.82% in Asia, down 1bp (Bloomberg), after 4.84% at the close; 2 year 4.67% at the close, from 4.72% (CBNC).",
+    "10 year 4.85% in Asia, up 2bp (Bloomberg); 2 year closed just under 4.68% on Tuesday, down 3bp (Saxo).",
     "conf"
    ]
   ],
@@ -1235,10 +1183,18 @@
    [
     "Retail sales (Nov)",
     "Wed 8:30am",
-    "Flat, control +0.4% (TheStreet)",
-    "+0.2%",
+    "Flat, ex auto −0.1%, control +0.4% (FXStreet)",
+    "+0.2%, ex auto +0.6%",
     "",
-    "Due Wednesday"
+    "Due today"
+   ],
+   [
+    "Flash PMIs (Dec)",
+    "Wed 9:45am",
+    "Mfg 54.0, services 54.5 (FXStreet)",
+    "53.8 and 53.8",
+    "",
+    "Due today"
    ],
    [
     "Housing starts (Nov)",
@@ -1260,13 +1216,13 @@
     "MU",
     "Thu Dec 17 after the close",
     7.9,
-    "EPS $38.27 on about $61.8B of revenue (TipRanks); ±7.9% priced to the Dec 18 expiry (Unusual Whales, 4:20pm). Closed 743.26, +0.5%."
+    "EPS $38.29 on $61.83B of revenue (TipRanks via Gotrade); ±7.9% was priced to the Dec 18 expiry (Unusual Whales, Tue 4:20pm)."
    ]
   ],
   "other": [
    [
-    "Wednesday",
-    "SPXW ±1.01% through retail sales, about 6,824 to 6,963; Dec 18 monthly ±1.57%, about 6,785 to 7,002; Dec 18 weekly ±1.75% (Unusual Whales).",
+    "Today",
+    "SPXW ±1.01% at Tuesday's close, about 6,824 to 6,963 (Unusual Whales). Saxo had about 1.15% for today and about 2% to Friday at about 1:40am ET.",
     "exp"
    ],
    [
@@ -1276,17 +1232,12 @@
    ],
    [
     "Gamma",
-    "Vol flip 6,913.21, put wall and magnet 6,895, call wall 6,905. OI flip 7,064.70, OI magnet 6,900, down from 7,000; Dec max pain 7,325 (Unusual Whales).",
+    "Vol flip 6,913.21, put wall and magnet 6,895, call wall 6,905. OI flip 7,064.70, OI magnet 6,900, down from 7,000; Dec max pain 7,325 (Unusual Whales, Tue 5:00pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 18 SPX monthly 25 delta puts 29.1% vs calls 24.9%, ATM 26.8% from 25.0% this afternoon (Unusual Whales chains).",
-    "conf"
-   ],
-   [
-    "VIX",
-    "25.32, +2.89%, on Yahoo Finance; TheStreet has 25.39, the highest close since Dec 10.",
+    "Dec 18 SPX monthly 25 delta puts 29.1% vs calls 24.9%, ATM 26.8% (Unusual Whales chains, Tue 4:20pm).",
     "conf"
    ],
    [
@@ -1295,197 +1246,201 @@
     "exp"
    ],
    [
-    "Credit",
-    "High yield spread 378bp, a new cycle high since early 2025 (Saxo, Tuesday morning).",
-    "conf"
-   ],
-   [
     "Fund managers",
     "59% expect the Fed to finish raising rates in the first quarter of 2027 (BofA survey via Yahoo Finance).",
     "exp"
    ],
    [
+    "VIX",
+    "24.22, −4.6%, at about 4:39am (Yahoo Finance), after a Tuesday close of 25.32 (Yahoo Finance) or 25.40 (Saxo).",
+    "conf"
+   ],
+   [
+    "Credit",
+    "High yield spread 382bp on Tuesday, up 4bp, a new cycle high since early 2025 (Saxo).",
+    "conf"
+   ],
+   [
     "Oil",
-    "Futures settlements: Brent $83.17, WTI $76.08 (MLQ; JBizNews); WTI $75.98 in Asia (Bloomberg). The Brent perp is 81.90 and the WTI perp 75.63 at 8:19pm (Hyperliquid).",
+    "Brent futures $84.22, +1.26%, and WTI $76.95 at 6:12am (MLQ). The Brent perp is 83.12 (Hyperliquid).",
     "conf"
    ]
   ]
  },
  "qa": [
   [
-   "Why is Asia falling tonight?",
-   "Bloomberg cites Fed and AI worries after firm US producer prices. Seoul Economic Daily adds the Nvidia China halt, foreigners raising cash for a Korea ETF payout and caution before Micron.",
-   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Ddecline%2Don%2Dfed,%2Dai%2Dtrade%2Dconcerns:%2Dmarkets%2Dwrap/92549032"
+   "Why are US futures higher?",
+   "Yahoo Finance says the selloff and rotation \"took a breather\" and MLQ says selling in technology paused. No source read ties the move to one event.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D16%2Ddow%2Dsp%2D500%2Dnasdaq%2D093640971.html"
   ],
   [
-   "Why are US futures lower?",
-   "S&P futures were −0.2% at 7:06pm (Bloomberg) and the perp is −0.35% vs 4pm (Hyperliquid). No source read gives a separate cause for the US move.",
-   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Ddecline%2Don%2Dfed,%2Dai%2Dtrade%2Dconcerns:%2Dmarkets%2Dwrap/92549032"
+   "Why did Asia reverse?",
+   "Bloomberg cites speculation that authorities in some markets stepped in to support equities. Seoul Economic Daily cites bargain hunting and the Trump chip remark.",
+   "https://www.swissinfo.ch/eng/tech%2Dleads%2Drebound%2Din%2Dstocks%2Das%2Dtreasuries%2Dslip:%2Dmarkets%2Dwrap/92549032"
   ],
   [
-   "What did Trump say about China and chips?",
-   "He said he and Xi would discuss AI and possible \"mutual guardrails\" (CBS News) and called a chip \"our modern day machine gun\" (NPR). No new tariff or export decision was found in the coverage read.",
-   "https://www.klcc.org/npr%2Dnews/2026%2D12%2D15/takeaways%2Dfrom%2Dthe%2Dtrump%2Dhosted%2Dg20%2Dsummit"
+   "What did Trump tell Xi about chips?",
+   "China's readout says he said the US is willing to export more chips to China. It gives no models, volumes or licenses, and does not mention Nvidia (Forbes).",
+   "https://www.forbes.com/sites/siladityaray/2026/12/16/trump%2Dtold%2Dxi%2Dhe%2Dwas%2Dwilling%2Dto%2Dexport%2Dmore%2Dchips%2Dto%2Dchina%2Dbeijing%2Dsays/"
   ],
   [
-   "Will the trade truce be extended?",
-   "NPR says it is expected; it ends Jan 10. Officials told ABC News they hoped for an extension but expected no announcements from the dinner.",
-   "https://www.klcc.org/npr%2Dnews/2026%2D12%2D15/takeaways%2Dfrom%2Dthe%2Dtrump%2Dhosted%2Dg20%2Dsummit"
+   "Has Washington confirmed it?",
+   "No US statement was found by the reports read. A senior US official had said before the dinner that export controls were not expected to come up (GSM Global News).",
+   "https://gsmglobalnews.com/article/d20261215%2Dtrumpwatch%2Dxireadout1.html"
   ],
   [
-   "Why is Nvidia lower after hours?",
-   "Not established. It fell to 117.06 (Unusual Whales) with no new statement found; the day had reports on halted China products and longer customer payment terms.",
-   "https://trendforce.com/news/2026/12/15/news%2Dnvidia%2Dreportedly%2Dhalts%2Dshipments%2Dof%2Dexport%2Dcompliant%2Dai%2Dchips%2Dto%2Dchina%2Dincluding%2Drtx%2Dpro%2D5000"
+   "Was the trade truce extended?",
+   "No. It still ends Jan 10, and trade representative Greer said there is time to extend it before then (Seoul Economic Daily).",
+   "https://en.sedaily.com/world/2026/12/16/chip%2Dwin%2Dwin%2Duncertain%2Das%2Dus%2Dtightens%2Dexport%2Drules"
   ],
   [
-   "Any big earnings tonight?",
-   "No. Seven companies were listed after the close, led by HEICO and Nordson, with no chip or megacap name (Earnings Whispers).",
-   "https://www.earningswhispers.com/calendar/20261215/3"
+   "Why is Nvidia higher?",
+   "TipRanks cites Trump's public praise of its CEO. The perp is 121.00, +1.40% vs 4pm (Hyperliquid), after a close 50.2% below its October record (StockAnalysis).",
+   "https://www.tipranks.com/news/nvidia%2Dstock%2Dis%2Drising%2Dpremarket%2Das%2Dtrump%2Dcalls%2Djensen%2Dhuang%2D10%2Dyears%2Dahead%2Dand%2Dteases%2Dtwo%2Dnew%2Dchips"
   ],
   [
-   "Why did stocks fall on Tuesday?",
-   "AP cites worries about AI profits, inflation and interest rates. Kiplinger points to financials, led by American Express and Visa.",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D211621873.html"
+   "Why is Europe still falling?",
+   "Yahoo Finance reports doubts over AI spending and rate worries. Flash PMIs then missed: euro area composite 52.1 vs 52.9 and UK 50.5 vs 52.8 (FXStreet).",
+   "https://finance.yahoo.com/markets/stocks/articles/european%2Dshares%2Dslide%2D5th%2Dsession%2D084149385.html"
   ],
   [
-   "How close is the S&P to losing its 2026 gain?",
-   "0.7% at the close (Bloomberg). The 2025 close was 6,845.50 (Cboe history).",
-   "https://www.swissinfo.ch/eng/asian%2Dstocks%2Ddecline%2Don%2Dfed,%2Dai%2Dtrade%2Dconcerns:%2Dmarkets%2Dwrap/92549032"
+   "What does retail sales need to show?",
+   "Flat is the consensus after +0.2%, with the control group at +0.4% on the FXStreet calendar. The same page's text has 0.3% for the control group.",
+   "https://www.fxstreet.com/analysis/pmis%2Ddisappoint%2D202612161036"
   ],
   [
    "What are the odds of a January hike?",
-   "85% on CME FedWatch (CBNC, published 5:25pm). Futures pointed to about 80% at 3:24pm (Bloomberg via TheStreet).",
-   "https://cbnc.com/dow%2Dfalls%2D786%2Dpoints%2Derases%2D2026%2Dgain%2Dnvidia%2Drate%2Dhike%2Dodds/"
+   "About 80% in futures (Saxo; Investing.com). CME FedWatch showed 85% on Tuesday evening (CBNC).",
+   "https://home.saxo/en%2Dsg/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Dasian%2Dtech%2Dstocks%2Dtry%2Dto%2Dlift%2Dthe%2Dmood%2D%2D%2D16%2Ddecember%2D2026%2D16122026"
   ],
   [
-   "What do options price now?",
-   "±1.01% through Wednesday, 6,824 to 6,963, and ±1.57% to the Dec 18 monthly expiration (Unusual Whales). Those levels are from the end of the day.",
-   "https://unusualwhales.com/"
+   "Why is gold down?",
+   "MLQ points to a firm dollar, with the dollar index at 106.33, +0.58%. The gold perp is −1.24% vs 4pm (Hyperliquid).",
+   "https://mlq.ai/news/us%2Dfutures%2Drise%2D05%2Das%2Dnvidia%2Dsteadies%2Dgold%2Dfalls%2D14%2Don%2Da%2Dfirm%2Ddollar/"
   ],
   [
-   "What about oil?",
-   "Brent settled at $83.17, a four month low (MLQ). API then showed a 1.43M barrel crude draw vs a 0.5M build expected (Oilprice).",
-   "https://oilprice.com/Latest%2DEnergy%2DNews/World%2DNews/US%2DCrude%2DOil%2DInventories%2DDrop%2DDespite%2DExpected%2DBuild.html"
+   "What do options price?",
+   "±1.01% for today from Tuesday's close, about 6,824 to 6,963 (Unusual Whales). Saxo had about 1.15% early today and about 2% to Friday.",
+   "https://home.saxo/en%2Dsg/content/articles/macro/market%2Dquick%2Dtake%2D%2D%2Dasian%2Dtech%2Dstocks%2Dtry%2Dto%2Dlift%2Dthe%2Dmood%2D%2D%2D16%2Ddecember%2D2026%2D16122026"
   ],
   [
    "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27. The FDIC list page could not be read and its data file is dated Dec 7, so this also rests on news searches.",
+   "None found since United Fidelity Bank on Nov 27. The FDIC list page could not be read and its data file is dated Dec 7, so this also rests on a news search.",
    "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=DESC&limit=3"
   ]
  ],
  "stories": [
   {
-   "t": "7:01pm",
-   "h": "Asia opens sharply lower, KOSPI under 5,000",
-   "what": "The KOSPI opened −2.53% at 4,883.31 and was −2.11% at 7:35pm (Aju Press). The Nikkei fell 1.9% early (MLQ).",
-   "why": "It carries the US selloff into memory and chip suppliers two days before Micron reports.",
-   "assets": "SK hynix, Samsung, Kioxia, MU, SNDK, S&P futures",
-   "impl": "bear",
-   "read": "Bloomberg cites Fed and AI worries. Seoul Economic Daily adds the Nvidia China halt, the SK hynix buyback nearing its end and foreigners raising cash for a Korea ETF payout.",
-   "reacted": "The S&P perp was 6,898.5 at 6:00pm, 6,881 at 7:00pm and 6,864 at its low about 7:15pm; it is 6,870 at 8:19pm (Hyperliquid). The slide began before Seoul opened.",
+   "t": "11:53pm",
+   "h": "Beijing says Trump is willing to export more chips",
+   "what": "China's readout of the Doral dinner says Trump told Xi the US is willing to export more chips to China, and that both sides agreed to cooperate on chips (Forbes; ABC Australia).",
+   "why": "Nvidia has halted several China products, and that halt is one of the worries cited in its slide.",
+   "assets": "NVDA, AMD, SMH, SK hynix, Samsung",
+   "impl": "bull",
+   "read": "It is China's account only. No products, licenses or volumes are given, and no US statement was found (Seoul Economic Daily).",
+   "reacted": "The S&P perp was already rising: 6,867.4 at 9:15pm, 6,902.7 at 9:45pm and 6,938.9 at 11:00pm, before the earliest report read. It is 6,933 now (Hyperliquid).",
    "known": "new",
-   "confirm": "A KOSPI close under 5,000.",
-   "invalid": "The KOSPI back over 5,010.04, its Tuesday close.",
-   "src": "https://en.sedaily.com/market/2026/12/16/samsung%2Dslips%2Dbelow%2D170000%2Dwon%2Dsk%2Dhynix%2Ddown%2D4%2Dpercent",
+   "confirm": "A US statement or new licenses from Commerce.",
+   "invalid": "The White House denying or narrowing the remark.",
+   "src": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump%2Dtold%2Dxi%2Dhe%2Dwas%2Dwilling%2Dto%2Dexport%2Dmore%2Dchips%2Dto%2Dchina%2Dbeijing%2Dsays/",
    "material": true,
-   "changes": "Supports the down call for Wednesday and moves the next S&P marks to 6,845.50 and 6,824."
+   "changes": "Removes part of the reason for last night's down call and helps chips, but it is unconfirmed, so it does not settle the export question. The time is the earliest report read, not the readout itself."
   },
   {
-   "t": "5:07pm",
-   "h": "Trump speaks, then dines with Xi",
-   "what": "Trump said they would discuss AI and whether to set \"mutual guardrails\" (CBS News). NPR says an extension of the truce that ends Jan 10 is expected.",
-   "why": "Tariffs, rare earths and chip rules all hang on the truce.",
-   "assets": "NVDA, SMH, Korea, Japan, S&P futures",
-   "impl": "mixed",
-   "read": "Officials told ABC News they expected no announcements and that export controls were not on the agenda.",
-   "reacted": "The S&P perp was 6,897.9 at 5:00pm and 6,898.5 at 6:00pm, little changed (Hyperliquid). The later drop is not tied to him by any source read.",
+   "t": "1:52am",
+   "h": "KOSPI erases a 2.5% drop and holds 5,000",
+   "what": "The KOSPI closed 5,039.69, +0.59%, after a 4,883.31 open. SK hynix rose 1.82% and Samsung 1.34% (Seoul Economic Daily). The Nikkei closed −0.28% (HK MoneyClub).",
+   "why": "Memory names turned higher a day before Micron reports.",
+   "assets": "SK hynix, Samsung, MU, SNDK, Korea ETFs",
+   "impl": "bull",
+   "read": "Daishin's strategist calls it bargain hunting rather than a clear improvement. Foreigners sold for a 9th session (Seoul Economic Daily).",
+   "reacted": "The Micron perp went from 736.41 at 7:15pm to 772.50 now, +3.87% vs 4pm (Hyperliquid). The turn came before the Seoul close.",
    "known": "new",
-   "confirm": "A written extension of the truce.",
-   "invalid": "Either side saying the truce will lapse.",
-   "src": "https://www.yahoo.com/news/politics/articles/trump%2Dset%2Dhold%2Dpress%2Dconference%2D201136842.html"
+   "confirm": "Foreigners turning net buyers.",
+   "invalid": "A KOSPI close under 5,000.",
+   "src": "https://en.sedaily.com/market/2026/12/16/kospi%2Ddefends%2D5000%2Das%2Dsamsung%2Dholds%2D1000%2Dtrillion%2Dwon",
+   "material": true,
+   "changes": "Reverses the Asia weakness that supported the down call."
+  },
+  {
+   "t": "5:36am",
+   "h": "European PMIs miss as stocks fall a fifth day",
+   "what": "Euro area flash composite PMI was 52.1 vs 52.9 expected, Germany and the UK missed too, and the STOXX 600 was −0.39% at 632.24 (FXStreet).",
+   "why": "It shows the rebound is narrow, and US flash PMIs follow at 9:45am.",
+   "assets": "STOXX 600, DAX, euro, S&P futures",
+   "impl": "bear",
+   "read": "Yahoo Finance reports AI spending doubts and rate worries behind the drop. Investing.com has different composite figures, 51.3 vs 52.0.",
+   "reacted": "The S&P perp was 6,938.8 at 4:00am and 6,925.3 at 6:00am, then 6,933 (Hyperliquid). No source ties the dip to the PMIs.",
+   "known": "new",
+   "confirm": "US flash PMIs under 54.",
+   "invalid": "The STOXX 600 closing higher.",
+   "src": "https://www.fxstreet.com/analysis/pmis%2Ddisappoint%2D202612161036"
   },
   {
    "t": "4:00pm",
-   "h": "S&P 500 closes at its lowest since April",
-   "what": "The S&P 500 fell 91.12 points to 6,893.46, the Dow 786.04 to 47,713.51 and the Nasdaq 202.32 to 23,106.43 (AP). All 11 sector ETFs closed lower (Unusual Whales).",
-   "why": "It breaks the Nov 20 closing low and leaves the Dow and Nasdaq down for 2026.",
+   "h": "S&P 500 closed at its lowest since April",
+   "what": "The S&P 500 fell 1.30% to 6,893.46, the Dow 1.62% and the Nasdaq 0.87% (AP). All 11 sector ETFs closed lower (Unusual Whales).",
+   "why": "It leaves the index 0.7% from erasing its 2026 gain and sets the level the rebound must hold.",
    "assets": "S&P 500, Dow, Nasdaq, small caps",
    "impl": "bear",
-   "read": "AP cites AI profit, inflation and rate worries. JBizNews says a morning rally gave way to a second straight broad selloff.",
-   "reacted": "SPY opened 701.15 and closed 688.57, with 0.6% of the loss after 3:45pm (Unusual Whales). The slide began by 9:45am; no source explains the last leg.",
+   "read": "AP cites worries about AI profits, inflation and interest rates.",
+   "reacted": "After the close the perp fell to 6,864 at about 7:15pm and is now 6,933 (Hyperliquid).",
    "known": "known",
-   "confirm": "A Wednesday close under 6,886.24.",
-   "invalid": "A close back over 6,963.",
+   "confirm": "A close today under 6,893.46.",
+   "invalid": "A close over 6,963.",
    "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D211621873.html"
-  },
-  {
-   "t": "1:06am",
-   "h": "FT: Nvidia gives big customers more time to pay",
-   "what": "Amazon has up to 364 days and Meta 90 days to pay for Nvidia AI chips (FT via Oninvest). Receivables were $81B in the latest quarter.",
-   "why": "Longer terms raise questions about how the AI build is financed and how fast sales turn into cash.",
-   "assets": "NVDA, SMH, AMZN, META",
-   "impl": "bear",
-   "read": "Kiplinger cites the report in explaining the drop. Nvidia, Amazon and Meta did not comment to Reuters (Oninvest).",
-   "reacted": "NVDA closed −3.6% at 119.22 with other Nvidia news also in play, then touched 117.06 after hours (Unusual Whales).",
-   "known": "known",
-   "confirm": "NVDA closing under 117.06.",
-   "invalid": "NVDA closing over 123.62.",
-   "src": "https://en.oninvest.com/article/ft%2Dnvidia%2Dgives%2Dkey%2Dcustomers%2Dmore%2Dtime%2Dto%2Dpay%2Dfor%2Dai%2Dchips",
-   "material": true,
-   "changes": "Adds a financing question to the China and governance worries; keeps the largest chip name out of any rebound case. The time shown is the earliest pickup read (Chip Dispatch)."
-  },
-  {
-   "t": "2:39pm",
-   "h": "Card lenders slide on charge off worries",
-   "what": "American Express closed −3.5% and Visa −2.7% (Kiplinger).",
-   "why": "It points to consumer credit, a day before retail sales.",
-   "assets": "AXP, V, XLF, KRE, Dow",
-   "impl": "bear",
-   "read": "Bloomberg Intelligence puts the cost of a 20bp to 50bp rise in charge offs at $330M to $825M a year, 2% to 5% of 2027 EPS (Investing.com). No reason for Visa was found.",
-   "reacted": "AXP was −2.8% when the article was published and fell further into the close. XLF closed −1.6% (Unusual Whales).",
-   "known": "known",
-   "confirm": "More card names guiding charge offs higher.",
-   "invalid": "Retail sales beating with financials higher.",
-   "src": "https://www.investing.com/news/stock%2Dmarket%2Dnews/american%2Dexpress%2Dfalls%2D28%2Damid%2Dweakness%2Din%2Dfinancial%2Dstocks%2D5088108",
-   "material": true,
-   "changes": "Adds consumer credit to the bank worry; supports the down call for Wednesday."
   }
  ],
  "semis": {
-  "asof": "Tue 8:19pm",
-  "asofTs": "2026-12-15T20:19:03-05:00",
+  "asof": "Wed 7:27am",
+  "asofTs": "2026-12-16T07:27:41-05:00",
   "memory": [
    [
     "DRAM",
-    "DDR5 chip average spot $54.83, down about 10.6% since late October; TrendForce's Wu sees conventional DRAM contracts +3% to +8% QoQ in 1Q27 (BigGo, Dec 14). Samsung reportedly raised 4Q contracts about 20% (TrendForce, Dec 8).",
-    "https://finance.biggo.com/news/3198cbb8%2D4701%2D44b8%2Dbc29%2D66cc802f9707"
+    "No new contract pricing since Dec 8, when Samsung reportedly raised 4Q contracts about 20% (TrendForce). TrendForce sees 4Q contracts +15% to +20% including HBM (The Inference, Dec 6). DDR5 spot is down about 10.6% since late October (BigGo, Dec 14).",
+    "https://theinference.org/article/micron%2Dpulls%2Dback%2Dfrom%2Dmobile%2Ddram%2Das%2Ddram%2Dcontract%2Dprices%2Drise%2D15%2Dto%2D20%2Dbefore%2Dits%2Ddec%2D17%2Dprint"
    ],
    [
     "NAND",
-    "No new pricing since Dec 2: 512Gb TLC wafer spot −8.18% in the week to Nov 30 (TrendForce); TrendForce's 4Q26 NAND contract forecast is +8% to +13% and 1Q27 flat to −5% (XenoSpectrum, Nov 19).",
-    "https://www.trendforce.com/news/2026/12/02/insights%2Dmemory%2Dspot%2Dprice%2Dupdate%2D512gb%2Dtlc%2Dwafer%2Dspot%2Dprices%2Dfall%2D8%2D18%2Don%2Dweak%2Dnand%2Ddemand%2Doutlook%2Dfor%2Dthe%2Dcoming%2Dquarter/"
+    "No new TrendForce pricing since Dec 2: 512Gb wafer spot −8.18% in a week. Ad Hoc News (Dec 16) cites TrendForce for 4Q contracts up and 1Q27 flat to −5%.",
+    "https://www.ad%2Dhoc%2Dnews.de/boerse/news/unternehmensnachrichten/micron%2Ds%2Dmargin%2Dguide%2Dtakes%2Dcenter%2Dstage%2Das%2Dserver%2Ddemand%2Dand%2Dspot%2Dweakness%2Dpull%2Din%2Dopposite/70677748"
    ],
    [
     "HBM",
-    "No new HBM price since Dec 8: HBM led Samsung's reported 4Q increases with no % given (TrendForce); TrendForce sees HBM prices +121% to +122% in 2027 (TradingKey).",
-    "https://www.trendforce.com/news/2026/12/08/news%2Dsamsung%2Dreportedly%2Draises%2D4q%2Ddram%2Dprices%2Dby%2Daround%2D20%2Dqoq%2Dwith%2Dhbm%2Dand%2Dserver%2Ddram%2Dleading%2Dgains/"
+    "No new HBM price since Dec 8 (TrendForce). Most of Micron's 2027 HBM supply is already contracted at significantly higher prices (Micron via Admirals).",
+    "https://admiralmarkets.com/analytics/traders%2Dblog/micron%2Dearnings%2D17%2Ddecember%2D2026"
    ]
   ],
   "notes": [
    [
-    "KOREA",
-    "SK hynix opened −3.55% and widened to about −4%; Samsung −2.39% to 167,600 won. Cited causes include the Nvidia halt, the SK hynix buyback nearing its end and caution before Micron (Seoul Economic Daily).",
-    "https://en.sedaily.com/market/2026/12/16/samsung%2Dslips%2Dbelow%2D170000%2Dwon%2Dsk%2Dhynix%2Ddown%2D4%2Dpercent"
-   ],
-   [
-    "JAPAN",
-    "Early Tokyo: Kioxia −4.8%, Lasertec −4.0%, Advantest −2.5%, Tokyo Electron −0.2%. November chip exports rose 47.2% y/y (MLQ).",
-    "https://mlq.ai/news/nikkei%2Dfalls%2D19%2Dand%2Dkospi%2D24%2Das%2Dnvidias%2Dslide%2Dhits%2Dasian%2Dchip%2Dstocks/"
+    "EXPORT",
+    "China's readout says Trump is willing to export more chips. Forbes notes it does not say whether rules would ease, and that Trump said in November: \"We want only older chips.\"",
+    "https://www.forbes.com/sites/siladityaray/2026/12/16/trump%2Dtold%2Dxi%2Dhe%2Dwas%2Dwilling%2Dto%2Dexport%2Dmore%2Dchips%2Dto%2Dchina%2Dbeijing%2Dsays/"
    ],
    [
     "DEMAND",
-    "After hours perps vs 4pm: NVDA −1.21%, SNDK −1.60%, AMD −0.83%, AVGO −0.60%, MU −0.29%, TSM −0.47% (Hyperliquid). Closes: AMD +1.8%, MU +0.5%, SMH −1.3%, NVDA −3.6%, SNDK −4.6% (Unusual Whales).",
+    "Perps vs 4pm: NVDA +1.40%, AMD +3.63%, MU +3.87%, SNDK +3.30%, WDC +3.80%, AVGO +2.25%, TSM +2.62%, ASML +3.02%, LRCX +3.55% (Hyperliquid).",
     "https://app.hyperliquid.xyz/"
+   ],
+   [
+    "KOREA",
+    "SK hynix closed 1,176,000 won, +1.82%, from a low of 1,101,000; Samsung 174,000 won, +1.34% (HK MoneyClub; Seoul Economic Daily). Foreigners sold KOSPI stocks for a 9th session.",
+    "https://en.sedaily.com/market/2026/12/16/kospi%2Ddefends%2D5000%2Das%2Dsamsung%2Dholds%2D1000%2Dtrillion%2Dwon"
+   ],
+   [
+    "TAIWAN",
+    "TSMC picked Brazos County, Texas for a $22.6B plant (Briefs). Bloomberg cites a Fubon note that Taiwan's stabilization fund bought TSMC shares; the fund declined to confirm.",
+    "https://www.briefs.co/news/tsmc%2Dpicks%2Dbrazos%2Dcounty%2Dfor%2D22%2D6%2Dbillion%2Dtexas%2Dplant/"
+   ],
+   [
+    "JAPAN",
+    "SoftBank closed +7.23% and Kioxia +0.57%, reversing an early 4.8% drop; the Nikkei closed −0.28% at 58,033.11 (HK MoneyClub).",
+    "https://www.hkmoneyclub.com/en/2026/12/16/japan%2Dsouth%2Dkorea%2Dstocks%2Dclose%2Dmixed%2Dkospi%2Dreverses%2Dlosses%2Dto%2Dreclaim%2D5000%2Dnikkei%2D225%2Ddrops%2D0%2D28%2Das%2Dsoftbank%2Dsurges%2Dover%2D7/"
+   ],
+   [
+    "EARNINGS",
+    "Micron, Thursday after the close: EPS $38.29 on $61.83B expected, next quarter revenue about $67.3B (TipRanks via Gotrade), vs guidance of $61.5B ±$1.5B.",
+    "https://www.heygotrade.com/en/news/micron%2Dearnings%2Dpreview%2Drevenue%2Dmargin%2Dguidance/"
    ],
    [
     "EXPORT",
@@ -1496,99 +1451,101 @@
     "DEMAND",
     "FT: Amazon has up to 364 days and Meta 90 days to pay Nvidia. Receivables were $81B, and collection takes about 64 days vs 53 a year earlier (Oninvest).",
     "https://en.oninvest.com/article/ft%2Dnvidia%2Dgives%2Dkey%2Dcustomers%2Dmore%2Dtime%2Dto%2Dpay%2Dfor%2Dai%2Dchips"
-   ],
-   [
-    "CAPEX",
-    "Oracle keeps FY27 capex at $90B to $95B and signed $42B of new cloud contracts in the quarter (Unusual Whales).",
-    "https://unusualwhales.com/news/oracle%2Dstock%2Drises%2Dpremarket%2Dearnings%2Dguidance%2D2026%2D12%2D15"
-   ],
-   [
-    "EARNINGS",
-    "Micron reports Thursday after the close: EPS $38.27 on about $61.8B of revenue expected (TipRanks), vs guidance of $61.5B ±$1.5B (MLQ). Options price ±7.9% to Friday (Unusual Whales, 4:20pm).",
-    "https://www.tipranks.com/news/mu%2Dvs%2Dnvda"
-   ],
-   [
-    "GUIDANCE",
-    "Nvidia's 10Q says terms for investment grade customers run from 90 days up to one year and can affect the timing of cash flows (AI Stock Wire, citing the filing).",
-    "https://aistockwire.com/blog/how%2Dlong%2Dnvidia%2Dnvda%2Dcustomers%2Dtake%2Dto%2Dpay%2Damazon%2D364%2Ddays%2Ddecember%2D2026"
    ]
   ]
  },
  "forecast": {
-  "dir": "down",
+  "dir": "up",
   "date": "2026-12-16",
   "ref": 6893.46,
   "regime": "",
-  "basis": "The S&P perp is 6,870, −0.35% vs the close and under the Apr 13 close, with Asia sharply lower; a Wednesday close over 6,893.46 makes it wrong."
+  "basis": "S&P futures are about +0.5% and the perp is 6,933, +0.57% vs the close, with chips leading, before retail sales. This replaces last night's down call; a Wednesday close under 6,893.46 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-15T20:19:03-05:00",
-  "happened": "Since the 4pm close the S&P perp fell from 6,893.9 to 6,870, −0.35%, with a 6,864 low at about 7:15pm; Nvidia's perp is 117.89, −1.21% (Hyperliquid). The KOSPI opened −2.53% at 4,883.31 (Seoul Economic Daily) and the Nikkei was −1.9% early (MLQ).",
-  "cause": "Bloomberg ties the fall in Asian stocks to Fed and AI worries after firm producer prices. Seoul Economic Daily adds Nvidia's halted China shipments and caution before Micron. No source read explains the S&P perp's move by itself.",
-  "causeSrc": "https://www.swissinfo.ch/eng/asian%2Dstocks%2Ddecline%2Don%2Dfed,%2Dai%2Dtrade%2Dconcerns:%2Dmarkets%2Dwrap/92549032",
-  "since": "New since 4:32pm: Asia opened sharply lower, the S&P perp went from +0.10% to −0.35% and crossed under the 6,886.24 Apr 13 close, and Nvidia made a new after hours low of 117.06. Confirmed: the down call for Wednesday, at least overnight; options levels are unchanged, and January hike odds at 85% sit inside Tuesday's 80% to 87% range. Trump spoke after the G20, but no new trade or chip decision was found in the coverage read. No new bank failure was found.",
+  "asofTs": "2026-12-16T07:27:41-05:00",
+  "happened": "Since the 4pm close the S&P perp is up from 6,893.9 to 6,933, +0.57%, after falling to 6,864 at about 7:15pm; the Nasdaq 100 perp is +1.20% and Nvidia 121.00, +1.40% (Hyperliquid). The KOSPI opened −2.53% and closed +0.59% at 5,039.69 (Seoul Economic Daily).",
+  "cause": "Bloomberg ties Asia's rebound to speculation that authorities in some markets stepped in to support equities. Seoul Economic Daily cites bargain hunting and the report that Trump is willing to export more chips to China. No source read ties the US move to one event.",
+  "causeSrc": "https://www.swissinfo.ch/eng/tech%2Dleads%2Drebound%2Din%2Dstocks%2Das%2Dtreasuries%2Dslip:%2Dmarkets%2Dwrap/92549032",
+  "since": "Last night's brief had the S&P perp at 6,870 and called Wednesday down; that overnight weakness has reversed, so the call changes to up. New: China's readout says Trump is willing to export more chips, with no US confirmation found and no truce extension announced. New: euro area and UK PMIs missed. Confirmed: foreigners kept selling Korea, a 9th session. No US data of weight has been released since the last brief, and no new bank failure was found.",
   "expected": [
    [
-    "API crude stocks, week to Dec 11",
-    "+0.5M barrels",
-    "−1.43M barrels",
-    "https://oilprice.com/Latest%2DEnergy%2DNews/World%2DNews/US%2DCrude%2DOil%2DInventories%2DDrop%2DDespite%2DExpected%2DBuild.html"
+    "Euro area flash composite PMI (Dec)",
+    "52.9",
+    "52.1 (FXStreet; Investing.com has 51.3 vs 52.0)",
+    "https://www.fxstreet.com/analysis/pmis%2Ddisappoint%2D202612161036"
    ],
    [
-    "Japan exports (Nov)",
+    "UK flash composite PMI (Dec)",
+    "52.8",
+    "50.5",
+    "https://www.fxstreet.com/analysis/pmis%2Ddisappoint%2D202612161036"
+   ],
+   [
+    "UK CPI (Nov)",
+    "3.7% y/y, core 2.9%",
+    "3.6% y/y, core 2.8%",
+    "https://www.fxstreet.com/analysis/pmis%2Ddisappoint%2D202612161036"
+   ],
+   [
+    "MBA mortgage applications, week to Dec 11",
     "No consensus found",
-    "+11.5% y/y; chip exports +47.2%",
-    "https://mlq.ai/news/nikkei%2Dfalls%2D19%2Dand%2Dkospi%2D24%2Das%2Dnvidias%2Dslide%2Dhits%2Dasian%2Dchip%2Dstocks/"
+    "−0.9%, prior −0.8%",
+    "https://breakingthenews.net/Article/US%2Dmortgage%2Dapplications%2Ddown%2D0.9/67787046"
    ]
   ],
   "affected": [
    [
+    "Micron, AMD",
+    "up",
+    "Perps +3.87% and +3.63% vs 4pm (Hyperliquid); Micron reports Thursday."
+   ],
+   [
     "Nvidia",
-    "down",
-    "Perp 117.89, −1.21% vs 4pm (Hyperliquid); after hours low 117.06 (Unusual Whales)."
+    "up",
+    "Perp 121.00, +1.40% vs 4pm, after the lowest close since May 9, 2025 (StockAnalysis)."
    ],
    [
     "SK hynix, Samsung",
-    "down",
-    "About −4% and −2.4% after the Seoul open (Seoul Economic Daily)."
+    "up",
+    "Closed +1.82% and +1.34% after steep early losses (Seoul Economic Daily)."
    ],
    [
-    "SanDisk, Kioxia",
+    "European stocks",
     "down",
-    "SanDisk perp −1.60% vs 4pm (Hyperliquid); Kioxia −4.8% early in Tokyo (MLQ)."
+    "STOXX 600 −0.39% at 632.24, a fifth daily drop (FXStreet; Yahoo Finance)."
    ],
    [
-    "AMD, Micron",
+    "Gold, Bitcoin",
     "down",
-    "Perps −0.83% and −0.29% vs 4pm (Hyperliquid)."
-   ],
-   [
-    "KOSPI, Nikkei",
-    "down",
-    "KOSPI 4,904.14, −2.11%, at 7:35pm (Aju Press); Nikkei −1.9% early (MLQ)."
+    "Gold perp −1.24% and Bitcoin −3.01% vs 4pm (Hyperliquid), with the dollar index +0.58% (MLQ)."
    ]
   ],
-  "priced": "±1.01% through Wednesday, 6,824 to 6,963 (SPXW); Micron ±7.9% to Friday (Unusual Whales). CME FedWatch had a January hike at 85% (CBNC, published 5:25pm).",
+  "priced": "SPXW priced ±1.01% for today at Tuesday's close, about 6,824 to 6,963 (Unusual Whales); Saxo had about 1.15% early today. Futures put a January hike at about 80% (Saxo).",
   "catalysts": [
-   [
-    "Tonight",
-    "Any readout from the Trump and Xi dinner",
-    "The truce ends Jan 10; an extension or a chip headline could move futures and semis."
-   ],
    [
     "Wed 8:30am",
     "Retail sales (Nov)",
-    "Flat expected, control +0.4% (TheStreet); tests both growth and hike odds."
+    "Flat expected, control +0.4% (FXStreet); tests growth and hike odds together."
+   ],
+   [
+    "Wed 9:45am",
+    "S&P Global flash PMIs (Dec)",
+    "Manufacturing 54.0 and services 54.5 expected (FXStreet), after misses in Europe."
    ],
    [
     "Thu after close",
     "Micron Q1 FY27",
-    "EPS $38.27 expected (TipRanks); ±7.9% priced to Friday (Unusual Whales)."
+    "EPS about $38.29 on $61.8B of revenue (TipRanks via Gotrade); ±7.9% was priced to Friday (Unusual Whales, Tue 4:20pm)."
    ]
   ],
-  "invalid": "A Wednesday close over 6,893.46 makes the down call wrong; a move over 6,963, the top of the priced range, ends the bearish setup. A close under 6,886.24 confirms it."
+  "invalid": "A close today under 6,893.46 makes the up call wrong; a move back under 6,864, the overnight low, would end the rebound. A US denial of the chip remark is the event risk."
  },
- "gaps": [],
+ "gaps": [
+  [
+   "options refresh",
+   "Unusual Whales tools were not available this run; the options block is from Tuesday's close."
+  ]
+ ],
  "internals": [
   [
    "Index closes",

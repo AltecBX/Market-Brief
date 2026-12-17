@@ -1,160 +1,142 @@
 {
- "updated": "2026-12-17T15:16:27-05:00",
- "updatedLabel": "Thu 3:16pm ET",
- "next": "4:12pm",
- "kicker": "AFTERNOON · THU DEC 17 · S&P PERP 7,192 (+3.1% VS CLOSE) · NVIDIA +12% · NEAR THE HIGHS INTO THE CLOSE · 10 YEAR 4.975% · MICRON AND NIKE AFTER THE BELL",
- "headline": "The rally holds near its highs into the close: the S&P perp is 7,192, +3.1%, with Nvidia +12% and Micron +5.5% ahead of its report tonight.",
- "lede": "401 S&P 500 stocks are up vs 101 down, so this is still broad. The S&P sits just under the 7,200 call wall, while the 10 year is at 4.975% and Goolsbee warns that the AI buildout is feeding inflation.",
+ "updated": "2026-12-17T16:22:23-05:00",
+ "updatedLabel": "Thu 4:22pm ET",
+ "next": "8:12pm",
+ "kicker": "CLOSE · THU DEC 17 · S&P 500 7,196.60 (+3.19%) · BEST DAY SINCE NOV 23 · NVIDIA +11.9% · MICRON BEATS, FALLS ABOUT 4% AFTER HOURS · 10 YEAR 4.993%",
+ "headline": "The S&P 500 closes at 7,196.60, +3.19%, its second best day of 2026. Micron then beats and guides higher, but the stock drops about 4% after hours.",
+ "lede": "Nvidia gained 11.9% and all 11 sectors rose. Micron's $68B revenue guide topped the $67.64B estimate, yet the S&P perp has eased to 7,190 since the close, with the 10 year at 4.993% and the BoJ and quarterly expiration next.",
  "pills": [
   [
    "g",
-   "S&P perp 7,192 · +3.1% vs close"
+   "S&P 7,196.60 · +3.19%"
   ],
   [
    "g",
-   "Nvidia 138.30 · +12.2%"
+   "Nasdaq +4.14% · Dow +1,057"
   ],
   [
    "g",
-   "Micron 845.81 · +5.5%"
-  ],
-  [
-   "g",
-   "401 up vs 101 down"
-  ],
-  [
-   "a",
-   "VIX 20.25 · −14.8%"
+   "Nvidia 137.97 · +11.9%"
   ],
   [
    "r",
-   "10 year 4.975% · +8bp"
+   "Micron 824.88 late · −4.4%"
+  ],
+  [
+   "r",
+   "10 year 4.993% · about +10bp"
+  ],
+  [
+   "r",
+   "Brent settled $89.66 · +4.0%"
   ]
  ],
  "drivers": [
   [
    "g",
-   "NEAR THE HIGHS, STILL BROAD",
-   "SPY was 718.31, +3.2%, at 3:13pm, within 0.1% of its high. All 11 sectors are up and RSP is +1.7% (Unusual Whales)."
-  ],
-  [
-   "g",
-   "CHIPS ADD TO THE GAINS",
-   "Nvidia +12.2%, AMD +10.8%, STX +11.4% and SMH +7.7%. Micron pushed to +5.5% after 3:00pm, ahead of its report (Unusual Whales)."
+   "A BROAD SURGE",
+   "Second best day of 2026 after Nov 23 (Cboe history). Our count had about 418 S&P 500 stocks up and 83 down, and RSP gained 1.8% (Unusual Whales)."
   ],
   [
    "a",
-   "GOOLSBEE FLAGS AI INFLATION",
-   "He told CNBC inflation may be moving to \"something like overheating demand driven inflation coming from AI data center buildout\" (Reuters). He did not commit to more hikes."
+   "MICRON: GOOD NEWS, LOWER STOCK",
+   "EPS $39.93 vs $38.32, revenue $63.61B vs about $62B, and a $68B guide. The stock still fell to 824.88 at 4:18pm, −4.4%, after gaining 16% in two days."
   ],
   [
    "r",
-   "YIELDS NEAR 5%, BRENT NEAR $89",
-   "The 10 year was 4.975%, +8bp (Yahoo Finance). Brent was $89.32, +3.6%, at 1:17pm after Iran reportedly hit at least 8 tankers in 24 hours (MLQ)."
+   "YIELDS ON THE EDGE OF 5%",
+   "The 10 year was 4.993% at 4:03pm, up about 10bp (JBizNews). Stocks ignored it today; a break over 5% would be harder to ignore."
+  ],
+  [
+   "r",
+   "OIL SETTLES 4% HIGHER",
+   "WTI $81.51, +4.05%, and Brent $89.66, +4.04% (JBizNews), as Iran steps up attacks on tankers."
   ]
  ],
  "picks": [
   [
-   "3:13pm",
-   "FUT",
-   "up",
-   "SPY 718.31, +3.2%; QQQ +4.3%; IWM +2.4%. Micron jumped to 845.81, +5.5%, and Nvidia to 138.30, +12.2% (Unusual Whales). New."
+   "4:18pm",
+   "EARN",
+   "dn",
+   "Micron was 824.88, −4.4%, after a 812 low. SanDisk −4.0%, WDC −2.6%, AMD −1.5% and Nvidia −0.8% followed. Nike was 33.20, −2.5%; its figures were not found by this update (Unusual Whales). New."
   ],
   [
-   "3:05pm",
+   "4:02pm",
+   "EARN",
+   "up",
+   "Micron: adjusted EPS $39.93 vs $38.32, revenue $63.61B vs $61.99B, gross margin 87.0%. It adds $36B to its buyback (SEC; 24/7 Wall St). New."
+  ],
+  [
+   "4:02pm",
+   "EARN",
+   "up",
+   "Micron guides to $68B ±$1.5B of revenue vs $67.64B (LSEG), EPS $43.50 vs $42.22 and a gross margin near 87% vs 86.65% (SEC; PiQ; IUX24). New."
+  ],
+  [
+   "4:00pm",
    "FUT",
    "up",
-   "S&P 500 7,193.72, +3.15%; Nasdaq 24,423.83, +4.16%; Dow 48,937.19, +2.13%; VIX 20.25 (Yahoo Finance; only the Dow quote has an exact time). New."
+   "S&P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%), Dow 48,973.79 (+1,057.37, +2.21%) (JBizNews). New."
+  ],
+  [
+   "4:00pm",
+   "AI",
+   "up",
+   "Closes: Nvidia +11.9%, AMD +11.6%, STX +11.2%, WDC +9.3%, SMH +8.3%, Micron +7.6% (Unusual Whales). New."
+  ],
+  [
+   "4:00pm",
+   "OIL",
+   "dn",
+   "WTI settled at $81.51, +4.05%, and Brent at $89.66, +4.04% (JBizNews). New."
   ],
   [
    "2:53pm",
    "AI",
    "dn",
-   "Lutnick also said a rule due \"within the next couple of weeks\" will require chip makers to add location verification (Roll Call). Fortune describes the coming rule as one on remote access. New."
-  ],
-  [
-   "1:17pm",
-   "OIL",
-   "dn",
-   "Brent $89.32, +3.64%, and WTI $81.43, +3.94%, after Iran reportedly hit at least 8 tankers in 24 hours (MLQ). New."
+   "Lutnick says a rule due within a couple of weeks will require location verification on chips (Roll Call). Fortune describes it as remote access limits for US data centers. Known."
   ],
   [
    "Midday",
    "FED",
    "dn",
-   "Goolsbee warns of \"overheating demand driven inflation\" from the AI data center buildout. Hammack wants \"a few more\" hikes in 2027 (Reuters). New."
+   "Goolsbee warns of overheating inflation from the AI data center buildout. Hammack wants \"a few more\" hikes in 2027 (Reuters). Known."
   ],
   [
-   "12:01pm",
-   "AI",
-   "up",
-   "Nvidia jumps as Lutnick defends chip controls at the Senate. Reuters describes relief after weeks of turmoil. Known."
-  ],
-  [
-   "11:23am",
-   "AI",
-   "dn",
-   "Lutnick: a rule extending remote access limits to US data centers \"should be coming out over the next couple of weeks.\" He says 127,000 H200 chips went to China under licenses (Fortune). Known."
-  ],
-  [
-   "10:38am",
-   "AI",
-   "up",
-   "Micron plans a $25B HBM packaging site in Marcy, New York, and will buy $200M of Wolfspeed stock. HBM output there starts in 2031 (StockAnalysis). Known."
-  ],
-  [
-   "10:02am",
+   "10:00am",
    "MACRO",
    "dn",
-   "Pending home sales fell 0.6% vs −0.1% expected, and the index is 62.7 (ROIC). Known."
+   "Pending home sales −0.6% vs −0.1% expected (ROIC). Known."
   ],
   [
    "8:30am",
    "MACRO",
    "dn",
-   "Import prices +0.8% vs −0.4% expected, +9.7% over a year. Capital goods prices rose 1.8%, the most since the series began in 1989 (StockAnalysis; Investing.com). Known."
-  ],
-  [
-   "8:30am",
-   "MACRO",
-   "dn",
-   "Philly Fed 2.3 vs 12.3 expected and 6.3 before. Housing starts 1.191M vs 1.255M, permits 1.191M vs 1.310M (Global Eye 24; Trading Economics). Known."
-  ],
-  [
-   "8:30am",
-   "MACRO",
-   "",
-   "Jobless claims 181K vs 195K expected and 193K before. Strong for growth, but it supports more Fed hikes (Global Eye 24). Known."
-  ],
-  [
-   "8:15am",
-   "MACRO",
-   "",
-   "The ECB raised its deposit rate 25bp to 2.75%, as expected (Unusual Whales). Its next meeting is Feb 4. Known."
+   "Import prices +0.8% vs −0.4% expected; Philly Fed 2.3 vs 12.3; claims 181K vs 195K; permits the lowest since April 2020. Known."
   ],
   [
    "Wed 8:18pm",
    "AI",
    "dn",
-   "A US official to ABC News: \"There is no change to our chip or semiconductor export policy.\" Missed in the 7:29am brief. Known."
+   "A US official to ABC News: \"There is no change to our chip or semiconductor export policy.\" Known."
   ]
  ],
- "planTitle": "INTO THE CLOSE AND MICRON",
+ "planTitle": "INTO FRIDAY: MICRON, BOJ, EXPIRATION",
  "means": [
-  "At <b>7,192</b> the S&P is pressing the <b>7,200</b> call wall, today's largest gamma strike. Options price <b>±0.16%</b> to the close, about <b>7,178 to 7,202</b>.",
-  "A close near here would be the S&P's best day since Nov 23, by our count, and would recover the whole loss since Dec 9 except about 70 points.",
-  "<b>Micron</b> sets up Friday: <b>±5.9%</b> is priced, and the stock is already up about 13.8% in two days.",
-  "The next chip risk is policy. Lutnick says a new rule is due within weeks, and reports differ on whether it covers remote access, location checks or both."
+  "The S&P closed 3 points under <b>7,200</b>, the heaviest nearby gamma strike. Friday's quarterly expiration can pin it there or release it.",
+  "Micron beat and still fell. When good news is sold after a <b>3.19%</b> day, the next session often starts with digestion; that is our reading, not a fact.",
+  "Options price <b>±0.84%</b> for Friday, about <b>7,137 to 7,257</b>. The top lines up with the Dec 9 close of <b>7,258</b>.",
+  "Watch the <b>10 year at 5%</b>, the BoJ overnight and Micron's 4:30pm call."
  ],
- "calTitle": "THE CLOSE AND FRIDAY · ET",
+ "calTitle": "TONIGHT AND FRIDAY · ET",
  "calendar": [
   [
-   "4:00pm",
-   "Close; the recap follows"
+   "4:30pm",
+   "Micron's earnings call"
   ],
   [
-   "After close",
-   "Micron: EPS about $38.28 to $38.50 on $61.8B to $62.3B expected; ±5.9% priced to Friday. Call at 4:30pm. Nike: EPS $0.36, ±6.2% priced"
+   "Tonight",
+   "Nike's results and call; Asia opens from 7:00pm"
   ],
   [
    "Fri overnight",
@@ -162,210 +144,220 @@
   ],
   [
    "Fri",
-   "Carnival and Darden before the open; UMich final at 10:00am; quarterly options expiration and S&P 500 rebalance at the close"
+   "Carnival and Darden before the open; UMich final at 10:00am (55.7 expected)"
+  ],
+  [
+   "Fri 4:00pm",
+   "Quarterly options expiration and S&P 500 rebalance; Anthropic joins the Nasdaq 100 before Monday's open"
+  ],
+  [
+   "Wed 8:30am",
+   "PCE inflation for November"
   ],
   [
    "Done today",
-   "Claims 181K; Philly Fed 2.3; starts and permits 1.191M; import prices +0.8%; pending home sales −0.6%. ECB 2.75%, BoE held 4.00%"
+   "Claims 181K; Philly Fed 2.3; import prices +0.8%; starts and permits 1.191M; pending home sales −0.6%. ECB 2.75%, BoE held 4.00%. Micron beat and guided higher"
   ]
  ],
- "impNote": "Base is Wednesday's S&P 500 close 6,974.08 (Yahoo Finance). Moves are Hyperliquid perps at 3:16pm; the Since column is from 12:00pm. Stock and ETF prices are Unusual Whales trades at about 3:13pm vs Wednesday's closes. Options levels, GEX, implied moves, skew and today's expiry positioning are intraday readings at about 3:13pm, measured from the S&P perp at 7,190. Index, VIX and 10 year quotes from Yahoo Finance sit on a page whose Dow quote is stamped 3:05pm; the others carry no exact time. Up and down counts are ours from the Unusual Whales screener. The VIX panel shows Tuesday's Cboe closes and settlements. The FDIC failed bank list was not read; news searches today found no failure since Nov 27.",
+ "impNote": "Base is today's S&P 500 close 7,196.60 (JBizNews). Moves are Hyperliquid perps at 4:22pm; the Since column is from the 9:30am open. Stock and ETF closes are Unusual Whales daily rows. After hours prices are Unusual Whales trades at about 4:18pm. Options levels, implied moves and skew are from about 4:13pm, after Micron's report, and may still change tonight. Up and down counts are ours from the Unusual Whales screener at about 4:13pm and can include after hours trades. The VIX panel now shows Wednesday's Cboe closes and settlements; Cboe has Wednesday's VIX at 23.77, not the 23.45 quoted earlier from Yahoo Finance. Closes for the Nasdaq 100, Russell 2000 and VIX, and Nike's results, were not found. The FDIC failed bank list was not read; news searches today found no failure since Nov 27.",
  "base": {
-  "label": "Wed close",
-  "ts": "2026-12-16T16:00:00-05:00",
-  "spx": 6974.08,
+  "label": "Thu close",
+  "ts": "2026-12-17T16:00:00-05:00",
+  "spx": 7196.6,
   "closes": {
-   "xyz:SP500": 6974.08,
-   "xyz:NVDA": 123.28,
-   "xyz:AMD": 454.45,
-   "xyz:MU": 801.79,
-   "xyz:SMH": 432.29,
-   "xyz:AVGO": 360.68,
-   "xyz:TSM": 333.4,
-   "xyz:LRCX": 184.87,
-   "xyz:SNDK": 92.01,
-   "xyz:WDC": 347.8,
-   "xyz:ASML": 1329.46,
-   "xyz:AMAT": 304.9,
-   "xyz:ORCL": 112.42,
-   "xyz:AAPL": 326.57,
-   "xyz:MSFT": 422.29,
-   "xyz:GOOGL": 266,
-   "xyz:AMZN": 250.29,
-   "xyz:META": 677.91,
-   "xyz:TSLA": 363.56
+   "xyz:SP500": 7196.6,
+   "xyz:NVDA": 137.97,
+   "xyz:AMD": 507.28,
+   "xyz:MU": 862.48,
+   "xyz:SMH": 468.1,
+   "xyz:AVGO": 389.05,
+   "xyz:TSM": 357.1,
+   "xyz:LRCX": 199.63,
+   "xyz:SNDK": 96.58,
+   "xyz:WDC": 380.09,
+   "xyz:ASML": 1395.44,
+   "xyz:AMAT": 326.57,
+   "xyz:ORCL": 120.08,
+   "xyz:AAPL": 328.71,
+   "xyz:MSFT": 439.51,
+   "xyz:GOOGL": 279.9,
+   "xyz:AMZN": 259.62,
+   "xyz:META": 703.84,
+   "xyz:TSLA": 376.02
   },
   "perp": {
-   "xyz:SP500": 6966.6,
-   "xyz:XYZ100": 26227.0,
-   "xyz:JP225": 58674.0,
-   "xyz:KR200": 799.04,
-   "xyz:NVDA": 123.19,
-   "xyz:AMD": 454.36,
-   "xyz:MU": 801.1,
-   "xyz:SNDK": 91.94,
-   "xyz:WDC": 347.56,
-   "xyz:STX": 567.02,
-   "xyz:AVGO": 359.54,
-   "xyz:TSM": 333.3,
-   "xyz:ASML": 1331.4,
-   "xyz:LRCX": 186.6,
-   "xyz:AMAT": 305.24,
-   "xyz:SMH": 432.05,
-   "xyz:SKHX": 908.16,
-   "xyz:SMSN": 133.83,
-   "xyz:KIOXIA": 57.199,
-   "xyz:ORCL": 112.41,
-   "xyz:AAPL": 326.43,
-   "xyz:MSFT": 421.77,
-   "xyz:GOOGL": 265.93,
-   "xyz:AMZN": 250.09,
-   "xyz:META": 677.71,
-   "xyz:TSLA": 363.49,
-   "xyz:GOLD": 3659.0,
-   "xyz:SILVER": 42.399,
-   "xyz:BRENTOIL": 85.007,
-   "xyz:CL": 78.431,
-   "xyz:COPPER": 5.3285,
-   "xyz:JPY": 162.13,
-   "xyz:EUR": 1.0674,
-   "BTC": 43812.0,
-   "ETH": 1353.6,
-   "SOL": 53.901,
-   "xyz:HOOD": 64.608,
-   "xyz:INTC": 53.557,
-   "xyz:PLTR": 182.8,
-   "xyz:COIN": 86.618,
-   "xyz:MSTR": 53.706,
-   "xyz:CRCL": 40.709,
-   "xyz:NFLX": 59.518,
-   "xyz:COST": 1013.5,
-   "xyz:LLY": 1326.7,
-   "xyz:RIVN": 11.645,
-   "xyz:BABA": 82.998,
-   "xyz:CRWV": 47.111,
-   "xyz:GME": 20.858,
-   "xyz:HIMS": 12.446,
-   "xyz:LITE": 630.01,
-   "xyz:BX": 108.25,
-   "xyz:MRVL": 159.15,
-   "xyz:RKLB": 53.821,
-   "xyz:ZM": 89.368,
-   "xyz:EBAY": 101.2,
-   "xyz:ARM": 170.87,
-   "xyz:DELL": 322.64,
-   "xyz:IBM": 267.63,
-   "xyz:NOW": 75.898,
-   "xyz:NBIS": 93.413,
-   "xyz:NOK": 7.6775,
-   "xyz:BE": 191.93,
-   "xyz:QCOM": 157.14,
-   "xyz:GEV": 766.28,
-   "xyz:IREN": 12.28,
-   "xyz:NET": 348.91,
-   "xyz:CRWD": 234.54,
-   "xyz:RDDT": 97.67,
-   "xyz:AAOI": 33.232,
-   "xyz:MRNA": 220.7,
-   "xyz:CVX": 192.69,
-   "xyz:UMC": 12.764,
-   "xyz:GLW": 105.19,
-   "xyz:TTWO": 201.6,
-   "xyz:PANW": 454.99,
-   "xyz:SMCI": 22.983
+   "xyz:SP500": 7199.0,
+   "xyz:XYZ100": 27399.0,
+   "xyz:JP225": 61059.0,
+   "xyz:KR200": 825.82,
+   "xyz:NVDA": 137.96,
+   "xyz:AMD": 507.34,
+   "xyz:MU": 861.93,
+   "xyz:SNDK": 96.478,
+   "xyz:WDC": 380.55,
+   "xyz:STX": 631.48,
+   "xyz:AVGO": 388.73,
+   "xyz:TSM": 357.21,
+   "xyz:ASML": 1395.6,
+   "xyz:LRCX": 199.26,
+   "xyz:AMAT": 327.07,
+   "xyz:SMH": 468.24,
+   "xyz:SKHX": 967.59,
+   "xyz:SMSN": 140.23,
+   "xyz:KIOXIA": 63.795,
+   "xyz:ORCL": 120.04,
+   "xyz:AAPL": 328.56,
+   "xyz:MSFT": 439.27,
+   "xyz:GOOGL": 279.96,
+   "xyz:AMZN": 259.53,
+   "xyz:META": 703.91,
+   "xyz:TSLA": 375.81,
+   "xyz:GOLD": 3706.4,
+   "xyz:SILVER": 43.592,
+   "xyz:BRENTOIL": 87.411,
+   "xyz:CL": 80.583,
+   "xyz:COPPER": 5.4942,
+   "xyz:JPY": 161.45,
+   "xyz:EUR": 1.0736,
+   "BTC": 46083.0,
+   "ETH": 1489.5,
+   "SOL": 58.061,
+   "xyz:HOOD": 72.441,
+   "xyz:INTC": 58.602,
+   "xyz:PLTR": 194.62,
+   "xyz:COIN": 92.938,
+   "xyz:MSTR": 58.752,
+   "xyz:CRCL": 44.879,
+   "xyz:NFLX": 60.513,
+   "xyz:COST": 1018.9,
+   "xyz:LLY": 1326.2,
+   "xyz:RIVN": 11.798,
+   "xyz:BABA": 83.726,
+   "xyz:CRWV": 51.59,
+   "xyz:GME": 21.238,
+   "xyz:HIMS": 13.028,
+   "xyz:DKNG": 16.987,
+   "xyz:LITE": 698.63,
+   "xyz:BX": 111.71,
+   "xyz:MRVL": 176.72,
+   "xyz:RKLB": 56.744,
+   "xyz:ZM": 88.492,
+   "xyz:EBAY": 99.58,
+   "xyz:ARM": 192.6,
+   "xyz:DELL": 349.1,
+   "xyz:IBM": 270.8,
+   "xyz:NOW": 79.17,
+   "xyz:NBIS": 102.39,
+   "xyz:NOK": 8.1417,
+   "xyz:BE": 212.52,
+   "xyz:QCOM": 167.81,
+   "xyz:GEV": 800.17,
+   "xyz:IREN": 13.212,
+   "xyz:NET": 366.31,
+   "xyz:CRWD": 241.43,
+   "xyz:RDDT": 100.59,
+   "xyz:AAOI": 37.24,
+   "xyz:MRNA": 242.01,
+   "xyz:CVX": 196.53,
+   "xyz:GLW": 111.97,
+   "xyz:TTWO": 205.45,
+   "xyz:PANW": 465.82,
+   "xyz:SMCI": 25.328,
+   "xyz:SNOW": 285.31
   },
-  "closesSrc": "S&P 500 6,974.08 (+80.62, +1.17%), Dow 47,916.42 (+202.91, +0.43%), Nasdaq 23,448.50 (+342.07, +1.48%), Russell 2000 2,606.93 (+21.37, +0.83%) from Yahoo Finance after the close, matched by Kiplinger for the first three. Stock and ETF closes from Unusual Whales daily rows for Dec 16. Nasdaq 100 close not found.",
-  "prevChg": -1.3
+  "closesSrc": "S&P 500 7,196.60 (+222.52, +3.19%), Dow 48,973.79 (+1,057.37, +2.21%), Nasdaq 24,420.18 (+971.68, +4.14%) from JBizNews closing table, published 4:13pm. Stock and ETF closes from Unusual Whales daily rows for Dec 17. Nasdaq 100 close not found.",
+  "prevChg": 1.17
  },
  "anchor": {
-  "label": "Since 12pm",
-  "ts": "2026-12-17T12:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-17T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7164.3,
-   "xyz:XYZ100": 27236.0,
-   "xyz:JP225": 60620.0,
-   "xyz:KR200": 814.58,
-   "xyz:NVDA": 136.26,
-   "xyz:AMD": 494.51,
-   "xyz:MU": 839.25,
-   "xyz:SNDK": 97.462,
-   "xyz:WDC": 376.43,
-   "xyz:STX": 619.16,
-   "xyz:AVGO": 380.05,
-   "xyz:TSM": 353.4,
-   "xyz:ASML": 1397.0,
-   "xyz:LRCX": 198.0,
-   "xyz:AMAT": 324.28,
-   "xyz:SMH": 462.42,
-   "xyz:SKHX": 947.25,
-   "xyz:SMSN": 137.92,
-   "xyz:KIOXIA": 62.644,
-   "xyz:ORCL": 119.32,
-   "xyz:AAPL": 328.86,
-   "xyz:MSFT": 440.91,
-   "xyz:GOOGL": 278.03,
-   "xyz:AMZN": 258.55,
-   "xyz:META": 705.85,
-   "xyz:TSLA": 377.55,
-   "xyz:GOLD": 3681.2,
-   "xyz:SILVER": 43.087,
-   "xyz:BRENTOIL": 87.397,
-   "xyz:CL": 80.971,
-   "xyz:COPPER": 5.4725,
-   "xyz:JPY": 161.56,
-   "xyz:EUR": 1.0718,
-   "BTC": 45753.0,
-   "ETH": 1480.3,
-   "SOL": 57.597,
-   "xyz:HOOD": 70.718,
-   "xyz:INTC": 57.79,
-   "xyz:PLTR": 191.21,
-   "xyz:COIN": 92.382,
-   "xyz:MSTR": 58.296,
-   "xyz:CRCL": 44.394,
-   "xyz:NFLX": 59.829,
-   "xyz:COST": 1015.1,
-   "xyz:LLY": 1320.8,
-   "xyz:RIVN": 11.87,
-   "xyz:BABA": 83.864,
-   "xyz:CRWV": 51.751,
-   "xyz:GME": 21.321,
-   "xyz:HIMS": 12.86,
-   "xyz:DKNG": 16.204,
-   "xyz:LITE": 683.63,
-   "xyz:BX": 111.75,
-   "xyz:MRVL": 173.14,
-   "xyz:RKLB": 56.051,
-   "xyz:ZM": 88.182,
-   "xyz:EBAY": 99.885,
-   "xyz:ARM": 190.83,
-   "xyz:DELL": 349.08,
-   "xyz:IBM": 269.38,
-   "xyz:NOW": 77.87,
-   "xyz:NBIS": 103.07,
-   "xyz:NOK": 8.0596,
-   "xyz:BE": 214.92,
-   "xyz:QCOM": 166.05,
-   "xyz:GEV": 810.57,
-   "xyz:IREN": 13.73,
-   "xyz:NET": 360.64,
-   "xyz:CRWD": 241.46,
-   "xyz:RDDT": 101.32,
-   "xyz:AAOI": 36.549,
-   "xyz:MRNA": 274.52,
-   "xyz:CVX": 196.57,
-   "xyz:UMC": 13.566,
-   "xyz:GLW": 111.58,
-   "xyz:TTWO": 203.92,
-   "xyz:ICE": 173.52,
-   "xyz:PANW": 459.91,
-   "xyz:SMCI": 24.695,
-   "xyz:RBLX": 71.579
+   "xyz:SP500": 7057.2,
+   "xyz:XYZ100": 26729.0,
+   "xyz:JP225": 59859.0,
+   "xyz:KR200": 797.03,
+   "xyz:NVDA": 130.54,
+   "xyz:AMD": 473.22,
+   "xyz:MU": 816.96,
+   "xyz:SNDK": 96.138,
+   "xyz:WDC": 366.75,
+   "xyz:STX": 608.84,
+   "xyz:AVGO": 369.69,
+   "xyz:TSM": 344.75,
+   "xyz:ASML": 1381.1,
+   "xyz:LRCX": 196.09,
+   "xyz:AMAT": 320.63,
+   "xyz:SMH": 449.38,
+   "xyz:SKHX": 923.0,
+   "xyz:SMSN": 133.79,
+   "xyz:KIOXIA": 61.046,
+   "xyz:ORCL": 116.88,
+   "xyz:AAPL": 326.13,
+   "xyz:MSFT": 431.27,
+   "xyz:GOOGL": 271.31,
+   "xyz:AMZN": 254.82,
+   "xyz:META": 691.83,
+   "xyz:TSLA": 373.1,
+   "xyz:GOLD": 3666.5,
+   "xyz:SILVER": 43.214,
+   "xyz:BRENTOIL": 86.931,
+   "xyz:CL": 80.494,
+   "xyz:COPPER": 5.4246,
+   "xyz:JPY": 161.33,
+   "xyz:EUR": 1.0702,
+   "BTC": 45237.0,
+   "ETH": 1440.0,
+   "SOL": 56.673,
+   "xyz:HOOD": 67.642,
+   "xyz:INTC": 55.05,
+   "xyz:PLTR": 187.0,
+   "xyz:COIN": 89.634,
+   "xyz:MSTR": 56.64,
+   "xyz:CRCL": 42.407,
+   "xyz:NFLX": 59.968,
+   "xyz:COST": 1009.0,
+   "xyz:LLY": 1321.7,
+   "xyz:RIVN": 11.797,
+   "xyz:BABA": 83.902,
+   "xyz:CRWV": 49.957,
+   "xyz:GME": 20.903,
+   "xyz:HIMS": 12.689,
+   "xyz:DKNG": 15.784,
+   "xyz:LITE": 654.78,
+   "xyz:BX": 109.46,
+   "xyz:MRVL": 165.02,
+   "xyz:RKLB": 55.021,
+   "xyz:ZM": 89.988,
+   "xyz:EBAY": 99.931,
+   "xyz:ARM": 182.41,
+   "xyz:DELL": 337.1,
+   "xyz:IBM": 269.88,
+   "xyz:NOW": 76.912,
+   "xyz:NBIS": 99.495,
+   "xyz:NOK": 7.902,
+   "xyz:BE": 203.61,
+   "xyz:QCOM": 162.0,
+   "xyz:GEV": 795.56,
+   "xyz:IREN": 13.324,
+   "xyz:NET": 358.51,
+   "xyz:CRWD": 239.06,
+   "xyz:RDDT": 98.995,
+   "xyz:AAOI": 35.046,
+   "xyz:MRNA": 262.42,
+   "xyz:CVX": 194.87,
+   "xyz:UMC": 13.403,
+   "xyz:GLW": 110.9,
+   "xyz:TTWO": 200.2,
+   "xyz:ICE": 173.5,
+   "xyz:PANW": 461.98,
+   "xyz:SMCI": 23.918,
+   "xyz:RBLX": 69.908,
+   "xyz:SNOW": 284.96
   }
  },
  "ladder": {
-  "bull": 7200,
-  "floor": 7133,
+  "bull": 7257,
+  "floor": 7137,
   "marks": [
    [
     7066.17,
@@ -373,134 +365,134 @@
     1
    ],
    [
-    7133,
-    "Fri implied low 7,133",
+    7137,
+    "Fri implied low 7,137",
     0
    ],
    [
-    7170,
-    "Put wall 7,170",
+    7165,
+    "OI put wall 7,165",
     1
    ],
    [
-    7200,
-    "Call wall 7,200",
+    7196.6,
+    "Thu close 7,197",
     0
    ],
    [
-    7247,
-    "Fri implied high 7,247",
+    7257,
+    "Fri implied high 7,257",
     1
    ],
    [
-    7258.07,
-    "Dec 9 close 7,258",
+    7320,
+    "Dec max pain 7,320",
     0
    ]
   ],
-  "bullText": "Over the 7,200 call wall, the next marks are 7,247, the top of the range priced through Friday, and 7,258, the Dec 9 close before last week's drop.",
-  "rangeText": "From 7,190 at 3:13pm, options price ±0.16% to the close, about 7,178 to 7,202, and ±0.79% through Friday, about 7,133 to 7,247 (Unusual Whales).",
-  "riskText": "Under 7,133 the market has rejected today's rally after Micron. Then 7,066, last Friday's close, and 6,974.08, Wednesday's."
+  "bullText": "Over 7,257, the top of Friday's range and the Dec 9 close, the S&P has recovered all of last week's drop. Max pain at 7,320 comes next.",
+  "rangeText": "Options price ±0.84% for Friday, about 7,137 to 7,257 from the 7,196.60 close (Unusual Whales, about 4:13pm).",
+  "riskText": "Under 7,137 the market is giving back today's rally. Then 7,066, last Friday's close, 7,000 and Wednesday's 6,974.08."
  },
  "chart": {
-  "title": "PATH · SINCE WED 4PM CLOSE",
-  "start": "2026-12-16T16:00:00-05:00",
-  "startLabel": "Wed 4pm",
+  "title": "PATH · SINCE THU 4PM CLOSE",
+  "start": "2026-12-17T16:00:00-05:00",
+  "startLabel": "Thu 4pm",
   "marker": [
-   "2026-12-17T09:00:00-05:00",
-   "9:00am: Lutnick testifies"
+   "2026-12-17T16:01:00-05:00",
+   "4:01pm: Micron reports"
   ]
  },
  "opt": {
-  "asof": "Thu about 3:13pm intraday (Unusual Whales)",
-  "base": 7190,
+  "asof": "Thu about 4:13pm, after the close (Unusual Whales)",
+  "base": 7196.6,
   "em": [
    [
-    "Into the close",
-    0.163,
-    "Dec 17 expiry",
-    "SPXW",
-    "2026-12-17"
-   ],
-   [
-    "December monthly, Friday open",
-    0.527,
+    "Friday Dec 18, monthly at the open",
+    0.592,
     "Dec 18 expiry",
     "SPX",
     "2026-12-18"
    ],
    [
-    "Friday Dec 18 weekly, after Micron",
-    0.793,
+    "Friday Dec 18 weekly, BoJ and expiration",
+    0.835,
     "Dec 18 expiry",
     "SPXW",
     "2026-12-18"
    ],
    [
+    "Monday Dec 21",
+    1.15,
+    "Dec 21 expiry",
+    "SPXW",
+    "2026-12-21"
+   ],
+   [
     "Through Christmas Eve",
-    1.579,
+    1.643,
     "Dec 24 expiry",
     "SPXW",
     "2026-12-24"
    ]
   ],
   "vix": {
+   "asof": "All Wednesday Dec 16: VIX9D, VIX and VIX3M closes (Cboe history) and futures settlements (SquawkFlow). VIX was 20.25 at about 3:06pm today (Yahoo Finance); today's closes were not out yet",
+   "asofTs": "2026-12-16T16:15:00-05:00",
    "idx": [
     [
      "9D",
      9,
-     26.04
+     23.25
     ],
     [
      "VIX",
      30,
-     25.4
+     23.77
     ],
     [
      "3M",
      91,
-     25.83
+     24.51
     ]
    ],
    "fut": [
     [
      "Jan",
-     35,
-     23.75
+     34,
+     22.82
     ],
     [
      "Feb",
-     63,
-     23.54
+     62,
+     22.9
     ],
     [
      "Mar",
-     91,
-     23.45
+     90,
+     22.97
     ],
     [
      "Apr",
-     126,
-     23.55
+     125,
+     23.2
     ],
     [
      "May",
-     153,
-     23.4
+     152,
+     23.12
     ],
     [
      "Jun",
-     182,
-     23.37
+     181,
+     23.12
     ],
     [
      "Jul",
-     217,
-     23.55
+     216,
+     23.36
     ]
-   ],
-   "asof": "All Tuesday Dec 15: VIX9D, VIX and VIX3M closes (Cboe history) and futures settlements (SquawkFlow). VIX closed at 23.45 on Wednesday (Yahoo Finance); Wednesday's 9 day and 3 month closes were not found",
-   "asofTs": "2026-12-15T16:15:00-05:00"
+   ]
   },
   "levels": [
    [
@@ -515,17 +507,17 @@
    ],
    [
     "OI gamma flip",
-    7197.12,
+    7197.18,
     "b"
    ],
    [
     "Vol gamma flip",
-    7191.92,
+    7190.66,
     "b"
    ],
    [
-    "Put wall",
-    7170,
+    "Vol put wall",
+    7175,
     "r"
    ],
    [
@@ -537,155 +529,136 @@
   "gex": [
    [
     7000,
-    83909,
-    -93174
+    89413,
+    -98908
    ],
    [
     7050,
-    7982,
-    -10804
+    8542,
+    -11605
    ],
    [
     7100,
-    16052,
-    -21640
+    16447,
+    -22364
    ],
    [
     7150,
-    24073,
-    -26709
+    23797,
+    -26136
    ],
    [
     7175,
-    7204,
-    -8295
+    7120,
+    -7892
    ],
    [
     7200,
-    36971,
-    -38857
+    33702,
+    -35776
    ],
    [
     7250,
-    26269,
-    -30431
+    24104,
+    -28797
    ],
    [
     7300,
-    14370,
-    -20822
+    13524,
+    -19795
    ],
    [
     7350,
-    7554,
-    -9608
+    7281,
+    -9309
    ],
    [
     7400,
-    13378,
-    -10495
+    13218,
+    -10400
    ]
   ],
   "emSpy": [
    [
-    "Into the close",
-    0.219,
-    "Dec 17 expiry"
-   ],
-   [
     "Friday Dec 18",
-    0.808,
+    0.829,
     "Dec 18 expiry"
    ],
    [
+    "Monday Dec 21",
+    1.115,
+    "Dec 21 expiry"
+   ],
+   [
     "Thursday Dec 24",
-    1.573,
+    1.591,
     "Dec 24 expiry"
    ]
   ],
-  "spyBase": 718.31,
-  "emSrc": "Unusual Whales implied moves, intraday Thu about 3:13pm, measured from the S&P perp at 7,190 (Hyperliquid) and SPY 718.31.",
-  "asofTs": "2026-12-17T15:13:00-05:00",
+  "spyBase": 719.09,
+  "emSrc": "Unusual Whales implied moves at about 4:13pm, measured from the S&P 500 close of 7,196.60 and SPY 719.09.",
+  "asofTs": "2026-12-17T16:13:00-05:00",
   "skew": {
-   "asof": "Thu chains, last trade about 3:13pm (Unusual Whales)",
-   "asofTs": "2026-12-17T15:13:00-05:00",
+   "asof": "Thu chains, last trade about 4:13pm (Unusual Whales)",
+   "asofTs": "2026-12-17T16:13:00-05:00",
    "rows": [
     [
      "Dec 18 weekly",
-     24.2,
-     21.9,
-     20.2
+     27.6,
+     23.6,
+     21.3
     ],
     [
      "Dec 18 monthly",
-     19.8,
-     17.0,
-     17.2
+     23.8,
+     19.6,
+     18.7
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 18 weekly ATM",
-    21.9,
-    23.0
+    23.6,
+    21.9
    ],
    [
     "Dec 18 monthly ATM",
-    17.0,
-    18.0
+    19.6,
+    17.0
    ]
-  ],
-  "zero": {
-   "asof": "Thu about 3:13pm intraday (Unusual Whales)",
-   "expiry": "Dec 17 SPXW",
-   "note": "Largest strikes within 2% of spot. 7,200 is the heaviest with both sides counted, then 7,170 and 7,165. Call gamma leads at every one.",
-   "rows": [
-    [
-     7150,
-     1320,
-     -210
-    ],
-    [
-     7165,
-     4751,
-     -64
-    ],
-    [
-     7170,
-     5809,
-     -196
-    ],
-    [
-     7175,
-     1174,
-     -152
-    ],
-    [
-     7180,
-     1314,
-     -292
-    ],
-    [
-     7185,
-     2355,
-     -176
-    ],
-    [
-     7190,
-     1909,
-     -274
-    ],
-    [
-     7200,
-     4599,
-     -2165
-    ]
-   ]
-  }
+  ]
  },
- "recapLabel": "Wed recap",
+ "recapLabel": "Thu recap",
  "sources": [
+  [
+   "Closing indexes, yield and oil settlements (JBizNews)",
+   "https://jbiznews.com/dow-jumps-1057-points-as-nasdaq-surges-on-chip-rally/"
+  ],
+  [
+   "Micron fiscal Q1 2027 release (SEC)",
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+  ],
+  [
+   "Micron guidance vs estimates (IUX24)",
+   "https://www.iux24.com/news/micron-forecasts-strong-second-quarter-revenue-on-high-demand-for-ai-memory-chips-20261217/"
+  ],
+  [
+   "Micron revenue guide vs LSEG (PiQ)",
+   "https://piqmarkets.com/story/micron-forecasts-second-quarter-revenue-of-68b-above-lseg-estimate"
+  ],
+  [
+   "Micron results vs consensus (24/7 Wall St)",
+   "https://247wallst.com/investing/2026/12/17/live-microns-q1-2027-earnings-tonight-could-determine-whether-the-ai-stock-rally-has-legs/"
+  ],
+  [
+   "Midday gold, 2 and 30 year yields (Benzinga)",
+   "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+  ],
+  [
+   "VIX and S&P 500 daily history (Cboe)",
+   "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
+  ],
   [
    "Lutnick's hearing and a location verification rule (Roll Call)",
    "https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling"
@@ -1033,61 +1006,61 @@
  ],
  "top3": [
   [
-   "The surge holds into the close",
-   "The S&P is about 3.1% higher, SPY is within 0.1% of its high and 401 of 502 members are up. MLQ says it is on pace for the second largest gain of the year."
+   "Second best day of the year",
+   "The S&P gained 3.19% to 7,196.60, led by Nvidia's 11.9%. It was 3.5 times the move options had priced, with all 11 sectors higher."
   ],
   [
-   "Micron decides Friday's tone",
-   "It is +5.5% today with ±5.9% priced. Consensus is EPS of about $38.28 to $38.50 on $61.8B to $62.3B of revenue, above the midpoint of guidance."
+   "Micron beats, then sells off",
+   "It guides to $68B vs $67.64B and an 87% margin, but fell about 4% by 4:18pm and pulled memory stocks with it. No source read explains the drop."
   ],
   [
-   "More chip rules are coming",
-   "Lutnick says a rule is due within a couple of weeks. Roll Call says it requires location verification on chips; Fortune says it extends remote access limits to US data centers."
+   "The 10 year is at 4.993%",
+   "Hot import prices, 181K claims and oil at $89.66 keep rate risk high. The BoJ decides overnight."
   ]
  ],
  "risks": [
   [
-   "After close",
-   "Micron, up about 13.8% in two days. Soft guidance or margins would hit a market that has priced in good news."
+   "Tonight",
+   "Micron's 4:30pm call. Weak comments on prices or margins would extend the drop across memory stocks."
+  ],
+  [
+   "Fri overnight",
+   "BoJ: a hike is expected, so guidance on the next one is the risk for yields and the yen."
   ],
   [
    "Any time",
-   "The 10 year at 4.975%. A move over 5% would test a rally that has ignored yields all day."
+   "The 10 year over 5%, after about a 10bp rise today."
   ],
   [
    "Fri",
-   "BoJ decision overnight, then quarterly expiration and the S&P 500 rebalance. Expect heavy volume and possible pinning near 7,200."
+   "Quarterly expiration and the S&P 500 rebalance, with heavy gamma at 7,200 and 7,000."
   ],
   [
    "Next weeks",
-   "New chip rules from Commerce, with reports differing on their scope."
-  ],
-  [
-   "Any time",
-   "Iran's attacks on tankers, with Brent near $89."
+   "A new chip rule from Commerce, and more attacks on Gulf shipping."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P closes over 7,200 and Micron guides above consensus.",
-   "confirm": "Micron over 850 after hours, Nvidia holding over 138, VIX under 20.",
-   "risk": "The 7,200 call wall can cap the index into Friday's expiration.",
-   "inval": "A drop under 7,170."
+   "cond": "Micron recovers after its call and the S&P clears 7,200, then closes over 7,257.",
+   "confirm": "Micron back over 862, Nvidia over 138.46, today's high, and the 10 year under 4.95%.",
+   "risk": "A 3% day leaves little fuel, and 7,200 can pin the index until expiration.",
+   "inval": "A move under 7,165."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P closes between 7,170 and 7,200 and Micron's move stays inside ±5.9%.",
-   "confirm": "Rotation instead of selling: small caps and equal weight hold their gains.",
-   "risk": "The BoJ and quarterly expiration can still move Friday's open.",
-   "inval": "A close outside 7,170 to 7,200."
+   "cond": "The S&P digests the rally between 7,137 and 7,257.",
+   "confirm": "Micron's loss stays near 4% and other chips hold most of today's gains.",
+   "risk": "Expiration and the rebalance can distort the last hour.",
+   "inval": "A close outside 7,137 to 7,257."
   },
   {
    "n": "Bearish",
-   "cond": "A late slide takes the S&P under 7,170, or Micron falls more than 6% tonight.",
-   "confirm": "The 10 year over 5%, Nvidia back under 135, Brent over $90.",
-   "risk": "Breadth has held all day, so selling needs a trigger.",
-   "inval": "A close over 7,200."
+   "cond": "Memory leads chips lower and the S&P closes under 7,137.",
+   "confirm": "The 10 year over 5%, Micron under 812, its low tonight, or a hawkish BoJ.",
+   "risk": "Breadth was strong, so dips may find buyers.",
+   "inval": "A move over 7,200."
   }
  ],
  "events7": [
@@ -1109,7 +1082,7 @@
    "EARN",
    "EPS $1.37 and $5.01 (Investing.com)",
    "",
-   "Cintas adjusted $1.41 ($1.36 with deal costs), guidance raised; FactSet +6.0% premarket, figures not read"
+   "Cintas adjusted $1.41 ($1.36 with deal costs), guidance raised; FactSet figures not read"
   ],
   [
    "2026-12-17",
@@ -1167,9 +1140,9 @@
    "Micron Q1 FY2027 earnings",
    3,
    "EARN",
-   "EPS about $38.28 to $38.50, revenue $61.8B to $62.3B; guidance $61.5B ±$1.5B; ±5.9% priced to Friday (Unusual Whales, 3:13pm)",
+   "EPS $38.32, revenue $61.99B (24/7 Wall St)",
    "",
-   ""
+   "EPS $39.93, revenue $63.61B; guides to $68B ±$1.5B; stock −4.4% at 4:18pm"
   ],
   [
    "2026-12-17",
@@ -1179,7 +1152,7 @@
    "EARN",
    "EPS $0.36; ±6.2% priced (Unusual Whales, 3:13pm)",
    "",
-   ""
+   "Reported after the close; figures not found. Stock −2.5% at 4:18pm"
   ],
   [
    "2026-12-18",
@@ -1303,8 +1276,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Thu 3:13pm intraday (Unusual Whales); Fed odds: CME FedWatch via Reuters early today, before the 8:30am data",
-  "asofTs": "2026-12-17T15:13:00-05:00",
+  "asof": "Options: Thu 4:13pm, after the close (Unusual Whales); Fed odds: CME FedWatch via Reuters early today, before the 8:30am data",
+  "asofTs": "2026-12-17T16:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1328,7 +1301,7 @@
    ],
    [
     "Treasuries",
-    "10 year 4.975%, +8bp, this afternoon (Yahoo Finance). It was about 4.979% at 12:04pm (The Private Banker).",
+    "10 year 4.993% at 4:03pm, about +10bp (JBizNews). At 1:10pm the 2 year was 4.80% and the 30 year 5.37% (Benzinga).",
     "conf"
    ],
    [
@@ -1422,58 +1395,58 @@
   "earn": [
    [
     "MU",
-    "Thu Dec 17 after the close",
+    "Reported Thu after the close",
     5.9,
-    "EPS about $38.28 to $38.50 on $61.8B to $62.3B expected. ±5.9% to the Dec 18 expiry at 3:13pm. 845.81, +5.5% (Unusual Whales)."
+    "EPS $39.93 vs $38.32, revenue $63.61B vs $61.99B. Guides to $68B vs $67.64B (LSEG). 824.88 at 4:18pm, −4.4% vs ±5.9% priced (SEC; PiQ; Unusual Whales)."
    ],
    [
     "NKE",
-    "Thu Dec 17 after the close",
+    "Reported Thu after the close",
     6.2,
-    "EPS $0.36 expected. ±6.2% at 3:13pm, up from ±5.9% at 1:13pm (Unusual Whales). 33.73, +0.4%."
+    "Results not found by this update. 33.20 at 4:18pm, −2.5% vs ±6.2% priced (Unusual Whales)."
    ],
    [
     "ACN",
     "Reported Thu before the open",
     7.5,
-    "EPS $4.06 vs $3.95. 216.14 at 3:13pm, −2.2%, after 235.22 premarket (Unusual Whales)."
+    "EPS $4.06 vs $3.95. Opened at 227.01 and closed at 214.29, −3.0% (Unusual Whales)."
    ],
    [
     "LEN",
     "Reported Wed after the close",
     5.0,
-    "Adjusted EPS $0.79 vs $1.43. 66.58 at 3:13pm, −4.8%, the S&P 500's largest loser by our count (Unusual Whales)."
+    "Adjusted EPS $0.79 vs $1.43. Closed at 66.09, −5.5% vs ±5.0% priced (Unusual Whales)."
    ]
   ],
   "other": [
    [
     "Next moves",
-    "Into the close ±0.16%, about 7,178 to 7,202; Dec 18 weekly ±0.79%, about 7,133 to 7,247; Dec 24 ±1.58% (Unusual Whales, 3:13pm).",
+    "SPXW ±0.84% for Friday, about 7,137 to 7,257; Dec 21 ±1.15%; Dec 24 ±1.64% (Unusual Whales, 4:13pm).",
     "exp"
    ],
    [
-    "Today vs priced",
-    "Options priced ±0.92% for today. The S&P perp is +3.1%, more than three times that.",
+    "Thursday vs priced",
+    "Options priced ±0.92%, 6,910 to 7,038. The S&P rose 3.19% to 7,196.60, 158 points above the top of that range.",
     "conf"
    ],
    [
     "Gamma",
-    "Put wall 7,170; vol flip 7,192, OI flip 7,197; call wall and magnet 7,200; OI magnet 7,000; Dec max pain 7,320 (Unusual Whales, 3:13pm).",
+    "Vol: put wall 7,175, flip 7,191, call wall and magnet 7,200. OI: put wall 7,165, flip 7,197, magnet 7,000; Dec max pain 7,320 (Unusual Whales, 4:13pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 18 weekly 25 delta puts 24.2% vs calls 20.2%, ATM 21.9%, down from 23.0% at 1:13pm (Unusual Whales chains).",
+    "Dec 18 monthly 25 delta puts 23.8% vs calls 18.7%, ATM 19.6%, up from 17.0% at 3:13pm after Micron fell (Unusual Whales chains).",
     "conf"
    ],
    [
     "VIX",
-    "20.25, −14.8%, this afternoon (Yahoo Finance), from 20.82 at about midday. Yahoo measures the move from 23.77.",
+    "20.25 at about 3:06pm (Yahoo Finance), from a 23.77 close on Wednesday (Cboe). Today's close was not out yet.",
     "conf"
    ],
    [
     "Oil",
-    "Brent $89.32, +3.64%, and WTI $81.43, +3.94%, at 1:17pm (MLQ). The Brent perp is 87.43 (Hyperliquid), a later contract.",
+    "Settled: WTI $81.51, +4.05%; Brent $89.66, +4.04% (JBizNews).",
     "conf"
    ],
    [
@@ -1510,114 +1483,98 @@
  },
  "qa": [
   [
-   "Why is the market still rising?",
-   "Yahoo Finance cites Lutnick's testimony, Micron's report tonight and Anthropic's talks to buy Nvidia chips. No new trigger was found for the push after 3:00pm.",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D17%2Ddow%2Dsp%2D500%2Dnasdaq%2Dlutnick%2Dhearing%2Dmicron%2Dearnings%2Don%2Ddeck%2D091548221.html"
-  ],
-  [
-   "How big is today's move?",
-   "The S&P is up about 3.1%. MLQ says it is on pace for the second largest gain of the year, and it is still about 8% below its record close.",
-   "https://mlq.ai/news/dow%2Djumps%2D940%2Dpoints%2Das%2Dnvidia%2Dsurges%2D11%2Dand%2Dsp%2D500%2Dgains%2D29/"
-  ],
-  [
-   "Why is Nvidia up 12%?",
-   "Reuters ties it to Lutnick's defense of chip controls, after a 5% premarket gain on Anthropic's $17B chip talks.",
+   "Why did stocks surge today?",
+   "Reuters describes a second day of chip gains and relief in Nvidia as Lutnick defended chip controls. One strategist it quotes calls the run more technical than news driven.",
    "https://whtc.com/2026/12/17/nvidia%2Dshares%2Djump%2Das%2Dlutnick%2Ddefends%2Dchina%2Dchip%2Dcontrols/"
   ],
   [
-   "What new chip rule is coming?",
-   "Reports differ. Roll Call says it makes chip makers add location verification; Fortune says it extends remote access limits to US data centers. Lutnick says it is due within a couple of weeks.",
-   "https://rollcall.com/2026/12/17/senators%2Ddrill%2Din%2Don%2Dlutnick%2Dover%2Dnvidia%2Dchip%2Dsmuggling"
+   "What did Micron report?",
+   "Adjusted EPS of $39.93 vs $38.32 and revenue of $63.61B vs $61.99B. It guides to $68B ±$1.5B, EPS of $43.50 ±$1.00 and a gross margin near 87%.",
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991%2Dpressrelease.htm"
   ],
   [
-   "What did Goolsbee say?",
-   "That inflation may be shifting to demand driven overheating from the AI data center buildout. He said the Fed should not commit to hikes, holds or cuts in advance.",
+   "Was the guidance good?",
+   "Yes, against estimates: $68B vs $67.64B (LSEG), EPS $43.50 vs $42.22 and margin 87% vs 86.65%. The margin is flat with this quarter.",
+   "https://www.iux24.com/news/micron%2Dforecasts%2Dstrong%2Dsecond%2Dquarter%2Drevenue%2Don%2Dhigh%2Ddemand%2Dfor%2Dai%2Dmemory%2Dchips%2D20261217/"
+  ],
+  [
+   "Then why is Micron down?",
+   "Not established by a source read here. It had gained 16% in two days and jumped from 841 to 862 in the last 5 minutes before the report.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "How rare is a 3.19% day?",
+   "It is the S&P's second best of 2026, after +4.73% on Nov 23, by our count from Cboe history. The index is up 5.1% for the year.",
+   "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
+  ],
+  [
+   "Was our call right?",
+   "The daily forecast of up was right. The recap's base case of 6,910 to 7,038 was wrong; the S&P finished far above it.",
+   "https://jbiznews.com/dow%2Djumps%2D1057%2Dpoints%2Das%2Dnasdaq%2Dsurges%2Don%2Dchip%2Drally/"
+  ],
+  [
+   "Why did yields rise about 10bp?",
+   "Not established as a single cause. Import prices beat by a wide margin, claims fell to 181K, and Goolsbee and Hammack both stressed inflation.",
    "https://www.aol.com/articles/feds%2Dhammack%2Dsays%2Dfew%2Dmore%2D124301000.html"
   ],
   [
-   "Why are yields near 5%?",
-   "Not established by a source read here. The Private Banker notes that rates and energy rose together, and the 10 year was about 4.979% at 12:04pm.",
-   "https://leprivatebanker.com/2026/12/17/sp%2D500%2Dsurges%2D2%2D8%2Dand%2Dnasdaq%2Djumps%2D3%2D6%2Dby%2Dmidday%2Das%2Dnvidia%2Dclimbs%2Dabout%2D10%2Deven%2Dwith%2Dthe%2D10%2Dyear%2Dyield%2Dnear%2D4%2D98/"
-  ],
-  [
-   "What happened to oil?",
-   "Brent was $89.32, +3.64%, at 1:17pm. Iran reportedly hit at least eight tankers in 24 hours.",
+   "What moved oil?",
+   "WTI settled 4.05% higher and Brent 4.04%. MLQ cites reports that Iran hit at least eight tankers in 24 hours.",
    "https://mlq.ai/news/dow%2Djumps%2D940%2Dpoints%2Das%2Dnvidia%2Dsurges%2D11%2Dand%2Dsp%2D500%2Dgains%2D29/"
   ],
   [
-   "What do options price for Micron?",
-   "±5.9% to Friday. The stock is up about 13.8% in two days, so the hurdle is next quarter's guidance and margins.",
+   "What do options price for Friday?",
+   "±0.84%, about 7,137 to 7,257. The monthly's at the money volatility rose to 19.6% from 17.0% at 3:13pm as Micron fell.",
    "https://unusualwhales.com/"
   ],
   [
-   "Where could the S&P get stuck?",
-   "At 7,200: it is the call wall and today's largest gamma strike. The gamma flips sit just below, at 7,192 and 7,197.",
-   "https://unusualwhales.com/"
+   "What is the chip rule to watch?",
+   "Lutnick says a rule is due within a couple of weeks. Roll Call says it requires location verification; Fortune says it limits remote access in US data centers.",
+   "https://rollcall.com/2026/12/17/senators%2Ddrill%2Din%2Don%2Dlutnick%2Dover%2Dnvidia%2Dchip%2Dsmuggling"
   ],
   [
-   "What is the BoJ expected to do?",
-   "Raise its rate to 1.50% from 1.25% on Friday, which all 70 economists in a Reuters poll expect. Guidance on the next move may matter more.",
-   "https://www.tmgm.com/en/analysis/market%2Dnews/article/fx%2Dtoday%2Decb%2Draises%2Dboe%2Dholds%2Dand%2Dthe%2Dboj%2Ddecides%2Don%2Dfriday%2D202612171749"
-  ],
-  [
-   "What changed since 1:22pm?",
-   "The S&P perp went from 7,181 to 7,192, Micron from +4.4% to +5.5% and VIX from 20.82 to 20.25. Lennar slid back to −4.8%.",
-   "https://unusualwhales.com/"
+   "What changed since 3:16pm?",
+   "Micron's report and 4% drop, the official closes and oil settlements. The VIX panel moved to Wednesday's data, which corrects Wednesday's VIX close to 23.77.",
+   "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
   ],
   [
    "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27 in today's news searches. The FDIC list was not read. KRE is +1.6%.",
+   "None found since United Fidelity Bank on Nov 27 in today's news searches. The FDIC list was not read. KRE closed +1.3%.",
    "https://dayssincelastbank.fail/"
   ]
  ],
  "stories": [
   {
-   "t": "9:30am",
-   "h": "A chip bounce becomes a broad rally",
-   "what": "SPY is +3.2%, QQQ +4.3% and IWM +2.4%. All 11 sector ETFs are up, with XLK +5.5% and XLE +2.8%, and 401 S&P 500 stocks are higher.",
-   "why": "Breadth this strong makes the move harder to dismiss as one stock.",
-   "assets": "SPX, QQQ, SMH, IWM, RSP",
-   "impl": "bull",
-   "read": "Reuters had NYSE advancers ahead 2.2 to 1 at about 10:00am. Cardillo of Spartan Capital told Reuters the run is based more on technical factors than solid news.",
-   "reacted": "The S&P perp moved between 7,156 and 7,194 since 12:00pm and is 7,192 now, +0.4% since noon (Hyperliquid).",
-   "known": "known",
-   "confirm": "A close over 7,180 with about 400 members up.",
-   "invalid": "A late break under 7,170.",
-   "src": "https://theedgemalaysia.com/node/830240",
-   "material": true,
-   "changes": "No change: the rally is holding."
-  },
-  {
-   "t": "After close",
-   "h": "Micron reports into a 13.8% two day gain",
-   "what": "Consensus is EPS of about $38.28 to $38.50 on $61.8B to $62.3B of revenue. This morning it announced a $25B HBM packaging site in New York with output from 2031.",
-   "why": "It is the week's main test of AI memory demand, and it lands the night before quarterly expiration.",
-   "assets": "MU, WOLF, SNDK, SK hynix, Samsung, AMAT, LRCX",
+   "t": "4:02pm",
+   "h": "Micron beats and guides higher, but the stock falls",
+   "what": "EPS was $39.93 vs $38.32 and revenue $63.61B vs $61.99B. It guides to $68B ±$1.5B vs $67.64B and a gross margin near 87%, and adds $36B to its buyback.",
+   "why": "Micron is the week's main test of AI memory demand. A fall on good numbers suggests expectations had run ahead after a 16% two day gain.",
+   "assets": "MU, SNDK, WDC, STX, SMH, SK hynix, Samsung",
    "impl": "mixed",
-   "read": "StockAnalysis puts the Wolfspeed agreements at $600M in total. Micron expects to qualify for a 35% federal credit.",
-   "reacted": "Micron was about 840 before 3:00pm and 845.81 at 3:13pm, +5.5% on the day. The perp is 845.54, +0.7% since noon. No source read explains the late push.",
-   "known": "known",
-   "confirm": "Strong next quarter guidance and margins tonight.",
-   "invalid": "Guidance under consensus or a lower margin outlook.",
-   "src": "https://stockanalysis.com/news/micron%2D25b%2Dhbm%2Dpackaging%2Dplant%2Dnew%2Dyork/",
-   "material": true,
-   "changes": "No change. ±5.9% is priced to Friday."
-  },
-  {
-   "t": "2:53pm",
-   "h": "Lutnick's hearing helps Nvidia but points to new chip rules",
-   "what": "Lutnick defended chip controls and expects indictments in the Megaspeed case soon. He says a rule is due within a couple of weeks; Roll Call describes location verification on chips, Fortune remote access limits for US data centers.",
-   "why": "It eased fears around Nvidia for now, but the rule could limit who rents AI chips in US data centers.",
-   "assets": "NVDA, AMD, SMH, DELL, SMCI, ORCL",
-   "impl": "mixed",
-   "read": "Reuters calls the rally relief for a stock \"battered by weeks of turmoil\" and notes China and Hong Kong were over 9% of its third quarter sales.",
-   "reacted": "Nvidia was 129.54 at 9:00am, 137.15 at 1:13pm and 138.30 at 3:13pm, +12.2% (Unusual Whales). It did not react to the rule.",
+   "read": "The release gives no comment on HBM or pricing. Cloud memory revenue was $20.91B and core data center $20.89B (SEC).",
+   "reacted": "Micron closed at 862.48, fell to 812 by about 4:11pm and was 824.88 at 4:18pm, −4.4%. The perp is 818.68, −5.0% since 4:00pm; the SK hynix perp is −2.7%.",
    "known": "new",
-   "confirm": "A rule with a narrow scope, or no direct charges against Nvidia.",
-   "invalid": "A broad data center rule or export fines on Nvidia.",
-   "src": "https://rollcall.com/2026/12/17/senators%2Ddrill%2Din%2Don%2Dlutnick%2Dover%2Dnvidia%2Dchip%2Dsmuggling",
+   "confirm": "The stock holding over 812 after the 4:30pm call, with firm comments on margins.",
+   "invalid": "A break under 801.79, Wednesday's close.",
+   "src": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991%2Dpressrelease.htm",
    "material": true,
-   "changes": "No change to the up call. The scope of the rule is the main chip policy risk for the next weeks."
+   "changes": "It turns the call for Friday to down: the results are strong, but the first reaction says good news is priced."
+  },
+  {
+   "t": "4:00pm",
+   "h": "The S&P posts its second best day of 2026",
+   "what": "The S&P rose 3.19% to 7,196.60, the Nasdaq 4.14% and the Dow 1,057 points. Nvidia gained 11.9%, AMD 11.6% and SMH 8.3%.",
+   "why": "It recovers most of last week's drop and leaves the S&P 5.1% higher for the year.",
+   "assets": "SPX, QQQ, SMH, NVDA, IWM",
+   "impl": "bull",
+   "read": "JBizNews says chipmakers powered a second straight day of gains. Reuters ties Nvidia to relief over the hearing.",
+   "reacted": "SPY opened at its low, 704.86, and closed at 719.09. The S&P perp is 7,190, −0.1% since 4:00pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "The S&P holding 7,165 on Friday with broad participation.",
+   "invalid": "A close under 7,137.",
+   "src": "https://jbiznews.com/dow%2Djumps%2D1057%2Dpoints%2Das%2Dnasdaq%2Dsurges%2Don%2Dchip%2Drally/",
+   "material": true,
+   "changes": "The up call for today was right. After a move 3.5 times what was priced, Friday's edge shifts to digestion."
   },
   {
    "t": "Midday",
@@ -1627,34 +1584,50 @@
    "assets": "Treasuries, SPX, NVDA, XHB, USD",
    "impl": "bear",
    "read": "Reuters also has Hammack calling for a few more hikes in 2027 and Williams saying some further tightening is likely next year.",
-   "reacted": "The 10 year is at 4.975%, +8bp, and TLT is −1.2%. Stocks kept rising.",
-   "known": "new",
+   "reacted": "The 10 year reached 4.993% at 4:03pm, about +10bp, and TLT closed −1.3%. Stocks rose anyway.",
+   "known": "known",
    "confirm": "A 10 year over 5% or higher January hike odds.",
    "invalid": "Soft PCE on Dec 23.",
    "src": "https://www.aol.com/articles/feds%2Dhammack%2Dsays%2Dfew%2Dmore%2D124301000.html",
    "material": true,
-   "changes": "It does not change today's call. It is the main macro risk for Friday and next week."
+   "changes": "It is one reason the Friday call is down: yields at 5% after a 3% rally are a headwind."
   },
   {
-   "t": "1:17pm",
+   "t": "4:00pm",
    "h": "Iran steps up attacks on shipping",
-   "what": "Iran reportedly hit at least eight tankers in 24 hours (MLQ). Brent was $89.32, +3.64%, and WTI $81.43, +3.94%.",
+   "what": "WTI settled at $81.51, +4.05%, and Brent at $89.66, +4.04%. Iran reportedly hit at least eight tankers in 24 hours (MLQ).",
    "why": "Oil is adding to inflation pressure on the same day import prices surprised to the upside.",
    "assets": "Brent, WTI, XLE, Treasuries, airlines",
    "impl": "bear",
    "read": "It also notes the IEA sees an oil surplus next year, and that Brent hit a four month low of $83.2 two sessions ago.",
-   "reacted": "The Brent perp is 87.43, +0.0% since noon. XLE is +2.8%, and stocks have ignored it.",
+   "reacted": "Brent is up about 8% in two sessions on settlements. The Brent perp is 87.47, +0.1% since 4:00pm.",
    "known": "known",
    "confirm": "Brent settling over $90 or ships avoiding Hormuz.",
    "invalid": "Talks between Tehran and Washington.",
-   "src": "https://mlq.ai/news/dow%2Djumps%2D940%2Dpoints%2Das%2Dnvidia%2Dsurges%2D11%2Dand%2Dsp%2D500%2Dgains%2D29/",
+   "src": "https://jbiznews.com/dow%2Djumps%2D1057%2Dpoints%2Das%2Dnasdaq%2Dsurges%2Don%2Dchip%2Drally/",
    "material": true,
-   "changes": "No change to the up call today; it keeps the yield and inflation risk high."
+   "changes": "Adds to yield risk for Friday."
+  },
+  {
+   "t": "2:53pm",
+   "h": "Lutnick's hearing helps Nvidia but points to new chip rules",
+   "what": "Lutnick defended chip controls and expects indictments in the Megaspeed case soon. He says a rule is due within a couple of weeks; Roll Call describes location verification on chips, Fortune remote access limits for US data centers.",
+   "why": "It eased fears around Nvidia for now, but the rule could limit who rents AI chips in US data centers.",
+   "assets": "NVDA, AMD, SMH, DELL, SMCI, ORCL",
+   "impl": "mixed",
+   "read": "Reuters calls the rally relief for a stock \"battered by weeks of turmoil\" and notes China and Hong Kong were over 9% of its third quarter sales.",
+   "reacted": "Nvidia went from 129.54 at 9:00am to a 137.97 close, +11.9%, and was 136.84 at 4:18pm (Unusual Whales).",
+   "known": "known",
+   "confirm": "A rule with a narrow scope, or no direct charges against Nvidia.",
+   "invalid": "A broad data center rule or export fines on Nvidia.",
+   "src": "https://rollcall.com/2026/12/17/senators%2Ddrill%2Din%2Don%2Dlutnick%2Dover%2Dnvidia%2Dchip%2Dsmuggling",
+   "material": true,
+   "changes": "No change. The rule's scope is a risk for the coming weeks, not for Friday."
   }
  ],
  "semis": {
-  "asof": "Unusual Whales prices 3:13pm; perps at 3:16pm; memory prices Dec 16",
-  "asofTs": "2026-12-17T15:13:00-05:00",
+  "asof": "Closes; after hours 4:18pm (Unusual Whales); perps at 4:22pm; memory prices Dec 16",
+  "asofTs": "2026-12-17T16:18:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1674,6 +1647,21 @@
   ],
   "notes": [
    [
+    "EARNINGS",
+    "Micron: EPS $39.93 vs $38.32, revenue $63.61B vs $61.99B, gross margin 87.0%. Cloud memory revenue $20.91B, core data center $20.89B (SEC; 24/7 Wall St).",
+    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991%2Dpressrelease.htm"
+   ],
+   [
+    "GUIDANCE",
+    "Micron sees $68B ±$1.5B vs $67.64B (LSEG), EPS $43.50 vs $42.22 and a gross margin near 87% vs 86.65% (PiQ; IUX24).",
+    "https://www.iux24.com/news/micron%2Dforecasts%2Dstrong%2Dsecond%2Dquarter%2Drevenue%2Don%2Dhigh%2Ddemand%2Dfor%2Dai%2Dmemory%2Dchips%2D20261217/"
+   ],
+   [
+    "DEMAND",
+    "Closes: NVDA +11.9%, AMD +11.6%, STX +11.2%, WDC +9.3%, INTC +9.2%, SMH +8.3%, LRCX +8.0%, AVGO +7.9%, MU +7.6%, TSM +7.1%, AMAT +7.1%, SNDK +5.0%, ASML +5.0% (Unusual Whales).",
+    "https://unusualwhales.com/"
+   ],
+   [
     "EXPORT",
     "Lutnick: a rule due within a couple of weeks will require location verification on chips (Roll Call). Fortune describes it as remote access limits for US data centers.",
     "https://rollcall.com/2026/12/17/senators%2Ddrill%2Din%2Don%2Dlutnick%2Dover%2Dnvidia%2Dchip%2Dsmuggling"
@@ -1684,145 +1672,167 @@
     "https://www.roic.ai/news/lutnick%2Ddenies%2Ddelaying%2Drule%2Don%2Dchinas%2Daccess%2Dto%2Dus%2Dchips%2Din%2Dforeign%2Ddata%2Dcenters%2D12%2D17%2D2026"
    ],
    [
-    "DEMAND",
-    "At 3:13pm: NVDA +12.2%, STX +11.4%, AMD +10.8%, WDC +9.9%, INTC +8.2%, AVGO +7.5%, LRCX +7.2%, TSM +6.9%, KLAC +6.5%, AMAT +6.3%, MU +5.5%, SNDK +4.9%, ASML +4.8% (Unusual Whales).",
-    "https://unusualwhales.com/"
-   ],
-   [
-    "CAPEX",
-    "Goolsbee sees signs of overheating inflation from the AI data center buildout (Reuters), a policy risk tied directly to chip demand.",
-    "https://www.aol.com/articles/feds%2Dhammack%2Dsays%2Dfew%2Dmore%2D124301000.html"
-   ],
-   [
-    "CAPEX",
-    "Micron plans $25B for its first US HBM packaging site in Marcy, New York, and buys $200M of Wolfspeed stock (StockAnalysis).",
-    "https://stockanalysis.com/news/micron%2D25b%2Dhbm%2Dpackaging%2Dplant%2Dnew%2Dyork/"
-   ],
-   [
     "KOREA",
-    "Since noon the SK hynix perp is +1.2% and Samsung +1.1% (Hyperliquid), after closing +4.08% and +2.87% in Seoul.",
+    "Since 4:00pm the SK hynix perp is −2.7% and Samsung −2.2% after Micron's drop (Hyperliquid). Seoul opens at 7:00pm.",
     "https://en.sedaily.com/market/2026/12/17/kospi%2Dreclaims%2D5150%2Don%2Dinstitutional%2Dbuying%2Das%2Dforeigners"
-   ],
-   [
-    "EARNINGS",
-    "Micron tonight: EPS about $38.28 to $38.50 on $61.8B to $62.3B expected, vs guidance of $61.5B ±$1.5B (TradingKey; Invezz). ±5.9% priced.",
-    "https://www.tradingkey.com/analysis/stocks/us%2Dstocks/262352436%2Dmicron%2Dearnings%2Dtonight%2Dmu%2Dstock%2D790%2D14%2Dbreakout%2Dapple%2Ddeal%2Dimplied%2Dmove%2Ddecember%2D17%2D2026%2Dtradingkey"
    ],
    [
     "PRICING",
     "Import prices for capital goods rose 1.8% in November, the most since 1989 (StockAnalysis).",
     "https://stockanalysis.com/news/us%2Dimport%2Dprices%2Dnovember%2D2026/"
+   ],
+   [
+    "CAPEX",
+    "Micron spent $11.7B net on capital in the quarter, up from $10.8B, and plans a $25B HBM packaging site in New York (SEC; StockAnalysis).",
+    "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991%2Dpressrelease.htm"
    ]
   ]
  },
  "forecast": {
-  "dir": "up",
-  "date": "2026-12-17",
-  "ref": 6974.08,
+  "dir": "down",
+  "date": "2026-12-18",
+  "ref": 7196.6,
   "regime": "",
-  "basis": "The S&P perp is 7,192, +3.1% vs the close, near its high with ±0.16% priced to the close. A close under 6,974.08 makes it wrong."
+  "basis": "The S&P gained 3.19% to just under the 7,200 call wall, Micron fell about 4% on a beat and the 10 year is at 4.993%. The S&P perp is 7,190. Momentum and breadth argue the other way, so the edge is thin. A Friday close over 7,196.60 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-17T15:16:27-05:00",
-  "happened": "The S&P perp is 7,192, +0.4% since noon and +3.1% vs Wednesday's close (Hyperliquid). SPY was +3.2%, QQQ +4.3%, Nvidia +12.2% and Micron +5.5% at 3:13pm (Unusual Whales).",
-  "cause": "Yahoo Finance cites Lutnick's testimony, Micron's report tonight and Anthropic's reported plan to buy Nvidia chips. No source read explains the push after 3:00pm.",
-  "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D17%2Ddow%2Dsp%2D500%2Dnasdaq%2Dlutnick%2Dhearing%2Dmicron%2Dearnings%2Don%2Ddeck%2D091548221.html",
-  "since": "New: Roll Call's account of a location verification rule, Goolsbee's warning on AI inflation and MLQ's count of at least eight tankers hit. Confirmed: the rally, its breadth and the up call. Changed: Micron rose another point to +5.5%, VIX eased to 20.25 and Lennar slid to −4.8%. No economic data or earnings were released since 1:22pm.",
-  "expected": [],
+  "asofTs": "2026-12-17T16:22:23-05:00",
+  "happened": "The S&P 500 closed at 7,196.60, +3.19%, with the Nasdaq +4.14% and the Dow +2.21% (JBizNews). Nvidia gained 11.9%. After hours Micron is down about 4% and the S&P perp is 7,190, −0.1% since 4:00pm.",
+  "cause": "Reuters ties the day to a second session of chip gains and relief in Nvidia as Lutnick defended chip controls. No source read explains Micron's fall after its beat.",
+  "causeSrc": "https://whtc.com/2026/12/17/nvidia%2Dshares%2Djump%2Das%2Dlutnick%2Ddefends%2Dchina%2Dchip%2Dcontrols/",
+  "since": "New: Micron beat and guided higher but fell about 4%, official closes, and oil settling 4% higher. Reversed: the call flips from up to down for Friday. Confirmed: today's up call and the 7,200 strike as a cap. Corrected: Wednesday's VIX close is 23.77 per Cboe, not 23.45. The recap's 6,910 to 7,038 base case was wrong.",
+  "expected": [
+   [
+    "Micron adjusted EPS",
+    "$38.32",
+    "$39.93",
+    "https://247wallst.com/investing/2026/12/17/live%2Dmicrons%2Dq1%2D2027%2Dearnings%2Dtonight%2Dcould%2Ddetermine%2Dwhether%2Dthe%2Dai%2Dstock%2Drally%2Dhas%2Dlegs/"
+   ],
+   [
+    "Micron revenue",
+    "$61.99B",
+    "$63.61B",
+    "https://247wallst.com/investing/2026/12/17/live%2Dmicrons%2Dq1%2D2027%2Dearnings%2Dtonight%2Dcould%2Ddetermine%2Dwhether%2Dthe%2Dai%2Dstock%2Drally%2Dhas%2Dlegs/"
+   ],
+   [
+    "Micron next quarter revenue guide",
+    "$67.64B (LSEG)",
+    "$68B ±$1.5B",
+    "https://piqmarkets.com/story/micron%2Dforecasts%2Dsecond%2Dquarter%2Drevenue%2Dof%2D68b%2Dabove%2Dlseg%2Destimate"
+   ],
+   [
+    "Micron next quarter gross margin",
+    "86.65%",
+    "About 87%",
+    "https://www.iux24.com/news/micron%2Dforecasts%2Dstrong%2Dsecond%2Dquarter%2Drevenue%2Don%2Dhigh%2Ddemand%2Dfor%2Dai%2Dmemory%2Dchips%2D20261217/"
+   ]
+  ],
   "affected": [
    [
     "Nvidia",
     "up",
-    "138.30, +12.2%, near its high (Unusual Whales)."
+    "+11.9% to 137.97; 136.84 at 4:18pm."
    ],
    [
     "Micron",
-    "up",
-    "845.81, +5.5%, ahead of its report."
+    "mixed",
+    "+7.6% at the close, then −4.4% after its report."
    ],
    [
-    "AMD, storage",
-    "up",
-    "AMD +10.8%, STX +11.4%, WDC +9.9%."
+    "SanDisk, WDC",
+    "mixed",
+    "+5.0% and +9.3% today, then −4.0% and −2.6% after hours."
    ],
    [
     "Energy",
     "up",
-    "XLE +2.8% with Brent near $89."
+    "XLE +2.6% with Brent at $89.66."
    ],
    [
-    "Homebuilders",
+    "Lennar, Accenture",
     "down",
-    "Lennar −4.8% after its miss and weak permits."
+    "−5.5% and −3.0%."
    ],
    [
     "Long Treasuries",
     "down",
-    "TLT −1.2% with the 10 year at 4.975%."
+    "TLT −1.3% with the 10 year at 4.993%."
    ]
   ],
-  "priced": "±0.16% to the close, about 7,178 to 7,202, and ±0.79% to Friday (SPXW); Micron ±5.9% and Nike ±6.2% to Friday (Unusual Whales, 3:13pm). CME FedWatch had a January hike at 80% before today's data (Reuters).",
+  "priced": "±0.84% for Friday, about 7,137 to 7,257, and ±1.64% through Dec 24 (SPXW, Unusual Whales, 4:13pm). CME FedWatch had a January hike at 80% before today's data (Reuters).",
   "catalysts": [
    [
-    "After close",
-    "Micron Q1 FY27 and Nike",
-    "Micron's guidance must back a 13.8% two day gain."
+    "4:30pm",
+    "Micron's earnings call",
+    "Comments on memory prices and margins decide whether the 4% drop spreads."
    ],
    [
     "Fri overnight",
     "BoJ decision",
-    "A hike to 1.50% is expected by all 70 economists polled; guidance is the swing factor."
+    "1.50% is expected; guidance is the swing factor for yields."
    ],
    [
     "Fri",
     "Quarterly expiration and S&P 500 rebalance",
-    "Heavy volume with large gamma at 7,200 and 7,000."
+    "Heavy gamma at 7,200 can pin the index, then release it."
    ]
   ],
-  "invalid": "A close under 6,974.08 makes the up call wrong. A late break under 7,170 would warn that the rally is fading before Micron."
+  "invalid": "A Friday close over 7,196.60 makes the down call wrong. A move over 7,257 would signal that buyers are still in control."
  },
  "internals": [
   [
-   "Indexes, about 3:05pm",
-   "S&P 500 7,193.72 (+3.15%), Dow 48,937.19 (+2.13%), Nasdaq 24,423.83 (+4.16%), Russell 2000 2,666.56 (+2.29%)",
-   "Yahoo Finance",
-   "2026-12-17T15:05:00-05:00"
+   "Index closes",
+   "S&P 500 +3.19%, Dow +2.21%, Nasdaq +4.14%",
+   "JBizNews",
+   "2026-12-17T16:00:00-05:00"
+  ],
+  [
+   "After hours, 4:18pm",
+   "SPY 718.27 (−0.1%), QQQ 664.70 (−0.4%), NVDA 136.84 (−0.8%), MU 824.88 (−4.4%), NKE 33.20 (−2.5%)",
+   "Unusual Whales",
+   "2026-12-17T16:18:00-05:00"
   ],
   [
    "S&P 500 members up vs down",
-   "401 up, 101 down (4 to 1), from 405 and 95 at 1:18pm",
+   "418 up, 83 down, 1 flat (5 to 1); can include after hours trades",
    "Our count from the Unusual Whales screener",
-   "2026-12-17T15:13:00-05:00"
+   "2026-12-17T16:13:00-05:00"
   ],
   [
    "Sector ETFs",
-   "11 of 11 up: XLK +5.5%, XLE +2.8%, XLC +2.1%, XLI +2.1%, XLF +2.0%, XLY +1.7%, XLU +1.7%, XLRE +1.1%, XLB +1.0%, XLV +0.6%, XLP +0.3%",
+   "11 of 11 up: XLK +5.7%, XLE +2.6%, XLI +2.2%, XLC +2.2%, XLF +2.0%, XLY +1.8%, XLU +1.8%, XLB +1.1%, XLRE +1.1%, XLV +0.8%, XLP +0.3%",
    "Unusual Whales",
-   "2026-12-17T15:13:00-05:00"
+   "2026-12-17T16:00:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP +1.7% (212.42), IWM +2.4% (264.68), QQQ +4.3% (666.27), DIA +2.1% (489.61) vs SPY +3.2% (718.31)",
+   "RSP +1.8% (212.63), IWM +2.5% (264.91), QQQ +4.5% (667.51) vs SPY +3.3% (719.09)",
    "Unusual Whales",
-   "2026-12-17T15:13:00-05:00"
+   "2026-12-17T16:00:00-05:00"
   ],
   [
    "SPY range",
-   "High 718.56, low 704.86 at the open",
+   "High 719.24 in the last bar, low 704.86 at the open, close 719.09",
    "Unusual Whales",
-   "2026-12-17T15:13:00-05:00"
+   "2026-12-17T16:00:00-05:00"
   ],
   [
-   "Bank ETFs",
-   "KRE 61.53 (+1.6%), KBE 57.10 (+1.7%)",
+   "Bank ETF",
+   "KRE 61.33 (+1.3%)",
    "Unusual Whales",
-   "2026-12-17T15:13:00-05:00"
+   "2026-12-17T16:00:00-05:00"
   ],
   [
    "VIX",
-   "20.25 (−14.8%), time not stated",
+   "20.25 (−14.8%) before the close; final not out",
    "Yahoo Finance",
-   "2026-12-17T15:05:00-05:00"
+   "2026-12-17T15:06:00-05:00"
+  ],
+  [
+   "SPY options volume",
+   "9.37M calls vs 7.20M puts, put call ratio 0.77",
+   "Unusual Whales",
+   "2026-12-17T16:13:00-05:00"
   ],
   [
    "Advancers vs decliners, 10:02am",

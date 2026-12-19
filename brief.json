@@ -1,88 +1,100 @@
 {
- "updated": "2026-12-18T16:21:17-05:00",
- "updatedLabel": "Fri 4:21pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE · FRI DEC 18 · S&P 500 7,302.03 (ABOUT +1.5%, PRELIMINARY) · THIRD STRAIGHT GAIN · MICRON −6.2% · NVIDIA +2.5% · BRENT $90.01 · RECORD EXPIRATION DONE",
- "headline": "The S&P 500 closes near 7,302, up about 1.5% for a third straight gain, as the market looks past a 6.2% drop in Micron. The week ends about 3.3% higher.",
- "lede": "Tesla, Microsoft, Apple and Nvidia led, and all 11 sectors rose. The S&P perp is 7,302, little changed since the close. With a record options expiration over, Monday can move more freely. PCE on Wednesday is the next test.",
+ "updated": "2026-12-18T20:24:38-05:00",
+ "updatedLabel": "Fri 8:24pm ET",
+ "next": "9:12am",
+ "kicker": "EVENING · FRI DEC 18 · US BLACKLISTS 47 ENTITIES OVER AI CHIPS · S&P PERP 7,307 (+0.1%) · FINAL CLOSE 7,301.33 (+1.46%) · VIX 17.39 · BRENT $90.01",
+ "headline": "Commerce blacklists 47 entities in a crackdown on AI chip diversion. Markets stay calm: the S&P perp is 7,307 and Nvidia ended after hours at 141.77, +0.4%.",
+ "lede": "The list includes Megaspeed's Indonesian unit, Novagate Cloud and ZDATA (Kharon). The S&P's final close is 7,301.33, +1.46%, and the VIX fell to 17.39. Iran and bank closings are the open risks for the weekend.",
  "pills": [
   [
-   "g",
-   "S&P 7,302.03 · about +1.5%"
+   "a",
+   "47 added to the Entity List"
   ],
   [
    "g",
-   "Nasdaq about +1.9% · Dow +608"
+   "S&P 7,301.33 · +1.46% final"
   ],
   [
    "g",
-   "Nvidia 141.22 · +2.5%"
+   "S&P perp 7,307 · +0.1%"
+  ],
+  [
+   "g",
+   "Nvidia 141.77 late · +0.4%"
+  ],
+  [
+   "g",
+   "VIX 17.39 · lowest since Nov 4"
   ],
   [
    "r",
-   "Micron 806.37 · −6.2%"
-  ],
-  [
-   "g",
-   "Week: S&P about +3.3%"
-  ],
-  [
-   "r",
-   "Brent settled $90.01 · +0.4%"
+   "10 year 4.98% · +10bp this week"
   ]
  ],
  "drivers": [
   [
-   "g",
-   "LEADERSHIP CHANGES HANDS",
-   "Tesla +4.6%, Microsoft +2.9%, Apple +2.7% and Nvidia +2.5% led. The S&P is up 5.9% in three days, and RSP gained 1.2%, so the rise is broad (Unusual Whales)."
-  ],
-  [
-   "r",
-   "MEMORY SITS OUT",
-   "Micron −6.2%, SanDisk −4.4% and WDC −3.9%. SMH still closed +0.5%, as Nvidia, AMD and ASML rose."
-  ],
-  [
    "a",
-   "THE 7,300 PIN IS GONE",
-   "The S&P closed 2 points over the largest expiring strike. About $7.6T of options has now expired (Citigroup), which frees the index to move."
+   "CHIP CRACKDOWN WIDENS",
+   "Commerce added 47 entities, a day after Lutnick's hearing. Exporters now need a license to sell to them, with denial presumed. They include cloud and data center firms in Southeast Asia (Kharon)."
+  ],
+  [
+   "g",
+   "NO REACTION SO FAR",
+   "Nvidia ended after hours at 141.77, +0.4%, and Micron at 804.30, −0.3%. QQQ gained 0.2% (Unusual Whales). Monday is the first full test."
+  ],
+  [
+   "g",
+   "FEAR KEEPS FADING",
+   "The VIX closed at 17.39, −14.7%, its lowest since Nov 4 (The Private Banker). VIX9D fell to 14.29 and VIX3M to 20.29 (Cboe)."
   ],
   [
    "r",
-   "OIL BACK AT $90",
-   "Brent settled at $90.01, up 6.2% for the week, and WTI at $81.25 (EnergyNow). Iran hit at least eight tankers on Thursday."
+   "RATES AND OIL DO NOT AGREE",
+   "The 10 year ended near 4.98%, about 10bp higher on the week, and Brent is at $90.01. Both work against a 3.3% weekly stock gain."
   ]
  ],
  "picks": [
   [
+   "8:00pm",
+   "AI",
+   "up",
+   "After hours, last trades: Nvidia 141.77 (+0.4%), Micron 804.30 (−0.3%), SPY 728.41 (+0.1%) and QQQ 679.26 (+0.2%) (Unusual Whales). New."
+  ],
+  [
+   "By 4:35pm",
+   "AI",
+   "dn",
+   "Commerce added 47 entities to the Entity List over AI chip diversion, including Megaspeed's Indonesian unit, Novagate Cloud and China's ZDATA (Kharon; TLDR Daily News). New."
+  ],
+  [
+   "Fri",
+   "OIL",
+   "",
+   "Treasury put new Iran related sanctions on 12 companies, 4 people and 1 LPG tanker, and removed nine tankers from its list (Political.org). New."
+  ],
+  [
    "4:00pm",
    "FUT",
    "up",
-   "S&P 500 7,302.03 (+105.43), Nasdaq 24,892.04 and Dow 49,581.44 (+607.65), all preliminary (Reuters). First weekly gain in three weeks for the S&P and the Dow. New."
+   "Final closes: S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%) and Dow 49,574.63 (+1.23%), slightly under the preliminary figures. The VIX closed at 17.39 (The Private Banker). New."
   ],
   [
    "4:00pm",
    "AI",
    "",
-   "Closes: Nvidia +2.5%, AMD +1.1%, SMH +0.5%; Micron −6.2%, SanDisk −4.4%, WDC −3.9%, STX −2.7% (Unusual Whales). New."
+   "Closes: Nvidia +2.5%, AMD +1.1%, SMH +0.5%; Micron −6.2%, SanDisk −4.4%, WDC −3.9%, STX −2.7% (Unusual Whales). Known."
   ],
   [
    "4:00pm",
    "OIL",
    "dn",
-   "Brent settled at $90.01, +0.39%, and WTI at $81.25, −0.32%. They gained 6.2% and 5.2% this week (EnergyNow). New."
+   "Brent settled at $90.01, +0.39%, and WTI at $81.25, −0.32%. They gained 6.2% and 5.2% this week (EnergyNow). Known."
   ],
   [
    "3:00pm",
    "FED",
    "dn",
-   "New York Fed's Williams said inflation drivers point to a need for tighter policy. Markets still price more hikes next year (Reuters). New."
-  ],
-  [
-   "12:10pm",
-   "FUT",
-   "up",
-   "S&P 500 7,307.71, +1.5%, after a 7,314.19 high at 12:04pm. The VIX was 18.03, its lowest since Nov 11 (TheStreet). Known."
+   "New York Fed's Williams said inflation drivers point to a need for tighter policy. Markets still price more hikes next year (Reuters). Known."
   ],
   [
    "10:00am",
@@ -115,18 +127,18 @@
    "Micron's call: startup costs rise for two quarters and first half capex is about $24B vs $25B planned (Investing.com). Known."
   ]
  ],
- "planTitle": "INTO THE WEEKEND: IRAN, BANKS, MONDAY",
+ "planTitle": "INTO THE WEEKEND: CHIPS, IRAN, BANKS",
  "means": [
-  "The S&P closed above <b>7,257</b>, its Dec 9 level, so last week's drop is fully recovered.",
-  "Options price <b>±0.58%</b> for Monday, about <b>7,260 to 7,344</b>. With the 7,300 pin gone, that may prove too small; that is our reading, not a fact.",
-  "The next ceiling is the 200 day average, <b>7,377</b> by Bank of America's count.",
-  "Weekend risk is real: Iran has threatened US vessels, and bank closings are announced on <b>Friday evenings</b>."
+  "The blacklist hits buyers, not Nvidia directly. The open question is how much demand ran through these firms; <b>no source gives a figure</b>.",
+  "Options price <b>±0.58%</b> for Monday, about <b>7,259 to 7,343</b>. That was set before the news could be fully digested.",
+  "A VIX of <b>17.39</b> after a 5.9% gain in three days leaves little cushion for a weekend surprise. That is our reading.",
+  "The next ceiling is the 200 day average, <b>7,377</b> by Bank of America's count."
  ],
  "calTitle": "WEEKEND AND NEXT WEEK · ET",
  "calendar": [
   [
    "Tonight",
-   "Friday evening bank regulator actions, if any"
+   "Bank regulator actions, if any; none found by 8:24pm"
   ],
   [
    "Sun 6:00pm",
@@ -142,24 +154,24 @@
   ],
   [
    "Wed 8:30am",
-   "PCE inflation for November: core was 3.3% y/y in October"
+   "PCE inflation for November: core was 3.3% y/y in October. Jobless claims and Q3 GDP are also listed for Wednesday (The Private Banker)"
   ],
   [
    "Thu",
-   "Jobless claims at 8:30am; stocks close early for Christmas Eve"
+   "Stocks close early for Christmas Eve"
   ],
   [
    "Done today",
    "UMich 56.4 vs 55.7 expected. BoJ 1.50%. Carnival and Darden rose after results; Micron and Nike fell"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close of 7,302.03, which Reuters labels preliminary; the evening update will check it. Moves are Hyperliquid perps at 4:21pm; the Since column is from the 9:30am open. Stock and ETF closes are Unusual Whales prices read at about 4:17pm, after the closing auction. SPY went ex dividend by $2.34, so its +1.15% equals about +1.47% with the dividend. Options levels are from about 4:14pm and still include options that expired today. Up and down counts are ours from 3:13pm. The VIX panel shows Thursday's Cboe closes and Wednesday's futures settlements; VIX was 18.03 at 12:10pm (TheStreet). Closes for the Nasdaq 100, Russell 2000, VIX and 10 year were not found. The FDIC failed bank list was not read; news searches today found no failure since Nov 27.",
+ "impNote": "Base is Friday's S&P 500 close of 7,301.33 (+104.73), from The Private Banker and a CEO Economy headline; it replaces the preliminary 7,302.03. The figures add up against Thursday's AP closes. Moves are Hyperliquid perps at 8:24pm; the Since column is from 4:00pm. After hours prices are the last Unusual Whales trades before 8:00pm. SPY went ex dividend by $2.34 on Friday. Options levels are stamped 5:00pm and 7,300 still includes options that expired. The VIX close is from The Private Banker because Cboe's file had only VIX9D and VIX3M for Friday; futures are Wednesday's settlements. Nasdaq 100 and Russell 2000 closes were not found. The FDIC failed bank list was not read; a news search tonight found no failure since Nov 27.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-18T16:00:00-05:00",
-  "spx": 7302.03,
+  "spx": 7301.33,
   "closes": {
-   "xyz:SP500": 7302.03,
+   "xyz:SP500": 7301.33,
    "xyz:NVDA": 141.22,
    "xyz:AMD": 512.84,
    "xyz:MU": 806.37,
@@ -254,99 +266,91 @@
    "xyz:PANW": 487.43,
    "xyz:RBLX": 72.121
   },
-  "closesSrc": "S&P 500 7,302.03 (+105.43), Dow 49,581.44 (+607.65) and Nasdaq 24,892.04 are preliminary closes from Reuters, published 4:13pm. Stock and ETF closes from Unusual Whales daily rows for Dec 18, read at about 4:17pm. Nasdaq 100 close not found.",
+  "closesSrc": "S&P 500 7,301.33 (+104.73), Dow 49,574.63 (+600.84) and Nasdaq 24,888.18 (+1.92%) from The Private Banker, published 5:05pm; the S&P figure matches CEO Economy's headline. Stock and ETF closes from Unusual Whales daily rows for Dec 18. Nasdaq 100 close not found.",
   "prevChg": 3.19
  },
  "anchor": {
-  "label": "Since 9:30am",
-  "ts": "2026-12-18T09:30:00-05:00",
+  "label": "Since 4:00pm",
+  "ts": "2026-12-18T16:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7197.6,
-   "xyz:XYZ100": 27300.0,
-   "xyz:JP225": 61000.0,
-   "xyz:KR200": 794.2,
-   "xyz:NVDA": 137.7,
-   "xyz:AMD": 502.24,
-   "xyz:MU": 798.24,
-   "xyz:SNDK": 89.24,
-   "xyz:WDC": 373.24,
-   "xyz:STX": 624.6,
-   "xyz:AVGO": 385.14,
-   "xyz:TSM": 352.48,
-   "xyz:ASML": 1395.1,
-   "xyz:LRCX": 195.98,
-   "xyz:AMAT": 320.72,
-   "xyz:SMH": 461.32,
-   "xyz:SKHX": 911.79,
-   "xyz:SMSN": 132.65,
-   "xyz:KIOXIA": 59.625,
-   "xyz:ORCL": 119.04,
-   "xyz:AAPL": 331.98,
-   "xyz:MSFT": 444.88,
-   "xyz:GOOGL": 279.41,
-   "xyz:AMZN": 260.92,
-   "xyz:META": 710.16,
-   "xyz:TSLA": 375.3,
-   "xyz:GOLD": 3640.6,
-   "xyz:SILVER": 42.241,
-   "xyz:BRENTOIL": 87.954,
-   "xyz:CL": 80.803,
-   "xyz:COPPER": 5.4399,
-   "xyz:JPY": 161.61,
-   "xyz:EUR": 1.069,
-   "BTC": 44199.0,
-   "ETH": 1438.5,
-   "SOL": 55.08,
-   "xyz:HOOD": 70.922,
-   "xyz:INTC": 57.195,
-   "xyz:PLTR": 195.55,
-   "xyz:COIN": 89.946,
-   "xyz:MSTR": 55.305,
-   "xyz:CRCL": 42.832,
-   "xyz:NFLX": 60.987,
-   "xyz:COST": 1025.9,
-   "xyz:LLY": 1323.3,
-   "xyz:RIVN": 11.713,
-   "xyz:BABA": 82.633,
-   "xyz:CRWV": 50.493,
-   "xyz:GME": 21.297,
-   "xyz:HIMS": 12.8,
-   "xyz:DKNG": 16.845,
-   "xyz:LITE": 682.63,
-   "xyz:BX": 113.0,
-   "xyz:MRVL": 172.25,
-   "xyz:RKLB": 55.431,
-   "xyz:ZM": 88.827,
-   "xyz:EBAY": 99.744,
-   "xyz:ARM": 186.85,
-   "xyz:DELL": 343.15,
-   "xyz:IBM": 274.06,
-   "xyz:NOW": 79.173,
-   "xyz:NBIS": 100.29,
-   "xyz:NOK": 8.032,
-   "xyz:BE": 209.05,
-   "xyz:QCOM": 166.08,
-   "xyz:GEV": 804.57,
-   "xyz:IREN": 12.941,
-   "xyz:NET": 368.94,
-   "xyz:CRWD": 248.26,
-   "xyz:RDDT": 101.71,
-   "xyz:AAOI": 35.655,
-   "xyz:MRNA": 241.95,
-   "xyz:CVX": 198.4,
-   "xyz:UMC": 13.196,
-   "xyz:GLW": 109.95,
-   "xyz:TTWO": 206.81,
-   "xyz:ICE": 174.71,
-   "xyz:PANW": 480.18,
-   "xyz:SMCI": 25.252,
-   "xyz:RBLX": 71.004,
-   "xyz:SNOW": 280.84
+   "xyz:SP500": 7302.5,
+   "xyz:XYZ100": 27822.0,
+   "xyz:JP225": 61377.0,
+   "xyz:KR200": 802.68,
+   "xyz:NVDA": 141.41,
+   "xyz:AMD": 512.98,
+   "xyz:MU": 806.59,
+   "xyz:SNDK": 92.262,
+   "xyz:WDC": 365.24,
+   "xyz:AVGO": 390.72,
+   "xyz:TSM": 355.18,
+   "xyz:ASML": 1437.2,
+   "xyz:LRCX": 196.61,
+   "xyz:AMAT": 326.99,
+   "xyz:SMH": 469.84,
+   "xyz:SKHX": 928.71,
+   "xyz:SMSN": 134.09,
+   "xyz:KIOXIA": 60.456,
+   "xyz:ORCL": 120.61,
+   "xyz:AAPL": 337.85,
+   "xyz:MSFT": 452.32,
+   "xyz:GOOGL": 282.7,
+   "xyz:AMZN": 264.53,
+   "xyz:META": 712.63,
+   "xyz:TSLA": 393.07,
+   "xyz:GOLD": 3649.1,
+   "xyz:SILVER": 42.699,
+   "xyz:BRENTOIL": 88.06,
+   "xyz:CL": 80.9,
+   "xyz:COPPER": 5.4514,
+   "xyz:JPY": 161.79,
+   "xyz:EUR": 1.0669,
+   "BTC": 45645.0,
+   "ETH": 1498.4,
+   "SOL": 57.284,
+   "xyz:HOOD": 73.155,
+   "xyz:INTC": 58.841,
+   "xyz:PLTR": 204.12,
+   "xyz:COIN": 93.677,
+   "xyz:MSTR": 59.098,
+   "xyz:CRCL": 45.569,
+   "xyz:NFLX": 61.555,
+   "xyz:COST": 1041.6,
+   "xyz:LLY": 1316.6,
+   "xyz:RIVN": 12.535,
+   "xyz:BABA": 83.743,
+   "xyz:CRWV": 55.495,
+   "xyz:GME": 21.49,
+   "xyz:HIMS": 13.326,
+   "xyz:LITE": 691.23,
+   "xyz:BX": 113.91,
+   "xyz:MRVL": 175.22,
+   "xyz:RKLB": 59.959,
+   "xyz:ZM": 87.933,
+   "xyz:ARM": 195.24,
+   "xyz:DELL": 354.22,
+   "xyz:IBM": 277.64,
+   "xyz:NOW": 79.417,
+   "xyz:NBIS": 106.22,
+   "xyz:NOK": 8.3477,
+   "xyz:BE": 213.08,
+   "xyz:QCOM": 168.84,
+   "xyz:GEV": 820.64,
+   "xyz:IREN": 14.185,
+   "xyz:NET": 374.5,
+   "xyz:CRWD": 255.15,
+   "xyz:RDDT": 107.73,
+   "xyz:AAOI": 35.416,
+   "xyz:MRNA": 240.66,
+   "xyz:GLW": 111.74,
+   "xyz:TTWO": 210.32,
+   "xyz:PANW": 487.43,
+   "xyz:RBLX": 72.121
   }
  },
  "ladder": {
-  "bull": 7344,
-  "floor": 7260,
+  "bull": 7343,
+  "floor": 7259,
   "marks": [
    [
     7196.6,
@@ -354,18 +358,18 @@
     1
    ],
    [
-    7260,
-    "Mon implied low 7,260",
+    7259,
+    "Mon implied low 7,259",
     0
    ],
    [
-    7302,
-    "Fri close 7,302",
+    7301,
+    "Fri close 7,301",
     1
    ],
    [
-    7344,
-    "Mon implied high 7,344",
+    7343,
+    "Mon implied high 7,343",
     0
    ],
    [
@@ -374,22 +378,22 @@
     1
    ]
   ],
-  "bullText": "Over 7,344, the top of Monday's range, the rebound is extending. The 200 day average at 7,377, by Bank of America's count, is next.",
-  "rangeText": "Options price ±0.58% for Monday, about 7,260 to 7,344 from the 7,302.03 close (Unusual Whales, about 4:14pm).",
-  "riskText": "Under 7,260 Friday's gain is fading. Then 7,197, Thursday's close, and 7,066, last Friday's close."
+  "bullText": "Over 7,343, the top of Monday's range, the rebound is extending. The 200 day average at 7,377, by Bank of America's count, is next.",
+  "rangeText": "Options price ±0.58% for Monday, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales). The perp is 7,307.",
+  "riskText": "Under 7,259 Friday's gain is fading. Then 7,197, Thursday's close, and 7,066, last Friday's close."
  },
  "chart": {
   "title": "PATH · SINCE FRI 4PM CLOSE",
   "start": "2026-12-18T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-18T16:00:00-05:00",
-   "4:00pm: close and expiration"
+   "2026-12-18T16:35:00-05:00",
+   "By 4:35pm: 47 entities blacklisted"
   ]
  },
  "opt": {
-  "asof": "Fri about 4:14pm, after the close (Unusual Whales)",
-  "base": 7302.03,
+  "asof": "Fri after the close (Unusual Whales, levels stamped 5:00pm)",
+  "base": 7301.33,
   "em": [
    [
     "Monday Dec 21",
@@ -421,23 +425,23 @@
    ]
   ],
   "vix": {
-   "asof": "VIX9D, VIX and VIX3M: Thursday Dec 17 closes (Cboe history). Futures: Wednesday Dec 16 settlements (SquawkFlow); Saxo had January near 21.35 early today",
-   "asofTs": "2026-12-17T16:15:00-05:00",
+   "asof": "Friday Dec 18 closes: VIX9D and VIX3M (Cboe history), VIX 17.39 (The Private Banker; not yet in Cboe's file). Futures: Wednesday Dec 16 settlements (SquawkFlow)",
+   "asofTs": "2026-12-18T16:15:00-05:00",
    "idx": [
     [
      "9D",
      9,
-     19.48
+     14.29
     ],
     [
      "VIX",
      30,
-     20.38
+     17.39
     ],
     [
      "3M",
      91,
-     22.01
+     20.29
     ]
    ],
    "fut": [
@@ -480,13 +484,13 @@
   },
   "levels": [
    [
-    "OI call wall",
-    7400,
+    "Vol call wall",
+    7320,
     "g"
    ],
    [
-    "Vol call wall",
-    7320,
+    "OI call wall",
+    7305,
     "g"
    ],
    [
@@ -495,18 +499,18 @@
     "b"
    ],
    [
-    "OI gamma flip",
-    7300.25,
-    "b"
-   ],
-   [
-    "Jan max pain",
+    "Vol gamma magnet",
     7300,
     "a"
    ],
    [
-    "Vol put wall and magnet",
-    7300,
+    "OI gamma flip",
+    7299.85,
+    "b"
+   ],
+   [
+    "Vol put wall",
+    7295,
     "r"
    ],
    [
@@ -518,53 +522,53 @@
   "gex": [
    [
     7050,
-    7921,
-    -10542
+    7938,
+    -10581
    ],
    [
     7100,
-    16765,
-    -21421
+    16810,
+    -21489
    ],
    [
     7150,
-    22839,
-    -25770
+    22873,
+    -25805
    ],
    [
     7200,
-    28355,
-    -30683
+    28406,
+    -30716
    ],
    [
     7250,
-    24334,
-    -26998
+    24313,
+    -26977
    ],
    [
     7295,
-    12648,
-    -3052
+    12621,
+    -3046
    ],
    [
     7300,
-    115880,
-    -116350
+    120373,
+    -120661
    ],
    [
     7350,
-    10559,
-    -11293
+    10454,
+    -11226
    ],
    [
     7400,
-    19594,
-    -12655
+    19433,
+    -12585
    ],
    [
     7500,
-    13549,
-    -8846
+    13470,
+    -8806
    ]
   ],
   "emSpy": [
@@ -585,41 +589,65 @@
    ]
   ],
   "spyBase": 727.39,
-  "emSrc": "Unusual Whales implied moves at about 4:14pm, measured from the S&P 500 close of 7,302.03 and SPY 727.39.",
-  "asofTs": "2026-12-18T16:14:00-05:00",
+  "emSrc": "Unusual Whales implied moves after Friday's close, measured from the S&P 500 close of 7,301.33 and SPY 727.39.",
+  "asofTs": "2026-12-18T17:00:00-05:00",
   "skew": {
-   "asof": "Fri chains, last trade about 4:14pm (Unusual Whales)",
-   "asofTs": "2026-12-18T16:14:00-05:00",
+   "asof": "Fri chains, last trade about 5:45pm (Unusual Whales)",
+   "asofTs": "2026-12-18T17:45:00-05:00",
    "rows": [
     [
      "Dec 24 weekly",
-     13.1,
-     11.5,
-     10.7
+     13.5,
+     11.8,
+     10.9
     ],
     [
      "Jan 15 monthly",
-     16.7,
-     13.6,
-     11.9
+     16.8,
+     13.7,
+     12.0
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 24 weekly ATM",
-    11.5,
-    11.7
+    11.8,
+    11.5
    ],
    [
     "Jan 15 monthly ATM",
-    13.6,
-    13.8
+    13.7,
+    13.6
    ]
   ]
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "47 entities added to the Entity List (Kharon)",
+   "https://www.kharon.com/brief/bis-entity-list-megaspeed-howard-lutnick"
+  ],
+  [
+   "Entity List additions and Megaspeed Indonesia (TLDR Daily News)",
+   "https://tldrdailynews.com/news/business/technology-and-policy/commerce-department-adds-47-firms-to-entity-list-including-megaspeed-indonesia-t2xet-rlte"
+  ],
+  [
+   "Final closes, week, VIX and 10 year (The Private Banker)",
+   "https://leprivatebanker.com/2026/12/18/sp-500-extends-rally-to-a-third-day-with-its-best-three-day-gain-since-april-2025-as-micron-drops-6-2/"
+  ],
+  [
+   "S&P 500 close, headline only (CEO Economy)",
+   "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+  ],
+  [
+   "Iran related sanctions, nine tankers delisted (Political.org)",
+   "https://political.org/2026/12/18/us-imposes-new-iran-related-sanctions-on-petroleum-and-petrochemical-trade-delists-nine-tankers/"
+  ],
+  [
+   "Tradeweb 10 year at 3:00pm (Eurasia Business News)",
+   "https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide/"
+  ],
   [
    "Preliminary closing levels and reasons (Reuters via Freedom 96.9)",
    "https://www.freedom969.com/business/stocks-rise-for-third-day-but-micron-stalls-chip-rally"
@@ -1155,22 +1183,22 @@
  ],
  "top3": [
   [
-   "A third gain, led by new names",
-   "The S&P closed near 7,302, about +1.5%. Megacaps, consumer names and energy led while memory fell."
+   "Commerce blacklists 47 entities",
+   "The list targets AI chip diversion through Southeast Asia and China. It includes Megaspeed's Indonesian unit, Novagate Cloud and ZDATA."
   ],
   [
-   "The record expiration is over",
-   "The index closed 2 points from 7,300, the largest strike. Hedging tied to those options ends, so swings can widen."
+   "The market did not flinch",
+   "Nvidia ended after hours at 141.77, +0.4%, and the S&P perp is 7,307. Trading was thin, so Monday's open matters more."
   ],
   [
-   "The weekend carries risk",
-   "Iran has spoken of acting against US vessels and Brent is back at $90. Bank closings, if any, are announced tonight."
+   "The close is final",
+   "S&P 500 7,301.33, +1.46%, and +3.3% for the week. The VIX closed at 17.39, its lowest since Nov 4 (The Private Banker)."
   ]
  ],
  "risks": [
   [
    "Tonight",
-   "Friday evening is when regulators usually announce bank closings."
+   "Regulators usually announce bank closings on Friday evenings."
   ],
   [
    "Weekend",
@@ -1178,37 +1206,37 @@
   ],
   [
    "Mon",
-   "The first session without the 7,300 pin, after a 5.9% gain in three days."
+   "Chips may react late to the Entity List, in the first session without the 7,300 options pin."
   ],
   [
    "Wed",
-   "PCE inflation, with January hike odds near 84% and the 10 year just under 5%."
+   "PCE inflation, with January hike odds near 84% and the 10 year near 4.98%."
   ],
   [
-   "Any time",
-   "Micron under 764.38, Friday's low, would restart the memory slide."
+   "Next weeks",
+   "A rule on foreign access to US data centers is under White House review (Kharon)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The weekend passes quietly and the S&P clears 7,344 on Monday.",
-   "confirm": "Nvidia over 141.72, Friday's high, Micron back over 812 and the VIX under 18.",
+   "cond": "The weekend passes quietly and the S&P clears 7,343 on Monday.",
+   "confirm": "Nvidia over 141.72, Friday's high, at the open, and Micron back over 812.",
    "risk": "A 5.9% three day gain leaves the index stretched, and 7,377 is close.",
-   "inval": "A move under 7,260."
+   "inval": "A move under 7,259."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,260 and 7,344 and waits for PCE.",
+   "cond": "The S&P holds between 7,259 and 7,343 and waits for PCE.",
    "confirm": "Light holiday trading, Brent near $90 and the 10 year under 5%.",
    "risk": "Thin markets can exaggerate small news.",
-   "inval": "A close outside 7,260 to 7,344."
+   "inval": "A close outside 7,259 to 7,343."
   },
   {
    "n": "Bearish",
-   "cond": "Weekend news or fading expiration support sends the S&P under 7,260.",
-   "confirm": "Brent over $92, the 10 year over 5%, or Apple and Microsoft giving back Friday's gains.",
-   "risk": "Breadth was wide, so dips may find buyers.",
+   "cond": "Weekend news or chip rules send the S&P under 7,259.",
+   "confirm": "Nvidia under 137.77, Thursday's close, Brent over $92, or the 10 year over 5%.",
+   "risk": "Breadth was wide on Friday, so dips may find buyers.",
    "inval": "A move over 7,320."
   }
  ],
@@ -1271,7 +1299,7 @@
    "MACRO",
    "",
    "",
-   "Done; S&P closed at 7,302.03, preliminary"
+   "Done; S&P closed at 7,301.33"
   ],
   [
    "2026-12-21",
@@ -1344,19 +1372,19 @@
    ""
   ],
   [
-   "2026-12-24",
+   "2026-12-23",
    "8:30am",
    "Jobless claims",
    1,
    "DATA",
-   "",
+   "Listed for Wednesday by The Private Banker; our earlier calendar had Thursday",
    "",
    ""
   ]
  ],
  "priced": {
-  "asof": "Options: Fri 4:14pm, after the close (Unusual Whales); Fed odds: early today, before the UMich data (FinancialMarkets)",
-  "asofTs": "2026-12-18T16:14:00-05:00",
+  "asof": "Options: Fri after the close (Unusual Whales); Fed odds: early Friday, before the UMich data (FinancialMarkets)",
+  "asofTs": "2026-12-18T17:00:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1380,7 +1408,7 @@
    ],
    [
     "Treasuries",
-    "10 year 4.98%, from 4.99% on Thursday, at 11:30am (AP). Friday's close was not found.",
+    "10 year near 4.98% on Friday (The Private Banker), 4.978% at 3:00pm on Tradeweb, up about 10bp on the week (Eurasia Business News).",
     "conf"
    ],
    [
@@ -1492,27 +1520,27 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.58% for Monday, about 7,260 to 7,344; Dec 24, with PCE, ±1.02%, about 7,227 to 7,377; Dec 31 ±1.69% (Unusual Whales, 4:14pm).",
+    "SPXW ±0.58% for Monday, about 7,259 to 7,343; Dec 24, with PCE, ±1.02%, about 7,227 to 7,376; Dec 31 ±1.69% (Unusual Whales, after the close).",
     "exp"
    ],
    [
     "Friday vs priced",
-    "Options priced ±0.84%, 7,137 to 7,257. The S&P rose about 1.5% to 7,302.03, 45 points above the top of that range.",
+    "Options priced ±0.84%, 7,137 to 7,257. The S&P rose 1.46% to 7,301.33, 44 points above the top of that range.",
     "conf"
    ],
    [
     "Gamma",
-    "Vol: put wall and magnet 7,300, flip 7,305, call wall 7,320. OI: put wall 7,295, flip 7,300, call wall 7,400; Jan max pain 7,300. These include options that expired today (Unusual Whales, 4:14pm).",
+    "Vol: put wall 7,295, magnet 7,300, flip 7,305, call wall 7,320. OI: put wall and magnet 7,295, flip 7,300, call wall 7,305. These include options that expired on Friday (Unusual Whales, 5:00pm).",
     "conf"
    ],
    [
     "Skew",
-    "Jan 15 monthly 25 delta puts 16.7% vs calls 11.9%, ATM 13.6%; Dec 24 ATM 11.5% (Unusual Whales chains).",
+    "Jan 15 monthly 25 delta puts 16.8% vs calls 12.0%, ATM 13.7%; Dec 24 ATM 11.8% (Unusual Whales chains).",
     "conf"
    ],
    [
     "VIX",
-    "18.03 at 12:10pm, −12% (TheStreet), from Thursday's 20.38 close (Cboe). Friday's close was not found.",
+    "17.39, −14.7%, from 20.38 on Thursday (The Private Banker). VIX9D 14.29 and VIX3M 20.29 (Cboe).",
     "conf"
    ],
    [
@@ -1554,82 +1582,114 @@
  },
  "qa": [
   [
-   "Why did stocks rise for a third day?",
-   "Bloomberg says traders looked past Micron and cheered positive AI updates. A Wedbush strategist told Reuters the market was oversold and tax loss selling is slowing.",
-   "https://www.swissinfo.ch/eng/us%2Dstocks%2Dextend%2Dgains%2Das%2Dtraders%2Dlook%2Dpast%2Dmicron:%2Dmarkets%2Dwrap/92564074"
+   "What did Commerce announce?",
+   "It added 47 entities to the Entity List on Friday. Exporters need a license to sell to them, with a presumption of denial.",
+   "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
   ],
   [
-   "Was our call for today right?",
-   "Only after it changed. The morning briefs called down and were wrong; at 1:16pm we switched to up, after most of the move had happened. The recap's base case was also wrong.",
-   "https://www.freedom969.com/business/stocks%2Drise%2Dfor%2Dthird%2Dday%2Dbut%2Dmicron%2Dstalls%2Dchip%2Drally"
+   "Who is on the list?",
+   "Megaspeed's Indonesian unit, Singapore's Novagate Cloud with affiliates in five countries, and China's ZDATA Group. We have not seen a full country breakdown.",
+   "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
+  ],
+  [
+   "Does it hurt Nvidia?",
+   "Not measurably yet. Novagate's website names Nvidia and Intel as partners (Kharon), but no source gives a sales figure. Nvidia ended after hours at 141.77, +0.4%.",
+   "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
+  ],
+  [
+   "Are more chip rules coming?",
+   "Possibly. Kharon says a rule on foreign access to US data centers was posted for White House review on Wednesday, and lawmakers want tougher export terms in the defense bill.",
+   "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
+  ],
+  [
+   "Were the closing levels revised?",
+   "Slightly. The S&P's final close is 7,301.33, not the preliminary 7,302.03. The Nasdaq is 24,888.18 and the Dow 49,574.63.",
+   "https://leprivatebanker.com/2026/12/18/sp%2D500%2Dextends%2Drally%2Dto%2Da%2Dthird%2Dday%2Dwith%2Dits%2Dbest%2Dthree%2Dday%2Dgain%2Dsince%2Dapril%2D2025%2Das%2Dmicron%2Ddrops%2D6%2D2/"
   ],
   [
    "How was the week?",
-   "The S&P gained about 3.3%, the Nasdaq about 5.5% and the Dow about 1.2%. It is the first weekly gain in three weeks for the S&P and the Dow.",
-   "https://www.freedom969.com/business/stocks%2Drise%2Dfor%2Dthird%2Dday%2Dbut%2Dmicron%2Dstalls%2Dchip%2Drally"
+   "S&P +3.33%, Nasdaq +5.51% and Dow +1.19%. The S&P's 5.9% gain over three sessions is its best since April 2025.",
+   "https://leprivatebanker.com/2026/12/18/sp%2D500%2Dextends%2Drally%2Dto%2Da%2Dthird%2Dday%2Dwith%2Dits%2Dbest%2Dthree%2Dday%2Dgain%2Dsince%2Dapril%2D2025%2Das%2Dmicron%2Ddrops%2D6%2D2/"
   ],
   [
-   "What does the expiration change?",
-   "About $7.6T of options expired. The S&P sat near 7,300, the largest strike, all afternoon. Without that, prices can move more in either direction.",
+   "Why did stocks rise on Friday?",
+   "Bloomberg says traders looked past Micron and cheered positive AI updates. A strategist told Reuters the market was oversold.",
    "https://www.swissinfo.ch/eng/us%2Dstocks%2Dextend%2Dgains%2Das%2Dtraders%2Dlook%2Dpast%2Dmicron:%2Dmarkets%2Dwrap/92564074"
   ],
   [
+   "What is new on Iran?",
+   "Treasury sanctioned 12 companies, 4 people and 1 LPG tanker and removed nine tankers from its list (Political.org). Iran has spoken of action against US vessels.",
+   "https://political.org/2026/12/18/us%2Dimposes%2Dnew%2Diran%2Drelated%2Dsanctions%2Don%2Dpetroleum%2Dand%2Dpetrochemical%2Dtrade%2Ddelists%2Dnine%2Dtankers/"
+  ],
+  [
    "What do options price for Monday?",
-   "±0.58%, about 7,260 to 7,344. Through Dec 24, which includes PCE, it is ±1.02%.",
+   "±0.58%, about 7,259 to 7,343. Through Dec 24, which includes PCE, it is ±1.02%.",
    "https://unusualwhales.com/"
   ],
   [
-   "Where does Micron stand?",
-   "It closed at 806.37, −6.2%, above Wednesday's close of 801.79 and well off its 764.38 low. The rest of memory also finished off the lows.",
-   "https://unusualwhales.com/"
+   "What does the low VIX say?",
+   "At 17.39 traders expect smaller swings. VIX9D at 14.29 is well under VIX3M at 20.29, so near term worry is lower than longer term worry.",
+   "https://www.cboe.com/tradable_products/vix/vix_historical_data/"
   ],
   [
-   "What did UMich show?",
-   "Sentiment rose to 56.4 from 51.5 in November. One year inflation expectations eased to 3.5% and five year to 3.2%.",
-   "https://stockanalysis.com/news/michigan%2Dconsumer%2Dsentiment%2Dfinal%2Ddecember%2D2026/"
-  ],
-  [
-   "Is another Fed hike still expected?",
-   "Yes. Futures had January near 84% before the open, and Williams again pointed to tighter policy. PCE on Wednesday is the next test.",
-   "https://www.financialmarkets.com/article/two%2Dyear%2Dtreasury%2Dyields%2Djumped%2D10%2Dbasis%2Dpoints%2Don%2Da%2Dday%2Dstocks%2Drallied%2D3%2Dbill%2Dr"
-  ],
-  [
-   "What is oil doing?",
-   "Brent settled at $90.01 and gained 6.2% this week. JPMorgan estimates Middle East crude exports at about 110% of prewar levels, so this is mostly risk premium.",
-   "https://energynow.com/2026/12/oil%2Dprices%2Drebound%2Dmore%2Dthan%2D5%2Dthis%2Dweek%2Das%2Dmiddle%2Deast%2Dtanker%2Dattacks%2Drenew%2Dsupply%2Dconcerns%2Dwti%2Dcloses%2Dat%2D81%2D25%2Dbrent%2Dat%2D90%2D01/"
-  ],
-  [
-   "What do strategists say?",
-   "Opinions are split. Julius Baer is \"more inclined to sell rallies than buy dips\", while a Bank of America breadth signal turned positive (Bloomberg).",
-   "https://www.swissinfo.ch/eng/stocks%2Drise%2Das%2Doptions%2Dexpiry%2Dadds%2Dvolatility:%2Dmarkets%2Dwrap/92564074"
-  ],
-  [
-   "What changed since 3:15pm?",
-   "The closes are in, Nvidia extended to +2.5% and SMH to +0.5%, Nike fell further and Brent settled over $90.",
+   "What changed since 4:21pm?",
+   "The Entity List news, final closes, the VIX close and new Iran sanctions. Prices barely moved.",
    "https://unusualwhales.com/"
   ],
   [
    "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27 in today's news searches. The FDIC list was not read. Tonight's update will search again.",
+   "None found since United Fidelity Bank on Nov 27 in tonight's news search. The FDIC list was not read, and a closing could still be announced later tonight.",
    "https://dayssincelastbank.fail/"
   ]
  ],
  "stories": [
   {
+   "t": "By 4:35pm",
+   "h": "US adds 47 entities to its export blacklist over AI chips",
+   "what": "Commerce added 47 entities to the Entity List on Friday. They include Megaspeed's Indonesian unit, Novagate Cloud of Singapore and ZDATA Group of China (Kharon). TLDR Daily News cites diversion of advanced computing chips.",
+   "why": "Cloud and data center firms in Southeast Asia have been a channel for restricted chips. Closing it could trim demand for Nvidia and server makers, though no source gives a number.",
+   "assets": "NVDA, AMD, INTC, SMH, server makers",
+   "impl": "mixed",
+   "read": "It came a day after Lutnick's Senate hearing. Senator Tim Scott notes that every exporter now needs a license, with denial presumed (Kharon).",
+   "reacted": "The Nvidia perp had already slipped from 141.41 at 4:00pm to 140.69 at 4:35pm and is 141.24 now. The stock ended after hours at 141.77 vs 141.22 at the close (Unusual Whales).",
+   "known": "new",
+   "confirm": "Nvidia under 137.77, Thursday's close, on Monday, or a supplier warning about lost sales.",
+   "invalid": "Nvidia over 141.72, Friday's high, on Monday.",
+   "src": "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick",
+   "material": true,
+   "changes": "It adds a chip risk to Monday. It does not change our up lean, because prices have not reacted."
+  },
+  {
    "t": "4:00pm",
-   "h": "The S&P closes near 7,302 for a third straight gain",
-   "what": "The S&P rose about 1.5% to 7,302.03, the Nasdaq about 1.9% and the Dow 608 points, on preliminary data. All 11 sectors rose.",
+   "h": "Final close: the S&P gains 1.46% to 7,301.33",
+   "what": "The S&P rose 104.73 points, the Nasdaq 1.92% to 24,888.18 and the Dow 600.84 points to 49,574.63. All three are slightly under the preliminary figures.",
    "why": "The index recovered last week's loss and closed above its Dec 9 level. Megacaps and consumer names did the work, not memory.",
    "assets": "SPX, AAPL, MSFT, AMZN, TSLA, XLC, XLY",
    "impl": "bull",
    "read": "Reuters quotes Wedbush's Stephen Massocca: \"It's all oversold.\" He adds that tax loss selling is slowing.",
-   "reacted": "SPY's high was 728.45 at about 12:25pm and it closed at 727.39. The S&P perp is 7,302, +0.0% since 4:00pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "A Monday close over 7,302 without the help of the expiration.",
-   "invalid": "A close under 7,260.",
-   "src": "https://www.freedom969.com/business/stocks%2Drise%2Dfor%2Dthird%2Dday%2Dbut%2Dmicron%2Dstalls%2Dchip%2Drally",
+   "reacted": "The S&P perp is 7,307, +0.1% since 4:00pm (Hyperliquid). Its range since then is about 7,290 to 7,315.",
+   "known": "known",
+   "confirm": "A Monday close over 7,301 without the help of the expiration.",
+   "invalid": "A close under 7,259.",
+   "src": "https://leprivatebanker.com/2026/12/18/sp%2D500%2Dextends%2Drally%2Dto%2Da%2Dthird%2Dday%2Dwith%2Dits%2Dbest%2Dthree%2Dday%2Dgain%2Dsince%2Dapril%2D2025%2Das%2Dmicron%2Ddrops%2D6%2D2/",
    "material": true,
-   "changes": "The corrected up call for today was right. For Monday we lean up, with a thin edge."
+   "changes": "No change. For Monday we lean up, with a thin edge."
+  },
+  {
+   "t": "Fri",
+   "h": "New US sanctions on Iran's oil trade after record tanker attacks",
+   "what": "Treasury sanctioned 12 companies, 4 people and 1 LPG tanker and removed nine tankers from its list (Political.org). Iran hit at least eight tankers on Thursday, and an army official said operations against US vessels \"may take place in the near future\".",
+   "why": "Oil near $90 adds to inflation pressure while the Fed is still raising rates.",
+   "assets": "Brent, WTI, XLE, Treasuries, airlines",
+   "impl": "bear",
+   "read": "Half of Iran's December attacks were outside the Strait of Hormuz, per Verisk Maplecroft (IBTimes via Yahoo Finance).",
+   "reacted": "Brent settled at $90.01, +0.39%, and +6.2% for the week (EnergyNow). The Brent perp is 87.92, −0.2% since 4:00pm.",
+   "known": "new",
+   "confirm": "Brent settling over $90 or ships avoiding Hormuz.",
+   "invalid": "Talks between Tehran and Washington.",
+   "src": "https://political.org/2026/12/18/us%2Dimposes%2Dnew%2Diran%2Drelated%2Dsanctions%2Don%2Dpetroleum%2Dand%2Dpetrochemical%2Dtrade%2Ddelists%2Dnine%2Dtankers/",
+   "material": true,
+   "changes": "It is the main risk between now and Sunday's open."
   },
   {
    "t": "Thu 4:30pm",
@@ -1639,45 +1699,13 @@
    "assets": "MU, SNDK, WDC, STX, SMH, SK hynix, Samsung",
    "impl": "mixed",
    "read": "Reuters cites export controls, softer Chinese demand and stricter data center rules. Wells Fargo cut the stock to equal weight on Thursday (Unusual Whales).",
-   "reacted": "Micron closed at 806.37, above Wednesday's 801.79, after a 764.38 low. SanDisk closed −4.4%, WDC −3.9% and STX −2.7%. SMH rose 0.5% (Unusual Whales).",
+   "reacted": "Micron closed at 806.37, above Wednesday's 801.79, after a 764.38 low. It ended after hours at 804.30, −0.3% (Unusual Whales).",
    "known": "known",
    "confirm": "Micron holding 801.79 next week.",
    "invalid": "A close under 764.38.",
    "src": "https://whtc.com/2026/12/18/us%2Dstock%2Dfutures%2Ddip%2Das%2Dchip%2Drally%2Dpauses%2Dmicron%2Dnike%2Dslide%2Dafter%2Dresults/",
    "material": true,
    "changes": "No change. Weakness stayed inside memory and storage."
-  },
-  {
-   "t": "Thu",
-   "h": "Iran's tanker attacks hit a daily record",
-   "what": "Iran hit at least eight tankers on Thursday, the most in a day since the war began. An Iranian army official now says operations against US vessels \"may take place in the near future\".",
-   "why": "Oil is adding to inflation pressure on the same day import prices surprised to the upside.",
-   "assets": "Brent, WTI, XLE, Treasuries, airlines",
-   "impl": "bear",
-   "read": "Half of Iran's December attacks were outside the Strait of Hormuz, per Verisk Maplecroft (IBTimes via Yahoo Finance).",
-   "reacted": "Brent settled at $90.01, +0.39%, and +6.2% for the week (EnergyNow). The Brent perp is 88.10, +0.0% since 4:00pm.",
-   "known": "known",
-   "confirm": "Brent settling over $90 or ships avoiding Hormuz.",
-   "invalid": "Talks between Tehran and Washington.",
-   "src": "https://energynow.com/2026/12/oil%2Dprices%2Drebound%2Dmore%2Dthan%2D5%2Dthis%2Dweek%2Das%2Dmiddle%2Deast%2Dtanker%2Dattacks%2Drenew%2Dsupply%2Dconcerns%2Dwti%2Dcloses%2Dat%2D81%2D25%2Dbrent%2Dat%2D90%2D01/",
-   "material": true,
-   "changes": "It is the main risk between now and Sunday's open."
-  },
-  {
-   "t": "10:00am",
-   "h": "Inflation expectations ease as sentiment hits a 10 month high",
-   "what": "UMich final sentiment was 56.4 vs 55.7 expected. One year inflation expectations fell to 3.5% from 3.7%, and five year to 3.2% from 3.3%.",
-   "why": "It is a small relief for a Fed that just raised rates and a market pricing another hike in January.",
-   "assets": "SPX, Treasuries, XLY, XRT",
-   "impl": "bull",
-   "read": "StockAnalysis notes current conditions rose to 52.9 and expectations to 58.7. The survey ran from Nov 17 to Dec 14.",
-   "reacted": "The S&P perp was 7,210 at 10:00am and 7,277 at 11:00am. The 10 year hardly moved, near 4.98%.",
-   "known": "known",
-   "confirm": "Soft core PCE on Wednesday.",
-   "invalid": "Core PCE above October's 3.3%.",
-   "src": "https://stockanalysis.com/news/michigan%2Dconsumer%2Dsentiment%2Dfinal%2Ddecember%2D2026/",
-   "material": true,
-   "changes": "No further change. PCE on Wednesday is the next test."
   },
   {
    "t": "5:55am",
@@ -1687,9 +1715,9 @@
    "assets": "Treasuries, SPX, QQQ, KRE, USD",
    "impl": "bear",
    "read": "FinancialMarkets also notes that 8 week bills, which mature after the January meeting, yielded about 11bp more than 4 week bills at Thursday's auctions.",
-   "reacted": "The 10 year was 4.98% at 11:30am, 1bp lower (AP), and did not react much to the softer UMich inflation data.",
+   "reacted": "The 10 year ended near 4.98% on Friday, about 10bp higher on the week, and did not react much to the softer UMich inflation data.",
    "known": "known",
-   "confirm": "Higher UMich inflation expectations today, or hot PCE on Wednesday.",
+   "confirm": "Hot PCE on Wednesday.",
    "invalid": "Soft PCE on Dec 23.",
    "src": "https://www.financialmarkets.com/article/two%2Dyear%2Dtreasury%2Dyields%2Djumped%2D10%2Dbasis%2Dpoints%2Don%2Da%2Dday%2Dstocks%2Drallied%2D3%2Dbill%2Dr",
    "material": true,
@@ -1697,8 +1725,8 @@
   }
  ],
  "semis": {
-  "asof": "Friday closes (Unusual Whales); perps at 4:21pm; spot memory prices Dec 16",
-  "asofTs": "2026-12-18T16:00:00-05:00",
+  "asof": "Friday closes and after hours to 8:00pm (Unusual Whales); perps at 8:24pm; spot memory prices Dec 16",
+  "asofTs": "2026-12-18T20:00:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1718,13 +1746,23 @@
   ],
   "notes": [
    [
+    "EXPORT",
+    "Commerce added 47 entities to the Entity List on Friday, including Megaspeed's Indonesian unit, Novagate Cloud and ZDATA. Licenses are needed, with denial presumed (Kharon).",
+    "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
+   ],
+   [
+    "EXPORT",
+    "A rule titled \"Restricting Foreign Country of Concern Access to U.S. Data Centers\" was posted for White House review on Wednesday (Kharon).",
+    "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
+   ],
+   [
     "EARNINGS",
     "Micron flagged headwinds from export controls, softer Chinese demand and data center rules (Reuters). Wells Fargo cut it to equal weight on Thursday (Unusual Whales).",
     "https://whtc.com/2026/12/18/us%2Dstock%2Dfutures%2Ddip%2Das%2Dchip%2Drally%2Dpauses%2Dmicron%2Dnike%2Dslide%2Dafter%2Dresults/"
    ],
    [
     "DEMAND",
-    "Closes: ASML +2.7%, NVDA +2.5%, AMD +1.1%, AMAT +0.5%, AVGO +0.5%, SMH +0.5%, TSM −0.6%, LRCX −1.2%, STX −2.7%, WDC −3.9%, SNDK −4.4%, MU −6.2% (Unusual Whales). The chip index had gained 15.2% in two days (Reuters).",
+    "Closes: ASML +2.7%, NVDA +2.5%, AMD +1.1%, AMAT +0.5%, AVGO +0.5%, SMH +0.5%, TSM −0.6%, LRCX −1.2%, STX −2.7%, WDC −3.9%, SNDK −4.4%, MU −6.2%. After hours: NVDA +0.4%, MU −0.3% (Unusual Whales).",
     "https://unusualwhales.com/"
    ],
    [
@@ -1746,61 +1784,56 @@
     "SUPPLY",
     "Micron sees DRAM tighter in 2027 and 2028 than in 2026, and NAND only \"as tight as in 2026\" (Investing.com).",
     "https://ph.investing.com/news/stock%2Dmarket%2Dnews/earnings%2Dcall%2Dtranscript%2Dmicron%2Dtops%2Dq1%2D2027%2Destimates%2Dshares%2Dswing%2Dlower%2D93CH%2D2759729"
-   ],
-   [
-    "GUIDANCE",
-    "Micron: $68B ±$1.5B next quarter, startup costs up for two quarters, first half capex about $24B vs $25B planned (Investing.com).",
-    "https://ph.investing.com/news/stock%2Dmarket%2Dnews/earnings%2Dcall%2Dtranscript%2Dmicron%2Dtops%2Dq1%2D2027%2Destimates%2Dshares%2Dswing%2Dlower%2D93CH%2D2759729"
    ]
   ]
  },
  "forecast": {
   "dir": "up",
   "date": "2026-12-21",
-  "ref": 7302.03,
+  "ref": 7301.33,
   "regime": "",
-  "basis": "Breadth is wide, implied volatility is falling and leadership has moved beyond memory. Against that, the S&P is up 5.9% in three days, the expiration support is gone and Iran is a weekend risk. The edge is thin. The perp is 7,302. A Monday close under 7,302.03 makes it wrong."
+  "basis": "Breadth was wide, volatility is falling and the chip blacklist drew no selling after hours. Against that, the S&P is up 5.9% in three days, the expiration support is gone and Iran is a weekend risk. The edge is thin. The perp is 7,307. A Monday close under 7,301.33 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-18T16:21:17-05:00",
-  "happened": "The S&P 500 closed at 7,302.03, about +1.5%, with the Nasdaq about +1.9% and the Dow +1.24%, all preliminary (Reuters). Micron fell 6.2% and Nvidia rose 2.5%. The S&P perp is 7,302, +0.0% since 4:00pm.",
-  "cause": "Bloomberg says traders looked past Micron's outlook and cheered mostly positive AI updates. Reuters quotes a strategist who cites oversold conditions and slower tax loss selling.",
-  "causeSrc": "https://www.freedom969.com/business/stocks%2Drise%2Dfor%2Dthird%2Dday%2Dbut%2Dmicron%2Dstalls%2Dchip%2Drally",
-  "since": "New: closing levels, Brent back over $90, and Williams pointing to tighter policy. Confirmed: the up call made at 1:16pm. Wrong: this morning's down call and Thursday's recap base case of 7,137 to 7,257. No data or earnings were released since 3:15pm.",
+  "asofTs": "2026-12-18T20:24:38-05:00",
+  "happened": "Since the 4:00pm close Commerce has added 47 entities to its export blacklist. The S&P perp is 7,307, +0.1% since the close. Nvidia ended after hours at 141.77, +0.4%, and Micron at 804.30, −0.3%.",
+  "cause": "No source explains the small after hours moves. For the regular session, Bloomberg says traders looked past Micron's outlook and cheered mostly positive AI updates.",
+  "causeSrc": "https://www.swissinfo.ch/eng/us%2Dstocks%2Dextend%2Dgains%2Das%2Dtraders%2Dlook%2Dpast%2Dmicron:%2Dmarkets%2Dwrap/92564074",
+  "since": "New: the Entity List additions, Iran sanctions and a VIX close of 17.39. Corrected: the S&P's final close is 7,301.33, not the preliminary 7,302.03. Confirmed: the up lean for Monday. No data or earnings were released since 4:21pm.",
   "expected": [],
   "affected": [
    [
-    "Tesla, Microsoft, Apple",
-    "up",
-    "+4.6%, +2.9% and +2.7%."
-   ],
-   [
     "Nvidia",
     "up",
-    "+2.5% to 141.22, after a 134.57 low."
+    "141.77 late, +0.4%, despite the blacklist."
    ],
    [
-    "Micron, SanDisk",
+    "Micron",
     "down",
-    "−6.2% and −4.4%."
+    "804.30 late, −0.3%, after −6.2%."
    ],
    [
-    "Nike",
+    "QQQ, SPY",
+    "up",
+    "+0.2% and +0.1% late."
+   ],
+   [
+    "VIX",
     "down",
-    "−6.6% to 31.75 on its sales miss."
+    "17.39, −14.7%."
    ],
    [
-    "Carnival, Darden",
+    "10 year yield",
     "up",
-    "+6.5% and +6.0% after results."
+    "Near 4.98%, about 10bp higher on the week."
    ],
    [
-    "Energy",
+    "Brent",
     "up",
-    "XLE +2.3% with Brent at $90.01."
+    "$90.01 settled, +6.2% on the week."
    ]
   ],
-  "priced": "±0.58% for Monday, about 7,260 to 7,344, and ±1.02% through Dec 24 (SPXW, Unusual Whales, 4:14pm). Futures had a January hike near 84% early today (FinancialMarkets).",
+  "priced": "±0.58% for Monday, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales). Futures had a January hike near 84% early Friday (FinancialMarkets).",
   "catalysts": [
    [
     "Tonight",
@@ -1810,7 +1843,7 @@
    [
     "Sun 6:00pm",
     "Futures reopen",
-    "The first reaction to weekend news from Iran."
+    "The first reaction to weekend news from Iran and to the chip blacklist."
    ],
    [
     "Wed 8:30am",
@@ -1818,20 +1851,20 @@
     "The next test for January hike odds."
    ]
   ],
-  "invalid": "A Monday close under 7,302.03 makes the up call wrong. A drop under 7,260 would signal that the rebound is fading."
+  "invalid": "A Monday close under 7,301.33 makes the up call wrong. A drop under 7,259 would signal that the rebound is fading."
  },
  "internals": [
   [
-   "Index closes, preliminary",
-   "S&P 500 7,302.03 (about +1.5%), Dow +1.24%, Nasdaq about +1.9%",
-   "Reuters",
+   "Index closes",
+   "S&P 500 +1.46% (7,301.33), Dow +1.23% (49,574.63), Nasdaq +1.92% (24,888.18)",
+   "The Private Banker",
    "2026-12-18T16:00:00-05:00"
   ],
   [
-   "After hours, 4:14pm",
-   "SPY 726.83 (−0.1%), QQQ 677.85 (0.0%), NVDA 140.87 (−0.3%), MU 804.69 (−0.2%)",
+   "After hours, last trades by 8:00pm",
+   "SPY 728.41 (+0.1%), QQQ 679.26 (+0.2%), NVDA 141.77 (+0.4%), MU 804.30 (−0.3%), MSFT 454.42 (+0.5%), AAPL 338.63 (+0.3%)",
    "Unusual Whales",
-   "2026-12-18T16:14:00-05:00"
+   "2026-12-18T20:00:00-05:00"
   ],
   [
    "S&P 500 members up vs down, 3:13pm",
@@ -1883,9 +1916,9 @@
   ],
   [
    "VIX",
-   "18.03 (−12%) at 12:10pm; final not found",
-   "TheStreet",
-   "2026-12-18T12:10:00-05:00"
+   "17.39 (−14.7%), lowest close since Nov 4; VIX9D 14.29, VIX3M 20.29",
+   "The Private Banker; Cboe",
+   "2026-12-18T16:15:00-05:00"
   ],
   [
    "SPY options volume",

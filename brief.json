@@ -1,94 +1,112 @@
 {
- "updated": "2026-12-19T09:18:32-05:00",
- "updatedLabel": "Sat 9:18am ET",
- "next": "Sun 9:12am",
- "kicker": "WEEKEND BRIEF · SAT DEC 19 · MARKETS CLOSED · TRUMP SAYS CHIP FEUD SETTLED · S&P PERP 7,321 (+0.3%) · BITCOIN 47,296 · PCE ON WEDNESDAY",
- "headline": "Trump says the Lutnick and Bessent chip dispute is \"pretty well straightened out\". The S&P perp holds 7,321, +0.3% vs Friday's close, and bitcoin tops $47,000.",
- "lede": "The quiet hides two live risks. Tanker attacks near Hormuz continue and the Houthis claim a strike on a Riyadh refinery. The 47 entity chip blacklist gets its first full market test on Monday.",
+ "updated": "2026-12-20T09:21:52-05:00",
+ "updatedLabel": "Sun 9:21am ET",
+ "next": "Sun 8:12pm",
+ "kicker": "WEEKEND BRIEF · SUN DEC 20 · FUTURES REOPEN AT 6:00PM · HOUTHIS THREATEN SAUDI RED SEA PORTS · S&P PERP 7,305 (+0.0%) · NVIDIA PERP −1.4% · BITCOIN 46,484",
+ "headline": "The Houthis threaten all Saudi Red Sea ports and Iran claims more tanker hits. The S&P perp has slipped to 7,305, about flat vs Friday's close, and the Nvidia perp is −1.4%.",
+ "lede": "Saudi led forces struck Yemen's Ras Isa port on Saturday, and the Houthis named Jeddah as a target in reply. Oil perps have not moved, but crude futures are shut until 6:00pm. That open is the next real test.",
  "pills": [
   [
-   "g",
-   "S&P perp 7,321 · +0.3%"
+   "a",
+   "S&P perp 7,305 · +0.0%"
   ],
   [
-   "g",
-   "Bitcoin 47,296 · +3.6% since Fri close"
+   "r",
+   "Nvidia perp 139.41 · −1.4%"
+  ],
+  [
+   "r",
+   "Micron perp 797.00 · −1.2%"
   ],
   [
    "a",
-   "Nvidia perp 141.43 · +0.0%"
+   "Brent perp 88.05 · +0.0%"
   ],
   [
    "a",
-   "Brent perp 88.06 · +0.0%"
-  ],
-  [
-   "g",
-   "VIX 17.39 (Cboe)"
+   "Bitcoin 46,484 · under $47,000 again"
   ],
   [
    "a",
-   "No bank failure found"
+   "Futures reopen 6:00pm"
   ]
  ],
  "drivers": [
   [
+   "r",
+   "THE WAR WIDENS AT SEA",
+   "After a Saudi led strike on Ras Isa port, the Houthis said Jeddah and all Saudi Red Sea ports \"would be targets\" (Reuters via Investing.com). No Saudi port has been reported hit."
+  ],
+  [
+   "r",
+   "MORE TANKER CLAIMS",
+   "Iran says two more tankers struck mines in eastern Hormuz on Saturday, and ISNA counts four since that morning. None is named or independently confirmed."
+  ],
+  [
+   "r",
+   "CHIP PERPS FADE",
+   "Nvidia's perp is −1.4%, Micron's −1.2% and AMD's −0.8% since Friday's close. No source explains it, and weekend trading is thin."
+  ],
+  [
    "a",
-   "A CALMER WASHINGTON ON CHIPS",
-   "Trump said on Friday night that Lutnick and Bessent have largely settled their dispute (Quartz). He gave no change in export rules, so the policy itself is the same."
-  ],
-  [
-   "r",
-   "THE BLACKLIST IS BROAD",
-   "The 47 entities sit in about a dozen places, including China, Singapore, Malaysia and about 12 in Taiwan (Bloomberg). They can no longer buy Nvidia's AI chips without a license."
-  ],
-  [
-   "r",
-   "THE GULF IS NOT QUIET",
-   "Iran says two tankers caught fire near Hormuz and calls it mines; AFP's data points to drones and missiles. Traffic is about 80% below prewar levels (UKMTO via Gulf News)."
-  ],
-  [
-   "g",
-   "CRYPTO LEADS THE WEEKEND",
-   "Bitcoin is 47,296, +3.6% since Friday's close, and ether +4.3%. CoinDesk credits short covering, with over $313M of bitcoin and ether shorts liquidated."
+   "BITCOIN GIVES SOME BACK",
+   "It is 46,484 after a high near 47,470. An OpenAI math paper revived security fears, though it shows no way to break Bitcoin's keys (crypto.news)."
   ]
  ],
  "picks": [
   [
-   "9:18am",
+   "9:21am",
    "FUT",
-   "up",
-   "S&P perp 7,321, +0.3% vs Friday's 7,301.33 close. Its range since 4:00pm is about 7,290 to 7,325 (Hyperliquid). New."
+   "",
+   "S&P perp 7,305, +0.0% vs Friday's 7,301.33 close, down from 7,321 on Saturday morning. The Nasdaq 100 perp is −0.1% since 4:00pm Friday (Hyperliquid). New."
   ],
   [
-   "7:39am",
+   "9:21am",
+   "AI",
+   "dn",
+   "Chip perps since Friday's close: Nvidia −1.4%, Micron −1.2%, SK hynix −1.1%, AMD −0.8%, SMH −0.3% (Hyperliquid). New."
+  ],
+  [
+   "6:03am",
+   "FUT",
+   "dn",
+   "Bitcoin slid under $47,000 after OpenAI published a proposed proof of a famous math conjecture. The paper shows no method to recover Bitcoin keys (crypto.news). New."
+  ],
+  [
+   "Sat 2:06pm",
+   "OIL",
+   "dn",
+   "The Houthis threatened Jeddah and all Saudi Red Sea ports after a Saudi led strike on Ras Isa port. Saudi air defenses also destroyed a missile and a drone aimed at Riyadh (Reuters via Investing.com; Khaleej Times). New."
+  ],
+  [
+   "Sat 11:06am",
+   "OIL",
+   "dn",
+   "Iranian media say four tankers were on fire near Hormuz since Saturday morning. No independent confirmation and no US response reported (Khaleej Times; Investing.com). New."
+  ],
+  [
+   "Sat 7:39am",
    "FUT",
    "up",
-   "Bitcoin topped $47,000, up more than 6% in 24 hours, on short covering. Spot bitcoin ETFs took in $12.6M on Friday after six days of outflows (CoinDesk). New."
+   "Bitcoin topped $47,000, up more than 6% in 24 hours, on short covering. Spot bitcoin ETFs took in $12.6M on Friday after six days of outflows (CoinDesk). Known."
   ],
   [
    "Sat early",
    "OIL",
    "dn",
-   "Iran's navy says two tankers caught fire in and near Hormuz after hitting mines. AFP found no mine strike among about 200 attack reports (Newscord). Unconfirmed. New."
+   "Iran's navy says two tankers caught fire in and near Hormuz after hitting mines. AFP found no mine strike among about 200 attack reports (Newscord). Unconfirmed. Known."
   ],
   [
    "Fri 9:10pm",
    "AI",
    "up",
-   "Trump said the dispute between Lutnick and Bessent over chip exports is \"pretty well straightened out\" (Reuters via Quartz). No rule change was announced. New."
+   "Trump said the dispute between Lutnick and Bessent over chip exports is \"pretty well straightened out\" (Reuters via Quartz). No rule change was announced. Known."
   ],
   [
    "Fri 3:07pm",
    "OIL",
    "dn",
-   "The Houthis say they targeted the Riyadh refinery. Saudi Arabia confirmed an attack on a power station in Jazan, not the refinery claim (Gulf News). New."
-  ],
-  [
-   "Fri 8:00pm",
-   "AI",
-   "up",
-   "After hours, last trades: Nvidia 141.77 (+0.4%), Micron 804.30 (−0.3%), SPY 728.41 (+0.1%) and QQQ 679.26 (+0.2%) (Unusual Whales). Known."
+   "The Houthis say they targeted the Riyadh refinery. Saudi Arabia confirmed an attack on a power station in Jazan, not the refinery claim (Gulf News). Known."
   ],
   [
    "Fri 4:35pm",
@@ -104,64 +122,46 @@
   ],
   [
    "Fri 4:00pm",
-   "AI",
-   "",
-   "Closes: Nvidia +2.5%, AMD +1.1%, SMH +0.5%; Micron −6.2%, SanDisk −4.4%, WDC −3.9%, STX −2.7% (Unusual Whales). Known."
-  ],
-  [
-   "Fri 4:00pm",
    "OIL",
    "dn",
    "Brent settled at $90.01, +0.39%, and WTI at $81.25, −0.32%. They gained 6.2% and 5.2% this week (EnergyNow). Known."
-  ],
-  [
-   "Fri 3:00pm",
-   "FED",
-   "dn",
-   "New York Fed's Williams said inflation drivers point to a need for tighter policy. Markets still price more hikes next year (Reuters). Known."
-  ],
-  [
-   "Fri 10:00am",
-   "MACRO",
-   "up",
-   "UMich final sentiment 56.4 vs 55.7 expected. One year inflation expectations 3.5%, from 3.7% in November (StockAnalysis). Known."
   ]
  ],
- "planTitle": "INTO MONDAY",
+ "planTitle": "INTO TONIGHT'S 6:00PM OPEN",
  "means": [
-  "At <b>7,321</b> the S&P perp sits inside Monday's options range of <b>7,259 to 7,343</b>. Weekend trading is thin, so treat it as a hint.",
-  "If Nvidia opens over <b>141.72</b>, Friday's high, the market is treating the blacklist as manageable.",
-  "Oil is the swing risk: confirmed damage to Saudi refining or a US ship would matter more than another tanker claim.",
-  "Consensus for Wednesday's core PCE is <b>+0.2%</b> m/m and <b>3.3%</b> y/y. A hotter number would test a VIX of 17.39."
+  "Watch crude first. Brent settled at <b>$90.01</b> on Friday; an open over <b>$92</b> would mean traders see the Red Sea threat as real.",
+  "The S&P perp at <b>7,305</b> is still inside Monday's options range of <b>7,259 to 7,343</b>, close to flat.",
+  "The Red Sea matters because it lets Saudi cargoes avoid Hormuz. That is our reading; no port damage is reported.",
+  "Nvidia under <b>137.77</b>, Thursday's close, on Monday would say the blacklist is being priced."
  ],
- "calTitle": "WEEKEND AND NEXT WEEK · ET",
+ "calTitle": "TONIGHT AND THIS WEEK · ET",
  "calendar": [
   [
-   "Sun 6:00pm",
-   "Futures reopen. China's loan prime rates are due Sunday evening, no change expected (Trading Economics)"
+   "Tonight 6:00pm",
+   "Stock index and crude futures reopen"
+  ],
+  [
+   "Tonight",
+   "China's loan prime rates, about 8:15pm (Global View); no change expected"
   ],
   [
    "Mon",
-   "Nasdaq 100 changes: Anthropic, GM, Hilton, Kimberly Clark and Medline join (MLQ). The S&P 500 rebalance takes effect"
+   "Nasdaq 100 changes take effect: Anthropic, GM, Hilton, Kimberly Clark and Medline join"
   ],
   [
-   "Tue 10:00am",
-   "Consumer confidence for December: 102.0 expected vs 103.3 (Global View). Paychex reports before the open"
+   "Tue",
+   "Consumer confidence at 10:00am, 102.0 expected vs 103.3. Paychex before the open, KB Home after the close"
   ],
   [
    "Wed 8:30am",
-   "PCE for November: core +0.2% m/m and 3.3% y/y expected. Also Q3 GDP, third estimate 4.3%, and durable goods −0.5%"
+   "PCE for November: core +0.2% m/m and 3.3% y/y expected. Also Q3 GDP, 4.3%, and durable goods, −0.5%"
   ],
   [
    "Thu",
-   "Jobless claims at 8:30am. NYSE closes at 1:00pm for Christmas Eve (MLQ)"
-  ],
-  [
-   "Fri",
-   "US markets closed for Christmas"
+   "Jobless claims at 8:30am. NYSE closes at 1:00pm. Markets are closed Friday"
   ]
  ],
- "impNote": "Markets are closed. Base is Friday's S&P 500 close of 7,301.33, now confirmed in Cboe's history file, as is the VIX close of 17.39. Moves are Hyperliquid perps at 9:18am, measured from 4:00pm Friday, and weekend trading is thin. Options levels, implied moves and skew are Friday's Unusual Whales readings and 7,300 still includes options that expired. VIX futures are Wednesday's settlements. The tiles show oil perps, not futures. Jobless claims are back on Thursday in the calendar: MLQ and Unusual Whales list Dec 24, and last night's Wednesday entry was wrong. Nasdaq 100 and Russell 2000 closes were not found. The FDIC failed bank list was not read; news searches this morning found no failure since Nov 27.",
+ "impNote": "Markets are closed. Base is Friday's S&P 500 close of 7,301.33 (Cboe). Moves are Hyperliquid perps at 9:21am, measured from 4:00pm Friday; weekend perp trading is thin and the oil perps barely move until futures reopen. Options levels, implied moves and skew are Friday's Unusual Whales readings and 7,300 still includes options that expired. VIX indexes are Friday's Cboe closes and VIX futures are Wednesday's settlements. War reports come mostly from the parties involved; we mark what is not confirmed. Nasdaq 100 and Russell 2000 closes were not found. The FDIC failed bank list was not read; news searches this morning found no failure since Nov 27.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-18T16:00:00-05:00",
@@ -375,7 +375,7 @@
    ]
   ],
   "bullText": "Over 7,343, the top of Monday's range, the rebound is extending. The 200 day average at 7,377, by Bank of America's count, is next.",
-  "rangeText": "Options price ±0.58% for Monday, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales, Friday). The perp is 7,321.",
+  "rangeText": "Options price ±0.58% for Monday, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales, Friday). The perp is 7,305.",
   "riskText": "Under 7,259 Friday's gain is fading. Then 7,197, Thursday's close, and 7,066, last Friday's close."
  },
  "chart": {
@@ -383,8 +383,8 @@
   "start": "2026-12-18T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-18T21:10:00-05:00",
-   "9:10pm: Trump on the chip feud"
+   "2026-12-19T14:06:00-05:00",
+   "Sat 2:06pm: Houthis threaten Saudi ports"
   ]
  },
  "opt": {
@@ -620,6 +620,30 @@
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "Iran, Houthi and Saudi events on Saturday (Reuters via Investing.com)",
+   "https://ng.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-2869732"
+  ],
+  [
+   "War live updates, Dec 19 (Khaleej Times)",
+   "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-19-2026"
+  ],
+  [
+   "Bitcoin, ETF flows and the OpenAI paper (crypto.news)",
+   "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+  ],
+  [
+   "Bitcoin weekly levels (FinanceFeeds)",
+   "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/"
+  ],
+  [
+   "Sunday outlook and calendar (FinancialMarkets)",
+   "https://www.financialmarkets.com/article/financial-market-news-sunday-outlook-3c09"
+  ],
+  [
+   "Foxconn and the stolen Nvidia chips (AP via WSLS)",
+   "https://www.wsls.com/business/2026/12/18/taiwans-foxconn-helping-with-a-probe-into-theft-of-computer-chips-sold-in-china/"
+  ],
   [
    "Trump on the chip export dispute (Quartz)",
    "https://qz.com/trump-bessent-lutnick-settled-china-chip-export-dispute-121826"
@@ -1227,22 +1251,26 @@
  ],
  "top3": [
   [
-   "Trump says the chip feud is settled",
-   "It lowers the political noise around Nvidia. It does not change any export rule, and the 47 entity blacklist stands."
+   "The Red Sea becomes the new front",
+   "A Saudi led strike on Ras Isa drew a Houthi threat against Jeddah and every Saudi Red Sea port. It is a threat so far, not an attack."
   ],
   [
-   "Gulf attacks continue",
-   "Iran claims two more tanker fires and the Houthis claim a refinery strike. The Brent perp is 88.06, +0.0%, but weekend trading is thin."
+   "Chip perps soften",
+   "Nvidia is −1.4% and Micron −1.2% since Friday's close, while the S&P perp is +0.0%. Thin trading, no stated cause."
   ],
   [
-   "A short week with one big test",
-   "PCE, GDP and durable goods all land on Wednesday at 8:30am. Stocks close at 1:00pm on Thursday."
+   "6:00pm is the real open",
+   "Stock and crude futures will give the first broad reaction to the weekend. PCE on Wednesday is the week's main data."
   ]
  ],
  "risks": [
   [
-   "Weekend",
-   "Iran or the Houthis: confirmed refinery damage or a hit on a US vessel would lift oil before Sunday's 6:00pm open."
+   "Tonight 6:00pm",
+   "Crude gapping up on the Red Sea threat or the tanker claims."
+  ],
+  [
+   "Any time",
+   "A confirmed hit on a Saudi port or a US vessel."
   ],
   [
    "Mon",
@@ -1250,23 +1278,19 @@
   ],
   [
    "Wed 8:30am",
-   "Core PCE over 0.2% m/m, with January hike odds near 83% (CME FedWatch via Global View)."
+   "Core PCE over 0.2% m/m, with January hike odds over 80% (FinancialMarkets)."
   ],
   [
    "Thu",
    "A half day with thin trading can exaggerate moves."
-  ],
-  [
-   "Next weeks",
-   "A rule on foreign access to US data centers is under White House review (Kharon)."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The Gulf stays contained and the S&P clears 7,343 on Monday.",
+   "cond": "Crude opens calmly tonight and the S&P clears 7,343 on Monday.",
    "confirm": "Nvidia over 141.72, Friday's high, at the open, and Micron back over 812.",
-   "risk": "A 5.9% three day gain leaves the index stretched, and 7,377 is close.",
+   "risk": "Chip perps are weak this morning, and 7,377 is close.",
    "inval": "A move under 7,259."
   },
   {
@@ -1278,7 +1302,7 @@
   },
   {
    "n": "Bearish",
-   "cond": "A Gulf shock or chip selling sends the S&P under 7,259.",
+   "cond": "A Red Sea or Hormuz shock, or chip selling, sends the S&P under 7,259.",
    "confirm": "Nvidia under 137.77, Thursday's close, Brent over $92, or the 10 year over 5%.",
    "risk": "Breadth was wide on Friday, so dips may find buyers.",
    "inval": "A move over 7,320."
@@ -1286,64 +1310,24 @@
  ],
  "events7": [
   [
-   "2026-12-18",
-   "Overnight",
-   "BoJ decision",
+   "2026-12-20",
+   "6:00pm",
+   "US futures reopen",
    2,
    "MACRO",
-   "25bp hike to 1.50%, expected by all 70 economists (Reuters poll via TMGM)",
-   "1.25%",
-   "Raised to 1.50%, 7 votes to 2, as expected"
-  ],
-  [
-   "2026-12-18",
-   "Before open",
-   "Darden earnings",
-   1,
-   "EARN",
-   "EPS $2.26, sales $3.27B (Investing.com)",
-   "",
-   "EPS $2.21, sales $3.29B; stock +6.0%"
-  ],
-  [
-   "2026-12-18",
-   "Before open",
-   "Carnival earnings",
-   1,
-   "EARN",
-   "EPS $0.22 (Benzinga) to $0.23 (Unusual Whales)",
-   "",
-   "EPS $0.24; 2027 guide $2.50 vs $2.58; stock +6.5%"
-  ],
-  [
-   "2026-12-18",
-   "10:00am",
-   "UMich sentiment final (Dec), leading indicators",
-   1,
-   "DATA",
-   "UMich 55.7, leading indicators −0.1% (Unusual Whales)",
-   "55.7 preliminary (TheStreet); leading indicators −0.3%",
-   "UMich 56.4, one year inflation 3.5%; leading indicators not found"
-  ],
-  [
-   "2026-12-18",
-   "11:00am",
-   "Fed's Bowman speaks",
-   1,
-   "FED",
    "",
    "",
-   "Spoke on bank capital rules; no rate guidance"
+   ""
   ],
   [
-   "2026-12-18",
-   "4:00pm",
-   "S&P 500 quarterly rebalance at the close",
+   "2026-12-20",
+   "8:15pm",
+   "China loan prime rates",
    1,
    "MACRO",
-   "",
-   "",
-   "Done; S&P closed at 7,301.33"
+   "1 year 3.00%, 5 year 3.50% (Trading Economics)",
+   "3.00% and 3.50%",
+   ""
   ],
   [
    "2026-12-21",
@@ -1382,6 +1366,16 @@
    1,
    "DATA",
    "$13B, tentative (CrowdfundedWealth)",
+   "",
+   ""
+  ],
+  [
+   "2026-12-22",
+   "After close",
+   "KB Home earnings",
+   1,
+   "EARN",
+   "",
    "",
    ""
   ],
@@ -1467,7 +1461,7 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Friday after the close (Unusual Whales); Fed odds: CME FedWatch via Global View, published Sat 5:48am",
+  "asof": "Options: Friday after the close (Unusual Whales); Fed odds: FinancialMarkets, published Sun 7:00am, and CME FedWatch via Global View, Sat",
   "asofTs": "2026-12-18T17:00:00-05:00",
   "fed": [
    [
@@ -1477,7 +1471,7 @@
    ],
    [
     "Jan 27 FOMC",
-    "About 83% odds of a 25bp hike (CME FedWatch via Global View). About two more hikes are priced for 2027 (LSEG via The Fifth Skill).",
+    "Over 80% odds of a 25bp hike (FinancialMarkets, Sunday); about 83% on CME FedWatch (Global View, Saturday). About two more hikes are priced for 2027 (LSEG via The Fifth Skill).",
     "exp"
    ],
    [
@@ -1666,54 +1660,54 @@
  },
  "qa": [
   [
-   "What did Trump say about chips?",
-   "He said the matter between Lutnick and Bessent is \"pretty well straightened out\" after a meeting. Quartz reports no new rule, license change or timeline.",
-   "https://qz.com/trump%2Dbessent%2Dlutnick%2Dsettled%2Dchina%2Dchip%2Dexport%2Ddispute%2D121826"
+   "What is new since Saturday morning?",
+   "Saudi led forces struck Yemen's Ras Isa port, the Houthis threatened all Saudi Red Sea ports, Iran claimed two more tanker hits, and chip perps slipped.",
+   "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732"
   ],
   [
-   "Does the blacklist still stand?",
-   "Yes. The 47 listed entities cannot buy Nvidia's AI chips without a license. Bloomberg counts about a dozen in Taiwan, plus China, Singapore, Malaysia and others.",
-   "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html"
+   "Has a Saudi port been hit?",
+   "None has been reported. The Houthis said Jeddah and other Red Sea ports \"would be targets\" and urged workers to leave. Riyadh had not commented.",
+   "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732"
   ],
   [
-   "How have the named firms responded?",
-   "Megaspeed has rejected accusations of wrongdoing, and Aolani's chief executive denies any smuggling. We found no Nvidia comment on the listing.",
-   "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html"
+   "Are the tanker claims confirmed?",
+   "No. They come from Iran's Guards and state media, which do not name the ships. No US response had been reported by Saturday evening.",
+   "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732"
   ],
   [
-   "What happened in Hormuz?",
-   "Iran's navy says two tankers caught fire after hitting mines. AFP reviewed about 200 attack reports and found no mine strike. The ships were not named.",
-   "https://newscord.org/article/two%2Dtankers%2Dcatch%2Dfire%2Din%2Dhormuz%2Das%2Dirgc%2Dclaims%2Dmine%2Dstrikes%2D%2DStory_20261219_IRGCNavyTwoViolating6b8f40e3"
+   "Is Hormuz closed?",
+   "Iranian state media said shipping was halted from Saturday evening to Sunday morning because of strong winds and rough seas. We found no confirmation that it has resumed.",
+   "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732"
   ],
   [
-   "Was a Saudi refinery hit?",
-   "The Houthis say they targeted the Riyadh refinery. Saudi Arabia confirmed only an attack on a Jazan power station. No damage or output figure has been given.",
-   "https://gulfnews.com/world/mena/middle%2Deast%2Dwar%2Dus%2Dtightens%2Dsanctions%2Don%2Diran%2Das%2Dhouthis%2Dtarget%2Dsaudi%2Denergy%2Dfacilities%2D1.500789300"
-  ],
-  [
-   "Why is bitcoin up?",
-   "CoinDesk points to short covering: open interest fell while price rose and over $313M of bitcoin and ether shorts were liquidated. ETF outflows also ended on Friday.",
-   "https://www.coindesk.com/markets/2026/12/19/bitcoin%2Dtops%2Dusd47%2D000%2Din%2D6%2Djump%2Das%2Dcrypto%2Drally%2Dwipes%2Dout%2Dusd313m%2Din%2Dbtc%2Deth%2Dshorts"
-  ],
-  [
-   "Does the weekend perp predict Monday?",
-   "Only loosely. At 7,321 it points to a small gain, but trading is thin and the real test is the 6:00pm futures open on Sunday.",
+   "Why is the Nvidia perp down?",
+   "No source explains it. It is 139.41, −1.4% since 4:00pm Friday, in thin weekend trading, with the new blacklist still untested in a full session.",
    "https://app.hyperliquid.xyz/"
   ],
   [
-   "What is the big event next week?",
-   "Wednesday at 8:30am: PCE inflation, Q3 GDP and durable goods together. Core PCE is expected at +0.2% m/m and 3.3% y/y.",
+   "Did OpenAI break Bitcoin?",
+   "No. Its paper proposes a proof about elliptic curves, but crypto.news says it \"does not demonstrate a method for recovering Bitcoin private keys\".",
+   "https://crypto.news/bitcoin%2Dprice%2Ddrops%2Dai%2Dsecurity%2Dfears%2Dcrypto%2Dmarket/"
+  ],
+  [
+   "How are bitcoin ETF flows?",
+   "Investors pulled $902.4M in the week to Dec 18, though Friday brought $12.6M in. Bitcoin needs 47,601 by 7:00pm for a weekly gain (FinanceFeeds).",
+   "https://financefeeds.com/bitcoin%2Dprice%2D46600%2Dsunday%2Dneeds%2D47601%2Dfor%2Dgreen%2Dweek%2Detf%2Doutflows%2Dend%2Dbull%2D51000%2Dbear%2D42500/"
+  ],
+  [
+   "Does the chip feud still matter?",
+   "Less. Trump called it \"pretty well straightened out\" on Friday night, with no change in rules. A chip shutdown rule could still come within about a month.",
+   "https://qz.com/trump%2Dbessent%2Dlutnick%2Dsettled%2Dchina%2Dchip%2Dexport%2Ddispute%2D121826"
+  ],
+  [
+   "What is the Foxconn probe?",
+   "Taiwan is investigating the theft of nearly 100 Nvidia chips, worth about $600,000, from a Foxconn unit (AP). It is small in value but adds to export scrutiny.",
+   "https://www.wsls.com/business/2026/12/18/taiwans%2Dfoxconn%2Dhelping%2Dwith%2Da%2Dprobe%2Dinto%2Dtheft%2Dof%2Dcomputer%2Dchips%2Dsold%2Din%2Dchina/"
+  ],
+  [
+   "What is the big event this week?",
+   "Wednesday at 8:30am: PCE, Q3 GDP and durable goods. Core PCE is expected at +0.2% m/m and 3.3% y/y.",
    "https://tradingeconomics.com/articles/12182026183700.htm"
-  ],
-  [
-   "Is a Santa rally likely?",
-   "History helps a little. Since 1950 the seven day window averaged +1.2% for the S&P. A Nationwide strategist says such patterns \"really haven't worked very well recently\".",
-   "https://thefifthskill.com/wall%2Dstreet%2Dweek%2Dahead%2Dinflation%2Ddata%2Dheadlines%2Dholiday%2Dshortened%2Dweek%2Das%2Dinvestors%2Dhope%2Dfor%2Dsanta%2Drally/"
-  ],
-  [
-   "Where does the S&P stand for the year?",
-   "Up 6.7% for 2026, but more than 6% below its Oct 6 record and on pace for a fourth straight monthly loss.",
-   "https://thefifthskill.com/wall%2Dstreet%2Dweek%2Dahead%2Dinflation%2Ddata%2Dheadlines%2Dholiday%2Dshortened%2Dweek%2Das%2Dinvestors%2Dhope%2Dfor%2Dsanta%2Drally/"
   ],
   [
    "What do options price?",
@@ -1728,36 +1722,52 @@
  ],
  "stories": [
   {
-   "t": "Fri 9:10pm",
-   "h": "Trump says the chip export dispute is settled",
-   "what": "Trump said Lutnick and Bessent met and that the matter is \"pretty well straightened out\". Their dispute was over who held up the Megaspeed blacklisting (Reuters and CNN via Quartz).",
-   "why": "The public fight raised the risk of sudden chip policy moves. A truce lowers that risk, but the direction of policy is still toward tighter enforcement.",
-   "assets": "NVDA, AMD, SMH, MU",
-   "impl": "mixed",
-   "read": "Quartz reports no new export rule, license change or timeline. The Senate Banking Committee still plans to call Bessent and Greer.",
-   "reacted": "The Nvidia perp was 141.54 at 9:00pm and is 141.43 now, so there was no clear reaction (Hyperliquid).",
+   "t": "Sat 2:06pm",
+   "h": "Houthis threaten every Saudi Red Sea port",
+   "what": "The Saudi led coalition struck targets at Yemen's Ras Isa port on Saturday, saying it hit vessels smuggling supplies. The Houthis replied that Jeddah and all Saudi Red Sea ports \"would be targets\" (Reuters via Investing.com).",
+   "why": "The Red Sea lets Saudi cargoes avoid Hormuz, where traffic is already about 80% below prewar levels. A real strike there would squeeze both routes at once. That is our reading.",
+   "assets": "Brent, WTI, XLE, airlines, Treasuries",
+   "impl": "bear",
+   "read": "Saudi air defenses destroyed a cruise missile and a drone aimed at Riyadh (Investing.com). Pakistan is urging Iran toward talks.",
+   "reacted": "The Brent perp is 88.05, +0.0% since 4:00pm Friday, but it hardly trades while futures are shut. Brent settled at $90.01 on Friday.",
    "known": "new",
-   "confirm": "Nvidia over 141.72, Friday's high, on Monday.",
-   "invalid": "A new public split or a surprise rule.",
-   "src": "https://qz.com/trump%2Dbessent%2Dlutnick%2Dsettled%2Dchina%2Dchip%2Dexport%2Ddispute%2D121826",
+   "confirm": "A confirmed hit on a Saudi port, or Brent opening over $92.",
+   "invalid": "A calm 6:00pm open with Brent near $90.",
+   "src": "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732",
    "material": true,
-   "changes": "A small plus for Monday. It supports the up lean."
+   "changes": "It raises the risk into tonight's open and thins the up lean."
   },
   {
-   "t": "Sat early",
-   "h": "More tanker fires near Hormuz, and a Houthi refinery claim",
-   "what": "Iran's navy says two tankers caught fire after hitting mines in and near Hormuz (Newscord). The Houthis say they targeted the Riyadh refinery; Saudi Arabia confirmed only an attack on a Jazan power station (Gulf News).",
+   "t": "Sun",
+   "h": "Chip perps slip ahead of Monday's test",
+   "what": "Since Friday's close the Nvidia perp is −1.4%, Micron −1.2%, SK hynix −1.1% and AMD −0.8%. Apple and Microsoft perps are +0.5% and +0.4% (Hyperliquid).",
+   "why": "Monday is the first full session to price the 47 entity blacklist, and the 7,300 options pin is gone.",
+   "assets": "NVDA, MU, AMD, SMH",
+   "impl": "bear",
+   "read": "No source explains the slide. AP reports that Foxconn is helping with a probe into nearly 100 stolen Nvidia chips, but that dates from Friday morning.",
+   "reacted": "Nvidia's perp was 141.36 at 9:00am Saturday and is 139.41 now. Most of the slide came in small steps through the night.",
+   "known": "new",
+   "confirm": "Nvidia opening under 137.77, Thursday's close.",
+   "invalid": "Nvidia back over 141.22, Friday's close.",
+   "src": "https://www.wsls.com/business/2026/12/18/taiwans%2Dfoxconn%2Dhelping%2Dwith%2Da%2Dprobe%2Dinto%2Dtheft%2Dof%2Dcomputer%2Dchips%2Dsold%2Din%2Dchina/",
+   "material": true,
+   "changes": "It cuts into the up lean. Weekend perps are a weak signal."
+  },
+  {
+   "t": "Sat",
+   "h": "Iran claims four tanker hits in a day near Hormuz",
+   "what": "Iran's Guards said two more tankers struck mines in eastern Hormuz on Saturday. ISNA counts four since that morning. The ships are not named and no casualties are reported.",
    "why": "Oil near $90 adds to inflation pressure while the Fed is still raising rates. Confirmed damage to Saudi refining would be a step up.",
    "assets": "Brent, WTI, XLE, Treasuries, airlines",
    "impl": "bear",
-   "read": "AFP's review of about 200 reports found no mine strike and points to drones and missiles. Hormuz traffic is about 80% below prewar levels (UKMTO via Gulf News).",
-   "reacted": "The Brent perp is 88.06, +0.0% since 4:00pm Friday (Hyperliquid). Brent futures settled at $90.01 on Friday.",
+   "read": "AFP's earlier review of about 200 attacks found no mine strike and points to drones and missiles. Iran's armed forces chief warned US troops would face \"greater risk\" if fighting restarts (Investing.com).",
+   "reacted": "The S&P perp fell from 7,316 at noon to 7,308 at 1:00pm on Saturday. No source links the two.",
    "known": "new",
-   "confirm": "Brent opening over $92 on Sunday.",
-   "invalid": "Progress toward talks; eight foreign ministers in Berlin on Friday said they would seek diplomatic channels.",
-   "src": "https://gulfnews.com/world/mena/middle%2Deast%2Dwar%2Dus%2Dtightens%2Dsanctions%2Don%2Diran%2Das%2Dhouthis%2Dtarget%2Dsaudi%2Denergy%2Dfacilities%2D1.500789300",
+   "confirm": "UKMTO reports that match the claims.",
+   "invalid": "No independent report by Monday.",
+   "src": "https://ng.investing.com/news/economy%2Dnews/iran%2Dsays%2Dtwo%2Dmore%2Dtankers%2Dhit%2Dmines%2Din%2Dhormuz%2Draising%2Drisk%2Dof%2Dclash%2Dwith%2Dus%2D2869732",
    "material": true,
-   "changes": "It remains the main risk before Sunday's open."
+   "changes": "Same direction as before. It stays a headline risk until confirmed."
   },
   {
    "t": "Fri 4:35pm",
@@ -1767,7 +1777,7 @@
    "assets": "NVDA, AMD, INTC, SMH, server makers",
    "impl": "mixed",
    "read": "Commerce cited \"an unacceptable risk of diversion of advanced computing items\". Megaspeed and Aolani deny wrongdoing (Bloomberg via Business Standard).",
-   "reacted": "Nvidia ended after hours on Friday at 141.77, +0.4%. The perp is 141.43, +0.0% since 4:00pm.",
+   "reacted": "Nvidia ended after hours on Friday at 141.77, +0.4%. The perp is 139.41, −1.4% since 4:00pm.",
    "known": "known",
    "confirm": "Nvidia under 137.77, Thursday's close, on Monday, or a supplier warning about lost sales.",
    "invalid": "Nvidia over 141.72, Friday's high, on Monday.",
@@ -1790,26 +1800,10 @@
    "src": "https://tradingeconomics.com/articles/12182026183700.htm",
    "material": true,
    "changes": "It is the main scheduled risk for the week."
-  },
-  {
-   "t": "7:39am",
-   "h": "Bitcoin tops $47,000 on short covering",
-   "what": "Bitcoin rose more than 6% in 24 hours and ether about 8.5%. Spot bitcoin ETFs took in $12.6M on Friday, ending a six day run of outflows (CoinDesk).",
-   "why": "Crypto is the main risk market open this weekend, and it agrees with Friday's appetite for risk.",
-   "assets": "BTC, ETH, COIN, MSTR",
-   "impl": "bull",
-   "read": "Open interest fell while price rose, which points to shorts closing rather than new buying (CoinDesk).",
-   "reacted": "Bitcoin is 47,296, +3.6% since 4:00pm Friday, after a high near 47,468 (Hyperliquid).",
-   "known": "new",
-   "confirm": "Holding over 47,000 into Sunday evening.",
-   "invalid": "A drop under 45,500, Friday evening's low.",
-   "src": "https://www.coindesk.com/markets/2026/12/19/bitcoin%2Dtops%2Dusd47%2D000%2Din%2D6%2Djump%2Das%2Dcrypto%2Drally%2Dwipes%2Dout%2Dusd313m%2Din%2Dbtc%2Deth%2Dshorts",
-   "material": false,
-   "changes": "No change for stocks. It is a mild plus for sentiment."
   }
  ],
  "semis": {
-  "asof": "Friday closes and after hours (Unusual Whales); perps at 9:18am Saturday; spot memory prices Dec 16",
+  "asof": "Friday closes and after hours (Unusual Whales); perps at 9:21am Sunday; spot memory prices Dec 16",
   "asofTs": "2026-12-18T20:00:00-05:00",
   "memory": [
    [
@@ -1830,6 +1824,16 @@
   ],
   "notes": [
    [
+    "DEMAND",
+    "Perps since Friday's close: NVDA −1.4%, MU −1.2%, SNDK −1.1%, SK hynix −1.1%, AMD −0.8%, AVGO −0.5%, TSM −0.1% (Hyperliquid, thin weekend trading).",
+    "https://app.hyperliquid.xyz/"
+   ],
+   [
+    "TAIWAN",
+    "Prosecutors are investigating the theft of nearly 100 Nvidia chips from Foxconn's Ingrasys unit. Foxconn says it is \"fully cooperating\" (AP). Nvidia has warned of \"material\" fines tied to Taiwan deliveries (Bloomberg).",
+    "https://www.wsls.com/business/2026/12/18/taiwans%2Dfoxconn%2Dhelping%2Dwith%2Da%2Dprobe%2Dinto%2Dtheft%2Dof%2Dcomputer%2Dchips%2Dsold%2Din%2Dchina/"
+   ],
+   [
     "EXPORT",
     "Trump says the Lutnick and Bessent dispute over chip exports is \"pretty well straightened out\". No rule or license change was announced (Quartz).",
     "https://qz.com/trump%2Dbessent%2Dlutnick%2Dsettled%2Dchina%2Dchip%2Dexport%2Ddispute%2D121826"
@@ -1845,11 +1849,6 @@
     "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
    ],
    [
-    "TAIWAN",
-    "Nvidia's delayed quarterly report warned of \"material\" fines tied to deliveries in Taiwan (Bloomberg).",
-    "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html"
-   ],
-   [
     "DEMAND",
     "Closes: ASML +2.7%, NVDA +2.5%, AMD +1.1%, SMH +0.5%, TSM −0.6%, STX −2.7%, WDC −3.9%, SNDK −4.4%, MU −6.2% (Unusual Whales). The chip index closed at 10,194.41, +0.14%, and is up 21.24% from its Nov 20 low (Seoul Economic Daily).",
     "https://en.sedaily.com/world/2026/12/19/china%2Dsmuggling%2Dloophole%2Dlifts%2Dchip%2Dindex%2D21%2Dpercent"
@@ -1863,11 +1862,6 @@
     "KOREA",
     "SK hynix closed +0.08% and Samsung −0.50%. Citi cut its targets to 2.1M won from 2.43M and to 300,000 won from 350,000, keeping Buy on both (TradingKey).",
     "https://www.tradingkey.com/analysis/stocks/more/262353934%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-   ],
-   [
-    "JAPAN",
-    "Kioxia closed −0.69%. It plans to spend over 30B yen on a Toshiba plant in the Philippines to assemble SSDs (The Nikkei via TradingKey).",
-    "https://www.tradingkey.com/analysis/stocks/more/262353934%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
    ]
   ]
  },
@@ -1876,53 +1870,53 @@
   "date": "2026-12-21",
   "ref": 7301.33,
   "regime": "",
-  "basis": "The S&P perp is 7,321, +0.3%, Friday's breadth was wide and Trump says the chip feud is settled. Against that, the S&P is up 5.9% in three days, Gulf attacks continue and the blacklist is untested. The edge is thin. A Monday close under 7,301.33 makes it wrong."
+  "basis": "Friday's breadth was wide, megacap perps are up and volatility is low. Against that, chip perps are weak, the Red Sea threat is new and the S&P perp, at 7,305, is nearly flat. This is close to a coin flip. A Monday close under 7,301.33 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-19T09:18:32-05:00",
-  "happened": "Markets are closed. The S&P perp is 7,321, +0.3% vs Friday's close, the Nasdaq 100 perp is +0.3% and Nvidia +0.0% since 4:00pm Friday. Bitcoin is 47,296, +3.6% (Hyperliquid).",
-  "cause": "No source explains the small move in the stock perps. CoinDesk credits short covering for bitcoin's gain.",
-  "causeSrc": "https://www.coindesk.com/markets/2026/12/19/bitcoin%2Dtops%2Dusd47%2D000%2Din%2D6%2Djump%2Das%2Dcrypto%2Drally%2Dwipes%2Dout%2Dusd313m%2Din%2Dbtc%2Deth%2Dshorts",
-  "since": "New since Fri 8:24pm: Trump says the chip dispute is settled, Iran claims two more tanker fires, and bitcoin topped $47,000. Confirmed: the S&P close of 7,301.33 and VIX of 17.39, in Cboe's file. Corrected: jobless claims are on Thursday, not Wednesday. No US data or earnings were released.",
+  "asofTs": "2026-12-20T09:21:52-05:00",
+  "happened": "Markets are closed. The S&P perp is 7,305, +0.0% vs Friday's close, after 7,321 on Saturday morning. Since 4:00pm Friday Nvidia is −1.4%, Micron −1.2% and bitcoin +1.8% (Hyperliquid).",
+  "cause": "No source explains the slip in stock perps. For bitcoin, crypto.news cites renewed AI security fears after an OpenAI paper.",
+  "causeSrc": "https://crypto.news/bitcoin%2Dprice%2Ddrops%2Dai%2Dsecurity%2Dfears%2Dcrypto%2Dmarket/",
+  "since": "New since Sat 9:18am: the Ras Isa strike, the Houthi threat to Saudi ports, two more tanker claims, and weaker chip perps. Weakened: the up lean for Monday. Confirmed: nothing new on chip rules. No US data or earnings were released.",
   "expected": [],
   "affected": [
    [
-    "Bitcoin, ether",
-    "up",
-    "+3.6% and +4.3% since 4:00pm Friday."
-   ],
-   [
-    "S&P 500 perp",
-    "up",
-    "7,321, +0.3% vs the close."
-   ],
-   [
     "Nvidia perp",
-    "up",
-    "141.43, +0.0%."
+    "down",
+    "139.41, −1.4%."
    ],
    [
     "Micron perp",
+    "down",
+    "797.00, −1.2%."
+   ],
+   [
+    "Apple, Microsoft perps",
     "up",
-    "808.34, +0.2%."
+    "+0.5% and +0.4%."
+   ],
+   [
+    "Bitcoin",
+    "up",
+    "46,484, +1.8% since Friday 4:00pm, but off Saturday's high near 47,470."
    ],
    [
     "Brent perp",
     "down",
-    "88.06, +0.0%, despite the tanker news."
+    "88.05, +0.0%; futures are shut."
    ]
   ],
-  "priced": "±0.58% for Monday, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales, Friday). January hike odds are near 83% (CME FedWatch via Global View).",
+  "priced": "±0.58% for Monday, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales, Friday). January hike odds are over 80% (FinancialMarkets).",
   "catalysts": [
    [
-    "Sun 6:00pm",
+    "Tonight 6:00pm",
     "Futures reopen",
-    "The first broad reaction to the Gulf news and the chip blacklist."
+    "Crude is the first place the Red Sea threat will show."
    ],
    [
-    "Mon",
-    "Nasdaq 100 changes take effect",
-    "Anthropic and four others join."
+    "Mon 9:30am",
+    "Cash open",
+    "Chips get their first full session after the blacklist."
    ],
    [
     "Wed 8:30am",

@@ -1,106 +1,118 @@
 {
- "updated": "2026-12-20T20:17:37-05:00",
- "updatedLabel": "Sun 8:17pm ET",
- "next": "Mon 7:12am",
- "kicker": "SUNDAY EVENING BRIEF · SUN DEC 20 · SENATE PASSES CHIP EXPORT BILL · HOUSE VOTE DUE MONDAY · HOUTHI DRONE HITS JEDDAH GAS FIRM · S&P PERP 7,293 (−0.1%) · NVIDIA −1.4%",
- "headline": "The Senate passed a chip export control package without objection, and the House may vote on Monday. Chip perps are lower: Nvidia −1.4% and SK hynix −2.5%, with the S&P perp at 7,293.",
- "lede": "The bill would require tracking of advanced chips and give Congress a say over sales to China (SiliconANGLE). A Houthi drone also hit a gas company in Jeddah. Futures opened slightly higher at 6:00pm and oil is little changed.",
+ "updated": "2026-12-21T07:15:56-05:00",
+ "updatedLabel": "Mon 7:15am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · MON DEC 21 · S&P PERP 7,334 (+0.5%) · ALPHABET +3.6% PREMARKET · KOSPI +2.72% · HOUSE CHIP VOTE EXPECTED · HOUTHI STRIKE ON JAZAN PORT · BRENT $90.53",
+ "headline": "Futures point to a fourth straight gain, led by Alphabet and megacaps, as the House prepares to vote on chip export curbs. The S&P perp is 7,334, +0.5% vs Friday's close.",
+ "lede": "Korea's chip exports more than tripled in the first 20 days of December and the Kospi rose 2.72%. A Houthi strike on Saudi Arabia's Jazan port killed a worker, and Brent is near $90.50. PCE on Wednesday is the week's main test.",
  "pills": [
   [
+   "g",
+   "S&P perp 7,334 · +0.5%"
+  ],
+  [
+   "g",
+   "Nasdaq 100 futures +0.65% at 5:20am"
+  ],
+  [
+   "g",
+   "Nvidia perp 142.57 · +0.8%"
+  ],
+  [
+   "g",
+   "Kospi 5,290 · +2.72%"
+  ],
+  [
    "r",
-   "Senate passes chip bill · House Monday"
+   "Brent $90.53 · +0.6% (4:30am GMT)"
   ],
   [
    "a",
-   "S&P perp 7,293 · −0.1%"
-  ],
-  [
-   "r",
-   "Nvidia perp 139.44 · −1.4%"
-  ],
-  [
-   "r",
-   "SMH perp −1.5% · SK hynix −2.5%"
-  ],
-  [
-   "a",
-   "Brent near $91 (Bloomberg)"
-  ],
-  [
-   "r",
-   "Houthi drone hits Jeddah gas firm"
+   "House chip vote due today"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "CONGRESS MOVES ON CHIPS",
-   "The Senate passed S. 6088 by unanimous consent early Sunday. It adds chip location tracking, more say for Congress over sales to China, and curbs on chipmaking tools (SiliconANGLE)."
+   "g",
+   "MEGACAPS LEAD THE OPEN",
+   "At 5:20am S&P futures were +0.41% and Nasdaq 100 futures +0.65%. Alphabet was +3.6%, Nvidia +3.1% and Tesla +2.1% premarket (Reuters). TipRanks ties Alphabet to its Gemini Helium launch."
+  ],
+  [
+   "g",
+   "KOREA'S CHIP BOOM",
+   "Chip exports rose 237.3% to $39.27B in the first 20 days of December, half of all exports (PiQ). Samsung closed +4.21%, SK hynix +1.80% and the Kospi +2.72% (TradingKey)."
   ],
   [
    "r",
-   "CHIPS LAG",
-   "Since Friday's close the perps show Nvidia −1.4%, AMD −1.7%, SMH −1.5% and SK hynix −2.5%. Apple and Microsoft are flat to higher. No source ties the move to the bill."
+   "CHIP CURBS REACH THE HOUSE",
+   "The House is expected to vote today, under rules that need two thirds, on bills for chip tracking, export licenses with notice to Congress and limits on chipmaking tools (FinanceFeeds). Equipment perps are lower: ASML −2.0%, LRCX −1.2%."
   ],
   [
    "r",
-   "THE RED SEA THREAT BECOMES REAL",
-   "A Houthi drone hit the Khazeen gas company in Jeddah on Sunday, the coalition says. No damage, casualties or effect on exports were reported (Daily Sabah)."
-  ],
-  [
-   "a",
-   "A QUIET OPEN",
-   "S&P 500 futures were up about 0.1% early Sunday evening (CNBC via WOL). Bloomberg had Brent near $91 and WTI near $81. The S&P perp is 7,293."
+   "A DEATH AT A SAUDI PORT",
+   "A Houthi strike on a berth at Jazan's industrial port killed one worker and injured two. Saudi Arabia says operations were not affected (The Private Banker). Two more ships were hit near Hormuz on Sunday (UKMTO)."
   ]
  ],
  "picks": [
   [
-   "8:17pm",
-   "AI",
-   "dn",
-   "Chip perps since Friday's close: Nvidia −1.4%, AMD −1.7%, SMH −1.5%, Micron −0.7%, SK hynix −2.5%. S&P perp 7,293, −0.1% vs 7,301.33 (Hyperliquid). New."
-  ],
-  [
-   "About 8:05pm",
-   "OIL",
-   "",
-   "Bloomberg had Brent near $91 and February WTI near $81, after Brent gained more than 6% last week (Bloomingbit). Brent settled at $90.01 on Friday. New."
-  ],
-  [
-   "Sun evening",
+   "7:15am",
    "FUT",
    "up",
-   "S&P 500 futures +0.1%, Nasdaq 100 futures +0.2% and Dow futures +44 points after the reopen (CNBC via WOL). New."
+   "S&P perp 7,334, +0.5% vs Friday's 7,301.33 close; Nasdaq 100 perp +0.4%. Alphabet +3.6%, Oracle +3.5%, Meta +2.8%, Nvidia +0.8%; ASML −2.0% (Hyperliquid). New."
+  ],
+  [
+   "6:25am",
+   "MACRO",
+   "",
+   "Today: the Chicago Fed national activity index at 8:30am, seen at 0 from −0.06 (Oninvest). The House is expected to vote on chip export bills; no time is set. New."
+  ],
+  [
+   "5:20am",
+   "FUT",
+   "up",
+   "S&P 500 futures +0.41%, Nasdaq 100 futures +0.65%, Dow +0.12%. Alphabet +3.6%, Nvidia +3.1%, Tesla +2.1%, Meta +1.9%; Anthropic −1.8% before joining the Nasdaq 100 (Reuters). New."
+  ],
+  [
+   "4:30am",
+   "OIL",
+   "dn",
+   "Brent $90.53, +0.6%, and January WTI $81.74. A Houthi strike on Jazan port killed one worker; Saudi Arabia says operations were unaffected (The Private Banker). New."
+  ],
+  [
+   "2:30am",
+   "ASIA",
+   "up",
+   "Kospi closed at 5,290.35, +2.72%, its highest since Dec 10; Nikkei 61,438.76, +1.58%. Samsung +4.21%, SK hynix +1.80%, SoftBank +6.88%, Kioxia −3.40% (TradingKey). New."
+  ],
+  [
+   "Overnight",
+   "AI",
+   "up",
+   "Korea's chip exports rose 237.3% to $39.27B in the first 20 days of December; total exports +83.5% to $78.9B (customs data via PiQ). New."
   ],
   [
    "Sun",
    "OIL",
    "dn",
-   "A Houthi drone hit the Khazeen gas company, an LPG firm in Jeddah, the Saudi led coalition says. No damage or casualties reported; the Houthis have not claimed it (Daily Sabah; Al Jazeera). New."
+   "UKMTO reported a tanker and a bulk carrier hit by projectiles near Hormuz, both on fire; no casualties (The Private Banker). New."
   ],
   [
-   "Early Sun",
+   "Sun",
+   "OIL",
+   "dn",
+   "A Houthi drone hit the Khazeen gas company, an LPG firm in Jeddah, the Saudi led coalition says. No damage or casualties reported; the Houthis have not claimed it (Daily Sabah; Al Jazeera). Known."
+  ],
+  [
+   "Sun",
    "AI",
    "dn",
-   "The Senate passed the Export Controls Modernization Act by unanimous consent: chip location tracking, a bigger role for Congress over chip sales to China, and limits on foreign chipmaking tools sold into China (SiliconANGLE; Reuters). New."
-  ],
-  [
-   "Sun 6:03am",
-   "FUT",
-   "dn",
-   "Bitcoin slid under $47,000 after OpenAI published a proposed proof of a famous math conjecture. The paper shows no method to recover Bitcoin keys (crypto.news). Known."
+   "The Senate passed the Export Controls Modernization Act by unanimous consent: chip location tracking, a bigger role for Congress over chip sales to China, and limits on foreign chipmaking tools sold into China (SiliconANGLE; Reuters). Known."
   ],
   [
    "Sat 2:06pm",
    "OIL",
    "dn",
    "The Houthis threatened Jeddah and all Saudi Red Sea ports after a Saudi led strike on Ras Isa port. Saudi air defenses also destroyed a missile and a drone aimed at Riyadh (Reuters via Investing.com; Khaleej Times). Known."
-  ],
-  [
-   "Sat 11:06am",
-   "OIL",
-   "dn",
-   "Iranian media say four tankers were on fire near Hormuz since Saturday morning. No independent confirmation and no US response reported (Khaleej Times; Investing.com). Known."
   ],
   [
    "Fri 9:10pm",
@@ -115,41 +127,41 @@
    "Commerce added 47 entities to the Entity List over AI chip diversion, including Megaspeed's Indonesian unit, Novagate Cloud and China's ZDATA (Kharon; TLDR Daily News). Known."
   ]
  ],
- "planTitle": "INTO MONDAY",
+ "planTitle": "INTO THE OPEN",
  "means": [
-  "The chip bill is not law yet. A House vote under suspension needs <b>two thirds</b>, and the White House view has not been reported.",
-  "For Nvidia the line is <b>137.77</b>, Thursday's close. A break would say the market is pricing tighter rules.",
-  "The tools provision names ASML's DUV machines in Reuters' account, so equipment makers are exposed too. That is our reading of the text.",
-  "Oil is calm for now. The Jeddah hit was on a gas company, not a port; Brent over <b>$92</b> would change that."
+  "The S&P perp at <b>7,334</b> is near the top of today's options range, <b>7,259 to 7,343</b>. A break above would be a fifth day of strength into the holiday.",
+  "The rally is led by megacaps again. Equipment names are the soft spot, which fits the toolmaker curbs in the House bills; that is our reading.",
+  "If the House passes the Senate package it goes to Trump. Nvidia at <b>141.72</b>, Friday's high, is the level that shows whether buyers care.",
+  "Brent is near <b>$90.50</b> after a deadly strike at a Saudi port, but no exports were disrupted."
  ],
- "calTitle": "THIS WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Tonight",
-   "China's loan prime rates, about 8:15pm; no change expected"
+   "8:30am",
+   "Chicago Fed national activity index, 0 expected vs −0.06"
   ],
   [
-   "Mon",
-   "House may vote on the chip export bill under suspension. Nasdaq 100 changes take effect: Anthropic and four others join"
+   "9:30am",
+   "Nasdaq 100 changes take effect: Anthropic, GM, Hilton, Kimberly Clark and Medline join"
+  ],
+  [
+   "Today",
+   "House vote on chip export bills, time not set; needs two thirds"
   ],
   [
    "Tue",
-   "Consumer confidence at 10:00am, 102.0 expected vs 103.3. Paychex before the open, KB Home after the close"
+   "Consumer confidence at 10:00am, 102.0 expected. Paychex before the open, KB Home after"
   ],
   [
    "Wed 8:30am",
-   "PCE for November: core +0.2% m/m and 3.3% y/y expected. Also Q3 GDP, 4.3%, and durable goods, −0.5%"
+   "PCE, Q3 GDP and durable goods. Core PCE +0.2% m/m and 3.3% y/y expected"
   ],
   [
    "Thu",
-   "Jobless claims at 8:30am. NYSE closes at 1:00pm"
-  ],
-  [
-   "Fri",
-   "US markets closed for Christmas"
+   "Jobless claims at 8:30am. NYSE closes at 1:00pm. Closed Friday"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close of 7,301.33 (Cboe). Moves are Hyperliquid perps at 8:17pm, measured from 4:00pm Friday; CME futures reopened at 6:00pm and we have no time stamped futures quotes beyond CNBC's early figures. The oil perps track a different reference than Brent futures, so Bloomberg's level is shown alongside. Options levels, implied moves and skew are Friday's Unusual Whales readings. VIX indexes are Friday's Cboe closes and VIX futures are Wednesday's settlements. Nasdaq 100 and Russell 2000 closes were not found. The FDIC failed bank list was not read; news searches today found no failure since Nov 27.",
+ "impNote": "Base is Friday's S&P 500 close of 7,301.33 (Cboe). Moves are Hyperliquid perps at 7:15am; the Since column is from 4:00pm Friday. Premarket stock moves are Reuters figures at 5:20am. Options levels, implied moves and skew are Friday's Unusual Whales readings. VIX indexes are Friday's Cboe closes. The China loan prime rate decision was not found. Nasdaq 100 and Russell 2000 Friday closes: TipRanks gives +1.53% and +0.72%, levels not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-18T16:00:00-05:00",
@@ -254,7 +266,7 @@
   "prevChg": 3.19
  },
  "anchor": {
-  "label": "Since Fri 4pm close",
+  "label": "Since 4:00pm Fri",
   "ts": "2026-12-18T16:00:00-05:00",
   "prices": {
    "xyz:SP500": 7302.5,
@@ -363,7 +375,7 @@
    ]
   ],
   "bullText": "Over 7,343, the top of Monday's range, the rebound is extending. The 200 day average at 7,377, by Bank of America's count, is next.",
-  "rangeText": "Options price ±0.58% for Monday, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales, Friday). The perp is 7,293.",
+  "rangeText": "Options price ±0.58% for today, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales, Friday). The perp is 7,334.",
   "riskText": "Under 7,259 Friday's gain is fading. Then 7,197, Thursday's close, and 7,066, last Friday's close."
  },
  "chart": {
@@ -371,8 +383,8 @@
   "start": "2026-12-18T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-20T18:00:00-05:00",
-   "6:00pm: futures reopen"
+   "2026-12-21T00:00:00-05:00",
+   "Midnight: Asia rallies"
   ]
  },
  "opt": {
@@ -608,6 +620,34 @@
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "Wall St futures, premarket movers and Fed odds, 5:20am (Reuters via WSAU)",
+   "https://wsau.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+  ],
+  [
+   "Stock market today, Dec 21 (TipRanks)",
+   "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+  ],
+  [
+   "Morning in New York and today's calendar (Oninvest)",
+   "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+  ],
+  [
+   "Nikkei, Kospi and chip closes (TradingKey)",
+   "https://www.tradingkey.com/analysis/stocks/more/262355994-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+  ],
+  [
+   "Korea chip exports, first 20 days of December (PiQ)",
+   "https://piqmarkets.com/story/kospi-closes-2-72-higher-as-chip-exports-jump-237-3"
+  ],
+  [
+   "Jazan port strike, Brent and Hormuz ships (The Private Banker)",
+   "https://leprivatebanker.com/2026/12/21/houthi-strike-on-saudi-jazan-port-kills-one-worker-as-brent-holds-near-90-50-and-two-more-ships-are-hit-off-hormuz/"
+  ],
+  [
+   "The five House chip bills (FinanceFeeds)",
+   "https://financefeeds.com/nvidia-nvda-stock-141-sunday-house-votes-on-five-chip-export-bills-monday-bull-150-bear-123/"
+  ],
   [
    "Senate chip export package and House timing (SiliconANGLE)",
    "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
@@ -1271,45 +1311,45 @@
  ],
  "top3": [
   [
-   "The Senate passes a chip export package",
-   "Location tracking, a bigger role for Congress and limits on chipmaking tools. The House may vote Monday; it needs two thirds."
+   "Futures rise for a fourth day",
+   "Megacaps lead, with Alphabet +3.6% premarket on its Gemini Helium launch. The S&P perp is near the top of today's priced range."
   ],
   [
-   "Chips trail the market",
-   "Nvidia is −1.4% and SMH −1.5% on the perps since Friday, while the S&P perp is −0.1%. Monday's cash open is the real test."
+   "Chip curbs face a House vote",
+   "Tracking, licenses with notice to Congress and toolmaker limits. Equipment perps are lower, Nvidia higher."
   ],
   [
-   "The Houthis hit Jeddah",
-   "A drone struck a gas company. No damage was reported and oil barely moved, but the threat to Saudi Red Sea ports now has a first strike."
+   "Oil holds near $90.50",
+   "A Houthi strike killed a worker at a Saudi port and two ships were hit near Hormuz, but exports were not disrupted."
   ]
  ],
  "risks": [
   [
-   "Mon",
-   "House passage of the chip bill, which would send it to Trump."
+   "Today",
+   "House passage of the chip bill; equipment makers are most exposed."
   ],
   [
    "Any time",
-   "A confirmed hit on a Saudi port or oil facility, or on a US vessel."
+   "A strike that disrupts Saudi exports or hits a US vessel."
   ],
   [
-   "Mon open",
-   "Nvidia under 137.77 would extend the chip slide."
+   "Today",
+   "The 7,343 top of the priced range after a 5.9% three day gain."
   ],
   [
    "Wed 8:30am",
-   "Core PCE over 0.2% m/m, with January hike odds near 83% (CME FedWatch via CNBC)."
+   "Core PCE over 0.2% m/m, with January hike odds near 83% (CME FedWatch via Reuters)."
   ],
   [
    "Thu",
-   "A half day with thin trading can exaggerate moves."
+   "A half day with thin trading."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Chips steady despite the bill and the S&P clears 7,343.",
-   "confirm": "Nvidia back over 141.22, Friday's close, and Brent under $91.",
+   "cond": "Megacaps hold their premarket gains and the S&P closes over 7,343.",
+   "confirm": "Alphabet and Nvidia hold gains after the open and Brent stays under $91.",
    "risk": "The House vote and the Red Sea can hit at any time.",
    "inval": "A move under 7,259."
   },
@@ -1322,8 +1362,8 @@
   },
   {
    "n": "Bearish",
-   "cond": "The House passes the bill, chips sell off and the S&P closes under 7,259.",
-   "confirm": "Nvidia under 137.77, SMH weak, or Brent over $92.",
+   "cond": "The House passes the curbs, chips and equipment sell off and the S&P closes under 7,259.",
+   "confirm": "Nvidia under 137.77, ASML and LRCX down sharply, or Brent over $92.",
    "risk": "Breadth was wide on Friday, so dips may find buyers.",
    "inval": "A move over 7,320."
   }
@@ -1337,6 +1377,16 @@
    "MACRO",
    "1 year 3.00%, 5 year 3.50% (Trading Economics)",
    "3.00% and 3.50%",
+   "Not found"
+  ],
+  [
+   "2026-12-21",
+   "8:30am",
+   "Chicago Fed national activity index (Nov)",
+   1,
+   "DATA",
+   "0 (Oninvest)",
+   "−0.06",
    ""
   ],
   [
@@ -1351,8 +1401,8 @@
   ],
   [
    "2026-12-21",
-   "Day",
-   "House may vote on the Senate chip export bill",
+   "Time not set",
+   "House vote on chip export bills",
    2,
    "AI",
    "",
@@ -1481,7 +1531,7 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Friday after the close (Unusual Whales); Fed odds: CME FedWatch via CNBC, Sunday evening",
+  "asof": "Options: Friday after the close (Unusual Whales); Fed odds: CME FedWatch via Reuters, Monday 5:20am",
   "asofTs": "2026-12-18T17:00:00-05:00",
   "fed": [
    [
@@ -1491,7 +1541,7 @@
    ],
    [
     "Jan 27 FOMC",
-    "About 83% odds of a 25bp hike (CME FedWatch via CNBC, Sunday). About two more hikes are priced for 2027 (LSEG via The Fifth Skill).",
+    "About 83% odds of a 25bp hike (CME FedWatch via Reuters, Monday). About two more hikes are priced for 2027 (LSEG via The Fifth Skill).",
     "exp"
    ],
    [
@@ -1643,7 +1693,7 @@
    ],
    [
     "Oil",
-    "Settled: Brent $90.01, +0.39%; WTI $81.25, −0.32%. For the week +6.2% and +5.2% (EnergyNow).",
+    "Brent $90.53, +0.6%, and January WTI $81.74 at 4:30am GMT Monday (The Private Banker). Friday settlements: Brent $90.01, WTI $81.25.",
     "conf"
    ],
    [
@@ -1680,130 +1730,130 @@
  },
  "qa": [
   [
-   "What did the Senate pass?",
-   "S. 6088, the Export Controls Modernization Act, by unanimous consent early Sunday. It bundles the AI OVERWATCH, Chip Security and MATCH acts plus a remote access bill.",
-   "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/"
+   "Why are futures up?",
+   "Reuters says investors increasingly expect a year end rally after two months of pressure on AI stocks. Megacaps lead: Alphabet +3.6%, Nvidia +3.1%, Tesla +2.1% at 5:20am.",
+   "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/"
   ],
   [
-   "What would it do?",
-   "Require location verification on export controlled chips, give Congress more say over chip sales to China, extend controls to remote access, and press foreign toolmakers that sell into China.",
-   "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/"
+   "Why is Alphabet up?",
+   "TipRanks ties it to Friday's launch of Gemini Helium. Oninvest also cites a $395.9M US Army cloud contract extension.",
+   "https://www.tipranks.com/news/stock%2Dmarket%2Dtoday%2Ddec%2D21%2Dholiday%2Dshortened%2Dweek%2Dkicks%2Doff%2Dwith%2Dpce%2Ddata%2Dahead"
   ],
   [
-   "Is it law?",
-   "No. The House is expected to take it up Monday under suspension, which needs two thirds. It is unclear whether it will vote on the Senate bill or its own versions.",
-   "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/"
+   "What does the House vote on?",
+   "Five bills: export licenses for AI chips with 15 days' notice to Congress, chip diversion checks within a year, allied limits on chipmaking tools, higher civil fines and a bill on AI model theft.",
+   "https://financefeeds.com/nvidia%2Dnvda%2Dstock%2D141%2Dsunday%2Dhouse%2Dvotes%2Don%2Dfive%2Dchip%2Dexport%2Dbills%2Dmonday%2Dbull%2D150%2Dbear%2D123/"
   ],
   [
-   "What did Nvidia say?",
-   "Nvidia did not immediately respond, Reuters says. Senator Schumer said House passage would be \"a giant stop sign\" for Nvidia.",
-   "https://www.yahoo.com/news/politics/articles/senate%2Dpasses%2Dexport%2Dcontrol%2Dlegislation%2D222704007.html"
+   "What happens if it passes?",
+   "If the House passes the Senate package it goes to Trump. If it passes only its own versions, the Senate must act again. Suspension votes need two thirds.",
+   "https://financefeeds.com/nvidia%2Dnvda%2Dstock%2D141%2Dsunday%2Dhouse%2Dvotes%2Don%2Dfive%2Dchip%2Dexport%2Dbills%2Dmonday%2Dbull%2D150%2Dbear%2D123/"
   ],
   [
-   "Did the bill move chip stocks?",
-   "No source says so. The Nvidia perp has been weak since Saturday and is −1.4% since Friday's close, but weekend trading is thin.",
-   "https://app.hyperliquid.xyz/"
+   "Why did Korea rally?",
+   "Chip exports more than tripled to $39.27B in the first 20 days of December. Samsung rose 4.21%, though foreign ownership fell to its lowest since 2009.",
+   "https://piqmarkets.com/story/kospi%2Dcloses%2D2%2D72%2Dhigher%2Das%2Dchip%2Dexports%2Djump%2D237%2D3"
   ],
   [
-   "What happened in Jeddah?",
-   "A Houthi drone struck the Khazeen gas company, an LPG firm, the Saudi led coalition said. No damage, casualties or effect on exports were reported.",
-   "https://www.dailysabah.com/world/mid%2Deast/houthi%2Ddrone%2Dhits%2Djeddah%2Dgas%2Dfirm%2Dwhile%2Dtanker%2Dblasts%2Drock%2Dhormuz"
-  ],
-  [
-   "How did futures open?",
-   "Slightly higher: S&P 500 futures +0.1% and Nasdaq 100 futures +0.2% early Sunday evening (CNBC via WOL).",
-   "https://www.wol.com/2026/12/20/stock%2Dmarket%2Dtoday%2Dlive%2Dupdates%2D6/"
+   "What happened at Jazan?",
+   "A Houthi strike hit a marine berth at the industrial port, killing one worker and injuring two. Saudi Arabia says a limited fire was controlled without affecting operations.",
+   "https://leprivatebanker.com/2026/12/21/houthi%2Dstrike%2Don%2Dsaudi%2Djazan%2Dport%2Dkills%2Done%2Dworker%2Das%2Dbrent%2Dholds%2Dnear%2D90%2D50%2Dand%2Dtwo%2Dmore%2Dships%2Dare%2Dhit%2Doff%2Dhormuz/"
   ],
   [
    "Where is oil?",
-   "Bloomberg had Brent near $91 and February WTI near $81 on Sunday. Brent settled at $90.01 on Friday.",
-   "https://en.bloomingbit.io/feed/news/126993"
+   "Brent was $90.53, +0.6%, at 4:30am GMT. Two more ships were hit near Hormuz on Sunday, UKMTO says.",
+   "https://leprivatebanker.com/2026/12/21/houthi%2Dstrike%2Don%2Dsaudi%2Djazan%2Dport%2Dkills%2Done%2Dworker%2Das%2Dbrent%2Dholds%2Dnear%2D90%2D50%2Dand%2Dtwo%2Dmore%2Dships%2Dare%2Dhit%2Doff%2Dhormuz/"
   ],
   [
-   "What is the big data this week?",
-   "Wednesday at 8:30am: PCE, Q3 GDP and durable goods. Core PCE is expected at +0.2% m/m and 3.3% y/y.",
-   "https://tradingeconomics.com/articles/12182026183700.htm"
+   "Is Anthropic joining the Nasdaq 100 today?",
+   "Yes, before the open, replacing CoreWeave. It was −1.8% premarket (Reuters).",
+   "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/"
   ],
   [
-   "Is bitcoin still under pressure?",
-   "It is 45,880, below Saturday's high near 47,470. An OpenAI math paper revived security fears, though it shows no way to break Bitcoin's keys.",
-   "https://crypto.news/bitcoin%2Dprice%2Ddrops%2Dai%2Dsecurity%2Dfears%2Dcrypto%2Dmarket/"
+   "What data is out today?",
+   "Only the Chicago Fed national activity index at 8:30am, seen at 0. PCE, GDP and durable goods come Wednesday.",
+   "https://en.oninvest.com/article/morning%2Din%2Dnew%2Dyork%2Dbuyers%2Dremain%2Din%2Dthe%2Dmajority"
   ],
   [
    "What do options price?",
-   "±0.58% for Monday, about 7,259 to 7,343, and ±1.02% through Dec 24, which includes PCE.",
+   "±0.58% for today, about 7,259 to 7,343, and ±1.02% through Dec 24, which includes PCE.",
    "https://unusualwhales.com/"
   ],
   [
+   "Is the S&P still down for the quarter?",
+   "Yes. Reuters says it is on pace for a fourth straight monthly loss, the first such year end streak since 1941.",
+   "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/"
+  ],
+  [
    "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27 in today's news searches. The FDIC list was not read, so this is not a confirmation.",
+   "None found since United Fidelity Bank on Nov 27 in news searches. The FDIC list was not read, so this is not a confirmation.",
    "https://dayssincelastbank.fail/"
   ]
  ],
  "stories": [
   {
-   "t": "Early Sun",
-   "h": "Senate passes a chip export control package",
-   "what": "The Senate passed S. 6088 by unanimous consent. It requires location verification on export controlled chips, gives Congress more say over sales to China, covers remote access, and targets foreign toolmakers that sell into China (SiliconANGLE; Reuters).",
+   "t": "5:20am",
+   "h": "Futures rise as megacaps extend the rally",
+   "what": "S&P 500 futures were +0.41% and Nasdaq 100 futures +0.65% at 5:20am. Alphabet rose 3.6%, Nvidia 3.1%, Tesla 2.1% and Meta 1.9% premarket (Reuters).",
+   "why": "A fourth straight gain would take the S&P near the top of its priced range and further from last week's low, into a thin holiday week.",
+   "assets": "SPX, NDX, GOOGL, NVDA, TSLA, META",
+   "impl": "bull",
+   "read": "Reuters says investors increasingly expect a year end rally. Oninvest sees upside limited by oil near $90 and the 10 year near 5%.",
+   "reacted": "The S&P perp rose from about 7,292 at 9:00pm Sunday to 7,334 now (Hyperliquid). Alphabet's perp is +3.6%.",
+   "known": "new",
+   "confirm": "An S&P close over 7,343.",
+   "invalid": "A close under 7,301.33.",
+   "src": "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/",
+   "material": true,
+   "changes": "It supports the up call for today."
+  },
+  {
+   "t": "Today",
+   "h": "The House takes up chip export curbs",
+   "what": "After the Senate passed S. 6088 on Sunday, the House is expected to vote on five bills: AI chip licenses with notice to Congress, diversion checks, toolmaker limits, higher fines and AI model theft (FinanceFeeds).",
    "why": "It would put chip export rules partly in Congress's hands and add costs and limits for Nvidia and equipment makers. Reuters mentions ASML's DUV tools.",
    "assets": "NVDA, AMD, SMH, ASML, AMAT, LRCX",
    "impl": "bear",
    "read": "Senator Schumer said House passage would be \"a giant stop sign\" for Nvidia. The House may vote Monday under suspension, which needs two thirds.",
-   "reacted": "The Nvidia perp was 141.36 at 9:00am Saturday and is 139.44 now; the slide began before reports of the vote. No source links the two.",
+   "reacted": "Equipment perps are lower since Friday: ASML −2.0%, LRCX −1.2%, AMAT −1.1%. Nvidia's is +0.8%.",
    "known": "new",
-   "confirm": "House passage on Monday.",
-   "invalid": "The House delays or rewrites it.",
-   "src": "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/",
+   "confirm": "House passage of the Senate package.",
+   "invalid": "A failed or delayed vote.",
+   "src": "https://financefeeds.com/nvidia%2Dnvda%2Dstock%2D141%2Dsunday%2Dhouse%2Dvotes%2Don%2Dfive%2Dchip%2Dexport%2Dbills%2Dmonday%2Dbull%2D150%2Dbear%2D123/",
    "material": true,
-   "changes": "It weakens the up lean and adds a chip risk for Monday."
+   "changes": "A risk for equipment makers today; less so for Nvidia so far."
+  },
+  {
+   "t": "2:30am",
+   "h": "Korea's chip exports more than triple",
+   "what": "Chip exports rose 237.3% to $39.27B in the first 20 days of December, half of all exports, which rose 83.5% (customs data via PiQ). The Kospi closed +2.72% at 5,290.35.",
+   "why": "It is fresh evidence of memory demand and pricing, a week after Micron's results raised doubts.",
+   "assets": "Samsung, SK hynix, MU, SNDK, SMH",
+   "impl": "bull",
+   "read": "Samsung's foreign ownership fell to 45.61%, its lowest since June 2009, even as the stock rose 4.21% (TradingKey).",
+   "reacted": "Samsung's perp is +3.5% and SK hynix's +0.1% since Friday. Micron's is −0.2%.",
+   "known": "new",
+   "confirm": "Micron and SanDisk higher at the open.",
+   "invalid": "Memory names lower despite the data.",
+   "src": "https://piqmarkets.com/story/kospi%2Dcloses%2D2%2D72%2Dhigher%2Das%2Dchip%2Dexports%2Djump%2D237%2D3",
+   "material": true,
+   "changes": "A plus for memory sentiment."
   },
   {
    "t": "Sun",
-   "h": "Houthi drone hits a gas company in Jeddah",
-   "what": "The Saudi led coalition said a Houthi drone struck the Khazeen gas company in Jeddah, an LPG storage and filling firm. It came a day after the Houthis threatened all Saudi Red Sea ports.",
+   "h": "Houthi strike kills a worker at Saudi Arabia's Jazan port",
+   "what": "A strike on a marine berth at Jazan's industrial port killed one worker and injured two. Saudi Arabia's energy ministry says a limited fire was controlled without affecting operations. A drone also hit a gas company in Jeddah.",
    "why": "The Red Sea lets Saudi cargoes avoid Hormuz, where traffic is already about 80% below prewar levels. A real strike there would squeeze both routes at once. That is our reading.",
    "assets": "Brent, WTI, XLE, airlines, Treasuries",
    "impl": "bear",
-   "read": "No damage, casualties or footage were reported, and the Houthis did not immediately claim it (Daily Sabah).",
-   "reacted": "Bloomberg had Brent near $91 on Sunday, vs a $90.01 settlement on Friday (Bloomingbit). The Brent perp is 88.23, +0.2%.",
+   "read": "The coalition says attacks on civilians \"will be met with a response\". UKMTO reported a tanker and a bulk carrier hit near Hormuz on Sunday.",
+   "reacted": "Brent was $90.53, +0.6%, at 4:30am GMT (The Private Banker).",
    "known": "new",
    "confirm": "Strikes on a port or refinery, or Brent over $92.",
    "invalid": "No further strikes and Brent back under $90.",
-   "src": "https://www.dailysabah.com/world/mid%2Deast/houthi%2Ddrone%2Dhits%2Djeddah%2Dgas%2Dfirm%2Dwhile%2Dtanker%2Dblasts%2Drock%2Dhormuz",
+   "src": "https://leprivatebanker.com/2026/12/21/houthi%2Dstrike%2Don%2Dsaudi%2Djazan%2Dport%2Dkills%2Done%2Dworker%2Das%2Dbrent%2Dholds%2Dnear%2D90%2D50%2Dand%2Dtwo%2Dmore%2Dships%2Dare%2Dhit%2Doff%2Dhormuz/",
    "material": true,
    "changes": "It keeps oil risk high into the week."
-  },
-  {
-   "t": "Sun",
-   "h": "Chips trail as futures reopen",
-   "what": "Since Friday's close the perps show Nvidia −1.4%, AMD −1.7%, SMH −1.5%, Micron −0.7% and SK hynix −2.5%. Apple is +0.0% and Microsoft +0.4%.",
-   "why": "Monday is the first full session to price the 47 entity blacklist, and the 7,300 options pin is gone.",
-   "assets": "NVDA, MU, AMD, SMH",
-   "impl": "bear",
-   "read": "S&P 500 futures opened about 0.1% higher (CNBC via WOL). The Senate chip bill is the obvious candidate, but no source makes the link.",
-   "reacted": "The S&P perp is 7,293, −0.1% vs the cash close.",
-   "known": "new",
-   "confirm": "Nvidia opening under 137.77, Thursday's close.",
-   "invalid": "Nvidia back over 141.22, Friday's close.",
-   "src": "https://www.wol.com/2026/12/20/stock%2Dmarket%2Dtoday%2Dlive%2Dupdates%2D6/",
-   "material": true,
-   "changes": "It cuts into the up lean. Weekend perps are a weak signal."
-  },
-  {
-   "t": "Fri 4:35pm",
-   "h": "US adds 47 entities to its export blacklist over AI chips",
-   "what": "The additions span about a dozen jurisdictions, including China, Singapore, Malaysia and about 12 entities in Taiwan (Bloomberg). They include Megaspeed's Indonesian unit and firms tied to Aolani Cloud.",
-   "why": "Cloud and data center firms in Southeast Asia have been a channel for restricted chips. Closing it could trim demand for Nvidia and server makers, though no source gives a number.",
-   "assets": "NVDA, AMD, INTC, SMH, server makers",
-   "impl": "mixed",
-   "read": "Commerce cited \"an unacceptable risk of diversion of advanced computing items\". Megaspeed and Aolani deny wrongdoing (Bloomberg via Business Standard).",
-   "reacted": "Nvidia ended after hours on Friday at 141.77, +0.4%. The perp is 139.41, −1.4% since 4:00pm.",
-   "known": "known",
-   "confirm": "Nvidia under 137.77, Thursday's close, on Monday, or a supplier warning about lost sales.",
-   "invalid": "Nvidia over 141.72, Friday's high, on Monday.",
-   "src": "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html",
-   "material": true,
-   "changes": "No change. Monday is the first full session to price it."
   },
   {
    "t": "Wed 8:30am",
@@ -1823,8 +1873,8 @@
   }
  ],
  "semis": {
-  "asof": "Friday closes (Unusual Whales); perps at 8:17pm Sunday; spot memory prices Dec 16",
-  "asofTs": "2026-12-20T20:17:37-05:00",
+  "asof": "Asia closes Monday (TradingKey); perps at 7:15am; Friday US closes (Unusual Whales); spot memory prices Dec 16",
+  "asofTs": "2026-12-21T07:15:56-05:00",
   "memory": [
    [
     "DRAM",
@@ -1844,19 +1894,29 @@
   ],
   "notes": [
    [
+    "KOREA",
+    "Korea's chip exports rose 237.3% to $39.27B in the first 20 days of December (PiQ). Samsung closed +4.21% and SK hynix +1.80%; Counterpoint sees Samsung's HBM share at 40% in 2027 (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262355994%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+   ],
+   [
+    "JAPAN",
+    "Kioxia fell 3.40% after reversing morning gains; SoftBank rose 6.88% (TradingKey).",
+    "https://www.tradingkey.com/analysis/stocks/more/262355994%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
+   ],
+   [
     "EXPORT",
-    "The Senate passed S. 6088 by unanimous consent: location verification on export controlled chips, a bigger role for Congress over chip sales to China, and controls on remote access. The House may vote Monday (SiliconANGLE).",
-    "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/"
+    "The House is expected to vote today on chip licenses with 15 days' notice to Congress, diversion checks within a year and allied toolmaker limits (FinanceFeeds).",
+    "https://financefeeds.com/nvidia%2Dnvda%2Dstock%2D141%2Dsunday%2Dhouse%2Dvotes%2Don%2Dfive%2Dchip%2Dexport%2Dbills%2Dmonday%2Dbull%2D150%2Dbear%2D123/"
+   ],
+   [
+    "DEMAND",
+    "Perps since Friday's close: NVDA +0.8%, TSM +1.3%, AMD −1.0%, MU −0.2%, ASML −2.0%, LRCX −1.2%, AMAT −1.1% (Hyperliquid). Premarket at 5:20am: Nvidia +3.1%, Micron +1.4%, AMD +0.7% (Reuters).",
+    "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/"
    ],
    [
     "EXPORT",
     "The MATCH Act part would press foreign toolmakers that keep selling key tools into China; Reuters cites ASML's DUV immersion tools.",
     "https://www.yahoo.com/news/politics/articles/senate%2Dpasses%2Dexport%2Dcontrol%2Dlegislation%2D222704007.html"
-   ],
-   [
-    "DEMAND",
-    "Perps since Friday's close: NVDA −1.4%, AMD −1.7%, MU −0.7%, SK hynix −2.5%, Samsung −0.7%, SMH −1.5%, TSM −0.9% (Hyperliquid).",
-    "https://app.hyperliquid.xyz/"
    ],
    [
     "TAIWAN",
@@ -1867,21 +1927,6 @@
     "EXPORT",
     "The 47 blacklisted entities include about a dozen in Taiwan, plus firms in China, Singapore, Malaysia, South Korea and Japan. Megaspeed and Aolani deny wrongdoing (Bloomberg).",
     "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html"
-   ],
-   [
-    "EXPORT",
-    "A rule titled \"Restricting Foreign Country of Concern Access to U.S. Data Centers\" was posted for White House review on Wednesday (Kharon).",
-    "https://www.kharon.com/brief/bis%2Dentity%2Dlist%2Dmegaspeed%2Dhoward%2Dlutnick"
-   ],
-   [
-    "DEMAND",
-    "Closes: ASML +2.7%, NVDA +2.5%, AMD +1.1%, SMH +0.5%, TSM −0.6%, STX −2.7%, WDC −3.9%, SNDK −4.4%, MU −6.2% (Unusual Whales). The chip index closed at 10,194.41, +0.14%, and is up 21.24% from its Nov 20 low (Seoul Economic Daily).",
-    "https://en.sedaily.com/world/2026/12/19/china%2Dsmuggling%2Dloophole%2Dlifts%2Dchip%2Dindex%2D21%2Dpercent"
-   ],
-   [
-    "EARNINGS",
-    "Micron flagged headwinds from export controls, softer Chinese demand and data center rules (Reuters). Wells Fargo cut it to equal weight on Thursday (Unusual Whales).",
-    "https://whtc.com/2026/12/18/us%2Dstock%2Dfutures%2Ddip%2Das%2Dchip%2Drally%2Dpauses%2Dmicron%2Dnike%2Dslide%2Dafter%2Dresults/"
    ]
   ]
  },
@@ -1890,53 +1935,58 @@
   "date": "2026-12-21",
   "ref": 7301.33,
   "regime": "",
-  "basis": "Futures opened slightly higher, megacap perps are steady and volatility is low. Against that, the chip bill, weak chip perps and the Jeddah strike weigh, and the S&P perp, at 7,293, is just under the close. This is close to a coin flip. A Monday close under 7,301.33 makes it wrong."
+  "basis": "Futures are higher, megacaps lead and Korea's chip exports surged. Against that, the House chip vote and Gulf attacks are open risks, and the S&P is up 5.9% in three days. The perp is 7,334. A close under 7,301.33 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-20T20:17:37-05:00",
-  "happened": "Futures reopened at 6:00pm slightly higher, about +0.1% for the S&P (CNBC via WOL). At 8:17pm the S&P perp is 7,293, −0.1% vs Friday's close; Nvidia is −1.4% and SMH −1.5% (Hyperliquid).",
-  "cause": "No source explains the weakness in chip perps. The Senate's chip export bill passed early Sunday.",
-  "causeSrc": "https://siliconangle.com/2026/12/20/senate%2Dpasses%2Dai%2Dchip%2Dexport%2Dcontrol%2Dpackage%2Dafter%2Dhearings%2Don%2Dnvidia%2Dchip%2Dsmuggling/",
-  "since": "New since Sun 9:21am: the Senate chip bill, the Houthi drone strike in Jeddah and the futures reopen. Weakened: the up lean. No US data or earnings were released.",
+  "asofTs": "2026-12-21T07:15:56-05:00",
+  "happened": "Overnight the S&P perp rose from about 7,292 to 7,334, +0.5% vs Friday's close. At 5:20am S&P futures were +0.41% and Nasdaq 100 futures +0.65% (Reuters). The Kospi closed +2.72% and the Nikkei +1.58%.",
+  "cause": "Reuters says investors increasingly expect a year end rally after two months of pressure on AI stocks. TipRanks ties Alphabet's gain to its Gemini Helium launch.",
+  "causeSrc": "https://wsau.com/2026/12/21/wall%2Dst%2Dfutures%2Dedge%2Dup%2Das%2Dchips%2Dmegacaps%2Dfuel%2Dyear%2Dend%2Drally%2Dhopes/",
+  "since": "New since Sun 8:17pm: futures turned higher, Korea's chip export data, Asia's rally and the deadly Jazan strike. Changed: the coin flip call now leans up more clearly. No US data yet.",
   "expected": [],
   "affected": [
    [
-    "Nvidia perp",
-    "down",
-    "139.44, −1.4%."
-   ],
-   [
-    "AMD, SK hynix perps",
-    "down",
-    "−1.7% and −2.5%."
-   ],
-   [
-    "Apple, Microsoft perps",
+    "Alphabet",
     "up",
-    "+0.0% and +0.4%."
+    "+3.6% premarket at 5:20am; perp +3.6%."
    ],
    [
-    "Gold perp",
+    "Nvidia",
     "up",
-    "3,672, +0.6%."
+    "+3.1% at 5:20am; perp +0.8% now."
+   ],
+   [
+    "Samsung, SK hynix",
+    "up",
+    "+4.21% and +1.80% in Seoul."
+   ],
+   [
+    "ASML, LRCX perps",
+    "down",
+    "−2.0% and −1.2%."
    ],
    [
     "Brent",
     "up",
-    "Near $91 per Bloomberg; perp 88.23, +0.2%."
-   ]
-  ],
-  "priced": "±0.58% for Monday, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales, Friday). January hike odds are over 80% (FinancialMarkets).",
-  "catalysts": [
-   [
-    "Mon",
-    "House vote on the chip bill",
-    "Passage would send it to Trump."
+    "$90.53, +0.6%, at 4:30am GMT."
    ],
    [
-    "Mon 9:30am",
-    "Cash open",
-    "Chips get their first full session after the Entity List and the Senate vote."
+    "Bitcoin",
+    "down",
+    "45,004, −1.4% since Friday."
+   ]
+  ],
+  "priced": "±0.58% for today, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales, Friday). January hike odds near 83% (CME FedWatch via Reuters).",
+  "catalysts": [
+   [
+    "8:30am",
+    "Chicago Fed index",
+    "0 expected; minor."
+   ],
+   [
+    "Today",
+    "House chip vote",
+    "Passage sends the Senate package to Trump."
    ],
    [
     "Wed 8:30am",
@@ -1944,7 +1994,7 @@
     "Core PCE is expected at +0.2% m/m."
    ]
   ],
-  "invalid": "A Monday close under 7,301.33 makes the up call wrong. A drop under 7,259 would signal that the rebound is fading."
+  "invalid": "A close under 7,301.33 makes the up call wrong. A move under 7,259 would signal the rally is fading."
  },
  "internals": [
   [

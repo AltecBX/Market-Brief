@@ -1,94 +1,100 @@
 {
- "updated": "2026-12-21T09:15:20-05:00",
- "updatedLabel": "Mon 9:15am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · MON DEC 21 · S&P PERP 7,340 (+0.5%) · ALPHABET +3.7% ON GEMINI HELIUM · CHIP GEAR LOWER ON EXPORT BILL · CHICAGO FED −0.15 · 10 YEAR 5.00%",
- "headline": "Stocks are set to open higher for a fourth day, led by Alphabet's new AI model, while chip equipment makers slip ahead of the House export vote. The S&P perp is 7,340, +0.5%.",
- "lede": "The Chicago Fed's activity index fell to −0.15 in November, under forecasts. The 10 year is back at 5.00%. Bloomberg says the chip bill mostly codifies rules already in force, and ASML is flat in Europe.",
+ "updated": "2026-12-21T13:17:00-05:00",
+ "updatedLabel": "Mon 1:17pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · MON DEC 21 · S&P PERP 7,336 (+0.5%) · CHIP GEAR −5% ON EXPORT BILL · HOUSE VOTE ABOUT 4PM · ALPHABET +2.7% · ANTHROPIC −8% · 297 UP, 204 DOWN",
+ "headline": "The S&P holds a 0.5% gain while chip equipment makers fall about 5% before a House vote on export curbs around 4:00pm. Alphabet leads; Anthropic slumps in its Nasdaq 100 debut.",
+ "lede": "KLA, Applied Materials and Lam are the S&P's biggest losers, and SMH is −1.9%. The Nasdaq 100 lags as QQQ is −0.3%. Breadth is positive but narrow, and the 10 year is about 5.02%.",
  "pills": [
   [
    "g",
-   "S&P perp 7,340 · +0.5%"
+   "S&P perp 7,336 · +0.5%"
+  ],
+  [
+   "r",
+   "KLAC −5.2% · AMAT −5.0% · LRCX −4.8%"
   ],
   [
    "g",
-   "Alphabet +3.7% premarket"
+   "Alphabet +2.7%"
+  ],
+  [
+   "r",
+   "Anthropic about −8%"
   ],
   [
    "g",
-   "Nvidia perp 143.50 · +1.5%"
+   "Vistra +6.7%"
   ],
   [
-   "r",
-   "Lam −1.8%, KLA −1.6%, AMAT −1.4%"
-  ],
-  [
-   "r",
-   "Chicago Fed −0.15 vs 0 expected"
-  ],
-  [
-   "r",
-   "10 year 5.00%"
+   "a",
+   "House chip vote about 4:00pm"
   ]
  ],
  "drivers": [
   [
+   "r",
+   "CHIP GEAR TAKES THE HIT",
+   "KLA −5.2%, Applied Materials −5.0%, Lam −4.8% and ASML −2.9% (Unusual Whales). The package curbs tool sales and servicing to China and cloud rentals of US chips by Chinese firms (ABC News)."
+  ],
+  [
    "g",
-   "A NEW MODEL LIFTS ALPHABET",
-   "Alphabet was +3.7% premarket after launching Gemini Helium on Friday (aktiencheck). ZeroHedge cites Artificial Analysis scoring it level with Anthropic's flagship at about a third of the cost per task."
+   "ALPHABET AND MICROSOFT CARRY THE INDEX",
+   "Alphabet +2.7%, Microsoft +2.0%, Meta +1.7% and Apple +1.0%. Fool ties Alphabet's gain to Gemini Helium."
   ],
   [
    "r",
-   "CHIP GEAR PAYS FOR THE BILL",
-   "Lam −1.8%, KLA −1.6% and Applied Materials −1.4% premarket. Goldman sees a 5% to 10% hit to ASML's 2028 revenue and calls fears overdone (via ZeroHedge). The House is expected to vote later today."
-  ],
-  [
-   "r",
-   "SOFT DATA, FIRM YIELDS",
-   "The Chicago Fed index fell to −0.15 from 0.00, with production the biggest drag (StockAnalysis). The 10 year rose about 2bp to 5.00% (ZeroHedge)."
+   "ANTHROPIC'S ROUGH DEBUT",
+   "It fell about 8% on its first day in the Nasdaq 100, after announcing plans to restrict use of its most advanced models (Motley Fool). QQQ is −0.3%."
   ],
   [
    "a",
-   "ANTHROPIC STUMBLES INTO THE INDEX",
-   "It was −2.3% premarket as it joins the Nasdaq 100, after a 12.8% gain on Friday. Reports of a partial collapse at a data center being built for it add pressure (aktiencheck)."
+   "DEFENSIVES SLIDE",
+   "Consumer staples are the worst sector, XLP −2.0%, with Target −4.6%. Energy and communication lead. The 10 year is about 5.02% (Motley Fool)."
   ]
  ],
  "picks": [
   [
-   "9:15am",
+   "1:17pm",
+   "AI",
+   "dn",
+   "Chip gear leads S&P losers: KLA −5.2%, Applied −5.0%, Lam −4.8%; ASML −2.9%, AMD −2.5%, SMH −1.9%. Nvidia +0.6% (Unusual Whales). New."
+  ],
+  [
+   "1:17pm",
    "FUT",
    "up",
-   "S&P perp 7,340, +0.5% vs Friday's close and −0.1% since 7:00am. Nasdaq 100 perp +0.4%; Nvidia +1.5%, Alphabet +3.6% (Hyperliquid). New."
+   "S&P perp 7,336, +0.5% vs Friday and −0.1% since the open. SPY +0.5%, QQQ −0.3%, RSP −0.2%, IWM +0.1%; 297 S&P members up, 204 down (Unusual Whales). New."
+  ],
+  [
+   "12:24pm",
+   "AI",
+   "dn",
+   "ABC says the House is \"poised to pass\" the chip package, which also curbs Chinese firms renting US chips through cloud providers. Votes are expected around 4:00pm (Tech Times; Legis1). One site reported passage at 12:20pm, which we could not confirm. New."
+  ],
+  [
+   "11:36am",
+   "FUT",
+   "up",
+   "S&P 500 +0.45% to 7,334, Dow +0.39%, Nasdaq +0.16%. Anthropic tumbled about 8% after saying it will restrict its most advanced models; Vistra +7% on an Amazon energy deal; Cars.com +32% on a Capital One deal (Motley Fool). New."
+  ],
+  [
+   "11:31am",
+   "FED",
+   "dn",
+   "10 year up almost 4bp to 5.02%; gold $3,619, −0.9% (Motley Fool). New."
   ],
   [
    "8:30am",
    "MACRO",
    "dn",
-   "Chicago Fed national activity index −0.15 in November vs 0 expected (Oninvest) and 0.00 in October. Production was −0.12 and employment −0.02 (StockAnalysis). New."
+   "Chicago Fed national activity index −0.15 in November vs 0 expected (Oninvest) and 0.00 in October. Production was −0.12 and employment −0.02 (StockAnalysis). Known."
   ],
   [
    "8:00am",
    "FUT",
    "up",
-   "S&P futures +0.5%, Nasdaq and Dow futures +0.4%. Alphabet +3.7%, Meta +2.4%, Tesla +1.8%, Microsoft +1.4%, Nvidia +1.2%; Anthropic −2% (ZeroHedge). New."
-  ],
-  [
-   "7:45am",
-   "AI",
-   "dn",
-   "Chip equipment lower on the export bill: Lam −1.8%, KLA −1.6%, Applied Materials −1.4%. Vistra +4.4% on Amazon's reactor plans (aktiencheck). New."
-  ],
-  [
-   "7:45am",
-   "AI",
-   "",
-   "Bloomberg says the chip bill \"mostly codifies rules already in force\"; Goldman and UBS see 5% to 10% hits to ASML's 2028 revenue or EPS (via ZeroHedge). New."
-  ],
-  [
-   "5:20am",
-   "FUT",
-   "up",
-   "S&P 500 futures +0.41%, Nasdaq 100 futures +0.65%, Dow +0.12%. Alphabet +3.6%, Nvidia +3.1%, Tesla +2.1%, Meta +1.9%; Anthropic −1.8% before joining the Nasdaq 100 (Reuters). Known."
+   "S&P futures +0.5%, Nasdaq and Dow futures +0.4%. Alphabet +3.7%, Meta +2.4%, Tesla +1.8%, Microsoft +1.4%, Nvidia +1.2%; Anthropic −2% (ZeroHedge). Known."
   ],
   [
    "4:30am",
@@ -101,46 +107,20 @@
    "ASIA",
    "up",
    "Kospi closed at 5,290.35, +2.72%, its highest since Dec 10; Nikkei 61,438.76, +1.58%. Samsung +4.21%, SK hynix +1.80%, SoftBank +6.88%, Kioxia −3.40% (TradingKey). Known."
-  ],
-  [
-   "Overnight",
-   "AI",
-   "up",
-   "Korea's chip exports rose 237.3% to $39.27B in the first 20 days of December; total exports +83.5% to $78.9B (customs data via PiQ). Known."
-  ],
-  [
-   "Sun",
-   "OIL",
-   "dn",
-   "UKMTO reported a tanker and a bulk carrier hit by projectiles near Hormuz, both on fire; no casualties (The Private Banker). Known."
-  ],
-  [
-   "Sun",
-   "AI",
-   "dn",
-   "The Senate passed the Export Controls Modernization Act by unanimous consent: chip location tracking, a bigger role for Congress over chip sales to China, and limits on foreign chipmaking tools sold into China (SiliconANGLE; Reuters). Known."
   ]
  ],
- "planTitle": "WHAT TO WATCH AT THE OPEN",
+ "planTitle": "INTO THE AFTERNOON",
  "means": [
-  "The S&P perp at <b>7,340</b> is near <b>7,343</b>, the top of today's options range. A break above would extend the rebound into the holiday.",
-  "Megacaps carry the gain; chip equipment is the weak spot. That split fits the bill's toolmaker limits.",
-  "Nvidia over <b>141.72</b>, Friday's high, would show the bill is not hurting chip leaders.",
-  "The 10 year at <b>5.00%</b> is the ceiling to watch, with PCE on Wednesday."
+  "The S&P is near <b>7,336</b>, the volume based gamma flip, with the call wall at <b>7,350</b> and the put wall at <b>7,300</b> (Unusual Whales).",
+  "The chip sell off is concentrated in tool makers, not Nvidia. A passed House vote near <b>4:00pm</b> could extend it after the close.",
+  "Breadth is positive but thin, and staples are falling with yields at <b>5.02%</b>. That points to rotation more than broad buying; that is our reading.",
+  "Today's high was <b>7,366.67</b> (Motley Fool). Holding over <b>7,301.33</b> keeps the day's call on track."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Done 8:30am",
-   "Chicago Fed national activity index −0.15 vs 0 expected"
-  ],
-  [
-   "9:30am",
-   "Nasdaq 100 changes take effect: Anthropic, GM, Hilton, Kimberly Clark and Medline join"
-  ],
-  [
-   "Today",
-   "House vote on chip export bills, time not set; needs two thirds"
+   "About 4:00pm",
+   "House votes on the chip export package under suspension; two thirds needed"
   ],
   [
    "Tue",
@@ -152,10 +132,18 @@
   ],
   [
    "Thu",
-   "Jobless claims at 8:30am. NYSE closes at 1:00pm. Closed Friday"
+   "Jobless claims at 8:30am. NYSE closes at 1:00pm"
+  ],
+  [
+   "Fri",
+   "US markets closed for Christmas"
+  ],
+  [
+   "Done today",
+   "Chicago Fed index −0.15. Nasdaq 100 changes took effect"
   ]
  ],
- "impNote": "Base is Friday's S&P 500 close of 7,301.33 (Cboe). Moves are Hyperliquid perps at 9:15am; the Since column is from 7:00am. Premarket stock moves are from aktiencheck at about 7:45am and ZeroHedge at about 8:00am; Reuters had larger Nvidia gains at 5:20am. Consensus for the Chicago Fed index differs: 0 (Oninvest) or −0.02 (ZeroHedge). Options levels, implied moves and skew are Friday's Unusual Whales readings. VIX indexes are Friday's Cboe closes. The China loan prime rate decision was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Friday's S&P 500 close of 7,301.33 (Cboe). Moves are Hyperliquid perps at 1:17pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:13pm. Up and down counts are ours from the Unusual Whales screener. Options levels, implied moves and skew are Unusual Whales readings at about 1:13pm. The VIX was not found today; the VIX panel shows Friday's Cboe closes. A crypto news site reported House passage at 12:20pm citing Reuters, but ABC and Legis1 described the vote as still ahead, so we treat it as unconfirmed. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Fri close",
   "ts": "2026-12-18T16:00:00-05:00",
@@ -260,163 +248,168 @@
   "prevChg": 3.19
  },
  "anchor": {
-  "label": "Since 7:00am",
-  "ts": "2026-12-21T07:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-21T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7344.8,
-   "xyz:XYZ100": 28006.0,
-   "xyz:JP225": 61706.0,
-   "xyz:KR200": 815.8,
-   "xyz:NVDA": 144.53,
-   "xyz:AMD": 513.05,
-   "xyz:MU": 811.99,
-   "xyz:SNDK": 92.478,
-   "xyz:WDC": 369.56,
-   "xyz:STX": 617.2,
-   "xyz:AVGO": 391.61,
-   "xyz:TSM": 363.01,
-   "xyz:ASML": 1417.6,
-   "xyz:LRCX": 195.56,
-   "xyz:AMAT": 325.91,
-   "xyz:SMH": 470.3,
-   "xyz:SKHX": 937.11,
-   "xyz:SMSN": 139.49,
-   "xyz:KIOXIA": 57.65,
-   "xyz:ORCL": 126.0,
-   "xyz:AAPL": 337.47,
-   "xyz:MSFT": 459.43,
-   "xyz:GOOGL": 293.79,
-   "xyz:AMZN": 268.76,
-   "xyz:META": 731.47,
-   "xyz:TSLA": 402.68,
-   "xyz:GOLD": 3643.0,
-   "xyz:SILVER": 42.742,
-   "xyz:BRENTOIL": 87.876,
-   "xyz:CL": 80.866,
-   "xyz:COPPER": 5.5072,
-   "xyz:JPY": 161.49,
+   "xyz:SP500": 7342.1,
+   "xyz:XYZ100": 27962.0,
+   "xyz:JP225": 61567.0,
+   "xyz:KR200": 810.85,
+   "xyz:NVDA": 144.99,
+   "xyz:AMD": 507.74,
+   "xyz:MU": 803.98,
+   "xyz:SNDK": 91.839,
+   "xyz:WDC": 366.25,
+   "xyz:STX": 603.37,
+   "xyz:AVGO": 394.2,
+   "xyz:TSM": 361.33,
+   "xyz:ASML": 1416.6,
+   "xyz:LRCX": 193.4,
+   "xyz:AMAT": 324.8,
+   "xyz:SMH": 467.94,
+   "xyz:SKHX": 929.99,
+   "xyz:SMSN": 138.25,
+   "xyz:KIOXIA": 57.425,
+   "xyz:ORCL": 124.64,
+   "xyz:AAPL": 335.97,
+   "xyz:MSFT": 460.14,
+   "xyz:GOOGL": 294.58,
+   "xyz:AMZN": 268.28,
+   "xyz:META": 725.51,
+   "xyz:TSLA": 401.41,
+   "xyz:GOLD": 3626.9,
+   "xyz:SILVER": 42.333,
+   "xyz:BRENTOIL": 88.6,
+   "xyz:CL": 81.666,
+   "xyz:COPPER": 5.489,
+   "xyz:JPY": 161.66,
    "xyz:EUR": 1.0711,
-   "BTC": 45145.0,
-   "ETH": 1496.2,
-   "SOL": 57.894,
-   "xyz:HOOD": 74.43,
-   "xyz:INTC": 59.009,
-   "xyz:PLTR": 206.85,
-   "xyz:COIN": 93.641,
-   "xyz:MSTR": 58.939,
-   "xyz:CRCL": 45.713,
-   "xyz:NFLX": 61.958,
-   "xyz:COST": 1036.7,
-   "xyz:LLY": 1317.2,
-   "xyz:RIVN": 12.632,
-   "xyz:BABA": 86.089,
-   "xyz:CRWV": 57.368,
-   "xyz:GME": 21.39,
-   "xyz:HIMS": 13.464,
-   "xyz:DKNG": 16.908,
-   "xyz:LITE": 697.38,
-   "xyz:BX": 113.56,
-   "xyz:MRVL": 175.92,
-   "xyz:RKLB": 61.472,
-   "xyz:ZM": 88.341,
-   "xyz:EBAY": 100.56,
-   "xyz:ARM": 196.64,
-   "xyz:DELL": 361.11,
-   "xyz:IBM": 279.22,
-   "xyz:NOW": 81.566,
-   "xyz:NBIS": 107.77,
-   "xyz:NOK": 8.5,
-   "xyz:BE": 217.52,
-   "xyz:QCOM": 167.42,
-   "xyz:GEV": 827.92,
-   "xyz:IREN": 14.753,
-   "xyz:NET": 382.83,
-   "xyz:CRWD": 259.34,
-   "xyz:RDDT": 110.49,
-   "xyz:AAOI": 35.778,
-   "xyz:MRNA": 242.96,
-   "xyz:CVX": 200.61,
-   "xyz:UMC": 13.636,
-   "xyz:GLW": 112.34,
-   "xyz:TTWO": 210.99,
-   "xyz:ICE": 175.68,
-   "xyz:PANW": 497.23,
-   "xyz:SMCI": 26.186,
-   "xyz:RBLX": 72.64,
-   "xyz:SNOW": 299.61
+   "BTC": 45012.0,
+   "ETH": 1482.8,
+   "SOL": 57.635,
+   "xyz:HOOD": 74.604,
+   "xyz:INTC": 58.307,
+   "xyz:PLTR": 206.54,
+   "xyz:COIN": 93.919,
+   "xyz:MSTR": 58.636,
+   "xyz:CRCL": 45.77,
+   "xyz:NFLX": 61.896,
+   "xyz:COST": 1035.1,
+   "xyz:LLY": 1311.6,
+   "xyz:RIVN": 12.787,
+   "xyz:BABA": 85.595,
+   "xyz:CRWV": 57.269,
+   "xyz:GME": 21.321,
+   "xyz:HIMS": 13.484,
+   "xyz:DKNG": 17.041,
+   "xyz:LITE": 691.54,
+   "xyz:BX": 114.15,
+   "xyz:MRVL": 175.01,
+   "xyz:RKLB": 62.963,
+   "xyz:ZM": 88.95,
+   "xyz:EBAY": 100.39,
+   "xyz:ARM": 194.9,
+   "xyz:DELL": 358.47,
+   "xyz:IBM": 281.54,
+   "xyz:NOW": 81.494,
+   "xyz:NBIS": 106.49,
+   "xyz:NOK": 8.443,
+   "xyz:BE": 218.02,
+   "xyz:QCOM": 166.74,
+   "xyz:GEV": 824.61,
+   "xyz:IREN": 14.661,
+   "xyz:NET": 379.3,
+   "xyz:CRWD": 257.1,
+   "xyz:RDDT": 109.83,
+   "xyz:AAOI": 35.42,
+   "xyz:MRNA": 243.3,
+   "xyz:CVX": 201.49,
+   "xyz:UMC": 13.515,
+   "xyz:GLW": 111.75,
+   "xyz:TTWO": 208.94,
+   "xyz:ICE": 177.7,
+   "xyz:PANW": 499.51,
+   "xyz:SMCI": 26.29,
+   "xyz:RBLX": 74.078,
+   "xyz:SNOW": 297.12
   }
  },
  "ladder": {
-  "bull": 7343,
-  "floor": 7259,
+  "bull": 7367,
+  "floor": 7300,
   "marks": [
-   [
-    7196.6,
-    "Thu close 7,197",
-    1
-   ],
    [
     7259,
     "Mon implied low 7,259",
+    1
+   ],
+   [
+    7300,
+    "Vol put wall 7,300",
     0
    ],
    [
-    7301,
+    7301.33,
     "Fri close 7,301",
     1
    ],
    [
-    7343,
-    "Mon implied high 7,343",
+    7336.7,
+    "Vol gamma flip 7,337",
     0
    ],
    [
-    7377,
-    "200 day average 7,377",
+    7350,
+    "Vol call wall 7,350",
     1
+   ],
+   [
+    7366.67,
+    "Today's high 7,367",
+    0
    ]
   ],
-  "bullText": "Over 7,343, the top of Monday's range, the rebound is extending. The 200 day average at 7,377, by Bank of America's count, is next.",
-  "rangeText": "Options price ±0.58% for today, about 7,259 to 7,343 from the 7,301.33 close (Unusual Whales, Friday). The perp is 7,334.",
-  "riskText": "Under 7,259 Friday's gain is fading. Then 7,197, Thursday's close, and 7,066, last Friday's close."
+  "bullText": "Over 7,367, today's high, the rally extends toward the 200 day average at 7,377 by Bank of America's count.",
+  "rangeText": "Options priced ±0.58% for today from Friday's close, about 7,259 to 7,343. Only ±0.16% remains in today's options (Unusual Whales). The perp is 7,336.",
+  "riskText": "Under 7,300, the vol put wall and Friday's close, today's gain is gone. Then 7,259, the bottom of the priced range."
  },
  "chart": {
   "title": "PATH · SINCE FRI 4PM CLOSE",
   "start": "2026-12-18T16:00:00-05:00",
   "startLabel": "Fri 4pm",
   "marker": [
-   "2026-12-21T08:30:00-05:00",
-   "8:30am: Chicago Fed index"
+   "2026-12-21T09:30:00-05:00",
+   "9:30am: open"
   ]
  },
  "opt": {
-  "asof": "Fri after the close (Unusual Whales, levels stamped 5:00pm)",
+  "asof": "Mon about 1:13pm intraday (Unusual Whales)",
   "base": 7301.33,
   "em": [
    [
-    "Monday Dec 21",
-    0.577,
+    "Rest of today",
+    0.159,
     "Dec 21 expiry",
     "SPXW",
     "2026-12-21"
    ],
    [
     "Through Christmas Eve, with PCE",
-    1.024,
+    0.794,
     "Dec 24 expiry",
     "SPXW",
     "2026-12-24"
    ],
    [
     "Year end",
-    1.688,
+    1.482,
     "Dec 31 expiry",
     "SPXW",
     "2026-12-31"
    ],
    [
     "January monthly",
-    2.627,
+    2.476,
     "Jan 15 expiry",
     "SPX",
     "2027-01-15"
@@ -482,146 +475,208 @@
   },
   "levels": [
    [
-    "Vol call wall",
-    7320,
+    "OI call wall and magnet",
+    7400,
     "g"
    ],
    [
-    "OI call wall",
-    7305,
+    "Vol call wall and magnet",
+    7350,
     "g"
    ],
    [
     "Vol gamma flip",
-    7304.86,
+    7336.7,
     "b"
    ],
    [
-    "Vol gamma magnet",
-    7300,
-    "a"
+    "OI put wall",
+    7330,
+    "r"
    ],
    [
     "OI gamma flip",
-    7299.85,
+    7325.69,
     "b"
    ],
    [
     "Vol put wall",
-    7295,
-    "r"
-   ],
-   [
-    "OI put wall and magnet",
-    7295,
+    7300,
     "r"
    ]
   ],
   "gex": [
    [
-    7050,
-    7938,
-    -10581
-   ],
-   [
     7100,
-    16810,
-    -21489
-   ],
-   [
-    7150,
-    22873,
-    -25805
+    3808,
+    -7927
    ],
    [
     7200,
-    28406,
-    -30716
+    7725,
+    -11093
    ],
    [
     7250,
-    24313,
-    -26977
-   ],
-   [
-    7295,
-    12621,
-    -3046
+    10070,
+    -14462
    ],
    [
     7300,
-    120373,
-    -120661
+    13984,
+    -17890
    ],
    [
     7350,
-    10454,
-    -11226
+    17562,
+    -15581
+   ],
+   [
+    7375,
+    8952,
+    -2887
    ],
    [
     7400,
-    19433,
-    -12585
+    19652,
+    -11459
+   ],
+   [
+    7450,
+    8987,
+    -4625
    ],
    [
     7500,
-    13470,
-    -8806
+    14451,
+    -8738
+   ],
+   [
+    7600,
+    10781,
+    -5708
    ]
   ],
   "emSpy": [
    [
-    "Monday Dec 21",
-    0.581,
+    "Rest of today",
+    0.171,
     "Dec 21 expiry"
    ],
    [
     "Thursday Dec 24",
-    1.029,
+    0.788,
     "Dec 24 expiry"
    ],
    [
     "Friday Jan 15",
-    2.675,
+    2.476,
     "Jan 15 expiry"
    ]
   ],
   "spyBase": 727.39,
-  "emSrc": "Unusual Whales implied moves after Friday's close, measured from the S&P 500 close of 7,301.33 and SPY 727.39.",
-  "asofTs": "2026-12-18T17:00:00-05:00",
+  "emSrc": "Unusual Whales implied moves at about 1:13pm, measured from current prices, not Friday's close.",
+  "asofTs": "2026-12-21T13:13:00-05:00",
   "skew": {
-   "asof": "Fri chains, last trade about 5:45pm (Unusual Whales)",
-   "asofTs": "2026-12-18T17:45:00-05:00",
+   "asof": "Mon chains, last trade 1:15pm (Unusual Whales)",
+   "asofTs": "2026-12-21T13:15:00-05:00",
    "rows": [
     [
      "Dec 24 weekly",
-     13.5,
-     11.8,
-     10.9
+     14.3,
+     12.5,
+     11.6
     ],
     [
      "Jan 15 monthly",
-     16.8,
-     13.7,
-     12.0
+     16.4,
+     13.3,
+     11.6
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 24 weekly ATM",
-    11.8,
-    11.5
+    12.5,
+    11.8
    ],
    [
     "Jan 15 monthly ATM",
-    13.7,
-    13.6
+    13.3,
+    13.7
    ]
-  ]
+  ],
+  "zero": {
+   "asof": "Mon about 1:13pm (Unusual Whales)",
+   "expiry": "Dec 21, SPXW",
+   "note": "Largest strikes within 2% of spot. 7,350 is the heaviest by far, just above the index, with 7,340 and 7,345 next.",
+   "rows": [
+    [
+     7300,
+     1760,
+     -1595
+    ],
+    [
+     7325,
+     2156,
+     -927
+    ],
+    [
+     7330,
+     2498,
+     -263
+    ],
+    [
+     7335,
+     2259,
+     -121
+    ],
+    [
+     7340,
+     4493,
+     -170
+    ],
+    [
+     7345,
+     3245,
+     -978
+    ],
+    [
+     7350,
+     7255,
+     -5274
+    ],
+    [
+     7360,
+     2593,
+     -261
+    ]
+   ]
+  }
  },
  "recapLabel": "Fri recap",
  "sources": [
+  [
+   "Midday levels, movers and yields (Motley Fool)",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+  ],
+  [
+   "House to vote on the Senate chip package (ABC News)",
+   "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  ],
+  [
+   "Chip package added to Monday's House vote, 4:00pm (Tech Times)",
+   "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+  ],
+  [
+   "House session and vote timing (Legis1)",
+   "https://legis1.com/news/119th-congress-house-holds-likely-last-session-of"
+  ],
+  [
+   "Unconfirmed report of House passage (Cryptonews)",
+   "https://cryptonews.net/news/legal/33930613/"
+  ],
   [
    "Chicago Fed national activity index, November (StockAnalysis)",
    "https://stockanalysis.com/news/chicago-fed-national-activity-index-november-2026/"
@@ -1329,34 +1384,34 @@
  ],
  "top3": [
   [
-   "A fourth day up is in view",
-   "Futures are about +0.5% and the S&P perp is 7,340, near the top of today's priced range."
+   "Chip gear falls about 5% before the House vote",
+   "KLA, Applied and Lam lead S&P losers. The package curbs tool sales, servicing and cloud rentals tied to China; the vote is around 4:00pm."
   ],
   [
-   "Alphabet's new model leads",
-   "Gemini Helium lifted Alphabet 3.7% premarket and weighed on Anthropic as it joins the Nasdaq 100."
+   "Megacaps hold the index up",
+   "Alphabet +2.7% and Microsoft +2.0% keep the S&P about 0.5% higher, near the 7,337 gamma flip."
   ],
   [
-   "Chip gear lags on the export bill",
-   "Lam, KLA and Applied fall about 1.5% to 2% before the House vote. Bloomberg says the bill mostly codifies existing rules."
+   "Anthropic slumps in its debut",
+   "About −8% on its first day in the Nasdaq 100, after announcing limits on its most advanced models (Motley Fool)."
   ]
  ],
  "risks": [
   [
-   "Today",
-   "House passage of the chip bill; equipment makers are most exposed."
+   "About 4:00pm",
+   "House passage of the chip package would send it to Trump, a further risk for tool makers after the close."
+  ],
+  [
+   "This afternoon",
+   "A drop under 7,300, the vol put wall and Friday's close."
   ],
   [
    "Any time",
    "A strike that disrupts Saudi exports or hits a US vessel."
   ],
   [
-   "Today",
-   "The 7,343 top of the priced range after a 5.9% three day gain."
-  ],
-  [
    "Wed 8:30am",
-   "Core PCE over 0.2% m/m, with January hike odds near 83% (CME FedWatch via Reuters)."
+   "Core PCE over 0.2% m/m, with the 10 year already at 5.02%."
   ],
   [
    "Thu",
@@ -1366,24 +1421,24 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Megacaps hold their premarket gains and the S&P closes over 7,343.",
-   "confirm": "Alphabet and Nvidia hold gains after the open and Brent stays under $91.",
-   "risk": "The House vote and the Red Sea can hit at any time.",
-   "inval": "A move under 7,259."
+   "cond": "Megacaps hold and the S&P closes over 7,367, today's high.",
+   "confirm": "Chip gear stabilizes and the 10 year eases under 5%.",
+   "risk": "The House vote can hit chips late in the day.",
+   "inval": "A move under 7,300."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,259 and 7,343 and waits for PCE.",
-   "confirm": "Light holiday trading, Brent near $90 and the 10 year under 5%.",
-   "risk": "Thin markets can exaggerate small news.",
-   "inval": "A close outside 7,259 to 7,343."
+   "cond": "The S&P holds between 7,300 and 7,367 into the vote.",
+   "confirm": "Pinning near the 7,337 flip and the 7,350 strike.",
+   "risk": "Thin trading can exaggerate late moves.",
+   "inval": "A close outside 7,300 to 7,367."
   },
   {
    "n": "Bearish",
-   "cond": "The House passes the curbs, chips and equipment sell off and the S&P closes under 7,259.",
-   "confirm": "Nvidia under 137.77, ASML and LRCX down sharply, or Brent over $92.",
-   "risk": "Breadth was wide on Friday, so dips may find buyers.",
-   "inval": "A move over 7,320."
+   "cond": "Chip selling spreads and the S&P closes under 7,300.",
+   "confirm": "Nvidia and TSMC join the decline, or the 10 year rises further.",
+   "risk": "Megacap strength has absorbed selling so far.",
+   "inval": "A move over 7,350."
   }
  ],
  "events7": [
@@ -1415,11 +1470,11 @@
    "AI",
    "",
    "",
-   ""
+   "Done; Anthropic about −8% at midday"
   ],
   [
    "2026-12-21",
-   "Time not set",
+   "About 4:00pm",
    "House vote on chip export bills",
    2,
    "AI",
@@ -1549,8 +1604,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Friday after the close (Unusual Whales); Fed odds: CME FedWatch via Reuters, Monday 5:20am",
-  "asofTs": "2026-12-18T17:00:00-05:00",
+  "asof": "Options: Mon about 1:13pm (Unusual Whales); Fed odds: CME FedWatch via Reuters, Monday morning",
+  "asofTs": "2026-12-21T13:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1574,7 +1629,7 @@
    ],
    [
     "Treasuries",
-    "10 year about 5.00%, up about 2bp, and 2 year 4.82% before the open (ZeroHedge). Friday's close was near 4.98%.",
+    "10 year up almost 4bp to 5.02% at midday (Motley Fool). TLT −0.4% (Unusual Whales).",
     "conf"
    ],
    [
@@ -1694,27 +1749,27 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.58% for Monday, about 7,259 to 7,343; Dec 24, with PCE, ±1.02%, about 7,227 to 7,376; Dec 31 ±1.69% (Unusual Whales, after the close).",
+    "SPXW prices ±0.16% for the rest of today, ±0.79% through Dec 24 with PCE, and ±1.48% to year end (Unusual Whales, 1:13pm).",
     "exp"
    ],
    [
-    "Friday vs priced",
-    "Options priced ±0.84%, 7,137 to 7,257. The S&P rose 1.46% to 7,301.33, 44 points above the top of that range.",
+    "Today vs priced",
+    "Options priced ±0.58% for today. The S&P is about +0.5%, near the top of that range, after a high of 7,366.67 (Motley Fool).",
     "conf"
    ],
    [
     "Gamma",
-    "Vol: put wall 7,295, magnet 7,300, flip 7,305, call wall 7,320. OI: put wall and magnet 7,295, flip 7,300, call wall 7,305. These include options that expired on Friday (Unusual Whales, 5:00pm).",
+    "Vol: put wall 7,300, flip 7,337, call wall and magnet 7,350. OI: flip 7,326, put wall 7,330, call wall and magnet 7,400 (Unusual Whales, 1:13pm).",
     "conf"
    ],
    [
     "Skew",
-    "Jan 15 monthly 25 delta puts 16.8% vs calls 12.0%, ATM 13.7%; Dec 24 ATM 11.8% (Unusual Whales chains).",
+    "Dec 24 weekly 25 delta puts 14.3% vs calls 11.6%, ATM 12.5%, up from 11.8% on Friday. Jan 15 ATM 13.3% from 13.7% (Unusual Whales chains).",
     "conf"
    ],
    [
     "VIX",
-    "17.39, −14.7%, from 20.38 on Thursday. VIX9D 14.29 and VIX3M 20.29 (all Cboe).",
+    "Friday close 17.39 (Cboe). Today's level was not found.",
     "conf"
    ],
    [
@@ -1756,59 +1811,59 @@
  },
  "qa": [
   [
-   "Why are futures up?",
-   "Megacaps lead: Alphabet +3.7%, Meta +2.4%, Tesla +1.8% at about 8:00am. A Bloomberg strategist says seasonality and flows favor gains into year end (via ZeroHedge).",
-   "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/"
+   "Why are chip equipment stocks falling?",
+   "The package would curb tool sales and servicing to China and Chinese cloud rentals of US chips (ABC News). KLA, Applied and Lam are down about 5%.",
+   "https://abcnews.com/Politics/house%2Dvote%2Dsenate%2Dpassed%2Dchip%2Dexport%2Dcontrol%2Dpackage/story?id=139093252"
   ],
   [
-   "What is Gemini Helium?",
-   "Alphabet's new AI model, launched Friday. ZeroHedge cites Artificial Analysis scoring it 55, level with Anthropic's flagship, at about 32% of the cost per task.",
-   "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/"
+   "Has the House passed it?",
+   "Not confirmed. Votes are expected around 4:00pm under suspension, which needs two thirds (Tech Times; Legis1). One crypto news site reported passage at 12:20pm; ABC still called it ahead at 12:24pm.",
+   "https://www.techtimes.com/articles/332804/20261221/chip%2Dexport%2Dcontrols%2Dhouse%2Dadds%2Dsenate%2Dbill%2Dcurbing%2Dchina%2Dcloud%2Drentals%2Dmonday%2Dvote.htm"
   ],
   [
-   "Why are chip equipment stocks down?",
-   "The bill's MATCH provision would curb sales and servicing of tools such as DUV machines to China. Lam, KLA and Applied fell about 1.5% to 2% premarket.",
-   "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026"
-  ],
-  [
-   "How bad is the bill for ASML?",
-   "Goldman sees a 5% to 10% hit to 2028 revenue and UBS at most 5% to 10% to EPS; both call fears overdone. ASML was flat in Europe (via ZeroHedge).",
-   "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/"
-  ],
-  [
-   "When does the House vote?",
-   "Later today, with no time set. It needs two thirds. If it fails before this Congress ends, the process restarts in January.",
-   "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/"
-  ],
-  [
-   "What did the Chicago Fed index show?",
-   "−0.15 in November, from 0.00, under a forecast near 0. 39 of 85 indicators improved and 45 worsened.",
-   "https://stockanalysis.com/news/chicago%2Dfed%2Dnational%2Dactivity%2Dindex%2Dnovember%2D2026/"
+   "What happens after a House vote?",
+   "If the House passes the identical Senate text, it goes to Trump. No White House position has been reported.",
+   "https://www.techtimes.com/articles/332804/20261221/chip%2Dexport%2Dcontrols%2Dhouse%2Dadds%2Dsenate%2Dbill%2Dcurbing%2Dchina%2Dcloud%2Drentals%2Dmonday%2Dvote.htm"
   ],
   [
    "Why is Anthropic down?",
-   "It joins the Nasdaq 100 today after a 12.8% jump on Friday, and faces cheaper competition from Gemini Helium. Reports cite a partial collapse at a data center being built for it.",
-   "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026"
+   "Motley Fool says it fell on its first day in the Nasdaq 100 after announcing plans to restrict use of its most advanced AI models.",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/"
   ],
   [
-   "Where are yields and oil?",
-   "The 10 year is about 5.00% and the 2 year 4.82%. Brent is about $90.21 and gold $3,636 (aktiencheck).",
-   "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026"
+   "Why is Alphabet up?",
+   "Investors cheered last week's debut of Gemini Helium, which promises better performance at a lower cost (Motley Fool).",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/"
   ],
   [
-   "Why did Korea rally?",
-   "Chip exports more than tripled to $39.27B in the first 20 days of December. The Kospi closed +2.72%.",
-   "https://piqmarkets.com/story/kospi%2Dcloses%2D2%2D72%2Dhigher%2Das%2Dchip%2Dexports%2Djump%2D237%2D3"
-  ],
-  [
-   "What happened at Jazan?",
-   "A Houthi strike hit a berth at the industrial port, killing one worker. Saudi Arabia says operations were unaffected.",
-   "https://leprivatebanker.com/2026/12/21/houthi%2Dstrike%2Don%2Dsaudi%2Djazan%2Dport%2Dkills%2Done%2Dworker%2Das%2Dbrent%2Dholds%2Dnear%2D90%2D50%2Dand%2Dtwo%2Dmore%2Dships%2Dare%2Dhit%2Doff%2Dhormuz/"
-  ],
-  [
-   "What do options price?",
-   "±0.58% for today, about 7,259 to 7,343, and ±1.02% through Dec 24, which includes PCE.",
+   "How broad is the gain?",
+   "297 S&P members are up and 204 down at 1:13pm, our count. RSP is −0.2% vs SPY +0.5%, so the gain leans on large caps.",
    "https://unusualwhales.com/"
+  ],
+  [
+   "What else is moving?",
+   "Vistra +7% on an Amazon energy partnership; Cars.com +32% on a Capital One cash deal; staples weak, XLP −2.0%.",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/"
+  ],
+  [
+   "Where are yields?",
+   "The 10 year is up almost 4bp to 5.02% (Motley Fool). TLT is −0.4%.",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/"
+  ],
+  [
+   "What do options say?",
+   "Only ±0.16% is left in today's options. The vol gamma flip is 7,337 and 7,350 is today's heaviest strike.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "What did the Chicago Fed index show?",
+   "−0.15 in November vs about 0 expected, with production the biggest drag.",
+   "https://stockanalysis.com/news/chicago%2Dfed%2Dnational%2Dactivity%2Dindex%2Dnovember%2D2026/"
+  ],
+  [
+   "What is the big data this week?",
+   "Wednesday at 8:30am: PCE, Q3 GDP and durable goods. Core PCE is expected at +0.2% m/m.",
+   "https://tradingeconomics.com/articles/12182026183700.htm"
   ],
   [
    "Any bank failures?",
@@ -1818,36 +1873,52 @@
  ],
  "stories": [
   {
-   "t": "8:00am",
-   "h": "Alphabet's new model leads a fourth day of gains",
-   "what": "S&P futures were +0.5% at 8:00am. Alphabet rose 3.7% after launching Gemini Helium, with Meta +2.4%, Tesla +1.8% and Microsoft +1.4% (ZeroHedge; aktiencheck).",
+   "t": "About 4:00pm",
+   "h": "Chip gear sinks ahead of the House vote",
+   "what": "The House is expected to vote around 4:00pm on the Senate's chip package, which curbs tool sales and servicing to China and Chinese cloud rentals of US chips (ABC News; Tech Times). It needs two thirds.",
+   "why": "It would put chip export rules partly in Congress's hands and add costs and limits for Nvidia and equipment makers. Reuters mentions ASML's DUV tools.",
+   "assets": "NVDA, AMD, SMH, ASML, AMAT, LRCX",
+   "impl": "bear",
+   "read": "Commerce would get 60 days after enactment to write license rules for remote access (Tech Times). A report of passage at 12:20pm could not be confirmed.",
+   "reacted": "KLA −5.2%, Applied −5.0%, Lam −4.8% and ASML −2.9% at about 1:13pm; they were already lower premarket (Unusual Whales; aktiencheck). Nvidia is +0.6%.",
+   "known": "new",
+   "confirm": "House passage of the identical Senate text.",
+   "invalid": "A failed or delayed vote.",
+   "src": "https://www.techtimes.com/articles/332804/20261221/chip%2Dexport%2Dcontrols%2Dhouse%2Dadds%2Dsenate%2Dbill%2Dcurbing%2Dchina%2Dcloud%2Drentals%2Dmonday%2Dvote.htm",
+   "material": true,
+   "changes": "It caps the Nasdaq. The S&P gain rests on megacaps."
+  },
+  {
+   "t": "11:36am",
+   "h": "Megacaps keep the S&P higher",
+   "what": "The S&P was +0.45% at 7,334 at 11:36am after a 7,366.67 high (Motley Fool). Alphabet is +2.7%, Microsoft +2.0%, Meta +1.7% and Apple +1.0%.",
    "why": "A fourth straight gain would take the S&P near the top of its priced range and further from last week's low, into a thin holiday week.",
    "assets": "SPX, NDX, GOOGL, NVDA, TSLA, META",
    "impl": "bull",
    "read": "Singular Bank's Roberto Scholtes: \"Most of the technical factors that have amplified volatility in recent weeks are now largely behind us\" (Bloomberg via ZeroHedge).",
-   "reacted": "The S&P perp is 7,340, −0.1% since 7:00am and +0.5% vs Friday's close (Hyperliquid).",
+   "reacted": "The S&P perp is 7,336, −0.1% since the open and +0.5% vs Friday (Hyperliquid).",
    "known": "new",
    "confirm": "An S&P close over 7,343.",
    "invalid": "A close under 7,301.33.",
-   "src": "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/",
+   "src": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/",
    "material": true,
    "changes": "It supports the up call for today."
   },
   {
-   "t": "Today",
-   "h": "The House takes up chip export curbs",
-   "what": "The House is expected to vote later today on chip export curbs that passed the Senate. Bloomberg says they mostly codify rules already in force, but the MATCH provision would curb tool sales and servicing to China (via ZeroHedge).",
-   "why": "It would put chip export rules partly in Congress's hands and add costs and limits for Nvidia and equipment makers. Reuters mentions ASML's DUV tools.",
-   "assets": "NVDA, AMD, SMH, ASML, AMAT, LRCX",
+   "t": "Midday",
+   "h": "Anthropic falls about 8% in its Nasdaq 100 debut",
+   "what": "Anthropic dropped on its first day in the index after announcing plans to restrict use of its most advanced AI models (Motley Fool). It had jumped about 13% on Friday.",
+   "why": "It is a new heavyweight in the Nasdaq 100, so its swings now move QQQ.",
+   "assets": "ANTH, QQQ, GOOGL, MSFT",
    "impl": "bear",
-   "read": "Senator Schumer said House passage would be \"a giant stop sign\" for Nvidia. The House may vote Monday under suspension, which needs two thirds.",
-   "reacted": "Lam −1.8%, KLA −1.6% and Applied Materials −1.4% premarket; ASML flat in Europe (aktiencheck; ZeroHedge).",
+   "read": "ZeroHedge also cites Gemini Helium's lower cost and a report of a partial collapse at a data center being built for Anthropic.",
+   "reacted": "QQQ is −0.3% while SPY is +0.5% (Unusual Whales).",
    "known": "new",
-   "confirm": "House passage of the Senate package.",
-   "invalid": "A failed or delayed vote.",
-   "src": "https://ifttt.itbehere.com/2026/12/21/futures%2Dextend%2Dai%2Drebound%2Das%2Dgoogles%2Dgemini%2Dhelium%2Dwows%2Danthropic%2Dstumbles%2Dinto%2Dnasdaq%2D100/",
+   "confirm": "Further losses into the close.",
+   "invalid": "A recovery to Friday's close.",
+   "src": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/",
    "material": true,
-   "changes": "A risk for equipment makers today; less so for Nvidia so far."
+   "changes": "It explains part of the Nasdaq's lag."
   },
   {
    "t": "8:30am",
@@ -1864,22 +1935,6 @@
    "src": "https://stockanalysis.com/news/chicago%2Dfed%2Dnational%2Dactivity%2Dindex%2Dnovember%2D2026/",
    "material": false,
    "changes": "No change."
-  },
-  {
-   "t": "2:30am",
-   "h": "Korea's chip exports more than triple",
-   "what": "Chip exports rose 237.3% to $39.27B in the first 20 days of December, half of all exports, which rose 83.5% (customs data via PiQ). The Kospi closed +2.72% at 5,290.35.",
-   "why": "It is fresh evidence of memory demand and pricing, a week after Micron's results raised doubts.",
-   "assets": "Samsung, SK hynix, MU, SNDK, SMH",
-   "impl": "bull",
-   "read": "Samsung's foreign ownership fell to 45.61%, its lowest since June 2009, even as the stock rose 4.21% (TradingKey).",
-   "reacted": "Samsung's perp is +3.5% and SK hynix's +0.1% since Friday. Micron's is −0.2%.",
-   "known": "new",
-   "confirm": "Micron and SanDisk higher at the open.",
-   "invalid": "Memory names lower despite the data.",
-   "src": "https://piqmarkets.com/story/kospi%2Dcloses%2D2%2D72%2Dhigher%2Das%2Dchip%2Dexports%2Djump%2D237%2D3",
-   "material": true,
-   "changes": "A plus for memory sentiment."
   },
   {
    "t": "Sun",
@@ -1899,8 +1954,8 @@
   }
  ],
  "semis": {
-  "asof": "Premarket about 7:45am (aktiencheck); perps at 9:15am; Asia closes Monday; spot memory prices Dec 16",
-  "asofTs": "2026-12-21T07:15:56-05:00",
+  "asof": "Prices at about 1:13pm (Unusual Whales); Asia closes Monday; spot memory prices Dec 16",
+  "asofTs": "2026-12-21T13:13:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -1921,13 +1976,18 @@
   "notes": [
    [
     "EXPORT",
-    "Equipment makers fell premarket on the export bill: Lam −1.8%, KLA −1.6%, Applied Materials −1.4%. Goldman sees a 5% to 10% hit to ASML's 2028 revenue (via ZeroHedge).",
-    "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026"
+    "Equipment makers lead S&P losers: KLA −5.2%, Applied −5.0%, Lam −4.8%, ASML −2.9%. The House votes around 4:00pm (Unusual Whales; Tech Times).",
+    "https://www.techtimes.com/articles/332804/20261221/chip%2Dexport%2Dcontrols%2Dhouse%2Dadds%2Dsenate%2Dbill%2Dcurbing%2Dchina%2Dcloud%2Drentals%2Dmonday%2Dvote.htm"
+   ],
+   [
+    "EXPORT",
+    "The package also targets Chinese firms renting advanced US chips through cloud providers, with Commerce given 60 days to write remote access license rules (ABC News; Tech Times).",
+    "https://abcnews.com/Politics/house%2Dvote%2Dsenate%2Dpassed%2Dchip%2Dexport%2Dcontrol%2Dpackage/story?id=139093252"
    ],
    [
     "DEMAND",
-    "Premarket: Nvidia +1.2% to +1.4%, Micron −0.2%, SanDisk −1.1%, Qualcomm −1.4% (aktiencheck; ZeroHedge). Perps: NVDA +1.5%, TSM +1.5%, MU −0.2% since Friday.",
-    "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026"
+    "At 1:13pm: NVDA +0.6%, AVGO +0.7%, TSM +0.3%, MU −1.3%, AMD −2.5%, SNDK −1.2%, WDC −0.8%, STX −1.6%, SMH −1.9% (Unusual Whales).",
+    "https://unusualwhales.com/"
    ],
    [
     "KOREA",
@@ -1938,21 +1998,6 @@
     "JAPAN",
     "Kioxia fell 3.40% after reversing morning gains; SoftBank rose 6.88% (TradingKey).",
     "https://www.tradingkey.com/analysis/stocks/more/262355994%2Djapan%2Dsouth%2Dkorea%2Dstocks%2Dkospi%2Dnikkei%2Dsoftbank%2Dsk%2Dhynix%2Dsamsung%2Dkioxia%2Dtradingkey"
-   ],
-   [
-    "EXPORT",
-    "The House is expected to vote today on chip licenses with 15 days' notice to Congress, diversion checks within a year and allied toolmaker limits (FinanceFeeds).",
-    "https://financefeeds.com/nvidia%2Dnvda%2Dstock%2D141%2Dsunday%2Dhouse%2Dvotes%2Don%2Dfive%2Dchip%2Dexport%2Dbills%2Dmonday%2Dbull%2D150%2Dbear%2D123/"
-   ],
-   [
-    "EXPORT",
-    "The MATCH Act part would press foreign toolmakers that keep selling key tools into China; Reuters cites ASML's DUV immersion tools.",
-    "https://www.yahoo.com/news/politics/articles/senate%2Dpasses%2Dexport%2Dcontrol%2Dlegislation%2D222704007.html"
-   ],
-   [
-    "EXPORT",
-    "The 47 blacklisted entities include about a dozen in Taiwan, plus firms in China, Singapore, Malaysia, South Korea and Japan. Megaspeed and Aolani deny wrongdoing (Bloomberg).",
-    "https://www.business%2Dstandard.com/world%2Dnews/us%2Dtargets%2Dmegaspeed%2Daffiliates%2Din%2Dfresh%2Dcrackdown%2Don%2Dnvidia%2Dchip%2Dexports%2D126121900121_1.html"
    ]
   ]
  },
@@ -1961,14 +2006,14 @@
   "date": "2026-12-21",
   "ref": 7301.33,
   "regime": "",
-  "basis": "Futures are about +0.5% with megacaps leading, and Korea's chip data was strong. Against that, the 10 year is at 5.00%, chip gear is weak and the House votes on curbs later today. The perp is 7,340. A close under 7,301.33 makes it wrong."
+  "basis": "The S&P is about 0.5% higher with megacaps leading, and breadth is positive. Against that, chip gear is falling, the House votes near 4:00pm and the 10 year is 5.02%. The perp is 7,336. A close under 7,301.33 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-21T09:15:20-05:00",
-  "happened": "Futures held their gains: S&P futures +0.5% at 8:00am (ZeroHedge). The Chicago Fed index fell to −0.15 at 8:30am. The S&P perp is 7,340, −0.1% since 7:00am.",
-  "cause": "ZeroHedge ties Alphabet's gain to its Gemini Helium launch. Aktiencheck ties the drop in chip gear to the export bill.",
-  "causeSrc": "https://aktiencheck.de/en/artikel/wall%2Dstreet%2Dheute%2D21%2D12%2D2026",
-  "since": "New since 7:15am: the Chicago Fed result, the premarket split between megacaps and chip gear, and the 10 year at 5.00%. Confirmed: futures higher, Alphabet leading.",
+  "asofTs": "2026-12-21T13:17:00-05:00",
+  "happened": "The S&P rose to 7,366.67 early, then settled near 7,335; the perp is 7,336, +0.5%. Chip equipment fell about 5% and Anthropic about 8%, while Alphabet and Microsoft gained. 297 S&P members are up, 204 down.",
+  "cause": "Motley Fool ties Alphabet's gain to Gemini Helium and Anthropic's drop to limits on its most advanced models. The chip gear decline came with the House vote on export curbs; no source quantifies the link.",
+  "causeSrc": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/21/stock%2Dmarket%2Dmidday%2Ddec%2D21%2Dmarkets%2Dedge%2Dhigher%2Dgoogle%2Ds%2Dgemini%2Dhelium%2Dlifts%2Dalphabet/",
+  "since": "New since 9:15am: the open, the chip gear slide, Anthropic's debut and the 4:00pm vote time. Not confirmed: a report that the House already passed the bill.",
   "expected": [
    [
     "Chicago Fed index (Nov)",
@@ -1979,47 +2024,47 @@
   ],
   "affected": [
    [
+    "KLA, Applied, Lam",
+    "down",
+    "−5.2%, −5.0%, −4.8%."
+   ],
+   [
     "Alphabet",
     "up",
-    "+3.7% premarket on Gemini Helium."
+    "+2.7% on Gemini Helium."
    ],
    [
-    "Meta, Tesla, Microsoft",
+    "Microsoft",
     "up",
-    "+2.4%, +1.8% and +1.4%."
-   ],
-   [
-    "Lam, KLA, Applied",
-    "down",
-    "−1.8%, −1.6% and −1.4%."
+    "+2.0%."
    ],
    [
     "Anthropic",
     "down",
-    "−2.3% as it joins the Nasdaq 100."
+    "About −8% in its Nasdaq 100 debut."
    ],
    [
     "Vistra",
     "up",
-    "+4.4% on Amazon's reactor plans."
+    "+6.7% on an Amazon energy deal."
    ],
    [
-    "10 year yield",
-    "up",
-    "About 5.00%, +2bp."
+    "Staples",
+    "down",
+    "XLP −2.0%."
    ]
   ],
-  "priced": "±0.58% for today, about 7,259 to 7,343, and ±1.02% through Dec 24 (SPXW, Unusual Whales, Friday). January hike odds near 83% (CME FedWatch via Reuters).",
+  "priced": "±0.16% left for today, ±0.79% through Dec 24 and ±1.48% to year end (SPXW, Unusual Whales, 1:13pm). January hike odds near 83% (CME FedWatch via Reuters).",
   "catalysts": [
    [
-    "8:30am",
-    "Chicago Fed index",
-    "0 expected; minor."
+    "About 4:00pm",
+    "House chip vote",
+    "Passage sends the package to Trump."
    ],
    [
-    "Today",
-    "House chip vote",
-    "Passage sends the Senate package to Trump."
+    "4:00pm",
+    "Close",
+    "7,301.33 decides today's call."
    ],
    [
     "Wed 8:30am",
@@ -2027,80 +2072,68 @@
     "Core PCE is expected at +0.2% m/m."
    ]
   ],
-  "invalid": "A close under 7,301.33 makes the up call wrong. A move under 7,259 would signal the rally is fading."
+  "invalid": "A close under 7,301.33 makes the up call wrong. A close over 7,367 would extend the rally."
  },
  "internals": [
   [
-   "Index closes",
-   "S&P 500 +1.46% (7,301.33), Dow +1.23% (49,574.63), Nasdaq +1.92% (24,888.18)",
-   "Cboe (S&P 500); The Private Banker",
-   "2026-12-18T16:00:00-05:00"
-  ],
-  [
-   "After hours, last trades by 8:00pm",
-   "SPY 728.41 (+0.1%), QQQ 679.26 (+0.2%), NVDA 141.77 (+0.4%), MU 804.30 (−0.3%), MSFT 454.42 (+0.5%), AAPL 338.63 (+0.3%)",
-   "Unusual Whales",
-   "2026-12-18T20:00:00-05:00"
-  ],
-  [
-   "S&P 500 members up vs down, 3:13pm",
-   "416 up, 84 down, 2 flat (5 to 1)",
+   "S&P 500 members up vs down, 1:13pm",
+   "297 up, 204 down, 1 flat",
    "Our count from the Unusual Whales screener",
-   "2026-12-18T15:13:00-05:00"
-  ],
-  [
-   "Advancers vs decliners, about 3:00pm",
-   "NYSE 2.83 to 1 and Nasdaq 1.68 to 1 in favor of advancers",
-   "Reuters",
-   "2026-12-18T15:00:00-05:00"
-  ],
-  [
-   "New highs vs lows, about 3:00pm",
-   "S&P 500: 6 highs, 2 lows. Nasdaq: 57 highs, 103 lows",
-   "Reuters",
-   "2026-12-18T15:00:00-05:00"
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "Sector ETFs",
-   "11 of 11 up: XLC +2.6%, XLE +2.3%, XLY +2.0%, XLK +1.7%, XLI +1.4%, XLP +1.3%, XLF +1.2%, XLB +1.0%, XLU +0.6%, XLRE +0.2%, XLV +0.1%",
+   "4 of 11 up: XLC +1.2%, XLE +0.7%, XLI +0.2%, XLF +0.1%, XLY +0.0%, XLK −0.1%, XLV −0.1%, XLU −0.4%, XLB −0.6%, XLRE −0.7%, XLP −2.0%",
    "Unusual Whales",
-   "2026-12-18T16:00:00-05:00"
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP +1.2% (215.04), IWM +0.7% (266.81), QQQ +1.6% (677.90) vs SPY +1.1% (727.39), ex dividend",
+   "RSP −0.2% (214.64), IWM +0.1% (267.18), QQQ −0.3% (676.11) vs SPY +0.5% (730.75)",
    "Unusual Whales",
-   "2026-12-18T16:00:00-05:00"
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "SPY range",
-   "High 728.45 at about 12:25pm, low 714.69 at the open, close 727.39",
+   "High 733.45 near the open, low 728.35, last 730.75",
    "Unusual Whales",
-   "2026-12-18T16:00:00-05:00"
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 49% of members over the 200 day and 42% over the 50 day",
+   "About 51% of members over the 200 day and 41% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-18T16:14:00-05:00"
+   "2026-12-21T13:13:00-05:00"
+  ],
+  [
+   "New highs vs lows",
+   "1 S&P member at a 52 week high, 4 at a low",
+   "Our count from the Unusual Whales screener",
+   "2026-12-21T13:13:00-05:00"
+  ],
+  [
+   "Biggest S&P movers",
+   "Down: Hasbro −5.3%, KLA −5.2%, Applied −5.0%, Lam −4.8%, Target −4.6%. Up: Vistra +6.7%, GM +5.3%, Coinbase +4.2%, Reddit +4.0%",
+   "Our count from the Unusual Whales screener",
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 61.19 (−0.2%)",
+   "KRE 60.80 (−0.6%)",
    "Unusual Whales",
-   "2026-12-18T16:00:00-05:00"
-  ],
-  [
-   "VIX",
-   "17.39 (−14.7%), lowest close since Nov 4; VIX9D 14.29, VIX3M 20.29",
-   "Cboe",
-   "2026-12-18T16:15:00-05:00"
+   "2026-12-21T13:13:00-05:00"
   ],
   [
    "SPY options volume",
-   "9.34M calls vs 6.97M puts, put call ratio 0.75",
+   "5.26M calls vs 4.73M puts, put call ratio 0.90",
    "Unusual Whales",
-   "2026-12-18T16:14:00-05:00"
+   "2026-12-21T13:13:00-05:00"
+  ],
+  [
+   "Index levels, 11:36am",
+   "S&P 500 7,334 (+0.45%), Dow 49,768 (+0.39%), Nasdaq 24,928 (+0.16%)",
+   "Motley Fool",
+   "2026-12-21T11:36:00-05:00"
   ]
  ],
  "gaps": []

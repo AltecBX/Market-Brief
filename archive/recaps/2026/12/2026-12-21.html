@@ -1,0 +1,372 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mon Recap 2026-12-21</title><style>
+:root{--bg:#f2f2f7;--card:#fff;--card2:#f2f2f7;--fill:rgba(118,118,128,.12);--fill2:rgba(118,118,128,.2);--ink:#000;--ink2:rgba(60,60,67,.62);--ink3:rgba(60,60,67,.3);--sep:rgba(60,60,67,.18);
+--green:#248a3d;--red:#d70015;--orange:#c93400;--blue:#007aff;--gfill:#34c759;--rfill:#ff3b30;--ofill:#ff9500;--bfill:#007aff;
+--gtint:rgba(52,199,89,.14);--rtint:rgba(255,59,48,.12);--otint:rgba(255,149,0,.15);--btint:rgba(0,122,255,.11);--bar:rgba(242,242,247,.8);--segon:#fff;color-scheme:light}
+html[data-theme=dark]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill2:rgba(118,118,128,.36);--ink:#fff;--ink2:rgba(235,235,245,.6);--ink3:rgba(235,235,245,.3);--sep:rgba(84,84,88,.6);--green:#30d158;--red:#ff453a;--orange:#ff9f0a;--blue:#0a84ff;--gfill:#30d158;--rfill:#ff453a;--ofill:#ff9f0a;--bfill:#0a84ff;--gtint:rgba(48,209,88,.16);--rtint:rgba(255,69,58,.16);--otint:rgba(255,159,10,.16);--btint:rgba(10,132,255,.18);--bar:rgba(0,0,0,.74);--segon:#636366;color-scheme:dark}
+@media (prefers-color-scheme:dark){html:not([data-theme=light]){--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(118,118,128,.24);--fill2:rgba(118,118,128,.36);--ink:#fff;--ink2:rgba(235,235,245,.6);--ink3:rgba(235,235,245,.3);--sep:rgba(84,84,88,.6);--green:#30d158;--red:#ff453a;--orange:#ff9f0a;--blue:#0a84ff;--gfill:#30d158;--rfill:#ff453a;--ofill:#ff9f0a;--bfill:#0a84ff;--gtint:rgba(48,209,88,.16);--rtint:rgba(255,69,58,.16);--otint:rgba(255,159,10,.16);--btint:rgba(10,132,255,.18);--bar:rgba(0,0,0,.74);--segon:#636366;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.38 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+button,input{font:inherit;color:inherit;touch-action:manipulation}
+a{color:var(--blue);text-decoration:none}
+b{font-weight:600}
+.num{font-variant-numeric:tabular-nums}
+.up{color:var(--green)}.dn{color:var(--red)}.am{color:var(--orange)}.bl{color:var(--blue)}.mut{color:var(--ink2)}
+.nav{position:sticky;top:0;z-index:20;background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep);padding-top:env(safe-area-inset-top)}
+.navin{max-width:1100px;margin:0 auto;padding:6px max(14px,env(safe-area-inset-left)) 0}
+.row1{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+.ttl{font-size:17px;font-weight:600;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.st{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;color:var(--ink2);white-space:nowrap}
+.st i{width:7px;height:7px;border-radius:50%;background:var(--ink3);flex:none}
+.st.on i{background:var(--gfill)}.st.warn i{background:var(--ofill)}.st.bad i{background:var(--rfill)}
+.btns{display:flex;gap:6px}
+.iconbtn{width:34px;height:34px;border-radius:50%;border:0;background:var(--fill);display:grid;place-items:center;cursor:pointer}
+.iconbtn svg{width:17px;height:17px;stroke:var(--blue);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.iconbtn.spin svg{animation:sp .7s linear}@keyframes sp{to{transform:rotate(360deg)}}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:4px -14px 0;padding:0 14px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;background:none;padding:9px 11px 10px;font-size:14px;font-weight:600;color:var(--ink2);cursor:pointer;border-bottom:2px solid transparent}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--ink)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(14px,env(safe-area-inset-left)) 40px max(14px,env(safe-area-inset-right))}
+.panel{display:none}.panel.on{display:block}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--fill);border-radius:9px;padding:2px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:7px;padding:5px 6px;font-size:13px;font-weight:600;cursor:pointer;min-height:30px;white-space:nowrap}
+.seg button.on{background:var(--segon);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.sec{margin:18px 0 0}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 6px}
+.sh h2{font-size:13px;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--ink2);margin:0}
+.sh span{font-size:12px;color:var(--ink2);text-align:right}
+.grp{background:var(--card);border-radius:12px;overflow:hidden}
+.grp>.r{padding:10px 14px;position:relative}
+.grp>.r+.r::before{content:"";position:absolute;top:0;left:14px;right:0;border-top:.5px solid var(--sep)}
+.pad{padding:12px 14px}
+.note{font-size:12px;color:var(--ink2);margin:6px 2px 0;line-height:1.35}
+.k{font-size:12px;color:var(--ink2)}
+h1{font-size:22px;line-height:1.18;font-weight:700;letter-spacing:-.02em;margin:4px 0 4px;text-wrap:balance}
+.lede{color:var(--ink2);margin:0;text-wrap:pretty}
+.kick{font-size:12px;font-weight:600;color:var(--orange);margin-top:12px}
+.regime{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--fill);white-space:nowrap;display:inline-block}
+.pill.g{background:var(--gtint);color:var(--green)}.pill.r{background:var(--rtint);color:var(--red)}.pill.a{background:var(--otint);color:var(--orange)}.pill.b{background:var(--btint);color:var(--blue)}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chg{display:inline-block;min-width:66px;text-align:right;padding:3px 7px;border-radius:6px;font-size:14px;font-weight:600;color:var(--ink2);background:var(--fill);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chg.u{background:var(--gfill);color:#fff}.chg.d{background:var(--rfill);color:#fff}
+.chg.sm{min-width:0;font-size:12px;padding:1px 6px;border-radius:5px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media (max-width:600px){.strip{grid-template-columns:repeat(4,1fr)}}
+.tile{background:var(--card);border-radius:12px;padding:8px 9px;cursor:pointer}
+.tile .l{font-size:11px;font-weight:600;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .v{font-size:16px;font-weight:700;letter-spacing:-.02em;margin:1px 0 3px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .chg{font-size:11px;min-width:0;padding:1px 5px;border-radius:5px}
+.tile.stale .v{color:var(--ink2)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px}
+.imp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.imp .big{font-size:30px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.05}
+.lad{position:relative;height:50px;margin:10px 6px 0}
+.lad .rail{position:absolute;left:0;right:0;top:21px;height:4px;border-radius:2px;background:var(--fill2)}
+.lad .tk{position:absolute;top:17px;width:1.5px;height:12px;background:var(--ink3)}
+.lad .tl{position:absolute;top:34px;font-size:10px;color:var(--ink2);transform:translateX(-50%);white-space:nowrap}
+.lad .tl.u{top:2px}
+.lad .dot{position:absolute;top:16px;width:14px;height:14px;border-radius:50%;background:var(--bfill);border:2.5px solid var(--card);box-shadow:0 0 0 1px var(--bfill);transform:translateX(-50%);transition:left .5s}
+.zone{margin-top:8px;font-size:14px;padding:8px 10px;border-radius:9px;background:var(--fill)}
+.since .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px}
+.since .r.full{display:block}
+.since .from{color:var(--ink2);font-variant-numeric:tabular-nums}
+.top3 .r{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;font-size:14px}
+.top3 .r b.n{color:var(--ink2);font-variant-numeric:tabular-nums}
+.drv .r p{margin:2px 0 0;font-size:14px}
+.drv h4{margin:0;font-size:12px;font-weight:700;letter-spacing:.01em;display:flex;align-items:center;gap:6px}
+.drv h4::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.scen .r h4{margin:0 0 3px;font-size:14px}
+.scen dl{margin:0;display:grid;grid-template-columns:74px minmax(0,1fr);gap:2px 8px;font-size:13px}
+.scen dt{color:var(--ink2)}.scen dd{margin:0}
+.lvl .r{display:grid;grid-template-columns:minmax(0,1fr) 66px 70px;gap:8px;font-size:13px;align-items:baseline;padding-top:7px;padding-bottom:7px}
+.lvl .r .num{text-align:right}
+.lvl .r.now{background:var(--btint);font-weight:600}
+.ev .r{font-size:13px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.board .r{display:grid;grid-template-columns:minmax(0,1fr) 56px auto;gap:10px;align-items:center;padding-top:8px;padding-bottom:8px;cursor:pointer}
+.board .n{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board .t{font-size:11px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.board .t.old{color:var(--orange)}
+.board .rr{text-align:right}
+.board .p{font-size:15px;font-weight:500;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.board .stale .p{color:var(--ink2)}
+.board .det{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:4px 12px;font-size:12px;color:var(--ink2);padding-top:4px}
+.board .det b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+.spark{width:56px;height:24px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -14px 8px;padding:0 14px}
+.chips::-webkit-scrollbar{display:none}
+.chipb{flex:none;border:0;background:var(--fill);font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.chipb.on{background:var(--ink);color:var(--bg)}
+.btn{border:0;background:var(--fill);color:var(--blue);font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;cursor:pointer;min-height:34px}
+.btn.on{background:var(--blue);color:#fff}
+.fig{position:relative;height:190px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif}
+.em .r{font-size:13px}
+.em .h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bar2{position:relative;height:22px;margin:4px 0 0}
+.bar2 .rail{position:absolute;left:0;right:0;top:9px;height:4px;border-radius:2px;background:var(--fill)}
+.bar2 .rng{position:absolute;top:6px;height:10px;border-radius:5px;background:var(--btint);box-shadow:inset 0 0 0 1.5px var(--bfill)}
+.bar2 .ctr{position:absolute;top:3px;width:1.5px;height:16px;background:var(--ink3)}
+.bar2 .ld{position:absolute;top:5px;width:12px;height:12px;border-radius:50%;background:var(--bfill);border:2px solid var(--card);transform:translateX(-50%)}
+.ends{display:flex;justify-content:space-between;font-size:11px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.gx{display:grid;grid-template-columns:52px 1fr 104px;gap:8px;align-items:center;font-size:13px;padding:5px 14px}
+.gx.near{background:var(--btint)}
+.gx .gb{height:8px;display:flex;border-radius:4px;overflow:hidden;background:var(--fill)}
+.gx .lb{font-size:11px;color:var(--ink2);text-align:right}
+.sim input[type=range]{width:100%;accent-color:var(--blue);height:30px}
+.feed .r{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;font-size:14px;line-height:1.35}
+.feed .r.fresh{background:var(--otint)}
+.feed .tm{color:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums;padding-top:1px}
+.cat{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.03em;padding:1px 5px;border-radius:4px;margin-right:5px;background:var(--fill);color:var(--ink2);vertical-align:1px}
+.cat.new{background:var(--btint);color:var(--blue)}
+.ich{display:inline-block;font-size:11px;font-weight:600;padding:1px 5px;border-radius:5px;margin:3px 4px 0 0;white-space:nowrap;background:var(--fill);color:var(--ink2);font-variant-numeric:tabular-nums}
+.ich.u{color:var(--green);background:var(--gtint)}.ich.d{color:var(--red);background:var(--rtint)}
+.wsrc{font-size:11px;color:var(--ink2)}
+.bk{background:var(--rtint);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:14px}
+.keyp{background:var(--card2);border-radius:10px;padding:12px;margin:8px 0}
+.keyp input,.search{width:100%;font-size:16px;padding:9px 11px;border-radius:9px;border:0;background:var(--card);margin:6px 0;outline:none;box-shadow:inset 0 0 0 1px var(--sep)}
+.search{background:var(--card)}
+.cal .r{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;font-size:14px}
+.cal .r span:first-child{color:var(--ink2);font-variant-numeric:tabular-nums;font-size:13px}
+.vtag{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--ink2);margin:6px 14px 10px}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px}
+.mem .r{cursor:pointer;font-size:14px}
+.mem .r .k{display:block}
+details.d>summary{list-style:none;cursor:pointer}
+details.d>summary::-webkit-details-marker{display:none}
+details.d>summary .sh h2::after{content:" \203A";color:var(--ink3)}
+details.d[open]>summary .sh h2::after{content:" \2039"}
+.foot{font-size:11px;color:var(--ink2);margin:22px 2px 0;line-height:1.6}
+.foot a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--ink3)}
+html.m30 .x2,html.m30 .xd,html.m2 .xd{display:none!important}
+#rcal .cal{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0}#rcal .cal span{font-size:11px;color:var(--ink2);text-align:center}#rcal .cal button{border:0;border-radius:9px;padding:8px 0 6px;background:var(--fill);color:var(--ink3);font:inherit;font-size:14px;font-variant-numeric:tabular-nums}#rcal .cal button.has{background:var(--card2);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1.5px var(--blue,#0a84ff)}#rcal .cal button.off{opacity:.35}#rcal .cal button i{display:block;height:4px;margin:3px auto 0;width:4px;border-radius:2px;background:var(--orange,#ff9f0a)}#rcal .cal button:not(.has) i{visibility:hidden}#rcal .rl{padding:8px 2px;border-top:.5px solid var(--sep);cursor:pointer}#rcal .rl .tg{font-size:11px;color:var(--ink2)}
+#p-hist .sec.fold>.sh{cursor:pointer}#p-hist .sec.fold>.sh h2::after{content:' \25BE';opacity:.5}#p-hist .sec.fold.closed>.sh h2::after{content:' \25B8'}#p-hist .sec.fold.closed>:not(.sh){display:none!important}
+html.m30 .x30h{display:none!important}
+.hist .hrow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 70px;gap:8px;font-size:13px;align-items:baseline}
+.hist .hrow span:nth-child(n+2),.hist .hrow b:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+.hist .head{font-size:11px;color:var(--ink2)}
+.hist .hev{display:grid;grid-template-columns:minmax(0,1fr) 60px 60px 60px;gap:6px;font-size:13px;cursor:pointer;align-items:baseline}
+.hist .hev>.num,.hist .hev>b{text-align:right}
+.hist .hdet{grid-column:1/-1}
+.hp{display:grid;grid-template-columns:minmax(0,1fr) 92px 22px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.hp input,.hp select{font-size:16px;padding:5px 8px;border-radius:8px;border:0;background:var(--fill);width:100%;text-align:right}
+.hauto{cursor:pointer;font-size:13px}
+.uhide{display:none!important}
+#outlook .r:not(.full){display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;align-items:baseline}#outlook .r:not(.full)>span:first-child{color:var(--ink2);font-size:13px}#outlook .r:not(.full)>b{font-weight:500;text-align:left}
+.sbar{display:inline-block;height:7px;border-radius:2px;margin-right:2px;vertical-align:1px;min-width:1px}
+.sdl{margin:6px 0 4px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:3px 8px;font-size:13px}.sdl dt{color:var(--ink2)}.sdl dd{margin:0}
+#askout .r{font-size:14px}
+.ev .r.full{display:block}
+/* Briefing: 1pt larger than other lists, one sentence per line */
+#dec .r{font-size:calc(13px + 1pt)}#dec .k{font-size:calc(12px + 1pt)}#dec .ln+.ln{margin-top:4px}
+#cross .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}
+/* recap legacy */
+.recap .hero h1{font-size:22px}.recap .kicker{font-size:12px;font-weight:600;color:var(--orange);margin-top:12px}
+.recap .three,.recap .qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.recap .k,.recap .q,.recap .card,.recap .idx,.recap .cell{background:var(--card);border-radius:12px;padding:12px 14px;color:var(--ink);font-size:14px}
+.recap .k h4{margin:0 0 4px;font-size:12px}.recap .k p{margin:0}
+.recap h2{font-size:13px;text-transform:uppercase;letter-spacing:.02em;color:var(--ink2);margin:20px 2px 6px}.recap h2 b{display:none}
+.recap .grid,.recap .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.recap .idx .n{font-size:12px;color:var(--ink2);display:flex;justify-content:space-between}.recap .idx .v{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums}
+.recap .idx .s,.recap .cell .s,.recap .cell .l{font-size:11px;color:var(--ink2)}.recap .cell .v{font-size:17px;font-weight:700}
+.recap .bar{position:relative;height:5px;background:var(--fill);border-radius:3px;margin:8px 0 5px;overflow:hidden}.recap .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--gfill)}
+.recap .two{gap:10px}.recap .tag{font-size:10px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:5px}
+.recap .tag.c{color:var(--green);background:var(--gtint)}.recap .tag.l{color:var(--blue);background:var(--btint)}.recap .tag.p{color:var(--orange);background:var(--otint)}.recap .tag.x{color:var(--red);background:var(--rtint)}
+.recap .why ul{margin:0;padding:0}.recap .why li{list-style:none;margin:6px 0}
+.recap .hb{display:grid;grid-template-columns:104px 1fr 56px;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.recap .hb .t{height:8px;background:var(--fill);border-radius:4px;position:relative}.recap .hb .t i{position:absolute;top:0;bottom:0;border-radius:4px}.recap .hb .p{text-align:right;font-weight:600}
+.recap .mv{display:grid;grid-template-columns:60px 66px minmax(0,1fr);gap:8px;font-size:13px;padding:6px 0;border-top:.5px solid var(--sep)}
+.recap table{width:100%;border-collapse:collapse;font-size:14px}.recap td{padding:8px 6px;border-top:.5px solid var(--sep);vertical-align:top}.recap td:first-child{color:var(--ink2);width:96px;font-size:12px}
+.recap .q b{display:block;margin-bottom:3px}.recap .q span{color:var(--ink2)}
+.recap .pills{margin:8px 0}.recap .lede{margin-bottom:6px}.recap .chartnote{font-size:12px;color:var(--ink2)}
+.recap .ladder .r{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:8px;padding:7px 8px;border-radius:8px;font-size:13px}.recap .ladder .hi{background:var(--otint)}
+@media (min-width:760px){h1{font-size:28px}.strip{grid-template-columns:repeat(8,1fr)}}
+@media (max-width:380px){.tile .v{font-size:14px}.gx{grid-template-columns:48px 1fr 84px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body{padding:12px 14px 40px;max-width:980px;margin:0 auto}</style><script>try{var t=(location.hash||'').slice(1);if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script></head><body><div class="k" style="font-size:12px;color:var(--ink2);margin-bottom:6px">Mon Recap for Mon Dec 21 2026. Published Dec 21 2026, 4:20pm ET. Original, never edited.</div><div class="recap"><section class="hero" data-session="2026-12-21">
+<div class="kicker">MONDAY DEC 21 · CLOSE 4:00PM ET · FOURTH STRAIGHT GAIN · CHIP GEAR HIT BY EXPORT BILL · NASDAQ 100 ADDS ANTHROPIC</div>
+<h1>The S&amp;P 500 rises about 0.6% to near 7,343 for a fourth straight gain, led by Alphabet, while chip equipment makers fall 3% to 5% on the export bill.</h1>
+<p class="lede">The Nasdaq rose only about 0.3% as Anthropic fell about 7% in its index debut. The 10 year closed above 5% for the first time in two weeks, and staples were the worst sector. Index levels are from 3:50pm; the official close was not out yet.</p>
+<div class="pills">
+<span class="pill g">S&amp;P about 7,343 · +0.56%</span>
+<span class="pill g">Dow +0.50% · Nasdaq +0.26%</span>
+<span class="pill g">GOOGL +2.9% · VST +6.2%</span>
+<span class="pill r">KLAC −4.8% · AMAT −3.6% · LRCX −3.1%</span>
+<span class="pill a">10Y 5.01% · VIX 17.02</span>
+<span class="pill r">XLP −2.1%</span>
+</div>
+<div class="three">
+<div class="k"><h4>WHAT HAPPENED</h4><p>SPY opened at 731.34, hit its 733.45 high in the first minutes, slid to 728.35 around 12:10pm and recovered to close at 731.57, +0.57%.</p></div>
+<div class="k"><h4>WHY</h4><p>AP cites renewed strength in AI stocks, led by Alphabet's Gemini Helium. Benzinga ties the tool selloff to the House China bill, and the 10 year over 5% weighed on staples.</p></div>
+<div class="k"><h4>WHAT IT MEANS</h4><p>The rebound is now about 6.4% in four days, but only a few megacaps carried Monday. The House vote and Wednesday's PCE are the next tests.</p></div>
+</div>
+</section>
+
+<h2 id="score"><b>01</b> SCOREBOARD <span style="font-weight:500;letter-spacing:0">· Monday vs Friday; index levels at 3:50pm</span></h2>
+<div class="grid">
+<div class="idx"><div class="n"><span>S&amp;P 500</span><span class="mono">SPX</span></div><div class="v num">7,342.51</div><div class="c up num">+0.56%</div><div class="s num">+41.18 pts at 3:50pm (Yahoo Finance)</div></div>
+<div class="idx"><div class="n"><span>Nasdaq 100 ETF</span><span class="mono">QQQ</span></div><div class="v num">$678.00</div><div class="c up num">+0.01%</div><div class="s num">Anthropic's debut weighed</div></div>
+<div class="idx"><div class="n"><span>Nasdaq Comp</span><span class="mono">IXIC</span></div><div class="v num">24,951.71</div><div class="c up num">+0.26%</div><div class="s num">3:50pm (Yahoo Finance)</div></div>
+<div class="idx"><div class="n"><span>Dow</span><span class="mono">DJI</span></div><div class="v num">49,821.78</div><div class="c up num">+0.50%</div><div class="s num">+247.15 pts at 3:50pm</div></div>
+<div class="idx"><div class="n"><span>Semis</span><span class="mono">SMH</span></div><div class="v num">$465.94</div><div class="c dn num">−0.99%</div><div class="s num">Low 457.79</div></div>
+<div class="idx"><div class="n"><span>Small caps</span><span class="mono">RUT</span></div><div class="v num">2,693.66</div><div class="c up num">+0.24%</div><div class="s num">IWM +0.30% to 267.61</div></div>
+<div class="idx"><div class="n"><span>Equal weight S&amp;P</span><span class="mono">RSP</span></div><div class="v num">$214.80</div><div class="c dn num">−0.11%</div><div class="s num">vs SPY +0.57%</div></div>
+<div class="idx"><div class="n"><span>VIX, 3:50pm</span><span class="mono">VIX</span></div><div class="v num">17.02</div><div class="c dn num">−2.1%</div><div class="s num">Fri close 17.39 (Cboe)</div></div>
+</div>
+
+<h2 id="day"><b>02</b> HOW THE DAY UNFOLDED <span style="font-weight:500;letter-spacing:0">· SPY 5 minute bars, ET</span></h2>
+<div class="two">
+<div class="card">
+<svg viewBox="0 0 560 275" width="100%" role="img" aria-label="SPY 5 minute closes on Dec 21 2026"><line x1="44" x2="545" y1="220.1" y2="220.1" stroke="var(--ink2)" stroke-dasharray="4 4" opacity=".6"/><text x="300" y="215.1" font-size="10.5" fill="var(--ink2)">Fri close 727.39</text><g font-size="10" fill="var(--ink2)"><text x="2" y="208.7">728</text><text x="2" y="158.0">730</text><text x="2" y="107.3">732</text><text x="2" y="56.7">734</text></g><g stroke="var(--ink2)" opacity=".25"><line x1="44" x2="545" y1="204.7" y2="204.7"/><line x1="44" x2="545" y1="154.0" y2="154.0"/><line x1="44" x2="545" y1="103.3" y2="103.3"/><line x1="44" x2="545" y1="52.7" y2="52.7"/></g><path d="M44.0,86.6 L50.5,142.3 L57.0,145.4 L63.5,151.7 L70.0,149.2 L76.5,164.1 L83.0,165.9 L89.5,182.1 L96.1,138.5 L102.6,142.3 L109.1,134.6 L115.6,139.3 L122.1,124.1 L128.6,123.6 L135.1,111.2 L141.6,86.5 L148.1,87.6 L154.6,97.3 L161.1,89.8 L167.6,93.7 L174.1,112.3 L180.6,133.0 L187.1,140.3 L193.6,135.5 L200.2,149.9 L206.7,142.6 L213.2,168.8 L219.7,167.7 L226.2,177.2 L232.7,172.7 L239.2,164.2 L245.7,177.1 L252.2,190.2 L258.7,192.3 L265.2,180.9 L271.7,172.0 L278.2,164.1 L284.7,137.0 L291.2,137.8 L297.8,131.8 L304.3,133.2 L310.8,135.1 L317.3,140.6 L323.8,144.9 L330.3,138.0 L336.8,145.0 L343.3,139.1 L349.8,150.5 L356.3,150.5 L362.8,146.9 L369.3,135.0 L375.8,136.1 L382.3,136.3 L388.8,141.3 L395.4,149.9 L401.9,147.5 L408.4,148.9 L414.9,145.9 L421.4,146.5 L427.9,146.4 L434.4,142.9 L440.9,146.7 L447.4,149.4 L453.9,143.1 L460.4,142.1 L466.9,139.8 L473.4,140.1 L479.9,129.8 L486.4,124.6 L492.9,125.6 L499.5,127.1 L506.0,126.6 L512.5,130.9 L519.0,128.9 L525.5,123.9 L532.0,122.3 L538.5,120.8 L545.0,114.2" fill="none" stroke="var(--blue)" stroke-width="2.2"/><circle cx="44.0" cy="66.7" r="4" fill="var(--green)"/><text x="54.0" y="70.7" font-size="10.5" fill="var(--green)">High 733.45</text><circle cx="252.2" cy="195.8" r="4" fill="var(--red)"/><text x="252.2" y="210.8" text-anchor="middle" font-size="10.5" fill="var(--red)">Low 728.35</text><circle cx="545" cy="114.2" r="5" fill="var(--green)"/><text x="545" y="102.2" text-anchor="end" font-size="11" fill="var(--green)" font-weight="700">Close 731.57</text><g font-size="10" fill="var(--ink2)"><text x="44.0" y="262">9:30</text><text x="161" y="262">11:00</text><text x="278" y="262">12:30</text><text x="395" y="262">2:00</text><text x="520" y="262">4:00</text></g></svg>
+</div>
+<div class="card" style="padding:6px 14px">
+<table>
+<tr class="detail"><td class="num">Overnight</td><td>Korea's chip exports more than triple in the first 20 days of December; the Kospi closes +2.72% (PiQ).</td></tr>
+<tr><td class="num">Before 9:30am</td><td>The House is set to vote on the Senate chip package. Futures rise about 0.5% with Alphabet +3.7% premarket.</td></tr>
+<tr class="detail"><td class="num">8:30am</td><td>Chicago Fed index −0.15 vs about 0 expected (StockAnalysis).</td></tr>
+<tr><td class="num">9:30am</td><td><b class="up">High</b>: SPY 733.45 in the first bar. The S&amp;P reaches 7,366.67 (Motley Fool). Anthropic opens about 10% lower.</td></tr>
+<tr><td class="num">10:00am to noon</td><td>Chip equipment slides 4% to 5%; the 10 year rises above 5%.</td></tr>
+<tr><td class="num">12:10pm</td><td><b class="dn">Low</b>: SPY 728.35.</td></tr>
+<tr><td class="num">1:00pm to 3:30pm</td><td>SPY grinds back toward 731; the S&amp;P pins near 7,340 to 7,350.</td></tr>
+<tr><td class="num">4:00pm</td><td>SPY closes at 731.57, +0.57%. The House vote result is not out.</td></tr>
+</table>
+</div>
+</div>
+
+<h2 id="why"><b>03</b> WHAT MOVED IT <span style="font-weight:500;letter-spacing:0">· evidence graded</span></h2>
+<div class="two why">
+<div class="card"><div class="sub up">THE LIFTS</div><ul>
+<li><span class="tag c">CONFIRMED</span><b>Alphabet's new model.</b> Motley Fool ties its gain to Gemini Helium, which promises better performance at a lower cost. It ended +2.9%.</li>
+<li><span class="tag c">CONFIRMED</span><b>AI strength.</b> AP cites renewed strength in some AI stocks, with Broadcom +1.9% and Nvidia flat after an early gain.</li>
+<li><span class="tag c">CONFIRMED</span><b>Vistra and Amazon.</b> Vistra rose about 6% on reports Amazon plans small reactors at its plant (AP; aktiencheck).</li>
+<li><span class="tag p">NOT ESTABLISHED</span><b>Holiday seasonality.</b> Strategists cite year end flows; no source shows them driving Monday.</li>
+</ul></div>
+<div class="card"><div class="sub dn">THE DRAGS</div><ul>
+<li><span class="tag c">CONFIRMED</span><b>The chip bill.</b> KLA, Applied and Lam fell 3% to 5% as the House took up curbs on tool sales and servicing in China (Benzinga; Reuters).</li>
+<li><span class="tag c">CONFIRMED</span><b>Anthropic.</b> It fell about 7% in its Nasdaq 100 debut after record index buying; Benzinga also cites criticism of its access limits.</li>
+<li><span class="tag c">CONFIRMED</span><b>Yields over 5%.</b> The 10 year rose to about 5.01% from 4.98% (AP); Benzinga ties the 1% to 2% drop in staples to it.</li>
+<li><span class="tag c">CONFIRMED</span><b>Target and retail.</b> Target fell 4.4% and Dollar Tree 4.5%; no company news cause was found.</li>
+</ul></div>
+</div>
+
+<h2 id="assets"><b>04</b> CROSS ASSET <span style="font-weight:500;letter-spacing:0">· quotes and 4pm perps</span></h2>
+<div class="strip">
+<div class="cell"><div class="l">10Y TREASURY</div><div class="v num">5.01%</div><div class="s num">+3bp (AP)</div></div>
+<div class="cell"><div class="l">2Y TREASURY</div><div class="v num">4.85%</div><div class="s num">Midday (Benzinga)</div></div>
+<div class="cell"><div class="l">VIX</div><div class="v num">17.02</div><div class="s num">3:50pm, −2.1%</div></div>
+<div class="cell"><div class="l">WTI</div><div class="v num">$81.83</div><div class="s num">+1.4% at 3:50pm</div></div>
+<div class="cell"><div class="l">BRENT</div><div class="v num">$90.37</div><div class="s num">+0.4% at 1:43pm (AP)</div></div>
+<div class="cell"><div class="l">GOLD PERP</div><div class="v num">$3,620</div><div class="s num">At 4:00pm, −0.8%</div></div>
+<div class="cell"><div class="l">BITCOIN</div><div class="v num">$44,692</div><div class="s num">Perp at 4:00pm, −2.1%</div></div>
+<div class="cell"><div class="l">FED JAN 27 HIKE</div><div class="v num">85%</div><div class="s num">CME FedWatch via FXEmpire</div></div>
+</div>
+<p class="detail" style="color:var(--ink2);font-size:13px;margin:8px 2px 0">Oil settlements were not found; levels are intraday quotes. Gold and bitcoin are Hyperliquid perps at 4:00pm vs Friday 4:00pm.</p>
+
+<h2 id="rotation"><b>05</b> ROTATION · SECTORS AND MOVERS</h2>
+<div class="two">
+<div class="card">
+<div class="sub">11 SECTOR ETFS</div>
+<div id="sectors" data-sectors='[["Comm Services", 0.91], ["Energy", 0.75], ["Industrials", 0.46], ["Financials", 0.18], ["Technology", 0.09], ["Health Care", 0.01], ["Discretionary", -0.11], ["Materials", -0.12], ["Utilities", -0.3], ["Real Estate", -0.79], ["Staples", -2.11]]'></div>
+<div class="chartnote">SPDR sector ETFs vs Friday, Unusual Whales prices at about 4:15pm. Communications and energy led; staples lagged as yields rose.</div>
+</div>
+<div class="card">
+<div class="sub">MOVERS AND WHY</div>
+<div class="mv"><span class="mono">VST</span><span class="num up">+6.2%</span><span class="why2">Amazon reactor plans, per Bloomberg</span></div>
+<div class="mv"><span class="mono">GOOGL</span><span class="num up">+2.9%</span><span class="why2">Gemini Helium launch</span></div>
+<div class="mv"><span class="mono">AVGO · AMZN · MSFT</span><span class="num up">+1.9 · +1.7 · +1.6</span><span class="why2">Megacaps and AI lead</span></div>
+<div class="mv"><span class="mono">NVDA</span><span class="num up">+0.2%</span><span class="why2">Gave back an early gain</span></div>
+<div class="mv"><span class="mono">QQQ</span><span class="num a">+0.0%</span><span class="why2">Anthropic's debut weighed</span></div>
+<div class="mv"><span class="mono">ANTH</span><span class="num dn">about −7%</span><span class="why2">Nasdaq 100 debut; access limits</span></div>
+<div class="mv"><span class="mono">ASML</span><span class="num dn">−2.1%</span><span class="why2">Tool curbs in the House bill</span></div>
+<div class="mv"><span class="mono">LRCX · AMAT · KLAC</span><span class="num dn">−3.1 · −3.6 · −4.8</span><span class="why2">Chip equipment on the export bill</span></div>
+<div class="mv"><span class="mono">TGT</span><span class="num dn">−4.4%</span><span class="why2">No company news found</span></div>
+<div class="mv"><span class="mono">XLP</span><span class="num dn">−2.1%</span><span class="why2">Staples hit by 5% yields</span></div>
+</div>
+</div>
+
+<h2 id="options"><b>06</b> OPTIONS INTELLIGENCE</h2>
+<div class="two">
+<div class="card">
+<div class="sub">IMPLIED VS REALIZED</div>
+<table>
+<tr><td>Priced</td><td>SPXW options priced <b>±0.58%</b> for Monday, about 7,259 to 7,343.</td></tr>
+<tr><td>Realized</td><td>About <b>+0.56%</b> to near 7,343, right at the top of the range.</td></tr>
+<tr><td>Levels hit</td><td>The S&amp;P touched 7,366.67 early, above the range, then pinned near the 7,340 to 7,350 strikes.</td></tr>
+<tr><td>Next</td><td>SPXW prices <b>±0.50%</b> for Tuesday, about 7,305 to 7,380, and ±0.79% through Dec 24 with PCE.</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="sub">GAMMA, SKEW, VIX</div>
+<table>
+<tr><td>Gamma</td><td>OI and vol: put wall 7,340, call wall and magnet 7,350, flips near 7,326 to 7,328 (Unusual Whales, 4:12pm).</td></tr>
+<tr><td>Skew</td><td>Dec 24 weekly: 25 delta put 14.2%, ATM 12.4%, call 11.3%. Jan 15 ATM 13.1%, from 13.7% on Friday.</td></tr>
+<tr><td>0DTE</td><td>7,350 was the heaviest strike in Monday's expiry through the afternoon, about 6 points over the index.</td></tr>
+<tr><td>VIX</td><td>17.02 at 3:50pm, from 17.39 on Friday. VIX9D was 14.29 on Friday, well under VIX3M at 20.29 (Cboe).</td></tr>
+</table>
+</div>
+</div>
+
+<h2 id="ask"><b>07</b> KEY QUESTIONS</h2>
+<div class="qa">
+<div class="q"><b>Why did the S&amp;P rise with chips down?</b><span>Megacaps carried it: Alphabet, Microsoft, Amazon and Broadcom rose while tool makers and Anthropic fell. Equal weight RSP ended slightly lower.</span></div>
+<div class="q"><b>Was Friday's call right?</b><span>Yes. The recap's base case was 7,259 to 7,343 with an up lean, and the S&amp;P ended near 7,343. The daily briefs called up and were right.</span></div>
+<div class="q"><b>Did the House pass the chip bill?</b><span>Not confirmed by the close. Reuters and ABC described the vote as pending; one crypto site reported passage earlier, which could not be confirmed.</span></div>
+<div class="q"><b>What does the bill do to tool makers?</b><span>It presses allies to restrict tool sales to China and could require a license to service installed tools (Reuters; Benzinga).</span></div>
+<div class="q"><b>Why did Anthropic fall?</b><span>It joined the Nasdaq 100 after record index buying, and Benzinga cites criticism of its research access limits and a reported data center collapse.</span></div>
+<div class="q"><b>What do yields over 5% mean?</b><span>Higher borrowing costs weighed on staples and real estate. January hike odds were about 85% (CME FedWatch via FXEmpire).</span></div>
+<div class="q detail"><b>Any bank failures?</b><span>None found in news searches since United Fidelity Bank on Nov 27. The FDIC failed bank list was not read.</span></div>
+</div>
+
+<h2 id="next" data-outlook='{"bull": 7380, "bear": 7305, "call": "Base"}'><b>08</b> WHAT'S NEXT AND THE OUTLOOK</h2>
+<div class="two">
+<div class="card">
+<div class="sub">S&amp;P LEVELS</div>
+<div class="ladder">
+<div class="r"><span class="num">7,380</span><span>Tuesday implied high. Above it = bullish</span><span class="tag c">BULL</span></div>
+<div class="r"><span class="num">7,377</span><span>200 day average, by Bank of America's count</span><span class="tag c">BULL</span></div>
+<div class="r hi"><span class="num">7,350</span><span>Call wall and the heaviest strike</span><span class="tag p">RANGE</span></div>
+<div class="r hi"><span class="num">7,343</span><span>Monday close, about</span><span class="tag p">RANGE</span></div>
+<div class="r"><span class="num">7,305</span><span>Tuesday implied low. Break = bearish</span><span class="tag x">BEAR</span></div>
+<div class="r"><span class="num">7,301</span><span>Friday's close</span><span class="tag x">BEAR</span></div>
+</div>
+<div class="chartnote">Gamma levels are Unusual Whales readings at 4:12pm; Tuesday's range is about ±0.50% from SPXW Dec 22 options.</div>
+</div>
+<div class="card">
+<div class="sub">CALENDAR</div>
+<div class="cal">
+<div class="r"><span class="num">Tonight</span><span>House chip export vote result</span></div>
+<div class="r"><span class="num">Tue 10:00am</span><span>Consumer confidence, 102.0 expected vs 103.3</span></div>
+<div class="r"><span class="num">Tue</span><span>Paychex before the open, KB Home after</span></div>
+<div class="r"><span class="num">Wed 8:30am</span><span>PCE, Q3 GDP and durable goods; core PCE +0.2% m/m expected</span></div>
+<div class="r"><span class="num">Thu</span><span>Jobless claims; NYSE closes at 1:00pm</span></div>
+<div class="r"><span class="num">Fri</span><span>Closed for Christmas</span></div>
+</div>
+</div>
+</div>
+<div class="sc" style="margin-top:10px">
+<div class="k" style="border-top-color:var(--green)"><h4 class="up">BULL · ABOVE 7,380</h4><p>Megacaps keep leading, the chip bill is absorbed and the S&amp;P clears the 200 day average.</p></div>
+<div class="k" style="border-top-color:var(--orange)"><h4 class="am">BASE · 7,305 TO 7,380</h4><p>The call: Tuesday stays inside the implied range with a slight up lean, pinned near 7,350 ahead of PCE.</p></div>
+<div class="k" style="border-top-color:var(--red)"><h4 class="dn">BEAR · BELOW 7,305</h4><p>The House passes the bill, tool makers slide further, yields climb and Monday's gain is erased.</p></div>
+</div>
+<p class="detail" style="color:var(--ink2);font-size:13px;margin:10px 2px 0">What would invalidate the base call: a Tuesday close above 7,380 or below 7,305. Narrow breadth makes the index sensitive to a few megacaps.</p>
+
+<h2 id="sources"><b>09</b> SOURCES</h2>
+<div class="card" style="padding:8px 14px">
+<ul>
+<li><a href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html">Yahoo Finance live: closing hour levels, VIX, yields and oil</a></li>
+<li><a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/21/wall-street-rises-toward-a-4th-straight-gain">AP via NY1: afternoon levels, reasons and movers</a></li>
+<li><a href="https://benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5">Benzinga: Anthropic, chip equipment and yields</a></li>
+<li><a href="https://whtc.com/2026/12/21/us-house-to-vote-on-sweeping-chips-export-control-legislation/">Reuters via WHTC: the House chip vote</a></li>
+<li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/">Motley Fool: midday levels, Gemini Helium and the day's high</a></li>
+<li><a href="https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-anthropic-falls-8-on-first-day-in-nasdaq-100-1654112">FXEmpire: afternoon levels and Fed odds</a></li>
+<li><a href="https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm">Tech Times: what is in the House package</a></li>
+<li><a href="https://stockanalysis.com/news/chicago-fed-national-activity-index-november-2026/">StockAnalysis: Chicago Fed index</a></li>
+<li><a href="https://piqmarkets.com/story/kospi-closes-2-72-higher-as-chip-exports-jump-237-3">PiQ: Korea chip exports</a></li>
+<li><a href="https://leprivatebanker.com/2026/12/21/houthi-strike-on-saudi-jazan-port-kills-one-worker-as-brent-holds-near-90-50-and-two-more-ships-are-hit-off-hormuz/">The Private Banker: Jazan strike and Brent</a></li>
+<li><a href="https://unusualwhales.com/">Unusual Whales: closes, sector ETFs, SPX options, SPY bars</a></li>
+<li><a href="https://app.hyperliquid.xyz/">Hyperliquid: perp prices</a></li>
+</ul>
+</div></div><script>function $(i){return document.getElementById(i)}function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}function sg(v){return (v>=0?'+':'\u2212')+Math.abs(v).toFixed(2)+'%'}function sectors() { var el = $('sectors'); if (!el) return; var a = null, raw = el.getAttribute('data-sectors'); if (raw) { try { a = JSON.parse(raw) } catch (e) { } } if (!a || !a.length) { el.innerHTML = '<div class="k">Sector data is not in this recap.</div>'; return } var m = Math.max.apply(0, a.map(function (r) { return Math.abs(r[1]) })) * 1.05 || 1; el.innerHTML = a.map(function (r) { var v = +r[1], w = Math.abs(v) / m * 50, p = v >= 0; return '<div class="hb"><span>' + esc(r[0]) + '</span><span class="t"><i style="' + (p ? 'left:50%;width:' + w + '%;background:var(--gfill)' : 'right:50%;width:' + w + '%;background:var(--rfill)') + '"></i></span><span class="p ' + (p ? 'up' : 'dn') + '">' + sg(v) + '</span></div>' }).join('') };sectors();function tell(){try{parent.postMessage({recapHeight:document.documentElement.scrollHeight},'*')}catch(e){}}window.addEventListener('load',tell);setTimeout(tell,300)</script></body></html>

@@ -1,88 +1,94 @@
 {
- "updated": "2026-12-23T07:15:41-05:00",
- "updatedLabel": "Wed 7:15am ET",
- "next": "9:12am",
- "kicker": "MORNING · WED DEC 23 · TRUMP ON THE CHIP BILL: \"WE'LL SEE\" · TAIWAN −3.6% · KOSPI +1% · HANG SENG +1.6% · S&P PERP 7,328 (+0.1%) · PCE AND GDP AT 8:30AM",
- "headline": "Trump stopped short of endorsing the chip export bill, saying \"We'll see\" and \"I'm looking at it now\" (Reuters). Asia is split: Taiwan fell 3.6% while the Kospi rose about 1%. The S&P perp is 7,328, +0.1% vs Tuesday's close.",
- "lede": "Reuters says Trump told the Wall Street Journal the bill could harm the US chip industry if it becomes law. PCE, Q3 GDP and durable goods come at 8:30am; Reuters' poll sees core PCE at 3.4% y/y. Oil perps are about 3% lower since 4:00pm.",
+ "updated": "2026-12-23T09:15:32-05:00",
+ "updatedLabel": "Wed 9:15am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · WED DEC 23 · PCE 3.8% Y/Y, CORE 3.4% · CORE +0.2% M/M, AS EXPECTED · SPENDING +0.4% · S&P PERP 7,315 (−0.04%) · −0.17% SINCE 8:29AM",
+ "headline": "November PCE prices rose 0.1% for the month and 3.8% from a year ago; core rose 0.2% and 3.4% (BEA). The core annual rate is above the 3.3% in most forecasts. The S&P perp slipped 0.17% after the release to 7,315.",
+ "lede": "Spending rose 0.4% and income 0.3%; real spending gained 0.3% after −0.1% in October. Trump said \"We'll see\" on the chip bill. Q3 GDP and durable goods figures were not found by this update.",
  "pills": [
   [
-   "a",
-   "S&P perp 7,328 · +0.1%"
+   "r",
+   "Core PCE 3.4% y/y"
   ],
   [
-   "g",
-   "Trump: \"We'll see\" on the bill"
+   "a",
+   "Core +0.2% m/m, as expected"
   ],
   [
    "r",
-   "Taiwan −3.6% · Advantest −6%"
+   "PCE 3.8% y/y vs 3.7%"
   ],
   [
    "g",
-   "Kospi +1% · Hang Seng +1.6%"
+   "Real spending +0.3%"
+  ],
+  [
+   "a",
+   "S&P perp 7,315 · −0.04%"
   ],
   [
    "g",
    "Brent perp −2.9%"
-  ],
-  [
-   "a",
-   "PCE, GDP 8:30am"
   ]
  ],
  "drivers": [
   [
-   "g",
-   "TRUMP HEDGES ON THE BILL",
-   "Asked whether he would sign, Trump said \"We'll see,\" adding \"I'm looking at it now. I just got it.\" Reuters says he told the WSJ it could harm the US chip industry. China's Commerce Ministry warned of countermeasures."
-  ],
-  [
-   "a",
-   "ASIA IS SPLIT",
-   "Taiwan's index fell 3.6% and the Nikkei 1.3%, with Advantest −6%; the Kospi rose about 1% and the Hang Seng 1.6% (Finimize). Nasdaq futures were +0.18% early (Reuters)."
-  ],
-  [
-   "a",
-   "PCE AND GDP AT 8:30AM",
-   "Reuters' poll sees November PCE at 3.7% y/y and core at 3.4%. January hike odds were about 85%. Q3 GDP and durable goods come at the same time."
+   "r",
+   "CORE PCE AT 3.4%",
+   "Core prices rose 0.2% in November, matching forecasts, but 3.4% from a year ago, above the 3.2% to 3.3% in most previews (BEA; investingLive). Reuters' poll had 3.4%. Headline was 3.8% vs about 3.7% expected."
   ],
   [
    "g",
-   "OIL PULLS BACK",
-   "The Brent perp is −2.9% and WTI −3.2% since 4:00pm (Hyperliquid), after Brent futures closed Tuesday near $93.90 (AP). No source read explains the overnight drop."
+   "CONSUMERS KEEP SPENDING",
+   "Spending rose 0.4% and real spending 0.3%, after −0.1% in October; income rose 0.3% and the saving rate was 4.2% (BEA)."
+  ],
+  [
+   "a",
+   "FUTURES DIP ON THE DATA",
+   "The S&P perp is −0.17% since 8:29am and +0.0% since Tuesday's close; Nasdaq 100 −0.2%. Chips are weaker again: TSMC −2.3%, AMD −1.4%, Applied −1.6% (Hyperliquid)."
+  ],
+  [
+   "a",
+   "THE CHIP BILL WAITS",
+   "Trump said \"We'll see\" and told the WSJ the bill could harm the US chip industry (Reuters). China warned of countermeasures."
   ]
  ],
  "picks": [
   [
-   "7:15am",
+   "9:15am",
    "FUT",
-   "",
-   "Perps since Tuesday's close: S&P +0.2%, Nasdaq 100 +0.0%, Nvidia +0.3%, AMD −1.1%, TSMC −1.8%, Samsung +1.2%, SK hynix +0.3%; Brent −2.9%, WTI −3.2% (Hyperliquid). New."
+   "dn",
+   "Perps: S&P 7,315, −0.04% vs Tuesday and −0.17% since 8:29am; Nasdaq 100 −0.2%, Nvidia −0.4%, AMD −1.4%, TSMC −2.3%, Applied −1.6% since 4:00pm (Hyperliquid). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "dn",
+   "November PCE prices +0.1% m/m and 3.8% y/y; core +0.2% m/m and 3.4% y/y (BEA). Forecasts: core +0.2% m/m, 3.2% to 3.3% y/y (investingLive) or 3.4% (Reuters poll). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "up",
+   "Spending +0.4%, real spending +0.3% after −0.1% in October; income +0.3%; saving rate 4.2% (BEA). New."
   ],
   [
    "Early Asia",
    "ASIA",
    "",
-   "Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%; Kospi +1%, Hang Seng +1.6%; Advantest −6% (Finimize). Nasdaq futures +0.18% early (Reuters). New."
+   "Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%; Kospi +1%, Hang Seng +1.6%; Advantest −6% (Finimize). Nasdaq futures +0.18% early (Reuters). Known."
   ],
   [
    "Tue",
    "AI",
    "up",
-   "Trump on the chip bill: \"We'll see. I'm looking at it now. I just got it.\" He told the WSJ it could harm the US chip industry if it becomes law (Reuters via Business Recorder). New."
+   "Trump on the chip bill: \"We'll see. I'm looking at it now. I just got it.\" He told the WSJ it could harm the US chip industry if it becomes law (Reuters via Business Recorder). Known."
   ],
   [
    "Tue",
    "AI",
    "dn",
    "S&P Global cut Nvidia's long term issuer rating one notch, citing management oversight failures as it faces export control investigations (Reuters). Known."
-  ],
-  [
-   "Before 8:30am",
-   "MACRO",
-   "",
-   "Reuters poll: November PCE 3.7% y/y, core 3.4% y/y. Q3 GDP and durable goods also at 8:30am, new home sales at 10:00am. New."
   ],
   [
    "Tue 4:00pm",
@@ -127,18 +133,18 @@
    "Richmond Fed manufacturing +4, as expected, from +3; services revenues −8 (Investrade). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,328</b> is near Tuesday's close; options priced <b>7,281 to 7,355</b> for today.",
-  "Trump's \"We'll see\" leaves the bill's fate open. A veto signal would help chips; a signature locks in the curbs.",
-  "Core PCE at <b>3.4%</b> y/y is the poll; a hotter print with the 10 year near <b>5%</b> is the main risk.",
-  "Taiwan's 3.6% drop shows chip pressure has not cleared; that is our reading."
+  "Core inflation at <b>3.4%</b> y/y keeps the case for a January hike; odds were about <b>85%</b> before the data.",
+  "The S&P perp at <b>7,315</b> is just under Tuesday's close; options priced <b>7,281 to 7,355</b> for today.",
+  "Chips are weaker again after Taiwan's 3.6% drop; Nvidia under <b>133.89</b>, Tuesday's low, would extend the slide.",
+  "New home sales at 10:00am; the half day is tomorrow."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "8:30am",
-   "PCE and personal income (Nov), Q3 GDP third estimate, durable goods (Nov). Reuters poll: PCE 3.7% y/y, core 3.4%"
+   "Done 8:30am",
+   "PCE 3.8% y/y, core 3.4%; spending +0.4%. Q3 GDP and durable goods not found yet"
   ],
   [
    "10:00am",
@@ -155,13 +161,9 @@
   [
    "Fri",
    "Closed for Christmas"
-  ],
-  [
-   "Done Tue",
-   "S&P 500 −0.42% to 7,318.07; confidence 92.2"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,318.07 (AP). Moves are Hyperliquid perps at 7:15am; the Since column is from 4:00pm Tuesday. Asian index moves are Finimize and Reuters figures from early or mid session, with times not stated; sources differ (HDFC SKY has the Kospi +0.7% and the Hang Seng +2.4%). Core PCE expectations differ: 3.4% y/y in the Reuters poll vs 3.3% in earlier consensus. Options levels are Tuesday's 4:15pm readings. KB Home results were not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Tuesday's S&P 500 close of 7,318.07 (AP). Moves are Hyperliquid perps at 9:15am; the Since column is from 7:00am. PCE figures are from the BEA release. Core PCE y/y forecasts differ: 3.2% (FactSet) and 3.3% (a Reuters poll, both via investingLive) vs 3.4% (a Reuters poll via Business Recorder). Q3 GDP and durable goods results were not found. Options levels are Tuesday's 4:15pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-22T16:00:00-05:00",
@@ -269,85 +271,89 @@
   "prevChg": 0.66
  },
  "anchor": {
-  "label": "Since 4:00pm Tue",
-  "ts": "2026-12-22T16:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-23T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7317.2,
-   "xyz:XYZ100": 27520.0,
-   "xyz:JP225": 60664.0,
-   "xyz:KR200": 790.52,
-   "xyz:NVDA": 134.98,
-   "xyz:AMD": 475.62,
-   "xyz:MU": 773.72,
-   "xyz:SNDK": 86.383,
-   "xyz:WDC": 351.25,
-   "xyz:AVGO": 389.13,
-   "xyz:TSM": 346.93,
-   "xyz:ASML": 1350.6,
-   "xyz:AMAT": 300.37,
-   "xyz:SMH": 443.99,
-   "xyz:SKHX": 881.58,
-   "xyz:SMSN": 133.69,
-   "xyz:KIOXIA": 56.214,
-   "xyz:ORCL": 118.05,
-   "xyz:AAPL": 341.53,
-   "xyz:MSFT": 458.61,
-   "xyz:GOOGL": 289.91,
-   "xyz:AMZN": 272.89,
-   "xyz:META": 732.19,
-   "xyz:TSLA": 392.21,
-   "xyz:GOLD": 3601.6,
-   "xyz:SILVER": 41.47,
-   "xyz:BRENTOIL": 91.352,
-   "xyz:CL": 84.437,
-   "xyz:COPPER": 5.4745,
-   "xyz:JPY": 161.62,
-   "xyz:EUR": 1.0705,
-   "BTC": 47038.0,
-   "ETH": 1524.7,
-   "SOL": 59.892,
-   "xyz:HOOD": 75.343,
-   "xyz:INTC": 56.88,
-   "xyz:PLTR": 205.38,
-   "xyz:COIN": 97.114,
-   "xyz:MSTR": 61.469,
-   "xyz:CRCL": 46.631,
-   "xyz:NFLX": 63.229,
-   "xyz:COST": 1049.1,
-   "xyz:LLY": 1322.3,
-   "xyz:RIVN": 13.145,
-   "xyz:BABA": 84.692,
-   "xyz:CRWV": 52.285,
-   "xyz:GME": 20.538,
-   "xyz:HIMS": 13.141,
-   "xyz:DKNG": 17.277,
-   "xyz:LITE": 632.53,
-   "xyz:BX": 114.35,
-   "xyz:MRVL": 161.51,
-   "xyz:RKLB": 56.275,
-   "xyz:ZM": 87.741,
-   "xyz:EBAY": 101.16,
-   "xyz:ARM": 187.29,
-   "xyz:DELL": 348.58,
-   "xyz:IBM": 280.92,
-   "xyz:NOW": 78.725,
-   "xyz:NBIS": 93.092,
-   "xyz:NOK": 8.1545,
-   "xyz:BE": 206.83,
-   "xyz:QCOM": 161.71,
-   "xyz:IREN": 12.337,
-   "xyz:NET": 388.47,
-   "xyz:CRWD": 253.12,
-   "xyz:RDDT": 114.29,
-   "xyz:AAOI": 31.708,
-   "xyz:MRNA": 249.31,
-   "xyz:CVX": 208.32,
-   "xyz:GLW": 106.98,
-   "xyz:TTWO": 212.31,
-   "xyz:ICE": 180.08,
-   "xyz:PANW": 492.99,
-   "xyz:SMCI": 26.01,
-   "xyz:RBLX": 75.699
+   "xyz:SP500": 7322.9,
+   "xyz:XYZ100": 27494.0,
+   "xyz:JP225": 60323.0,
+   "xyz:KR200": 801.82,
+   "xyz:NVDA": 135.2,
+   "xyz:AMD": 469.55,
+   "xyz:MU": 770.84,
+   "xyz:SNDK": 85.967,
+   "xyz:WDC": 347.3,
+   "xyz:STX": 584.51,
+   "xyz:AVGO": 385.88,
+   "xyz:TSM": 340.36,
+   "xyz:ASML": 1342.5,
+   "xyz:LRCX": 178.16,
+   "xyz:AMAT": 296.04,
+   "xyz:SMH": 439.64,
+   "xyz:SKHX": 884.05,
+   "xyz:SMSN": 135.12,
+   "xyz:KIOXIA": 57.12,
+   "xyz:ORCL": 118.24,
+   "xyz:AAPL": 341.72,
+   "xyz:MSFT": 459.12,
+   "xyz:GOOGL": 291.16,
+   "xyz:AMZN": 273.74,
+   "xyz:META": 733.77,
+   "xyz:TSLA": 390.44,
+   "xyz:GOLD": 3604.8,
+   "xyz:SILVER": 41.427,
+   "xyz:BRENTOIL": 88.7,
+   "xyz:CL": 81.757,
+   "xyz:COPPER": 5.4486,
+   "xyz:JPY": 161.71,
+   "xyz:EUR": 1.0684,
+   "BTC": 47226.0,
+   "ETH": 1519.0,
+   "SOL": 59.043,
+   "xyz:HOOD": 76.449,
+   "xyz:INTC": 56.247,
+   "xyz:PLTR": 204.7,
+   "xyz:COIN": 98.02,
+   "xyz:MSTR": 61.858,
+   "xyz:CRCL": 46.713,
+   "xyz:NFLX": 63.446,
+   "xyz:COST": 1050.3,
+   "xyz:LLY": 1328.5,
+   "xyz:RIVN": 13.176,
+   "xyz:BABA": 85.46,
+   "xyz:CRWV": 52.425,
+   "xyz:GME": 20.642,
+   "xyz:HIMS": 13.249,
+   "xyz:DKNG": 17.301,
+   "xyz:LITE": 625.98,
+   "xyz:BX": 114.61,
+   "xyz:MRVL": 159.01,
+   "xyz:RKLB": 56.484,
+   "xyz:ZM": 87.552,
+   "xyz:EBAY": 100.95,
+   "xyz:ARM": 185.98,
+   "xyz:DELL": 346.09,
+   "xyz:IBM": 282.2,
+   "xyz:NOW": 79.304,
+   "xyz:NBIS": 93.543,
+   "xyz:NOK": 8.1232,
+   "xyz:BE": 204.49,
+   "xyz:QCOM": 160.06,
+   "xyz:GEV": 797.89,
+   "xyz:IREN": 12.437,
+   "xyz:NET": 387.29,
+   "xyz:CRWD": 256.07,
+   "xyz:RDDT": 113.93,
+   "xyz:AAOI": 31.464,
+   "xyz:MRNA": 249.87,
+   "xyz:CVX": 206.25,
+   "xyz:UMC": 12.594,
+   "xyz:GLW": 106.2,
+   "xyz:TTWO": 213.07,
+   "xyz:PANW": 498.08,
+   "xyz:SMCI": 26.026,
+   "xyz:RBLX": 74.959,
+   "xyz:SNOW": 295.67
   }
  },
  "ladder": {
@@ -396,7 +402,7 @@
    ]
   ],
   "bullText": "Over 7,355, the top of Wednesday's range and past Monday's close, the chip selloff is fully reversed.",
-  "rangeText": "Options price about ±0.51% for today, about 7,281 to 7,355 from the 7,318.07 close (Unusual Whales, Tuesday). The perp is 7,328.",
+  "rangeText": "Options price about ±0.51% for today, about 7,281 to 7,355 from the 7,318.07 close (Unusual Whales, Tuesday). The perp is 7,315.",
   "riskText": "Under 7,281, Tuesday's low near 7,280 is in play after PCE. Then 7,250."
  },
  "chart": {
@@ -404,8 +410,8 @@
   "start": "2026-12-22T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-22T20:00:00-05:00",
-   "Asia opens; Trump: \"We'll see\""
+   "2026-12-23T08:30:00-05:00",
+   "8:30am: core PCE 3.4%"
   ]
  },
  "opt": {
@@ -641,6 +647,14 @@
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Personal Income and Outlays, November 2026 (BEA)",
+   "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf"
+  ],
+  [
+   "PCE preview and forecasts (investingLive)",
+   "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+  ],
   [
    "Asia stocks edge higher as Trump casts doubts on chip curbs (Reuters via Business Recorder)",
    "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs"
@@ -1496,26 +1510,22 @@
  ],
  "top3": [
   [
-   "Trump hedges on the chip bill",
-   "\"We'll see,\" he said, and Reuters says he told the WSJ it could hurt the US chip industry. China warns of countermeasures."
+   "Core PCE runs at 3.4%",
+   "+0.2% for the month, as expected, but the annual rate is above most forecasts. Headline 3.8%."
   ],
   [
-   "Asia splits on chips",
-   "Taiwan −3.6% and Advantest −6%, but the Kospi +1% and the Hang Seng +1.6% (Finimize)."
+   "Spending holds up",
+   "Spending +0.4% and real spending +0.3%; the saving rate is 4.2%."
   ],
   [
-   "PCE and GDP at 8:30am",
-   "Core PCE is seen at 3.4% y/y. Options price about ±0.51%, 7,281 to 7,355."
+   "Futures dip, chips weaker",
+   "The S&P perp is −0.17% since 8:29am; TSMC −2.3% and AMD −1.4% since Tuesday."
   ]
  ],
  "risks": [
   [
-   "8:30am",
-   "Core PCE over the 3.4% poll with the 10 year near 5%."
-  ],
-  [
-   "Any time",
-   "Trump signs the chip bill, or China announces countermeasures."
+   "Today",
+   "Yields rise on 3.4% core inflation and pressure the index."
   ],
   [
    "9:30am",
@@ -1523,7 +1533,11 @@
   ],
   [
    "Any time",
-   "Further attacks on Gulf energy sites; oil is volatile."
+   "Trump signs the chip bill, or China announces countermeasures."
+  ],
+  [
+   "10:00am",
+   "New home sales; housing has been weak."
   ],
   [
    "Thu",
@@ -1562,7 +1576,7 @@
    "DATA",
    "PCE 3.7% y/y, core 3.4% y/y (Reuters poll); core +0.2% m/m (Trading Economics)",
    "PCE +0.3% m/m, 3.8% y/y; core +0.3%, 3.3% y/y",
-   ""
+   "PCE +0.1% m/m, 3.8% y/y; core +0.2%, 3.4% y/y (BEA)"
   ],
   [
    "2026-12-23",
@@ -1758,6 +1772,14 @@
     "102.4 revised",
     "92.2; expectations 73.8",
     "Miss by about 10 points (StockAnalysis)"
+   ],
+   [
+    "PCE prices (Nov)",
+    "Wed Dec 23 8:30am",
+    "Core +0.2% m/m; 3.2% to 3.4% y/y",
+    "Core +0.3% m/m",
+    "Core +0.2% m/m, 3.4% y/y; headline 3.8% y/y",
+    "Core m/m in line; y/y at the top of forecasts (BEA)"
    ]
   ],
   "earn": [
@@ -1833,59 +1855,59 @@
  },
  "qa": [
   [
-   "What did Trump say about the chip bill?",
-   "Asked if he would sign, he said \"We'll see,\" and \"I'm looking at it now. I just got it.\" Reuters says he told the WSJ it could harm the US chip industry.",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+   "What did PCE show?",
+   "Prices rose 0.1% in November and 3.8% from a year ago. Core rose 0.2% and 3.4% (BEA).",
+   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
   ],
   [
-   "How did China respond?",
-   "Its Commerce Ministry warned it would defend its sovereignty and security and take countermeasures if Washington pressed ahead (Reuters).",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+   "Was it hotter than expected?",
+   "Core m/m matched the 0.2% forecast. The 3.4% annual core rate is above the 3.2% to 3.3% in most previews; one Reuters poll had 3.4%.",
+   "https://investinglive.com/news/us%2Dpce%2Dpreview%2Dcore%2Dinflation%2Dnear%2Da%2Dpeak%2Dor%2Dstill%2Dclimbing%2Das%2Dfed%2Dhike%2Dpath%2Dis%2Dtested/"
   ],
   [
-   "How is Asia trading?",
-   "Split. Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%, Advantest −6%; Kospi +1% and Hang Seng +1.6% (Finimize).",
-   "https://finimize.com/content/asian%2Dmarkets%2Dsplit%2Das%2Dchip%2Dstocks%2Dfall"
+   "How is spending?",
+   "Spending rose 0.4% and real spending 0.3%, after −0.1% in October. Income rose 0.3%; the saving rate was 4.2% (BEA).",
+   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
   ],
   [
-   "What did S&P Global do to Nvidia?",
-   "It cut Nvidia's long term issuer rating by one notch, citing management oversight failures amid export control investigations. Reuters says it is unlikely to disrupt financing right away.",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
-  ],
-  [
-   "What is expected for PCE?",
-   "Reuters' poll sees November PCE at 3.7% y/y and core at 3.4%, edging up. Q3 GDP and durable goods come at 8:30am too.",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
-  ],
-  [
-   "How did stocks close Tuesday?",
-   "S&P 500 7,318.07, −0.42%; Nasdaq 24,745.98, −1.08%; Dow 49,781.23, −0.04% (AP).",
-   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
-  ],
-  [
-   "Where is oil?",
-   "Brent futures closed Tuesday near $93.90 (AP). The Brent perp is −2.9% since 4:00pm; no source read explains the drop.",
+   "How did futures react?",
+   "The S&P perp is −0.17% since 8:29am and −0.04% vs Tuesday's close (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
   ],
   [
-   "Where are US futures?",
-   "Nasdaq futures were +0.18% early in Asia (Reuters). The S&P perp is 7,328, +0.1%.",
+   "What about GDP and durable goods?",
+   "Released at 8:30am too, but the figures were not found by this update.",
+   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
+  ],
+  [
+   "What did Trump say about the chip bill?",
+   "\"We'll see. I'm looking at it now. I just got it.\" Reuters says he told the WSJ it could harm the US chip industry.",
    "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+  ],
+  [
+   "How did Asia trade?",
+   "Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%; Kospi +1%, Hang Seng +1.6% (Finimize).",
+   "https://finimize.com/content/asian%2Dmarkets%2Dsplit%2Das%2Dchip%2Dstocks%2Dfall"
+  ],
+  [
+   "Where are chips?",
+   "Weaker since Tuesday's close: TSMC −2.3%, AMD −1.4%, Applied −1.6%, MU −1.2%, Nvidia −0.4% (Hyperliquid).",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "Where is oil?",
+   "The Brent perp is −2.9% and WTI −3.2% since 4:00pm Tuesday; no source read explains the drop.",
+   "https://app.hyperliquid.xyz/"
   ],
   [
    "What do options price?",
-   "About ±0.51% for today, roughly 7,281 to 7,355, and ±0.62% through Dec 24.",
+   "About ±0.51% for today, roughly 7,281 to 7,355.",
    "https://unusualwhales.com/"
   ],
   [
-   "Where is the dollar?",
-   "The dollar index was 106.16, near last week's 21 month high and up 8% this year (Reuters).",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
-  ],
-  [
-   "Did KB Home report?",
-   "Results were not found in searches.",
-   "https://unusualwhales.com/"
+   "How did stocks close Tuesday?",
+   "S&P 500 7,318.07, −0.42%; Nasdaq −1.08%; Dow −0.04% (AP).",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
   ],
   [
    "Any bank failures?",
@@ -1894,6 +1916,22 @@
   ]
  ],
  "stories": [
+  {
+   "t": "8:30am",
+   "h": "Core PCE rises 0.2% in November; 3.4% from a year ago",
+   "what": "The PCE price index rose 0.1% for the month and 3.8% y/y; excluding food and energy it rose 0.2% and 3.4%. Spending rose 0.4%, real spending 0.3% and income 0.3% (BEA).",
+   "why": "It is the Fed's preferred gauge, and the annual core rate is at the top of forecasts with a January hike already about 85% priced.",
+   "assets": "SPX, Treasuries, USD",
+   "impl": "bear",
+   "read": "Core m/m matched the 0.2% forecast; the y/y beat most previews of 3.2% to 3.3% (investingLive).",
+   "reacted": "The S&P perp is −0.17% since 8:29am (Hyperliquid).",
+   "known": "new",
+   "confirm": "The 10 year rising toward its highs.",
+   "invalid": "A rally through Tuesday's close.",
+   "src": "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf",
+   "material": true,
+   "changes": "It weakens the up lean for today."
+  },
   {
    "t": "Tue evening",
    "h": "Trump stops short of endorsing the chip bill: \"We'll see\"",
@@ -1957,27 +1995,11 @@
    "src": "https://unusualwhales.com/",
    "material": true,
    "changes": "It supports the down call for today."
-  },
-  {
-   "t": "10:00am",
-   "h": "Consumer confidence plunges to 92.2",
-   "what": "The Conference Board index fell 10.2 points from 102.4, against about 102 expected. Expectations fell to 73.8 and present situation to 119.9; the labor differential dropped to +5.9 (StockAnalysis; PR Newswire).",
-   "why": "Expectations under 80 have often preceded slowdowns, by the Conference Board's own yardstick. It lands a day before PCE and GDP.",
-   "assets": "SPX, XLY, Treasuries",
-   "impl": "bear",
-   "read": "Its economist said it \"probably reflected equity market losses, higher interest rates signaled by the Fed\" (PR Newswire, summarized).",
-   "reacted": "Stocks fell at the open: S&P −0.55%, Nasdaq −1.16% (Global Eye 24). The 10 year was flat near 5.01% (Investrade).",
-   "known": "known",
-   "confirm": "Weak spending in Wednesday's data.",
-   "invalid": "Strong PCE spending.",
-   "src": "https://www.ibtimes.com.au/sp%2D500%2Dfalls%2Dchip%2Dstocks%2Dai%2Dexport%2Dbill%2D1881581",
-   "material": true,
-   "changes": "It supports the down call."
   }
  ],
  "semis": {
-  "asof": "Asia midsession Wednesday (Finimize; Reuters); perps at 7:15am; spot memory prices Dec 16",
-  "asofTs": "2026-12-23T07:15:41-05:00",
+  "asof": "Asia Wednesday (Finimize; Reuters); perps at 9:15am; spot memory prices Dec 16",
+  "asofTs": "2026-12-23T09:15:32-05:00",
   "memory": [
    [
     "DRAM",
@@ -1996,6 +2018,11 @@
    ]
   ],
   "notes": [
+   [
+    "DEMAND",
+    "US perps since 4:00pm Tuesday: Nvidia −0.4%, AMD −1.4%, MU −1.2%, AVGO −1.2%, TSM −2.3%, AMAT −1.6%, ASML −0.6% (Hyperliquid).",
+    "https://app.hyperliquid.xyz/"
+   ],
    [
     "EXPORT",
     "Trump said \"We'll see\" on signing the chip bill; Reuters says he told the WSJ it could harm the US chip industry. China warned of countermeasures.",
@@ -2017,11 +2044,6 @@
     "https://finimize.com/content/asian%2Dmarkets%2Dsplit%2Das%2Dchip%2Dstocks%2Dfall"
    ],
    [
-    "DEMAND",
-    "US perps since 4:00pm: Nvidia +0.3%, AMD −1.1%, MU −0.3%, AVGO −0.7%, TSM −1.8%, AMAT −1.3%, ASML −0.4% (Hyperliquid).",
-    "https://app.hyperliquid.xyz/"
-   ],
-   [
     "EXPORT",
     "S&P Global cut Nvidia's credit rating, citing potential export control violations; ASML warned the US move could disrupt supply chains (AP).",
     "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
@@ -2033,71 +2055,77 @@
   "date": "2026-12-23",
   "ref": 7318.07,
   "regime": "",
-  "basis": "Trump's hedge on the bill, a slightly firmer perp at 7,328 and late December seasonality lean up. Against that, core PCE is seen edging up to 3.4% and Taiwan's chips fell 3.6%. The edge is thin. A close under 7,318.07 makes it wrong."
+  "basis": "Core PCE m/m matched forecasts and spending is solid, and late December seasonality is usually firm. Against that, core at 3.4% y/y keeps hike odds high, chips are weaker and the perp, at 7,315, is −0.04%. The edge is thin. A close under 7,318.07 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-23T07:15:41-05:00",
-  "happened": "Overnight Trump said \"We'll see\" on the chip bill. Asia split: Taiwan −3.6%, Kospi +1%. The S&P perp is 7,328, +0.1%, and oil perps are about 3% lower.",
-  "cause": "Reuters ties Asia's moves to the chip bill and Trump's doubts about it.",
-  "causeSrc": "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs",
-  "since": "New since 8:15pm: Trump's comments, China's warning, Asia's session and the Reuters PCE poll. Unchanged: the up call for today vs 7,318.07.",
+  "asofTs": "2026-12-23T09:15:32-05:00",
+  "happened": "Core PCE rose 0.2% in November and 3.4% from a year ago; spending rose 0.4%. The S&P perp slipped 0.17% after the release to 7,315, −0.04% vs Tuesday.",
+  "cause": "No source read explains the futures move; it came after the 8:30am release.",
+  "causeSrc": "https://app.hyperliquid.xyz/",
+  "since": "New since 7:15am: PCE, income and spending. Not found: Q3 GDP and durable goods. Unchanged: the up call for today, with a thinner edge.",
   "expected": [
    [
+    "Core PCE m/m (Nov)",
+    "+0.2%",
+    "+0.2%",
+    "https://investinglive.com/news/us%2Dpce%2Dpreview%2Dcore%2Dinflation%2Dnear%2Da%2Dpeak%2Dor%2Dstill%2Dclimbing%2Das%2Dfed%2Dhike%2Dpath%2Dis%2Dtested/"
+   ],
+   [
     "Core PCE y/y (Nov)",
-    "3.4% (Reuters poll)",
-    "due 8:30am",
-    "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+    "3.2% to 3.4%",
+    "3.4%",
+    "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
    ],
    [
     "PCE y/y (Nov)",
-    "3.7% (Reuters poll)",
-    "due 8:30am",
-    "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+    "about 3.7%",
+    "3.8%",
+    "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
    ]
   ],
   "affected": [
    [
-    "Taiwan chips",
+    "S&P perp",
     "down",
-    "Index −3.6% (Finimize)."
+    "7,315, −0.04% vs Tuesday."
    ],
    [
-    "Advantest",
+    "TSMC perp",
     "down",
-    "−6% (Finimize)."
+    "−2.3% since 4:00pm."
    ],
    [
-    "Kospi",
-    "up",
-    "About +1%."
-   ],
-   [
-    "Nvidia perp",
-    "up",
-    "+0.3% since 4:00pm."
+    "AMD perp",
+    "down",
+    "−1.4%."
    ],
    [
     "Brent perp",
     "down",
-    "−2.9% since 4:00pm."
-   ]
-  ],
-  "priced": "±0.51% for today, about 7,281 to 7,355, ±0.62% through Dec 24 (SPXW, Unusual Whales, Tuesday). January hike odds about 85%.",
-  "catalysts": [
-   [
-    "8:30am",
-    "PCE, GDP and durable goods",
-    "Core seen at 3.4% y/y."
+    "−2.9%."
    ],
    [
-    "Any time",
-    "Trump on the chip bill",
-    "A signature makes the curbs law."
+    "Gold perp",
+    "down",
+    "−0.4%."
+   ]
+  ],
+  "priced": "±0.51% for today, about 7,281 to 7,355 (SPXW, Unusual Whales, Tuesday). January hike odds about 85% before the data.",
+  "catalysts": [
+   [
+    "9:30am",
+    "Cash open",
+    "Chips after Taiwan's drop."
    ],
    [
     "10:00am",
     "New home sales",
     "649K expected."
+   ],
+   [
+    "Any time",
+    "Trump on the chip bill",
+    "A signature makes the curbs law."
    ]
   ],
   "invalid": "A close under 7,318.07 makes the up call wrong. A move under 7,281 would extend Tuesday's decline."

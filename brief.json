@@ -1,70 +1,88 @@
 {
- "updated": "2026-12-22T16:18:53-05:00",
- "updatedLabel": "Tue 4:18pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE · TUE DEC 22 · S&P 500 ABOUT 7,321 (−0.38%) · STREAK ENDS AT FOUR · SMH −4.7% · CADENCE −13.8% · ENERGY LEADS · 307 UP, 193 DOWN",
- "headline": "The S&P 500 ends a four day winning streak, down about 0.4%, as chip stocks fall on the China export bill. Most stocks rose and SPY closed at its high of the day.",
- "lede": "SPY closed at 728.69, −0.38%, after a midday low of 724.55. SMH fell 4.7%, Cadence 13.8% and Synopsys 10.6%, while energy led. Consumer confidence dropped to 92.2. The S&P perp is 7,317.",
+ "updated": "2026-12-22T20:15:36-05:00",
+ "updatedLabel": "Tue 8:15pm ET",
+ "next": "7:12am",
+ "kicker": "EVENING · TUE DEC 22 · S&P CLOSED 7,318.07 (−0.42%) · NASDAQ −1.1% · S&P GLOBAL CUTS NVIDIA'S CREDIT RATING · KOREA 200 PERP +2.1% · PCE AT 8:30AM",
+ "headline": "The S&P 500 closed at 7,318.07, down 0.42%, its first loss in five days, as Nvidia fell 4.6% (AP). Asian chip perps rebound tonight, with the Korea 200 +2.1% and Samsung +2.5%; the S&P perp is 7,317.",
+ "lede": "AP also reports that S&P Global cut Nvidia's credit rating, citing possible export control violations and ongoing investigations. The official close is 3 points under the 7,321 used at 4:18pm. PCE, GDP and durable goods come at 8:30am.",
  "pills": [
   [
    "r",
-   "S&P about 7,321 · −0.38%"
+   "S&P 7,318.07 · −0.42% final"
   ],
   [
    "r",
-   "QQQ −1.29% · SMH −4.7%"
-  ],
-  [
-   "r",
-   "AMD −5.8% · NVDA −4.6%"
-  ],
-  [
-   "g",
-   "XLE +1.3%"
-  ],
-  [
-   "g",
-   "307 up, 193 down"
+   "Nasdaq 24,745.98 · −1.08%"
   ],
   [
    "a",
-   "Confidence 92.2"
+   "S&P perp 7,317 · +0.0%"
+  ],
+  [
+   "g",
+   "Korea 200 perp +2.1%"
+  ],
+  [
+   "r",
+   "Nvidia credit rating cut"
+  ],
+  [
+   "a",
+   "PCE 8:30am"
   ]
  ],
  "drivers": [
   [
    "r",
-   "CHIPS PAY FOR THE BILL",
-   "AMD −5.8%, KLA −5.7%, Lam −5.5%, Applied −5.3%, Nvidia −4.6%, SMH −4.7% (Unusual Whales). AP and the Motley Fool tie it to the export bill Congress sent to Trump."
+   "CHIPS END THE STREAK",
+   "The S&P fell 31.09 points to 7,318.07 and the Nasdaq 271.30 to 24,745.98; the Dow lost 18.60 (AP). Nvidia, −4.6%, was the heaviest weight, with AMD −5.8% and Broadcom −2.7%."
   ],
   [
    "r",
-   "CONFIDENCE SINKS",
-   "The Conference Board index fell to 92.2 from 102.4, vs about 102 expected; expectations dropped to 73.8 (StockAnalysis). Respondents cited stock losses and higher rates (IBTimes)."
+   "NVIDIA'S CREDIT RATING CUT",
+   "S&P Global downgraded Nvidia, citing potential export control violations and ongoing investigations; Congress is examining whether the company endangered national security (AP)."
   ],
   [
    "g",
-   "MOST STOCKS ROSE",
-   "307 S&P members rose and 193 fell, our count. RSP ended −0.14% vs SPY −0.38%; 9 of 11 sectors rose and tech, XLK −2.1%, was the drag."
+   "ASIAN CHIPS BOUNCE",
+   "Perps since 4:00pm: Korea 200 +2.1%, Samsung +2.5%, SK hynix +1.7%, Nikkei +0.1% (Hyperliquid). No news source on Asia's open was found."
   ],
   [
-   "g",
-   "A LATE RECOVERY",
-   "SPY fell to 724.55 near 12:30pm and closed at its high of 729.05 (Unusual Whales). The S&P perp rose from 7,296 at noon to 7,317 at 4pm (Hyperliquid)."
+   "a",
+   "OIL AND YIELDS",
+   "Brent futures rose 3.6% to $93.90 and the 10 year eased to 5.01% from 5.02% (AP). Core PCE at 8:30am is expected at +0.2% m/m."
   ]
  ],
  "picks": [
   [
+   "8:15pm",
+   "ASIA",
+   "up",
+   "Perps since 4:00pm: Korea 200 +2.1%, Samsung +2.5%, SK hynix +1.7%, Nikkei +0.1%, Nvidia +0.3%, SMH +0.5%; S&P +0.0% (Hyperliquid). New."
+  ],
+  [
+   "Tuesday",
+   "AI",
+   "dn",
+   "S&P Global cut Nvidia's credit rating, citing potential export control violations and ongoing investigations (AP). New."
+  ],
+  [
+   "4:00pm",
+   "OIL",
+   "dn",
+   "Brent +3.6% to $93.90, about $10 above its four month low last week; the 10 year 5.01% from 5.02% (AP). New."
+  ],
+  [
    "4:00pm",
    "FUT",
    "dn",
-   "SPY closed at 728.69, −0.38%; QQQ −1.29%, RSP −0.14%, IWM −0.74% (Unusual Whales). The S&P 500 is about 7,321, implied from SPY; the official close was not found by 4:18pm. New."
+   "Final closes: S&P 500 7,318.07 (−31.09, −0.42%), Dow 49,781.23 (−18.60), Nasdaq 24,745.98 (−271.30, −1.08%) (AP). The 4:18pm brief used about 7,321, implied from SPY. New."
   ],
   [
    "4:00pm",
    "AI",
    "dn",
-   "Closes: AMD −5.8%, SanDisk −6.0%, KLA −5.7%, Lam −5.5%, Applied −5.3%, Nvidia −4.6%, ASML −4.1%, MU −3.3%, SMH −4.7%. Cadence −13.8%, Coherent −12.7%, Synopsys −10.6% (Unusual Whales). New."
+   "Closes: AMD −5.8%, SanDisk −6.0%, KLA −5.7%, Lam −5.5%, Applied −5.3%, Nvidia −4.6%, ASML −4.1%, MU −3.3%, SMH −4.7%. Cadence −13.8%, Coherent −12.7%, Synopsys −10.6% (Unusual Whales). Known."
   ],
   [
    "11:31am",
@@ -76,7 +94,7 @@
    "Late morning",
    "MACRO",
    "",
-   "Gilead nearly +4% on FDA approval of its CAR T therapy for multiple myeloma; MP Materials more than +10% before a Pentagon ban on Chinese sourced magnets from Jan 1 (IBTimes). New."
+   "Gilead nearly +4% on FDA approval of its CAR T therapy for multiple myeloma; MP Materials more than +10% before a Pentagon ban on Chinese sourced magnets from Jan 1 (IBTimes). Known."
   ],
   [
    "10:00am",
@@ -115,18 +133,18 @@
    "Paychex: adjusted EPS $1.30 vs $1.29; revenue $1.63B vs $1.64B. Shares −0.8% premarket vs ±7.1% priced (AP; Unusual Whales). Known."
   ]
  ],
- "planTitle": "INTO WEDNESDAY: PCE AND GDP",
+ "planTitle": "INTO WEDNESDAY: PCE, GDP AND CHIPS",
  "means": [
-  "The S&P closed near <b>7,321</b>, inside Tuesday's priced range of 7,312 to 7,386 after a midday dip to about <b>7,280</b>.",
-  "Options price about <b>±0.51%</b> for Wednesday, roughly <b>7,284 to 7,359</b>, with PCE, GDP and durable goods at 8:30am.",
-  "The loss was narrow: chips fell 4% to 6% while most stocks rose. That is our reading.",
-  "Trump has not acted on the chip bill; a signature would make the curbs law."
+  "The S&P perp at <b>7,317</b> is near the close; Wednesday's priced range is about <b>7,281 to 7,355</b>.",
+  "PCE, GDP and durable goods at 8:30am decide the day. A hot core reading with the 10 year near 5% is the main risk.",
+  "Asian chip perps are rebounding after Tuesday's losses; whether US chips follow at the open is open.",
+  "KB Home results were not found in tonight's searches."
  ],
  "calTitle": "TONIGHT AND THIS WEEK · ET",
  "calendar": [
   [
    "Tonight",
-   "KB Home earnings; Trump on the chip bill, if any"
+   "Asia trades; Trump on the chip bill, if any"
   ],
   [
    "Wed 8:30am",
@@ -146,16 +164,16 @@
   ],
   [
    "Done today",
-   "Consumer confidence 92.2; Richmond Fed +4; Paychex beat on EPS"
+   "S&P 500 −0.42%; confidence 92.2; Paychex beat on EPS"
   ]
  ],
- "impNote": "Base is the S&P 500 at about 7,321.13, implied from SPY's close of 728.69 vs 731.48 and Monday's 7,349.16; the official index close was not found by 4:18pm and the evening update will check it. Moves are Hyperliquid perps at 4:18pm; the Since column is from the 9:30am open. Core ETF and stock closes are Unusual Whales daily rows; other stock moves are Unusual Whales prices at about 4:15pm. Options levels are from about 4:15pm and the per strike GEX still includes options that expired today. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is the S&P 500's official close of 7,318.07 (AP), which corrects the about 7,321 implied from SPY at 4:18pm. Moves are Hyperliquid perps at 8:15pm; the Since column is from 4:00pm. Options levels are from about 4:15pm, applied to the official close. The VIX close was not found. KB Home results were not found. AP's Brent price is a futures quote; the Hyperliquid Brent perp tracks a different price. The FDIC failed bank list was not read; news searches tonight found no failure since Nov 27.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-22T16:00:00-05:00",
-  "spx": 7321.13,
+  "spx": 7318.07,
   "closes": {
-   "xyz:SP500": 7321.13,
+   "xyz:SP500": 7318.07,
    "xyz:NVDA": 134.91,
    "xyz:AMD": 475.51,
    "xyz:MU": 773.92,
@@ -253,103 +271,98 @@
    "xyz:SMCI": 26.01,
    "xyz:RBLX": 75.699
   },
-  "closesSrc": "S&P 500 about 7,321.13, implied from the SPY close; the official close was not found by 4:18pm. Core ETF and stock closes from Unusual Whales daily rows (SPY, QQQ, NVDA, MU, SNDK, AMD, RSP, SMH, IWM); other stocks are Unusual Whales prices at about 4:15pm. Nasdaq 100 close not found.",
+  "closesSrc": "S&P 500 7,318.07 (−31.09), Dow 49,781.23 (−18.60) and Nasdaq 24,745.98 (−271.30) from AP. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices at about 4:15pm. Russell 2000 and Nasdaq 100 closes not found.",
   "prevChg": 0.66
  },
  "anchor": {
-  "label": "Since 9:30am",
-  "ts": "2026-12-22T09:30:00-05:00",
+  "label": "Since 4:00pm",
+  "ts": "2026-12-22T16:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7318.3,
-   "xyz:XYZ100": 27553.0,
-   "xyz:JP225": 60529.0,
-   "xyz:KR200": 782.21,
-   "xyz:NVDA": 134.93,
-   "xyz:AMD": 479.17,
-   "xyz:MU": 758.1,
-   "xyz:SNDK": 85.291,
-   "xyz:WDC": 351.74,
-   "xyz:STX": 578.38,
-   "xyz:AVGO": 385.16,
-   "xyz:TSM": 343.66,
-   "xyz:ASML": 1345.3,
-   "xyz:LRCX": 178.8,
-   "xyz:AMAT": 296.07,
-   "xyz:SMH": 444.37,
-   "xyz:SKHX": 869.03,
-   "xyz:SMSN": 131.93,
-   "xyz:KIOXIA": 55.35,
-   "xyz:ORCL": 117.83,
-   "xyz:AAPL": 344.96,
-   "xyz:MSFT": 459.54,
-   "xyz:GOOGL": 287.77,
-   "xyz:AMZN": 270.94,
-   "xyz:META": 730.16,
-   "xyz:TSLA": 387.02,
-   "xyz:GOLD": 3598.6,
-   "xyz:SILVER": 41.183,
-   "xyz:BRENTOIL": 91.003,
-   "xyz:CL": 84.134,
-   "xyz:COPPER": 5.4416,
-   "xyz:JPY": 161.6,
-   "xyz:EUR": 1.0706,
-   "BTC": 45253.0,
-   "ETH": 1470.8,
-   "SOL": 57.294,
-   "xyz:HOOD": 74.17,
-   "xyz:INTC": 57.215,
-   "xyz:PLTR": 203.53,
-   "xyz:COIN": 96.461,
-   "xyz:MSTR": 58.146,
-   "xyz:CRCL": 45.725,
-   "xyz:NFLX": 63.424,
-   "xyz:COST": 1047.8,
-   "xyz:LLY": 1334.7,
-   "xyz:RIVN": 13.636,
-   "xyz:BABA": 82.899,
-   "xyz:CRWV": 52.995,
-   "xyz:GME": 20.438,
-   "xyz:HIMS": 13.15,
-   "xyz:DKNG": 17.281,
-   "xyz:LITE": 644.8,
-   "xyz:BX": 115.21,
-   "xyz:MRVL": 164.43,
-   "xyz:RKLB": 59.758,
-   "xyz:ZM": 87.957,
-   "xyz:EBAY": 100.41,
-   "xyz:ARM": 185.1,
-   "xyz:DELL": 343.49,
-   "xyz:IBM": 280.48,
-   "xyz:NOW": 78.063,
-   "xyz:NBIS": 95.853,
-   "xyz:NOK": 8.1221,
-   "xyz:BE": 200.36,
-   "xyz:QCOM": 160.83,
-   "xyz:GEV": 788.76,
-   "xyz:IREN": 13.003,
-   "xyz:NET": 389.08,
-   "xyz:CRWD": 251.61,
-   "xyz:RDDT": 111.64,
-   "xyz:AAOI": 32.043,
-   "xyz:MRNA": 247.64,
-   "xyz:CVX": 207.91,
-   "xyz:UMC": 12.704,
-   "xyz:GLW": 104.47,
-   "xyz:TTWO": 210.18,
-   "xyz:ICE": 178.98,
-   "xyz:PANW": 488.51,
-   "xyz:SMCI": 25.555,
-   "xyz:RBLX": 77.462,
-   "xyz:SNOW": 293.78
+   "xyz:SP500": 7317.2,
+   "xyz:XYZ100": 27520.0,
+   "xyz:JP225": 60664.0,
+   "xyz:KR200": 790.52,
+   "xyz:NVDA": 134.98,
+   "xyz:AMD": 475.62,
+   "xyz:MU": 773.72,
+   "xyz:SNDK": 86.383,
+   "xyz:WDC": 351.25,
+   "xyz:AVGO": 389.13,
+   "xyz:TSM": 346.93,
+   "xyz:ASML": 1350.6,
+   "xyz:AMAT": 300.37,
+   "xyz:SMH": 443.99,
+   "xyz:SKHX": 881.58,
+   "xyz:SMSN": 133.69,
+   "xyz:KIOXIA": 56.214,
+   "xyz:ORCL": 118.05,
+   "xyz:AAPL": 341.53,
+   "xyz:MSFT": 458.61,
+   "xyz:GOOGL": 289.91,
+   "xyz:AMZN": 272.89,
+   "xyz:META": 732.19,
+   "xyz:TSLA": 392.21,
+   "xyz:GOLD": 3601.6,
+   "xyz:SILVER": 41.47,
+   "xyz:BRENTOIL": 91.352,
+   "xyz:CL": 84.437,
+   "xyz:COPPER": 5.4745,
+   "xyz:JPY": 161.62,
+   "xyz:EUR": 1.0705,
+   "BTC": 47038.0,
+   "ETH": 1524.7,
+   "SOL": 59.892,
+   "xyz:HOOD": 75.343,
+   "xyz:INTC": 56.88,
+   "xyz:PLTR": 205.38,
+   "xyz:COIN": 97.114,
+   "xyz:MSTR": 61.469,
+   "xyz:CRCL": 46.631,
+   "xyz:NFLX": 63.229,
+   "xyz:COST": 1049.1,
+   "xyz:LLY": 1322.3,
+   "xyz:RIVN": 13.145,
+   "xyz:BABA": 84.692,
+   "xyz:CRWV": 52.285,
+   "xyz:GME": 20.538,
+   "xyz:HIMS": 13.141,
+   "xyz:DKNG": 17.277,
+   "xyz:LITE": 632.53,
+   "xyz:BX": 114.35,
+   "xyz:MRVL": 161.51,
+   "xyz:RKLB": 56.275,
+   "xyz:ZM": 87.741,
+   "xyz:EBAY": 101.16,
+   "xyz:ARM": 187.29,
+   "xyz:DELL": 348.58,
+   "xyz:IBM": 280.92,
+   "xyz:NOW": 78.725,
+   "xyz:NBIS": 93.092,
+   "xyz:NOK": 8.1545,
+   "xyz:BE": 206.83,
+   "xyz:QCOM": 161.71,
+   "xyz:IREN": 12.337,
+   "xyz:NET": 388.47,
+   "xyz:CRWD": 253.12,
+   "xyz:RDDT": 114.29,
+   "xyz:AAOI": 31.708,
+   "xyz:MRNA": 249.31,
+   "xyz:CVX": 208.32,
+   "xyz:GLW": 106.98,
+   "xyz:TTWO": 212.31,
+   "xyz:ICE": 180.08,
+   "xyz:PANW": 492.99,
+   "xyz:SMCI": 26.01,
+   "xyz:RBLX": 75.699
   }
  },
  "ladder": {
-  "bull": 7359,
-  "floor": 7284,
+  "bull": 7355,
+  "floor": 7281,
   "marks": [
    [
-    7284,
-    "Wed implied low 7,284",
+    7281,
+    "Wed implied low 7,281",
     1
    ],
    [
@@ -363,13 +376,13 @@
     1
    ],
    [
-    7320.49,
-    "OI gamma flip 7,320",
+    7318.07,
+    "Tue close 7,318",
     0
    ],
    [
-    7321.13,
-    "Tue close 7,321",
+    7320.49,
+    "OI gamma flip 7,320",
     1
    ],
    [
@@ -383,14 +396,14 @@
     1
    ],
    [
-    7359,
-    "Wed implied high 7,359",
+    7355,
+    "Wed implied high 7,355",
     0
    ]
   ],
-  "bullText": "Over 7,359, the top of Wednesday's range and past Monday's close, the chip selloff is fully reversed.",
-  "rangeText": "Options price about ±0.51% for Wednesday, about 7,284 to 7,359 from the close (Unusual Whales, about 4:15pm).",
-  "riskText": "Under 7,284, Tuesday's low is broken and PCE has added to the selling. Then 7,250."
+  "bullText": "Over 7,355, the top of Wednesday's range and past Monday's close, the chip selloff is fully reversed.",
+  "rangeText": "Options price about ±0.51% for Wednesday, about 7,281 to 7,355 from the 7,318.07 close (Unusual Whales, about 4:15pm). The perp is 7,317.",
+  "riskText": "Under 7,281, Tuesday's low near 7,280 is in play after PCE. Then 7,250."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
@@ -398,12 +411,12 @@
   "startLabel": "Tue 4pm",
   "marker": [
    "2026-12-22T16:00:00-05:00",
-   "4:00pm: close"
+   "4:00pm: close 7,318.07"
   ]
  },
  "opt": {
   "asof": "Tue about 4:15pm, after the close (Unusual Whales)",
-  "base": 7321.13,
+  "base": 7318.07,
   "em": [
    [
     "Wednesday Dec 23, with PCE",
@@ -599,7 +612,7 @@
    ]
   ],
   "spyBase": 728.69,
-  "emSrc": "Unusual Whales implied moves at about 4:15pm, measured from the close of about 7,321 and SPY 728.69.",
+  "emSrc": "Unusual Whales implied moves at about 4:15pm, applied to the 7,318.07 close and SPY 728.69.",
   "asofTs": "2026-12-22T16:15:00-05:00",
   "skew": {
    "asof": "Tue chains, last trade about 4:15pm (Unusual Whales)",
@@ -634,6 +647,10 @@
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Tech stocks fall and help break Wall Street's 4 day winning streak (AP via Journal News)",
+   "https://www.journal-news.com/nation-world/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/article_ccfcd54a-aee9-51b2-ad82-38d73f1c9ab5.html"
+  ],
   [
    "Chip stocks threaten the winning streak (AP via Spectrum News)",
    "https://mynews13.com/fl/orlando/ap-top-news/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china"
@@ -1474,57 +1491,57 @@
  "top3": [
   [
    "The streak ends at four",
-   "The S&P fell about 0.4% to near 7,321; SPY closed at its high after a midday low. Most stocks rose."
+   "The S&P closed at 7,318.07, −0.42%, and the Nasdaq −1.08% (AP). Most S&P stocks rose; chips did the damage."
   ],
   [
-   "Chips fall on the export bill",
-   "AMD −5.8%, KLA −5.7%, Nvidia −4.6%; Cadence and Synopsys lost 11% to 14%, with no stated cause."
+   "Nvidia's credit rating is cut",
+   "S&P Global cites potential export control violations and investigations, on the day the chip bill went to Trump (AP)."
   ],
   [
-   "Confidence drops to 92.2",
-   "Ten points under forecasts, a day before PCE and GDP. January hike odds stay near 85%."
+   "PCE is next",
+   "8:30am Wednesday, with GDP and durable goods. Options price about ±0.51%, 7,281 to 7,355."
   ]
  ],
  "risks": [
-  [
-   "Tonight",
-   "Trump signs the chip bill, or China announces countermeasures it has warned of (AP)."
-  ],
   [
    "Wed 8:30am",
    "Core PCE over 0.2% m/m with the 10 year near 5%."
   ],
   [
    "Any time",
-   "Confirmed damage to Gulf oil facilities; Brent is near $91."
+   "Trump signs the chip bill, or China announces countermeasures it has warned of (AP)."
+  ],
+  [
+   "Any time",
+   "Confirmed damage to Gulf oil facilities; Brent futures are near $94."
+  ],
+  [
+   "Wed 9:30am",
+   "More chip selling after the Nvidia downgrade."
   ],
   [
    "Thu",
    "A half day with thin trading."
-  ],
-  [
-   "Tonight",
-   "KB Home results and guidance."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "PCE is soft, chips steady and the S&P clears 7,359.",
+   "cond": "PCE is soft, chips steady and the S&P clears 7,355.",
    "confirm": "SMH holds Tuesday's low and breadth stays positive.",
    "risk": "A hot PCE with yields near 5%.",
-   "inval": "A move under 7,284."
+   "inval": "A move under 7,281."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,284 and 7,359 into the half day.",
+   "cond": "The S&P holds between 7,281 and 7,355 into the half day.",
    "confirm": "A pin near the 7,300 to 7,325 strikes.",
    "risk": "Thin markets can exaggerate small news.",
-   "inval": "A close outside 7,284 to 7,359."
+   "inval": "A close outside 7,281 to 7,355."
   },
   {
    "n": "Bearish",
-   "cond": "PCE runs hot, chip selling resumes and the S&P closes under 7,284.",
+   "cond": "PCE runs hot, chip selling resumes and the S&P closes under 7,281.",
    "confirm": "Breadth turns negative and the 10 year rises.",
    "risk": "Most stocks rose Tuesday, which can absorb selling.",
    "inval": "A move over 7,350."
@@ -1569,7 +1586,7 @@
    "EARN",
    "",
    "",
-   "Results not found by 4:18pm"
+   "Results not found in searches"
   ],
   [
    "2026-12-23",
@@ -1678,7 +1695,7 @@
    ],
    [
     "Treasuries",
-    "10 year 4.98% at 11:31am (Motley Fool); IBTimes had it just above 5% in late morning. 2 year near 4.85% (IBTimes).",
+    "10 year 5.01% from 5.02% late Monday (AP); 4.98% at 11:31am (Motley Fool). 2 year near 4.85% (IBTimes).",
     "conf"
    ],
    [
@@ -1788,12 +1805,12 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.51% for Wednesday with PCE, about 7,284 to 7,359; ±0.62% through Dec 24; ±1.38% to year end (Unusual Whales, 4:15pm).",
+    "SPXW ±0.51% for Wednesday with PCE, about 7,281 to 7,355 from the 7,318.07 close; ±0.62% through Dec 24; ±1.38% to year end (Unusual Whales, 4:15pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.50% for Tuesday, 7,312 to 7,386. The S&P fell about 0.38% to near 7,321, inside the range, after a midday dip to about 7,280.",
+    "Options priced ±0.50% for Tuesday, 7,312 to 7,386. The S&P fell 0.42% to 7,318.07, inside the range, after a midday dip to about 7,280.",
     "conf"
    ],
    [
@@ -1813,7 +1830,7 @@
    ],
    [
     "Oil",
-    "Brent perp $91.42 and WTI perp $84.51 at 4:18pm, about +3% vs Monday 4pm (Hyperliquid). AP had Brent $92.04 and WTI $82.88 early Tuesday. Settlements not found.",
+    "Brent futures +3.6% to $93.90 (AP). Brent perp $91.05 and WTI perp $84.15 at 8:15pm (Hyperliquid). Settlements not found.",
     "conf"
    ],
    [
@@ -1850,82 +1867,98 @@
  },
  "qa": [
   [
-   "How did stocks end?",
-   "Lower for the first time in five days. SPY fell 0.38% to 728.69, implying the S&P near 7,321; QQQ fell 1.29%. The official index closes were not out by 4:18pm.",
+   "What was the final close?",
+   "S&P 500 7,318.07, −0.42%; Dow 49,781.23, −0.04%; Nasdaq 24,745.98, −1.08% (AP). Our 4:18pm brief used about 7,321, implied from SPY.",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "Why did stocks fall?",
+   "AP ties it to chip stocks after Congress passed a bill to keep advanced US chips and chipmaking tools out of China. It goes to Trump.",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "What happened to Nvidia's credit rating?",
+   "S&P Global downgraded it, citing potential export control violations and ongoing investigations. Congress is examining whether Nvidia and its CEO endangered national security (AP).",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "Was Tuesday's call right?",
+   "Yes. The call was down vs 7,349.16 and the S&P fell 0.42%. Monday's recap base case of 7,312 to 7,386 held at the close but broke intraday.",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "What did ASML say?",
+   "AP quotes it saying the move \"could further disrupt global semiconductor supply chains\". ASML fell 3.2% in Amsterdam.",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "How is Asia trading?",
+   "Perps point higher: Korea 200 +2.1%, Samsung +2.5%, SK hynix +1.7% since 4:00pm. No news source on the open was found.",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "What led Tuesday?",
+   "Most S&P stocks rose. Gilead gained 3.8% on an FDA approval and ConocoPhillips 2.2% as Brent rose (AP).",
+   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+  ],
+  [
+   "Did KB Home report?",
+   "Results were not found in tonight's searches.",
    "https://unusualwhales.com/"
   ],
   [
-   "Why did chips fall?",
-   "Congress approved a bill to keep the most advanced US chips out of China, which could limit revenue and invite retaliation (AP). It awaits Trump.",
-   "https://mynews13.com/fl/orlando/ap%2Dtop%2Dnews/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina"
-  ],
-  [
-   "Why did Cadence and Synopsys fall so much?",
-   "No source read explains it. They make chip design software, so the move fits the chip selloff, but that is our inference.",
+   "What do options price for Wednesday?",
+   "About ±0.51%, roughly 7,281 to 7,355, and ±0.62% through Dec 24.",
    "https://unusualwhales.com/"
   ],
   [
-   "Was our call right?",
-   "Yes. The briefs called down for Tuesday vs 7,349.16 and SPY fell 0.38%. Monday's recap base case of 7,312 to 7,386 held at the close but broke intraday.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "How broad was the drop?",
-   "Narrow. 307 S&P members rose and 193 fell; RSP was −0.14% vs SPY −0.38%. Tech was the only big losing sector.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "How bad was consumer confidence?",
-   "92.2 from 102.4, vs about 102 expected; expectations 73.8. Respondents cited stock losses, higher rates, inflation and weaker job prospects (IBTimes).",
-   "https://www.ibtimes.com.au/sp%2D500%2Dfalls%2Dchip%2Dstocks%2Dai%2Dexport%2Dbill%2D1881581"
-  ],
-  [
-   "What led?",
-   "Energy, XLE +1.3%, with Expand Energy and EQT up about 5%. Gilead rose about 4% on an FDA approval (IBTimes).",
+   "What is the data?",
+   "PCE, Q3 GDP and durable goods at 8:30am Wednesday, new home sales at 10:00am. Core PCE is expected at +0.2% m/m.",
    "https://www.ibtimes.com.au/sp%2D500%2Dfalls%2Dchip%2Dstocks%2Dai%2Dexport%2Dbill%2D1881581"
   ],
   [
    "Will Trump sign the chip bill?",
-   "No action found by the close. China warned of countermeasures against US limits on AI (AP).",
+   "No action found tonight. China warned of countermeasures against US limits on AI (AP).",
    "https://mynews13.com/fl/orlando/ap%2Dtop%2Dnews/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina"
   ],
   [
-   "What do options price for Wednesday?",
-   "About ±0.51%, roughly 7,284 to 7,359, and ±0.62% through Dec 24.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "What is next?",
-   "KB Home tonight, then PCE, Q3 GDP and durable goods at 8:30am Wednesday. Core PCE is expected at +0.2% m/m.",
-   "https://www.ibtimes.com.au/sp%2D500%2Dfalls%2Dchip%2Dstocks%2Dai%2Dexport%2Dbill%2D1881581"
-  ],
-  [
-   "How did Paychex do?",
-   "It rose 2.0% after an EPS beat and a small revenue miss.",
-   "https://finance.yahoo.com/markets/stocks/articles/paychex%2Dfiscal%2Dq2%2Dearnings%2Dsnapshot%2D134839691.html"
-  ],
-  [
    "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27 in news searches. The FDIC list was not read.",
+   "None found since United Fidelity Bank on Nov 27 in tonight's news searches. The FDIC list was not read.",
    "https://dayssincelastbank.fail/"
   ]
  ],
  "stories": [
   {
    "t": "4:00pm",
-   "h": "The S&P snaps a four day winning streak on chip losses",
-   "what": "SPY fell 0.38% to 728.69, implying the S&P near 7,321; QQQ −1.29%, RSP −0.14%. SPY's low was 724.55 near 12:30pm and it closed at its high (Unusual Whales).",
+   "h": "Final close: the S&P falls 0.42% to 7,318.07",
+   "what": "The S&P fell 31.09 points, the Dow 18.60 to 49,781.23 and the Nasdaq 271.30 to 24,745.98 (AP). Nvidia, −4.6%, was the heaviest weight; most S&P stocks rose.",
    "why": "The loss came from chip and tech weight; most stocks rose. It sets up PCE with the index about 0.4% under Monday's close.",
    "assets": "SPX, SMH, QQQ, XLE",
    "impl": "bear",
    "read": "AP: the chip bill \"could limit their revenue growth, while also pushing China to retaliate.\"",
-   "reacted": "The S&P perp is 7,317, +0.0% since 4:00pm.",
-   "known": "new",
+   "reacted": "The S&P perp is 7,317, +0.0% since 4:00pm (Hyperliquid).",
+   "known": "known",
    "confirm": "A Wednesday close under the implied low.",
    "invalid": "A close over 7,359.",
-   "src": "https://mynews13.com/fl/orlando/ap%2Dtop%2Dnews/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina",
+   "src": "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html",
    "material": true,
-   "changes": "The down call for Tuesday was right."
+   "changes": "Tuesday's down call was right."
+  },
+  {
+   "t": "Tuesday",
+   "h": "S&P Global cuts Nvidia's credit rating",
+   "what": "S&P Global downgraded Nvidia, citing potential export control violations and ongoing investigations. Congress is investigating whether Nvidia and its CEO endangered national security (AP).",
+   "why": "It adds a legal and credit angle to the export bill pressure on the largest S&P weight.",
+   "assets": "NVDA, SMH, SPX",
+   "impl": "bear",
+   "read": "AP reports the downgrade with Nvidia down 4.6% on the day.",
+   "reacted": "The Nvidia perp is +0.3% since 4:00pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Nvidia under Tuesday's low of 133.89.",
+   "invalid": "Nvidia recovering Monday's 141.44.",
+   "src": "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html",
+   "material": true,
+   "changes": "A new risk for chips at Wednesday's open."
   },
   {
    "t": "4:00pm",
@@ -1974,27 +2007,11 @@
    "src": "https://www.nacionale.com/en/articles/will%2Dtrump%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dhouse%2Dpasses%2D331%2D0%2Dnvidia%2Dwhat%2Dhappens%2Dnext",
    "material": true,
    "changes": "The signing decision is now the key chip catalyst."
-  },
-  {
-   "t": "8:41am",
-   "h": "Brent tops $93 as tanker attacks spread to Iraq's Basra",
-   "what": "A Panama flagged tanker was hit by a projectile at Basra port on Tuesday, per Reuters. The Saudi led coalition intercepted a ballistic missile and drones aimed at the kingdom (The National). Iran's navy claims four tanker fires near Hormuz, unconfirmed.",
-   "why": "Basra is Iraq's main export outlet. Attacks there and near Hormuz threaten flows that had held near prewar levels.",
-   "assets": "Brent, WTI, XLE, airlines, Treasuries",
-   "impl": "bear",
-   "read": "The Houthis claim an attack on Aramco in Riyadh; Global Eye 24 marks it unconfirmed and no damage is reported.",
-   "reacted": "Brent was $93.63, +3.33%, at 8:41am (The National). The Brent perp is +1.8% since 7:00am.",
-   "known": "new",
-   "confirm": "Confirmed damage to export facilities or Brent over $95.",
-   "invalid": "No further attacks and Brent back under $90.",
-   "src": "https://www.thenationalnews.com/business/energy/2026/12/22/brent%2Dtops%2D93%2Das%2Dtanker%2Dattacks%2Dspread%2Dto%2Diraqs%2Dbasra/",
-   "material": true,
-   "changes": "It supports the down call for today."
   }
  ],
  "semis": {
-  "asof": "Tuesday closes and prices at about 4:15pm (Unusual Whales); Asia closes Tuesday; spot memory prices Dec 16",
-  "asofTs": "2026-12-22T16:17:00-05:00",
+  "asof": "Tuesday closes (Unusual Whales); perps at 8:15pm; spot memory prices Dec 16",
+  "asofTs": "2026-12-22T20:15:36-05:00",
   "memory": [
    [
     "DRAM",
@@ -2014,6 +2031,16 @@
   ],
   "notes": [
    [
+    "EXPORT",
+    "S&P Global cut Nvidia's credit rating, citing potential export control violations; ASML warned the US move could disrupt supply chains (AP).",
+    "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+   ],
+   [
+    "KOREA",
+    "Perps since 4:00pm: Korea 200 +2.1%, Samsung +2.5%, SK hynix +1.7% (Hyperliquid).",
+    "https://app.hyperliquid.xyz/"
+   ],
+   [
     "DEMAND",
     "Closes: AMD −5.8%, MU −3.3%, SNDK −6.0%, WDC −4.2%, STX −3.8%, NVDA −4.6%, AVGO −2.6%, TSM −2.9%, INTC −3.9%, SMH −4.7% (Unusual Whales).",
     "https://unusualwhales.com/"
@@ -2032,108 +2059,80 @@
     "KOREA",
     "Samsung −3.61% to 178,900 won and SK hynix −5.21% to 1.18M won; foreigners sold a net 1.13T won (PiQ).",
     "https://piqmarkets.com/story/kospi%2Dends%2D2%2D21%2Dlower%2Das%2Dsamsung%2Dsk%2Dhynix%2Dfall"
-   ],
-   [
-    "JAPAN",
-    "Tokyo Electron and Advantest fell more than 3%; the Nikkei −0.7% (AP).",
-    "https://www.click2houston.com/business/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina/"
-   ],
-   [
-    "TAIWAN",
-    "The Taiex fell 2.2% (AP).",
-    "https://www.click2houston.com/business/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina/"
-   ],
-   [
-    "EXPORT",
-    "The bill awaits Trump; the White House has not said whether he will sign (Nacionale).",
-    "https://www.nacionale.com/en/articles/will%2Dtrump%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dhouse%2Dpasses%2D331%2D0%2Dnvidia%2Dwhat%2Dhappens%2Dnext"
    ]
   ]
  },
  "forecast": {
   "dir": "up",
   "date": "2026-12-23",
-  "ref": 7321.13,
+  "ref": 7318.07,
   "regime": "",
-  "basis": "SPY closed at its high after a midday low, most stocks rose and late December seasonality is usually firm. Against that, PCE and GDP land at 8:30am, the 10 year is near 5% and chips are weak. The edge is thin. A Wednesday close under 7,321.13 makes it wrong."
+  "basis": "SPY closed at its high after a midday low, most stocks rose, Asian chip perps are rebounding and late December seasonality is usually firm. Against that, PCE and GDP land at 8:30am and Nvidia's credit rating was cut. The edge is thin. The reference moves to the official close: a Wednesday close under 7,318.07 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-22T16:18:53-05:00",
-  "happened": "SPY fell 0.38% to 728.69, implying the S&P near 7,321. Chips fell 4% to 6% and Cadence about 14%, but 307 S&P members rose and energy led. SPY closed at its high after a low near 12:30pm.",
-  "cause": "AP and the Motley Fool tie the chip losses to the export bill Congress sent to Trump. The Conference Board ties the confidence drop to stock losses and higher rates.",
-  "causeSrc": "https://mynews13.com/fl/orlando/ap%2Dtop%2Dnews/2026/12/22/asian%2Dshares%2Dmostly%2Dfall%2Dafter%2Dus%2Dapproves%2Dchip%2Dexports%2Dcontrols%2Don%2Dchina",
-  "since": "New since 3:18pm: closing prices, a late rally off 7,300 and options for Wednesday. Confirmed: the down call for Tuesday. Still pending: KB Home and Trump on the bill.",
-  "expected": [
-   [
-    "Consumer confidence (Dec)",
-    "about 102",
-    "92.2",
-    "https://stockanalysis.com/news/conference%2Dboard%2Dconsumer%2Dconfidence%2Ddecember%2D2026/"
-   ],
-   [
-    "Paychex EPS",
-    "$1.29",
-    "$1.30",
-    "https://finance.yahoo.com/markets/stocks/articles/paychex%2Dfiscal%2Dq2%2Dearnings%2Dsnapshot%2D134839691.html"
-   ]
-  ],
+  "asofTs": "2026-12-22T20:15:36-05:00",
+  "happened": "The S&P closed at 7,318.07, −0.42%, and the Nasdaq −1.08% (AP). Since then S&P Global cut Nvidia's credit rating, and Asian chip perps are higher: Korea 200 +2.1%. The S&P perp is 7,317.",
+  "cause": "AP ties the drop to chip stocks after Congress passed the China export bill.",
+  "causeSrc": "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html",
+  "since": "New: the final closes, the Nvidia downgrade and Asia's perps. Corrected: the S&P closed at 7,318.07, not the about 7,321 used at 4:18pm; the forecast reference moves to 7,318.07. Confirmed: Tuesday's down call.",
+  "expected": [],
   "affected": [
-   [
-    "AMD, KLA, Lam, Applied",
-    "down",
-    "−5.8%, −5.7%, −5.5%, −5.3%."
-   ],
-   [
-    "Cadence, Synopsys",
-    "down",
-    "−13.8% and −10.6%; no stated cause."
-   ],
    [
     "Nvidia",
     "down",
-    "−4.6% on the export bill."
+    "−4.6% and a credit rating cut (AP)."
    ],
    [
-    "Energy",
+    "AMD",
+    "down",
+    "−5.8% (AP)."
+   ],
+   [
+    "Broadcom",
+    "down",
+    "−2.7% (AP)."
+   ],
+   [
+    "Samsung, SK hynix perps",
     "up",
-    "XLE +1.3%."
+    "+2.5% and +1.7% since 4:00pm."
    ],
    [
     "Gilead",
     "up",
-    "About +4% on an FDA approval."
+    "+3.8% on an FDA approval (AP)."
    ],
    [
-    "Paychex",
+    "ConocoPhillips",
     "up",
-    "+2.0% after an EPS beat."
+    "+2.2% as Brent rose (AP)."
    ]
   ],
-  "priced": "±0.51% for Wednesday, about 7,284 to 7,359, ±0.62% through Dec 24 (SPXW, Unusual Whales, 4:15pm). January hike odds about 85% (CME FedWatch via FXEmpire).",
+  "priced": "±0.51% for Wednesday, about 7,281 to 7,355, ±0.62% through Dec 24 (SPXW, Unusual Whales, 4:15pm). January hike odds about 85% (CME FedWatch via FXEmpire).",
   "catalysts": [
-   [
-    "Tonight",
-    "KB Home and the chip bill",
-    "A signature makes the curbs law."
-   ],
    [
     "Wed 8:30am",
     "PCE, GDP and durable goods",
     "Core PCE is expected at +0.2% m/m."
    ],
    [
-    "Thu 1:00pm",
-    "Half day close",
-    "Thin trading into Christmas."
+    "Wed 9:30am",
+    "Cash open",
+    "Chips after the Nvidia downgrade."
+   ],
+   [
+    "Any time",
+    "Trump on the chip bill",
+    "A signature makes the curbs law."
    ]
   ],
-  "invalid": "A Wednesday close under 7,321.13 makes the up call wrong. A move under 7,284 would extend Tuesday's chip led decline."
+  "invalid": "A Wednesday close under 7,318.07 makes the up call wrong. A move under 7,281 would extend Tuesday's decline."
  },
  "internals": [
   [
-   "S&P 500, implied from SPY",
-   "About 7,321.13 (−0.38%); official index closes not found by 4:18pm",
-   "Our calculation from Unusual Whales SPY closes",
+   "Index closes",
+   "S&P 500 7,318.07 (−0.42%), Dow 49,781.23 (−0.04%), Nasdaq 24,745.98 (−1.08%); Russell 2000 not found",
+   "AP",
    "2026-12-22T16:00:00-05:00"
   ],
   [

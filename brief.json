@@ -1,82 +1,106 @@
 {
- "updated": "2026-12-23T09:15:32-05:00",
- "updatedLabel": "Wed 9:15am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · WED DEC 23 · PCE 3.8% Y/Y, CORE 3.4% · CORE +0.2% M/M, AS EXPECTED · SPENDING +0.4% · S&P PERP 7,315 (−0.04%) · −0.17% SINCE 8:29AM",
- "headline": "November PCE prices rose 0.1% for the month and 3.8% from a year ago; core rose 0.2% and 3.4% (BEA). The core annual rate is above the 3.3% in most forecasts. The S&P perp slipped 0.17% after the release to 7,315.",
- "lede": "Spending rose 0.4% and income 0.3%; real spending gained 0.3% after −0.1% in October. Trump said \"We'll see\" on the chip bill. Q3 GDP and durable goods figures were not found by this update.",
+ "updated": "2026-12-23T13:16:16-05:00",
+ "updatedLabel": "Wed 1:16pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · WED DEC 23 · STOCKS SHRUG OFF CORE PCE 3.4% · NVIDIA +3.0% · 365 UP, 132 DOWN · ALL 11 SECTORS UP · S&P PERP 7,352 (+0.47%) · GDP 4.3%",
+ "headline": "Stocks rise despite hotter inflation: the S&P perp is 7,352, +0.47% vs Tuesday, with 365 S&P members up and every sector higher. Nvidia rebounds +3.0% and Broadcom +1.8%.",
+ "lede": "Core PCE ran 3.4% y/y and headline 3.8%, above the 3.7% consensus; the Motley Fool says strong spending kept buyers in. Q3 GDP was confirmed at 4.3% (Reuters via Shattered). Brent futures fell 3.5% after Trump said there were no immediate plans for action against Iran.",
  "pills": [
   [
-   "r",
-   "Core PCE 3.4% y/y"
-  ],
-  [
-   "a",
-   "Core +0.2% m/m, as expected"
-  ],
-  [
-   "r",
-   "PCE 3.8% y/y vs 3.7%"
+   "g",
+   "S&P perp 7,352 · +0.47%"
   ],
   [
    "g",
-   "Real spending +0.3%"
-  ],
-  [
-   "a",
-   "S&P perp 7,315 · −0.04%"
+   "NVDA +3.0% · AVGO +1.8%"
   ],
   [
    "g",
-   "Brent perp −2.9%"
+   "365 up, 132 down"
+  ],
+  [
+   "g",
+   "11 of 11 sectors up"
+  ],
+  [
+   "r",
+   "10 year 5.04%"
+  ],
+  [
+   "g",
+   "Brent futures −3.5%"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "CORE PCE AT 3.4%",
-   "Core prices rose 0.2% in November, matching forecasts, but 3.4% from a year ago, above the 3.2% to 3.3% in most previews (BEA; investingLive). Reuters' poll had 3.4%. Headline was 3.8% vs about 3.7% expected."
+   "g",
+   "INFLATION SHRUGGED OFF",
+   "PCE rose 3.8% y/y vs 3.7% expected and core 3.4% (BEA; Oninvest). The Motley Fool says stocks rose \"despite hotter than expected inflation as consumer spending remains strong.\" January hike odds stay near 85% (CME FedWatch via Oninvest)."
   ],
   [
    "g",
-   "CONSUMERS KEEP SPENDING",
-   "Spending rose 0.4% and real spending 0.3%, after −0.1% in October; income rose 0.3% and the saving rate was 4.2% (BEA)."
+   "BROAD BUYING",
+   "365 S&P members are up and 132 down, our count; all 11 sector ETFs rise, led by XLI +0.8% and XLRE +0.7%. RSP is +0.3% and QQQ +0.7% (Unusual Whales)."
   ],
   [
-   "a",
-   "FUTURES DIP ON THE DATA",
-   "The S&P perp is −0.17% since 8:29am and +0.0% since Tuesday's close; Nasdaq 100 −0.2%. Chips are weaker again: TSMC −2.3%, AMD −1.4%, Applied −1.6% (Hyperliquid)."
+   "g",
+   "NVIDIA BOUNCES",
+   "Nvidia +3.0%, Broadcom +1.8%, Seagate +1.3%; tool makers lag, Applied −1.3% and Lam −1.3%. No source states a cause for Nvidia's gain. Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed."
   ],
   [
-   "a",
-   "THE CHIP BILL WAITS",
-   "Trump said \"We'll see\" and told the WSJ the bill could harm the US chip industry (Reuters). China warned of countermeasures."
+   "g",
+   "OIL DROPS",
+   "Brent futures fell 3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). The 10 year rose to 5.04% at 11:31am (Motley Fool)."
   ]
  ],
  "picks": [
   [
-   "9:15am",
+   "1:16pm",
    "FUT",
+   "up",
+   "S&P perp 7,352, +0.47% vs Tuesday and +0.5% since the open. SPY +0.4%, QQQ +0.7%, RSP +0.3%, IWM +0.0%; 365 up, 132 down (Unusual Whales). New."
+  ],
+  [
+   "1:16pm",
+   "AI",
+   "up",
+   "Chips at 1:13pm: Nvidia +3.0%, Broadcom +1.8%, Seagate +1.3%, WDC +1.6%, AMD +0.4%; Applied −1.3%, Lam −1.3%, MU −0.9%, SMH +0.4% (Unusual Whales). New."
+  ],
+  [
+   "11:31am",
+   "FED",
    "dn",
-   "Perps: S&P 7,315, −0.04% vs Tuesday and −0.17% since 8:29am; Nasdaq 100 −0.2%, Nvidia −0.4%, AMD −1.4%, TSMC −2.3%, Applied −1.6% since 4:00pm (Hyperliquid). New."
+   "10 year up almost 2bp to 5.04% (Motley Fool). January hike odds 85% (CME FedWatch via Oninvest). New."
+  ],
+  [
+   "Morning",
+   "OIL",
+   "up",
+   "Brent futures −3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "",
+   "Q3 GDP third estimate 4.3%, matching expectations (Reuters via Shattered). Durable goods not found. New."
+  ],
+  [
+   "Morning",
+   "MACRO",
+   "",
+   "Rare earth stocks rise on a Reuters report that China is considering new export limits: MP Materials +5.8%, USA Rare Earth +7% (Shattered). New."
   ],
   [
    "8:30am",
    "MACRO",
    "dn",
-   "November PCE prices +0.1% m/m and 3.8% y/y; core +0.2% m/m and 3.4% y/y (BEA). Forecasts: core +0.2% m/m, 3.2% to 3.3% y/y (investingLive) or 3.4% (Reuters poll). New."
+   "November PCE prices +0.1% m/m and 3.8% y/y; core +0.2% m/m and 3.4% y/y (BEA). Forecasts: core +0.2% m/m, 3.2% to 3.3% y/y (investingLive) or 3.4% (Reuters poll). Known."
   ],
   [
    "8:30am",
    "MACRO",
    "up",
-   "Spending +0.4%, real spending +0.3% after −0.1% in October; income +0.3%; saving rate 4.2% (BEA). New."
-  ],
-  [
-   "Early Asia",
-   "ASIA",
-   "",
-   "Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%; Kospi +1%, Hang Seng +1.6%; Advantest −6% (Finimize). Nasdaq futures +0.18% early (Reuters). Known."
+   "Spending +0.4%, real spending +0.3% after −0.1% in October; income +0.3%; saving rate 4.2% (BEA). Known."
   ],
   [
    "Tue",
@@ -113,42 +137,24 @@
    "FUT",
    "dn",
    "S&P 500 7,294 (−0.76%), Nasdaq 24,633 (−1.54%), Dow 49,680 (−0.24%); the 10 year at 4.98% (Motley Fool). Known."
-  ],
-  [
-   "Tue Late morning",
-   "MACRO",
-   "",
-   "Gilead nearly +4% on FDA approval of its CAR T therapy for multiple myeloma; MP Materials more than +10% before a Pentagon ban on Chinese sourced magnets from Jan 1 (IBTimes). Known."
-  ],
-  [
-   "Tue 10:00am",
-   "MACRO",
-   "dn",
-   "Consumer confidence 92.2 vs about 102 expected and 102.4 revised; expectations 73.8, present situation 119.9 (StockAnalysis; Global Eye 24). Known."
-  ],
-  [
-   "Tue 10:00am",
-   "MACRO",
-   "",
-   "Richmond Fed manufacturing +4, as expected, from +3; services revenues −8 (Investrade). Known."
   ]
  ],
- "planTitle": "WHAT TO WATCH AT THE OPEN",
+ "planTitle": "INTO THE AFTERNOON",
  "means": [
-  "Core inflation at <b>3.4%</b> y/y keeps the case for a January hike; odds were about <b>85%</b> before the data.",
-  "The S&P perp at <b>7,315</b> is just under Tuesday's close; options priced <b>7,281 to 7,355</b> for today.",
-  "Chips are weaker again after Taiwan's 3.6% drop; Nvidia under <b>133.89</b>, Tuesday's low, would extend the slide.",
-  "New home sales at 10:00am; the half day is tomorrow."
+  "The S&P perp at <b>7,352</b> is back near Monday's close of 7,349, inside today's priced range of <b>7,281 to 7,355</b>.",
+  "Options are heaviest at <b>7,350</b>, the gamma magnet, with the volume put wall at <b>7,345</b> (Unusual Whales).",
+  "Breadth is the strongest in a week; the market looked through a hot core PCE. That is our reading.",
+  "Tomorrow is a half day with a 1:00pm close; implied volatility has fallen sharply."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
    "Done 8:30am",
-   "PCE 3.8% y/y, core 3.4%; spending +0.4%. Q3 GDP and durable goods not found yet"
+   "PCE 3.8% y/y, core 3.4%; Q3 GDP 4.3%, as expected"
   ],
   [
-   "10:00am",
-   "New home sales, 649K expected"
+   "Done 10:00am",
+   "New home sales; result not found"
   ],
   [
    "Day",
@@ -163,7 +169,7 @@
    "Closed for Christmas"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,318.07 (AP). Moves are Hyperliquid perps at 9:15am; the Since column is from 7:00am. PCE figures are from the BEA release. Core PCE y/y forecasts differ: 3.2% (FactSet) and 3.3% (a Reuters poll, both via investingLive) vs 3.4% (a Reuters poll via Business Recorder). Q3 GDP and durable goods results were not found. Options levels are Tuesday's 4:15pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Tuesday's S&P 500 close of 7,318.07 (AP). Moves are Hyperliquid perps at 1:16pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:13pm. Up and down counts are ours from the Unusual Whales screener; 4 members had no price. Index levels disagree within the Motley Fool page: its text has the S&P at 7,330 (+0.16%) at 11:31am and its quote widget 7,348.56 (+0.42%). Core PCE expectations differ: 3.3% (Oninvest) vs in line (Reuters via Shattered). Durable goods and new home sales results were not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-22T16:00:00-05:00",
@@ -271,89 +277,90 @@
   "prevChg": 0.66
  },
  "anchor": {
-  "label": "Since 7:00am",
-  "ts": "2026-12-23T07:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-23T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7322.9,
-   "xyz:XYZ100": 27494.0,
-   "xyz:JP225": 60323.0,
-   "xyz:KR200": 801.82,
-   "xyz:NVDA": 135.2,
-   "xyz:AMD": 469.55,
-   "xyz:MU": 770.84,
-   "xyz:SNDK": 85.967,
-   "xyz:WDC": 347.3,
-   "xyz:STX": 584.51,
-   "xyz:AVGO": 385.88,
-   "xyz:TSM": 340.36,
-   "xyz:ASML": 1342.5,
-   "xyz:LRCX": 178.16,
-   "xyz:AMAT": 296.04,
-   "xyz:SMH": 439.64,
-   "xyz:SKHX": 884.05,
-   "xyz:SMSN": 135.12,
-   "xyz:KIOXIA": 57.12,
-   "xyz:ORCL": 118.24,
-   "xyz:AAPL": 341.72,
-   "xyz:MSFT": 459.12,
-   "xyz:GOOGL": 291.16,
-   "xyz:AMZN": 273.74,
-   "xyz:META": 733.77,
-   "xyz:TSLA": 390.44,
-   "xyz:GOLD": 3604.8,
-   "xyz:SILVER": 41.427,
-   "xyz:BRENTOIL": 88.7,
-   "xyz:CL": 81.757,
-   "xyz:COPPER": 5.4486,
-   "xyz:JPY": 161.71,
-   "xyz:EUR": 1.0684,
-   "BTC": 47226.0,
-   "ETH": 1519.0,
-   "SOL": 59.043,
-   "xyz:HOOD": 76.449,
-   "xyz:INTC": 56.247,
-   "xyz:PLTR": 204.7,
-   "xyz:COIN": 98.02,
-   "xyz:MSTR": 61.858,
-   "xyz:CRCL": 46.713,
-   "xyz:NFLX": 63.446,
-   "xyz:COST": 1050.3,
-   "xyz:LLY": 1328.5,
-   "xyz:RIVN": 13.176,
-   "xyz:BABA": 85.46,
-   "xyz:CRWV": 52.425,
-   "xyz:GME": 20.642,
-   "xyz:HIMS": 13.249,
-   "xyz:DKNG": 17.301,
-   "xyz:LITE": 625.98,
-   "xyz:BX": 114.61,
-   "xyz:MRVL": 159.01,
-   "xyz:RKLB": 56.484,
-   "xyz:ZM": 87.552,
-   "xyz:EBAY": 100.95,
-   "xyz:ARM": 185.98,
-   "xyz:DELL": 346.09,
-   "xyz:IBM": 282.2,
-   "xyz:NOW": 79.304,
-   "xyz:NBIS": 93.543,
-   "xyz:NOK": 8.1232,
-   "xyz:BE": 204.49,
-   "xyz:QCOM": 160.06,
-   "xyz:GEV": 797.89,
-   "xyz:IREN": 12.437,
-   "xyz:NET": 387.29,
-   "xyz:CRWD": 256.07,
-   "xyz:RDDT": 113.93,
-   "xyz:AAOI": 31.464,
-   "xyz:MRNA": 249.87,
-   "xyz:CVX": 206.25,
-   "xyz:UMC": 12.594,
-   "xyz:GLW": 106.2,
-   "xyz:TTWO": 213.07,
-   "xyz:PANW": 498.08,
-   "xyz:SMCI": 26.026,
-   "xyz:RBLX": 74.959,
-   "xyz:SNOW": 295.67
+   "xyz:SP500": 7313.0,
+   "xyz:XYZ100": 27471.0,
+   "xyz:JP225": 60217.0,
+   "xyz:KR200": 794.38,
+   "xyz:NVDA": 134.0,
+   "xyz:AMD": 470.06,
+   "xyz:MU": 761.09,
+   "xyz:SNDK": 84.908,
+   "xyz:WDC": 353.2,
+   "xyz:STX": 587.47,
+   "xyz:AVGO": 385.04,
+   "xyz:TSM": 339.69,
+   "xyz:ASML": 1339.6,
+   "xyz:LRCX": 177.33,
+   "xyz:AMAT": 295.52,
+   "xyz:SMH": 439.67,
+   "xyz:SKHX": 872.73,
+   "xyz:SMSN": 133.65,
+   "xyz:KIOXIA": 56.927,
+   "xyz:ORCL": 117.01,
+   "xyz:AAPL": 342.5,
+   "xyz:MSFT": 458.27,
+   "xyz:GOOGL": 289.79,
+   "xyz:AMZN": 273.04,
+   "xyz:META": 735.34,
+   "xyz:TSLA": 391.49,
+   "xyz:GOLD": 3580.7,
+   "xyz:SILVER": 40.77,
+   "xyz:BRENTOIL": 88.4,
+   "xyz:CL": 81.382,
+   "xyz:COPPER": 5.4254,
+   "xyz:JPY": 161.78,
+   "xyz:EUR": 1.0674,
+   "BTC": 46729.0,
+   "ETH": 1501.8,
+   "SOL": 58.657,
+   "xyz:HOOD": 75.879,
+   "xyz:INTC": 56.042,
+   "xyz:PLTR": 205.23,
+   "xyz:COIN": 96.999,
+   "xyz:MSTR": 60.947,
+   "xyz:CRCL": 46.254,
+   "xyz:NFLX": 63.541,
+   "xyz:COST": 1050.6,
+   "xyz:LLY": 1328.6,
+   "xyz:RIVN": 13.172,
+   "xyz:BABA": 84.883,
+   "xyz:CRWV": 51.862,
+   "xyz:GME": 20.502,
+   "xyz:HIMS": 13.112,
+   "xyz:DKNG": 17.154,
+   "xyz:LITE": 619.09,
+   "xyz:BX": 113.39,
+   "xyz:MRVL": 158.12,
+   "xyz:RKLB": 56.124,
+   "xyz:ZM": 87.486,
+   "xyz:EBAY": 100.43,
+   "xyz:ARM": 184.56,
+   "xyz:DELL": 342.41,
+   "xyz:IBM": 281.46,
+   "xyz:NOW": 78.8,
+   "xyz:NBIS": 91.988,
+   "xyz:NOK": 8.1367,
+   "xyz:BE": 205.93,
+   "xyz:QCOM": 160.86,
+   "xyz:GEV": 795.79,
+   "xyz:IREN": 12.18,
+   "xyz:NET": 385.45,
+   "xyz:CRWD": 253.61,
+   "xyz:RDDT": 113.95,
+   "xyz:AAOI": 31.023,
+   "xyz:MRNA": 248.4,
+   "xyz:CVX": 206.95,
+   "xyz:UMC": 12.532,
+   "xyz:GLW": 105.39,
+   "xyz:TTWO": 212.66,
+   "xyz:ICE": 180.08,
+   "xyz:PANW": 494.06,
+   "xyz:SMCI": 25.928,
+   "xyz:RBLX": 75.624,
+   "xyz:SNOW": 293.7
   }
  },
  "ladder": {
@@ -366,28 +373,18 @@
     1
    ],
    [
-    7300,
-    "Gamma magnet 7,300",
+    7304.48,
+    "OI gamma flip 7,304",
     0
-   ],
-   [
-    7305,
-    "OI put wall 7,305",
-    1
    ],
    [
     7318.07,
     "Tue close 7,318",
-    0
-   ],
-   [
-    7320.49,
-    "OI gamma flip 7,320",
     1
    ],
    [
-    7345.05,
-    "Vol gamma flip 7,345",
+    7340,
+    "OI put wall 7,340",
     0
    ],
    [
@@ -396,14 +393,24 @@
     1
    ],
    [
+    7350,
+    "Gamma magnet 7,350",
+    0
+   ],
+   [
+    7360,
+    "Vol call wall 7,360",
+    1
+   ],
+   [
     7355,
     "Wed implied high 7,355",
     0
    ]
   ],
-  "bullText": "Over 7,355, the top of Wednesday's range and past Monday's close, the chip selloff is fully reversed.",
-  "rangeText": "Options price about ±0.51% for today, about 7,281 to 7,355 from the 7,318.07 close (Unusual Whales, Tuesday). The perp is 7,315.",
-  "riskText": "Under 7,281, Tuesday's low near 7,280 is in play after PCE. Then 7,250."
+  "bullText": "Over 7,355, the top of today's range and the 7,360 volume call wall, the rebound is extending.",
+  "rangeText": "Options priced ±0.51% for today, about 7,281 to 7,355; about ±0.13% remains in today's options (Unusual Whales). The perp is 7,352.",
+  "riskText": "Under 7,340, the OI put wall, the gain starts to fade. Then 7,304, the OI gamma flip."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
@@ -415,33 +422,33 @@
   ]
  },
  "opt": {
-  "asof": "Tue about 4:15pm, after the close (Unusual Whales)",
+  "asof": "Wed about 1:13pm intraday (Unusual Whales)",
   "base": 7318.07,
   "em": [
    [
-    "Wednesday Dec 23, with PCE",
-    0.511,
+    "Rest of today",
+    0.128,
     "Dec 23 expiry",
     "SPXW",
     "2026-12-23"
    ],
    [
-    "Through Christmas Eve",
-    0.615,
+    "Christmas Eve half day",
+    0.382,
     "Dec 24 expiry",
     "SPXW",
     "2026-12-24"
    ],
    [
     "Year end",
-    1.383,
+    1.118,
     "Dec 31 expiry",
     "SPXW",
     "2026-12-31"
    ],
    [
     "January monthly",
-    2.417,
+    2.176,
     "Jan 15 expiry",
     "SPX",
     "2027-01-15"
@@ -508,145 +515,204 @@
   "levels": [
    [
     "OI call wall",
-    7400,
+    7500,
     "g"
-   ],
-   [
-    "Vol gamma flip",
-    7345.05,
-    "b"
    ],
    [
     "Vol call wall",
-    7325,
+    7360,
     "g"
    ],
    [
-    "OI gamma flip",
-    7320.49,
-    "b"
+    "Gamma magnet",
+    7350,
+    "a"
    ],
    [
-    "Vol put wall and magnet",
-    7315,
+    "Vol put wall",
+    7345,
     "r"
    ],
    [
     "OI put wall",
-    7305,
+    7340,
     "r"
    ],
    [
-    "OI gamma magnet",
-    7300,
-    "a"
+    "OI gamma flip",
+    7304.48,
+    "b"
+   ],
+   [
+    "Vol gamma flip",
+    7252.61,
+    "b"
    ]
   ],
   "gex": [
    [
     7100,
-    3929,
-    -8382
+    3593,
+    -6981
    ],
    [
     7200,
-    8092,
-    -13332
+    6827,
+    -12641
    ],
    [
     7250,
-    10346,
-    -15976
+    9078,
+    -15451
    ],
    [
     7300,
-    14991,
-    -23161
-   ],
-   [
-    7325,
-    5089,
-    -7886
+    13469,
+    -19125
    ],
    [
     7350,
-    10993,
-    -12205
+    21141,
+    -12455
+   ],
+   [
+    7375,
+    10067,
+    -3594
    ],
    [
     7400,
-    19677,
-    -12482
+    24957,
+    -16872
    ],
    [
     7450,
-    7867,
-    -4606
+    9595,
+    -5013
    ],
    [
     7500,
-    15570,
-    -8474
+    17461,
+    -9168
    ],
    [
     7600,
-    10069,
-    -5369
+    12288,
+    -5743
    ]
   ],
   "emSpy": [
    [
-    "Wednesday Dec 23",
-    0.517,
+    "Rest of today",
+    0.146,
     "Dec 23 expiry"
    ],
    [
     "Thursday Dec 24",
-    0.621,
+    0.39,
     "Dec 24 expiry"
    ],
    [
     "Friday Jan 15",
-    2.436,
+    2.187,
     "Jan 15 expiry"
    ]
   ],
-  "spyBase": 728.69,
-  "emSrc": "Unusual Whales implied moves at about 4:15pm, applied to the 7,318.07 close and SPY 728.69.",
-  "asofTs": "2026-12-22T16:15:00-05:00",
+  "spyBase": 731.8,
+  "emSrc": "Unusual Whales implied moves at about 1:13pm, measured from current prices.",
+  "asofTs": "2026-12-23T13:13:00-05:00",
   "skew": {
-   "asof": "Tue chains, last trade about 4:15pm (Unusual Whales)",
-   "asofTs": "2026-12-22T16:15:00-05:00",
+   "asof": "Wed chains, last trade about 1:13pm (Unusual Whales)",
+   "asofTs": "2026-12-23T13:13:00-05:00",
    "rows": [
     [
      "Dec 24 weekly",
-     14.1,
-     12.6,
-     11.8
+     11.6,
+     10.6,
+     10.5
     ],
     [
      "Jan 15 monthly",
-     16.6,
-     13.5,
-     11.7
+     15.0,
+     12.2,
+     10.7
     ]
    ]
   },
   "ivchg": [
    [
     "Dec 24 weekly ATM",
-    12.6,
-    12.4
+    10.6,
+    12.6
    ],
    [
     "Jan 15 monthly ATM",
-    13.5,
-    13.1
+    12.2,
+    13.5
    ]
-  ]
+  ],
+  "zero": {
+   "asof": "Wed about 1:13pm (Unusual Whales)",
+   "expiry": "Dec 23, SPXW",
+   "note": "Largest strikes within 2% of spot. Calls dominate, heaviest at 7,350, near the index.",
+   "rows": [
+    [
+     7335,
+     1330,
+     -485
+    ],
+    [
+     7340,
+     3245,
+     -365
+    ],
+    [
+     7345,
+     2784,
+     -544
+    ],
+    [
+     7350,
+     7585,
+     -1139
+    ],
+    [
+     7355,
+     3258,
+     -264
+    ],
+    [
+     7360,
+     3101,
+     -232
+    ],
+    [
+     7365,
+     2611,
+     -130
+    ],
+    [
+     7375,
+     2007,
+     -132
+    ]
+   ]
+  }
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Stock market midday, Dec 23 (Motley Fool)",
+   "https://fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high"
+  ],
+  [
+   "The market shrugged off hot inflation; Fed odds (Oninvest)",
+   "https://en.oninvest.com/article/the-market-shrugged-off-the-higher-than-expected-inflation-figures-what-can-we-expect-from-the-fed"
+  ],
+  [
+   "PCE hits 3.8%; GDP, oil, rare earths, Trump on chips (Shattered, citing Reuters)",
+   "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+  ],
   [
    "Personal Income and Outlays, November 2026 (BEA)",
    "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf"
@@ -1510,60 +1576,60 @@
  ],
  "top3": [
   [
-   "Core PCE runs at 3.4%",
-   "+0.2% for the month, as expected, but the annual rate is above most forecasts. Headline 3.8%."
+   "Stocks look past hot inflation",
+   "Core PCE 3.4% and headline 3.8%, yet 365 S&P members rise and every sector is up."
   ],
   [
-   "Spending holds up",
-   "Spending +0.4% and real spending +0.3%; the saving rate is 4.2%."
+   "Nvidia rebounds",
+   "+3.0%, with Broadcom +1.8%; Reuters says Trump wants only Blackwell and newer chips curbed. No source ties the gain to it."
   ],
   [
-   "Futures dip, chips weaker",
-   "The S&P perp is −0.17% since 8:29am; TSMC −2.3% and AMD −1.4% since Tuesday."
+   "Oil falls on Iran comments",
+   "Brent futures −3.5% after Trump said there were no immediate plans for military action."
   ]
  ],
  "risks": [
   [
-   "Today",
-   "Yields rise on 3.4% core inflation and pressure the index."
-  ],
-  [
-   "9:30am",
-   "Chip selling resumes after Taiwan's 3.6% drop and the Nvidia downgrade."
+   "This afternoon",
+   "A fade under 7,340, the OI put wall."
   ],
   [
    "Any time",
-   "Trump signs the chip bill, or China announces countermeasures."
+   "Trump signs the chip bill, or China acts on rare earths or chips."
   ],
   [
-   "10:00am",
-   "New home sales; housing has been weak."
+   "Any time",
+   "Yields over 5% after the hot core reading."
   ],
   [
-   "Thu",
+   "Thu 1:00pm",
    "A half day with thin trading."
+  ],
+  [
+   "Any time",
+   "Renewed Gulf attacks reverse oil's drop."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "PCE is soft, chips steady and the S&P clears 7,355.",
-   "confirm": "SMH holds Tuesday's low and breadth stays positive.",
-   "risk": "A hot PCE with yields near 5%.",
-   "inval": "A move under 7,281."
+   "cond": "Breadth holds and the S&P closes over 7,355.",
+   "confirm": "Chips and tool makers join the rally.",
+   "risk": "Yields near 5% cap valuations.",
+   "inval": "A move under 7,340."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,281 and 7,355 into the half day.",
-   "confirm": "A pin near the 7,300 to 7,325 strikes.",
-   "risk": "Thin markets can exaggerate small news.",
-   "inval": "A close outside 7,281 to 7,355."
+   "cond": "The S&P closes between 7,318 and 7,355, pinned near 7,350.",
+   "confirm": "Options pinning into expiry.",
+   "risk": "Thin holiday trading.",
+   "inval": "A close outside 7,318 to 7,355."
   },
   {
    "n": "Bearish",
-   "cond": "PCE runs hot, chip selling resumes and the S&P closes under 7,281.",
-   "confirm": "Breadth turns negative and the 10 year rises.",
-   "risk": "Most stocks rose Tuesday, which can absorb selling.",
+   "cond": "Yields climb and the S&P closes under Tuesday's 7,318.07.",
+   "confirm": "Breadth turns negative.",
+   "risk": "Broad buying can absorb selling.",
    "inval": "A move over 7,350."
   }
  ],
@@ -1586,7 +1652,7 @@
    "DATA",
    "GDP 4.3%; durable goods −0.5% (Trading Economics)",
    "GDP 4.3%; durable goods +0.2%",
-   ""
+   "GDP 4.3%, as expected (Reuters via Shattered); durable goods not found"
   ],
   [
    "2026-12-23",
@@ -1596,7 +1662,7 @@
    "DATA",
    "649K (Global View)",
    "701K",
-   ""
+   "Result not found"
   ],
   [
    "2026-12-23",
@@ -1650,8 +1716,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Tue about 4:15pm (Unusual Whales); Fed odds: CME FedWatch via FXEmpire, Monday",
-  "asofTs": "2026-12-22T16:15:00-05:00",
+  "asof": "Options: Wed about 1:13pm (Unusual Whales); Fed odds: CME FedWatch via Oninvest, Wednesday",
+  "asofTs": "2026-12-23T13:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1660,7 +1726,7 @@
    ],
    [
     "Jan 27 FOMC",
-    "About 85% odds of a 25bp hike (CME FedWatch via FXEmpire, Monday; IBTimes, Tuesday).",
+    "About 85% odds of a 25bp hike (CME FedWatch via Oninvest, Wednesday).",
     "exp"
    ],
    [
@@ -1675,7 +1741,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.01% from 5.02% late Monday (AP); 4.98% at 11:31am (Motley Fool). 2 year near 4.85% (IBTimes).",
+    "10 year 5.04% at 11:31am, up almost 2bp (Motley Fool), from 5.01% Tuesday (AP).",
     "conf"
    ],
    [
@@ -1793,7 +1859,7 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.51% for Wednesday with PCE, about 7,281 to 7,355 from the 7,318.07 close; ±0.62% through Dec 24; ±1.38% to year end (Unusual Whales, 4:15pm).",
+    "SPXW ±0.13% for the rest of today, ±0.38% for the Dec 24 half day, ±1.12% to year end (Unusual Whales, 1:13pm).",
     "exp"
    ],
    [
@@ -1803,12 +1869,12 @@
    ],
    [
     "Gamma",
-    "OI: put wall 7,305, flip 7,320, call wall 7,400, magnet 7,300. Vol: put wall and magnet 7,315, call wall 7,325, flip 7,345 (Unusual Whales, 4:15pm). Per strike GEX still includes today's expiry.",
+    "OI: put wall 7,340, magnet 7,350, flip 7,304, call wall 7,500. Vol: put wall 7,345, call wall 7,360, flip 7,253 (Unusual Whales, 1:13pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 24 weekly 25 delta puts 14.1% vs calls 11.8%, ATM 12.6%, from 12.4% on Monday. Jan 15 ATM 13.5% from 13.1% (Unusual Whales chains, 4:15pm).",
+    "Dec 24 weekly 25 delta puts 11.6% vs calls 10.5%, ATM 10.6%, from 12.6% Tuesday. Jan 15 ATM 12.2% from 13.5% (Unusual Whales chains).",
     "conf"
    ],
    [
@@ -1818,7 +1884,7 @@
    ],
    [
     "Oil",
-    "Brent futures +3.6% to $93.90 (AP). Brent perp $91.05 and WTI perp $84.15 at 8:15pm (Hyperliquid). Settlements not found.",
+    "Brent futures −3.5% Wednesday after Trump's Iran comments (Reuters via Shattered); Tuesday's close was $93.90 (AP).",
     "conf"
    ],
    [
@@ -1855,59 +1921,59 @@
  },
  "qa": [
   [
-   "What did PCE show?",
-   "Prices rose 0.1% in November and 3.8% from a year ago. Core rose 0.2% and 3.4% (BEA).",
-   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
+   "Why are stocks up after hot inflation?",
+   "The Motley Fool says strong consumer spending kept buyers in. Spending rose 0.4% and real spending 0.3% (BEA).",
+   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
   ],
   [
-   "Was it hotter than expected?",
-   "Core m/m matched the 0.2% forecast. The 3.4% annual core rate is above the 3.2% to 3.3% in most previews; one Reuters poll had 3.4%.",
-   "https://investinglive.com/news/us%2Dpce%2Dpreview%2Dcore%2Dinflation%2Dnear%2Da%2Dpeak%2Dor%2Dstill%2Dclimbing%2Das%2Dfed%2Dhike%2Dpath%2Dis%2Dtested/"
+   "How hot was PCE?",
+   "Headline 3.8% y/y vs 3.7% expected; core 3.4%, a three year high per Oninvest, vs 3.3% expected there. Reuters via Shattered calls core in line.",
+   "https://en.oninvest.com/article/the%2Dmarket%2Dshrugged%2Doff%2Dthe%2Dhigher%2Dthan%2Dexpected%2Dinflation%2Dfigures%2Dwhat%2Dcan%2Dwe%2Dexpect%2Dfrom%2Dthe%2Dfed"
   ],
   [
-   "How is spending?",
-   "Spending rose 0.4% and real spending 0.3%, after −0.1% in October. Income rose 0.3%; the saving rate was 4.2% (BEA).",
-   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
-  ],
-  [
-   "How did futures react?",
-   "The S&P perp is −0.17% since 8:29am and −0.04% vs Tuesday's close (Hyperliquid).",
-   "https://app.hyperliquid.xyz/"
-  ],
-  [
-   "What about GDP and durable goods?",
-   "Released at 8:30am too, but the figures were not found by this update.",
-   "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
-  ],
-  [
-   "What did Trump say about the chip bill?",
-   "\"We'll see. I'm looking at it now. I just got it.\" Reuters says he told the WSJ it could harm the US chip industry.",
-   "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
-  ],
-  [
-   "How did Asia trade?",
-   "Taiwan −3.6%, Nikkei −1.3%, Shanghai −0.7%; Kospi +1%, Hang Seng +1.6% (Finimize).",
-   "https://finimize.com/content/asian%2Dmarkets%2Dsplit%2Das%2Dchip%2Dstocks%2Dfall"
-  ],
-  [
-   "Where are chips?",
-   "Weaker since Tuesday's close: TSMC −2.3%, AMD −1.4%, Applied −1.6%, MU −1.2%, Nvidia −0.4% (Hyperliquid).",
-   "https://app.hyperliquid.xyz/"
-  ],
-  [
-   "Where is oil?",
-   "The Brent perp is −2.9% and WTI −3.2% since 4:00pm Tuesday; no source read explains the drop.",
-   "https://app.hyperliquid.xyz/"
-  ],
-  [
-   "What do options price?",
-   "About ±0.51% for today, roughly 7,281 to 7,355.",
+   "How broad is the rally?",
+   "Very. 365 S&P members are up and 132 down; all 11 sectors rise. RSP is +0.3%.",
    "https://unusualwhales.com/"
   ],
   [
-   "How did stocks close Tuesday?",
-   "S&P 500 7,318.07, −0.42%; Nasdaq −1.08%; Dow −0.04% (AP).",
-   "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
+   "Why is Nvidia up?",
+   "No source states a cause. It is +3.0%; Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed, and the NYT reports SpaceX plans large Nvidia purchases (via Shattered).",
+   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+  ],
+  [
+   "What did GDP show?",
+   "Q3 growth was confirmed at 4.3%, matching expectations (Reuters via Shattered).",
+   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+  ],
+  [
+   "Why did oil fall?",
+   "Brent futures fell 3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered).",
+   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+  ],
+  [
+   "What moved Disney?",
+   "It rose about 2% to a 52 week high after Morgan Stanley named it an \"AI safe\" stock (Motley Fool).",
+   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
+  ],
+  [
+   "Why are rare earth stocks up?",
+   "A Reuters report that China is considering new rare earth export limits: MP Materials +5.8%, USA Rare Earth +7% (Shattered).",
+   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+  ],
+  [
+   "Where are yields?",
+   "The 10 year is 5.04%, up almost 2bp at 11:31am (Motley Fool). January hike odds about 85%.",
+   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
+  ],
+  [
+   "What do options price?",
+   "About ±0.13% left today and ±0.38% for the half day. Strikes are heaviest at 7,350.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "How did KB Home do?",
+   "Reuters via Shattered reports lower adjusted Q4 profit and a 3% drop early; it is +2.2% at 1:13pm (Unusual Whales).",
+   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
   ],
   [
    "Any bank failures?",
@@ -1917,6 +1983,22 @@
  ],
  "stories": [
   {
+   "t": "1:13pm",
+   "h": "Stocks rise across the board despite hot inflation",
+   "what": "The S&P perp is 7,352, +0.47% vs Tuesday. 365 S&P members are up and 132 down; all 11 sector ETFs rise. Nvidia +3.0%, Broadcom +1.8%; tool makers lag (Unusual Whales).",
+   "why": "A hot core PCE did not dent demand for stocks; the Motley Fool credits strong spending.",
+   "assets": "SPX, NVDA, AVGO, RSP",
+   "impl": "bull",
+   "read": "Motley Fool: stocks rose \"despite hotter than expected inflation as consumer spending remains strong.\"",
+   "reacted": "SPY is +0.4% and RSP +0.3%.",
+   "known": "new",
+   "confirm": "A close over 7,349, Monday's close.",
+   "invalid": "A close under 7,318.07.",
+   "src": "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh",
+   "material": true,
+   "changes": "It supports the up call."
+  },
+  {
    "t": "8:30am",
    "h": "Core PCE rises 0.2% in November; 3.4% from a year ago",
    "what": "The PCE price index rose 0.1% for the month and 3.8% y/y; excluding food and energy it rose 0.2% and 3.4%. Spending rose 0.4%, real spending 0.3% and income 0.3% (BEA).",
@@ -1924,13 +2006,13 @@
    "assets": "SPX, Treasuries, USD",
    "impl": "bear",
    "read": "Core m/m matched the 0.2% forecast; the y/y beat most previews of 3.2% to 3.3% (investingLive).",
-   "reacted": "The S&P perp is −0.17% since 8:29am (Hyperliquid).",
-   "known": "new",
+   "reacted": "Stocks dipped at the open, then rose: the S&P perp is +0.5% since 9:30am and 365 S&P members are up (Hyperliquid; Unusual Whales).",
+   "known": "known",
    "confirm": "The 10 year rising toward its highs.",
    "invalid": "A rally through Tuesday's close.",
    "src": "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf",
    "material": true,
-   "changes": "It weakens the up lean for today."
+   "changes": "Stocks looked past it."
   },
   {
    "t": "Tue evening",
@@ -1939,14 +2021,30 @@
    "why": "A veto or a long delay would ease pressure on chipmakers; a signature would make the curbs law.",
    "assets": "NVDA, AMD, ASML, AMAT, LRCX, KLAC, TSM",
    "impl": "bull",
-   "read": "China's Commerce Ministry warned of countermeasures if Washington pressed ahead (Reuters).",
-   "reacted": "Perps since 4:00pm: Nvidia +0.3%, AMD −1.1%, TSMC −1.8%; Taiwan's index −3.6% (Finimize).",
-   "known": "new",
+   "read": "Reuters says Trump told the WSJ the US should only curb sales of Blackwell and future elite chips to China (via Shattered).",
+   "reacted": "Nvidia is +3.0% at 1:13pm (Unusual Whales).",
+   "known": "known",
    "confirm": "A veto threat or White House objections to parts of the bill.",
    "invalid": "A signing announcement.",
    "src": "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs",
    "material": true,
    "changes": "It adds upside risk for chips today."
+  },
+  {
+   "t": "Morning",
+   "h": "Oil drops after Trump says no immediate plans against Iran",
+   "what": "Brent futures fell 3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). Brent closed Tuesday at $93.90, up about $10 in a week (AP).",
+   "why": "Lower oil eases inflation pressure after a hot PCE.",
+   "assets": "Brent, WTI, XLE",
+   "impl": "bull",
+   "read": "Brent is still on course for a 54% gain in 2026 (Reuters via Shattered).",
+   "reacted": "The Brent perp is −3.0% since Tuesday 4:00pm; XLE +0.2% (Hyperliquid; Unusual Whales).",
+   "known": "new",
+   "confirm": "No new Gulf attacks.",
+   "invalid": "New strikes on energy sites.",
+   "src": "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/",
+   "material": false,
+   "changes": "No change to the call."
   },
   {
    "t": "Tue",
@@ -1963,43 +2061,11 @@
    "src": "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs",
    "material": true,
    "changes": "A new risk for chips at Wednesday's open."
-  },
-  {
-   "t": "Tue 4:00pm",
-   "h": "Final close: the S&P falls 0.42% to 7,318.07",
-   "what": "The S&P fell 31.09 points, the Dow 18.60 to 49,781.23 and the Nasdaq 271.30 to 24,745.98 (AP). Nvidia, −4.6%, was the heaviest weight; most S&P stocks rose.",
-   "why": "The loss came from chip and tech weight; most stocks rose. It sets up PCE with the index about 0.4% under Monday's close.",
-   "assets": "SPX, SMH, QQQ, XLE",
-   "impl": "bear",
-   "read": "AP: the chip bill \"could limit their revenue growth, while also pushing China to retaliate.\"",
-   "reacted": "The S&P perp is 7,317, +0.0% since 4:00pm (Hyperliquid).",
-   "known": "known",
-   "confirm": "A Wednesday close under the implied low.",
-   "invalid": "A close over 7,359.",
-   "src": "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html",
-   "material": true,
-   "changes": "Tuesday's down call was right."
-  },
-  {
-   "t": "4:00pm",
-   "h": "Chip stocks close 4% to 6% lower",
-   "what": "AMD −5.8%, SanDisk −6.0%, KLA −5.7%, Lam −5.5%, Applied −5.3%, Nvidia −4.6%, ASML −4.1%; SMH −4.7%. Cadence −13.8%, Coherent −12.7%, Synopsys −10.6% (Unusual Whales).",
-   "why": "The bill would restrict sales of top chips to China and press allies on tools, cutting into a market chipmakers had hoped to reopen.",
-   "assets": "NVDA, AMD, AVGO, MU, ASML, LRCX, AMAT, TSM, SK hynix, Samsung",
-   "impl": "bear",
-   "read": "SPI Asset Management's Stephen Innes: \"Asian semiconductor shares are struggling to extend last week's recovery despite continued gains in broader U.S. equities\" (AP).",
-   "reacted": "SMH closed off its low of 437.59 at 443.95. The SMH perp is +0.0% since 4:00pm.",
-   "known": "new",
-   "confirm": "Nvidia under 137.77 at the close.",
-   "invalid": "Nvidia back over 141.47, Monday's close.",
-   "src": "https://unusualwhales.com/",
-   "material": true,
-   "changes": "It supports the down call for today."
   }
  ],
  "semis": {
-  "asof": "Asia Wednesday (Finimize; Reuters); perps at 9:15am; spot memory prices Dec 16",
-  "asofTs": "2026-12-23T09:15:32-05:00",
+  "asof": "Prices at about 1:13pm (Unusual Whales); Asia closes Wednesday; spot memory prices Dec 16",
+  "asofTs": "2026-12-23T13:13:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2020,13 +2086,13 @@
   "notes": [
    [
     "DEMAND",
-    "US perps since 4:00pm Tuesday: Nvidia −0.4%, AMD −1.4%, MU −1.2%, AVGO −1.2%, TSM −2.3%, AMAT −1.6%, ASML −0.6% (Hyperliquid).",
-    "https://app.hyperliquid.xyz/"
+    "At 1:13pm: NVDA +3.0%, AVGO +1.8%, STX +1.3%, WDC +1.6%, AMD +0.4%, MU −0.9%, SNDK −0.5%, TSM −0.3%, INTC −0.7%, SMH +0.4% (Unusual Whales).",
+    "https://unusualwhales.com/"
    ],
    [
     "EXPORT",
-    "Trump said \"We'll see\" on signing the chip bill; Reuters says he told the WSJ it could harm the US chip industry. China warned of countermeasures.",
-    "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs"
+    "Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed. Tool makers lag: Applied −1.3%, Lam −1.3%, KLA −0.3%.",
+    "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
    ],
    [
     "TAIWAN",
@@ -2042,11 +2108,6 @@
     "KOREA",
     "The Kospi rose about 1% (Finimize; Reuters). Perps since 4:00pm: Samsung +1.2%, SK hynix +0.3% (Hyperliquid).",
     "https://finimize.com/content/asian%2Dmarkets%2Dsplit%2Das%2Dchip%2Dstocks%2Dfall"
-   ],
-   [
-    "EXPORT",
-    "S&P Global cut Nvidia's credit rating, citing potential export control violations; ASML warned the US move could disrupt supply chains (AP).",
-    "https://www.journal%2Dnews.com/nation%2Dworld/tech%2Dstocks%2Dfall%2Dand%2Dhelp%2Dbreak%2Dwall%2Dstreets%2D4%2Dday%2Dwinning%2Dstreak/article_ccfcd54a%2Daee9%2D51b2%2Dad82%2D38d73f1c9ab5.html"
    ]
   ]
  },
@@ -2055,72 +2116,77 @@
   "date": "2026-12-23",
   "ref": 7318.07,
   "regime": "",
-  "basis": "Core PCE m/m matched forecasts and spending is solid, and late December seasonality is usually firm. Against that, core at 3.4% y/y keeps hike odds high, chips are weaker and the perp, at 7,315, is −0.04%. The edge is thin. A close under 7,318.07 makes it wrong."
+  "basis": "The S&P perp, at 7,352, is +0.47%, breadth is strong and every sector is up. Hot core PCE and a 5.04% 10 year argue the other way. A close under 7,318.07 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-23T09:15:32-05:00",
-  "happened": "Core PCE rose 0.2% in November and 3.4% from a year ago; spending rose 0.4%. The S&P perp slipped 0.17% after the release to 7,315, −0.04% vs Tuesday.",
-  "cause": "No source read explains the futures move; it came after the 8:30am release.",
-  "causeSrc": "https://app.hyperliquid.xyz/",
-  "since": "New since 7:15am: PCE, income and spending. Not found: Q3 GDP and durable goods. Unchanged: the up call for today, with a thinner edge.",
+  "asofTs": "2026-12-23T13:16:16-05:00",
+  "happened": "Stocks dipped after the 8:30am data, then rose; the S&P perp is 7,352, +0.47%. 365 S&P members are up, every sector rises and Nvidia is +3.0%.",
+  "cause": "The Motley Fool ties the gain to strong consumer spending despite hot inflation.",
+  "causeSrc": "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh",
+  "since": "New since 9:15am: the open, GDP 4.3%, oil's drop on Iran comments and a broad rally. Confirmed so far: the up call.",
   "expected": [
    [
-    "Core PCE m/m (Nov)",
-    "+0.2%",
-    "+0.2%",
-    "https://investinglive.com/news/us%2Dpce%2Dpreview%2Dcore%2Dinflation%2Dnear%2Da%2Dpeak%2Dor%2Dstill%2Dclimbing%2Das%2Dfed%2Dhike%2Dpath%2Dis%2Dtested/"
-   ],
-   [
     "Core PCE y/y (Nov)",
-    "3.2% to 3.4%",
+    "3.3% (Oninvest)",
     "3.4%",
     "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
    ],
    [
     "PCE y/y (Nov)",
-    "about 3.7%",
+    "3.7%",
     "3.8%",
     "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
+   ],
+   [
+    "Q3 GDP, third estimate",
+    "4.3%",
+    "4.3%",
+    "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
    ]
   ],
   "affected": [
    [
-    "S&P perp",
-    "down",
-    "7,315, −0.04% vs Tuesday."
+    "Nvidia",
+    "up",
+    "+3.0%."
    ],
    [
-    "TSMC perp",
-    "down",
-    "−2.3% since 4:00pm."
+    "Broadcom",
+    "up",
+    "+1.8%."
    ],
    [
-    "AMD perp",
+    "Applied, Lam",
     "down",
-    "−1.4%."
+    "−1.3% and −1.3%."
    ],
    [
-    "Brent perp",
-    "down",
-    "−2.9%."
+    "Disney",
+    "up",
+    "About +2% on Morgan Stanley's call."
    ],
    [
-    "Gold perp",
+    "Rare earths",
+    "up",
+    "MP +5.8% on China export report."
+   ],
+   [
+    "Oil",
     "down",
-    "−0.4%."
+    "Brent futures −3.5%."
    ]
   ],
-  "priced": "±0.51% for today, about 7,281 to 7,355 (SPXW, Unusual Whales, Tuesday). January hike odds about 85% before the data.",
+  "priced": "±0.13% left today, ±0.38% for the half day (SPXW, Unusual Whales, 1:13pm). January hike odds about 85% (CME FedWatch via Oninvest).",
   "catalysts": [
    [
-    "9:30am",
-    "Cash open",
-    "Chips after Taiwan's drop."
+    "4:00pm",
+    "Close",
+    "7,318.07 decides today's call."
    ],
    [
-    "10:00am",
-    "New home sales",
-    "649K expected."
+    "Thu 8:30am",
+    "Jobless claims",
+    "Before the half day."
    ],
    [
     "Any time",
@@ -2128,74 +2194,68 @@
     "A signature makes the curbs law."
    ]
   ],
-  "invalid": "A close under 7,318.07 makes the up call wrong. A move under 7,281 would extend Tuesday's decline."
+  "invalid": "A close under 7,318.07 makes the up call wrong."
  },
  "internals": [
   [
-   "Index closes",
-   "S&P 500 7,318.07 (−0.42%), Dow 49,781.23 (−0.04%), Nasdaq 24,745.98 (−1.08%); Russell 2000 not found",
-   "AP",
-   "2026-12-22T16:00:00-05:00"
-  ],
-  [
-   "S&P 500 members up vs down, close",
-   "307 up, 193 down, 2 flat",
+   "S&P 500 members up vs down, 1:13pm",
+   "365 up, 132 down, 1 flat; 4 without a price",
    "Our count from the Unusual Whales screener",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "Sector ETFs",
-   "9 of 11 up: XLE +1.3%, XLC +0.9%, XLRE +0.8%, XLP +0.8%, XLF +0.6%, XLU +0.6%, XLY +0.5%, XLV +0.3%, XLB +0.1%, XLI −0.2%, XLK −2.1%",
+   "11 of 11 up: XLI +0.8%, XLRE +0.7%, XLB +0.6%, XLK +0.5%, XLV +0.5%, XLU +0.5%, XLP +0.4%, XLF +0.3%, XLE +0.2%, XLC +0.2%, XLY +0.0%",
    "Unusual Whales",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP −0.14% (214.50), IWM −0.74% (265.60), QQQ −1.29% (669.23) vs SPY −0.38% (728.69)",
+   "RSP +0.3% (215.27), IWM +0.0% (265.68), QQQ +0.7% (674.13) vs SPY +0.4% (731.80)",
    "Unusual Whales",
-   "2026-12-22T16:00:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "SPY range",
-   "Open 728.89, low 724.55 at about 12:30pm, high 729.05 in the last bar, close 728.69",
+   "High 731.96, low 726.95, last 731.80",
    "Unusual Whales",
-   "2026-12-22T16:00:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 51% of members over the 200 day and 40% over the 50 day",
+   "About 53% of members over the 200 day and 44% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "New highs vs lows",
-   "1 S&P member at a 52 week high, 1 at a low",
+   "7 S&P members at a 52 week high, 0 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Down: Cadence −13.8%, Coherent −12.7%, Synopsys −10.6%, Teradyne −8.1%, Lumentum −8.1%. Up: Expand Energy +5.0%, EQT +4.7%, Gilead +4.2%, GoDaddy +3.6%, Occidental +2.7%",
+   "Up: Super Micro +4.2%, Bloom Energy +3.6%, Casey's +3.3%, Nvidia +3.0%, Southwest +2.9%. Down: CoStar −4.0%, Rocket −2.7%, Expedia −2.4%, eBay −2.1%, Autodesk −2.0%",
    "Our count from the Unusual Whales screener",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "Index levels, 11:31am",
-   "S&P 500 7,294 (−0.76%), Nasdaq 24,633 (−1.54%), Dow 49,680 (−0.24%)",
+   "S&P 500 7,330 (+0.16%), Nasdaq 24,833 (+0.35%), Dow 49,851 (+0.14%); the same page's quotes later showed the S&P at 7,348.56 (+0.42%)",
    "Motley Fool",
-   "2026-12-22T11:31:00-05:00"
+   "2026-12-23T11:31:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 60.81 (+0.2%)",
+   "KRE 60.79 (+0.3%)",
    "Unusual Whales",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ],
   [
    "SPY options volume",
-   "6.35M calls vs 7.20M puts, put call ratio 1.13",
+   "4.28M calls vs 3.22M puts, put call ratio 0.75",
    "Unusual Whales",
-   "2026-12-22T16:17:00-05:00"
+   "2026-12-23T13:13:00-05:00"
   ]
  ],
  "gaps": []

@@ -1,94 +1,106 @@
 {
- "updated": "2026-12-23T15:14:50-05:00",
- "updatedLabel": "Wed 3:14pm ET",
- "next": "4:12pm",
- "kicker": "AFTERNOON · WED DEC 23 · S&P PERP 7,362 (+0.60%) · ABOVE MONDAY'S 7,349 · NVIDIA +3.6% · 372 UP, 124 DOWN · CHIPS JOIN IN · HALF DAY THURSDAY",
- "headline": "The rally widens into the last hour: the S&P perp is 7,362, +0.60% vs Tuesday and above Monday's 7,349 close. 372 S&P members are up; Nvidia is +3.6% and tool makers have turned higher.",
- "lede": "The perp is +0.5% since noon. Stocks have looked past a 3.4% core PCE; the Motley Fool credits strong spending. Oil stays about 3% lower after Trump's Iran comments. Tomorrow closes at 1:00pm.",
+ "updated": "2026-12-23T16:17:24-05:00",
+ "updatedLabel": "Wed 4:17pm ET",
+ "next": "8:12pm",
+ "kicker": "CLOSE · WED DEC 23 · S&P 500 7,378.44 (+0.82%) · NASDAQ +1.14% · DOW 50,106 · NVIDIA +4.3% · 404 UP, 94 DOWN · VIX 15.77 · HALF DAY THURSDAY",
+ "headline": "The S&P 500 rose 0.82% to 7,378.44 and the Dow closed above 50,000, as stocks looked past hotter inflation. Nvidia gained 4.3% and 404 S&P members rose (Yahoo Finance; Unusual Whales).",
+ "lede": "Core PCE ran 3.4% y/y, new home sales fell to 562K, the lowest since 2022, and durable goods orders weakened more than expected. Brent fell 3.5% to $88.13 after Trump's Iran comments, and the VIX dropped 9% to 15.77. Thursday closes at 1:00pm.",
  "pills": [
   [
    "g",
-   "S&P perp 7,362 · +0.60%"
+   "S&P 7,378.44 · +0.82%"
   ],
   [
    "g",
-   "NVDA +3.6% · AVGO +2.3%"
+   "Nasdaq +1.14% · Dow 50,106"
   ],
   [
    "g",
-   "372 up, 124 down"
+   "NVDA +4.3% · SMH +1.8%"
   ],
   [
    "g",
-   "Since noon +0.5%"
+   "404 up, 94 down"
+  ],
+  [
+   "g",
+   "VIX 15.77 · −9.1%"
   ],
   [
    "r",
-   "10 year 5.04%"
-  ],
-  [
-   "g",
-   "Brent futures −3.5%"
+   "New home sales 562K"
   ]
  ],
  "drivers": [
   [
    "g",
    "INFLATION SHRUGGED OFF",
-   "PCE rose 3.8% y/y vs 3.7% expected and core 3.4% (BEA; Oninvest). The Motley Fool says stocks rose \"despite hotter than expected inflation as consumer spending remains strong.\" January hike odds stay near 85% (CME FedWatch via Oninvest)."
+   "Yahoo Finance says stocks turned higher as investors digested hotter PCE data and the chip export curbs. Core PCE was 3.4% y/y and headline 3.8%, a touch over forecasts (BEA; AP)."
   ],
   [
    "g",
-   "BROAD BUYING",
-   "372 S&P members are up and 124 down, our count; all 11 sector ETFs rise, led by XLI +1.0% and XLRE +0.7%. RSP is +0.5% and QQQ +1.0% (Unusual Whales)."
+   "CHIPS REBOUND",
+   "Nvidia +4.3%, Broadcom +2.8%, AMD +2.5%, KLA +2.0%, WDC +3.5%; SMH +1.8% (Unusual Whales). AP says the market followed Nvidia and other chip stocks, which held firmer."
   ],
   [
    "g",
-   "CHIPS JOIN IN",
-   "Nvidia +3.6%, Broadcom +2.3%, WDC +2.9%, Seagate +2.5%; KLA +0.9%, ASML +0.8%, SMH +1.1%. No source states a cause for Nvidia's gain. Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed."
+   "BROAD GAINS",
+   "404 S&P members rose and 94 fell, our count; RSP rose 0.68% and all 11 sectors rose. The Dow closed at 50,106.46 and the Russell 2000 +0.36% (Yahoo Finance)."
   ],
   [
-   "g",
-   "OIL DROPS",
-   "Brent futures fell 3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). The 10 year rose to 5.04% at 11:31am (Motley Fool)."
+   "r",
+   "HOUSING AND ORDERS WEAKEN",
+   "New home sales fell to 562K, down 26% y/y and the lowest since September 2022; October was revised to 632K (Yahoo Finance). AP says durable goods weakened more than expected."
   ]
  ],
  "picks": [
   [
-   "3:14pm",
+   "4:00pm",
    "FUT",
    "up",
-   "S&P perp 7,362, +0.60% vs Tuesday and +0.5% since noon. SPY +0.6%, QQQ +1.0%, RSP +0.5%, IWM +0.3%; 372 up, 124 down (Unusual Whales). New."
+   "S&P 500 7,378.44 (+60.37, +0.82%), Dow 50,106.46 (+325.23), Nasdaq 25,028.96 (+282.98, +1.14%), Russell 2000 2,686.51 (+9.64) (Yahoo Finance). New."
   ],
   [
-   "3:14pm",
+   "4:00pm",
    "AI",
    "up",
-   "Chips at 3:13pm: Nvidia +3.6%, Broadcom +2.3%, Seagate +2.5%, WDC +2.9%, AMD +1.1%; Applied +0.0%, Lam +0.1%, MU −0.4%, SMH +1.1% (Unusual Whales). New."
+   "Closes: Nvidia +4.3%, Broadcom +2.8%, AMD +2.5%, KLA +2.0%, ASML +1.4%, Applied +1.1%, MU −0.5%, SMH +1.8%; Anthropic +10.9% (Unusual Whales; Yahoo Finance). New."
+  ],
+  [
+   "10:00am",
+   "MACRO",
+   "dn",
+   "New home sales 562K vs about 650K expected, the lowest since September 2022; October revised to 632K from 701K (Yahoo Finance). Durable goods weakened more than expected (AP). New."
+  ],
+  [
+   "4:00pm",
+   "FED",
+   "",
+   "10 year 5.03% from 5.02% (AP). January hike odds 82.7% (CME FedWatch via Yahoo Finance). VIX 15.77, −9.1%. New."
   ],
   [
    "11:31am",
    "FED",
    "dn",
-   "10 year up almost 2bp to 5.04% (Motley Fool). January hike odds 85% (CME FedWatch via Oninvest). New."
+   "10 year up almost 2bp to 5.04% (Motley Fool). January hike odds 85% (CME FedWatch via Oninvest). Known."
   ],
   [
    "Morning",
    "OIL",
    "up",
-   "Brent futures −3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). New."
+   "Brent futures −3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered). Known."
   ],
   [
    "8:30am",
    "MACRO",
    "",
-   "Q3 GDP third estimate 4.3%, matching expectations (Reuters via Shattered). Durable goods not found. New."
+   "Q3 GDP third estimate 4.3%, matching expectations (Reuters via Shattered). Durable goods not found. Known."
   ],
   [
    "Morning",
    "MACRO",
    "",
-   "Rare earth stocks rise on a Reuters report that China is considering new export limits: MP Materials +5.8%, USA Rare Earth +7% (Shattered). New."
+   "Rare earth stocks rise on a Reuters report that China is considering new export limits: MP Materials +5.8%, USA Rare Earth +7% (Shattered). Known."
   ],
   [
    "11:31am",
@@ -125,259 +137,241 @@
    "MACRO",
    "up",
    "Spending +0.4%, real spending +0.3% after −0.1% in October; income +0.3%; saving rate 4.2% (BEA). Known."
-  ],
-  [
-   "Tue 4:00pm",
-   "OIL",
-   "dn",
-   "Brent +3.6% to $93.90, about $10 above its four month low last week; the 10 year 5.01% from 5.02% (AP). Known."
-  ],
-  [
-   "Tue 4:00pm",
-   "FUT",
-   "dn",
-   "Final closes: S&P 500 7,318.07 (−31.09, −0.42%), Dow 49,781.23 (−18.60), Nasdaq 24,745.98 (−271.30, −1.08%) (AP). The 4:18pm brief used about 7,321, implied from SPY. Known."
   ]
  ],
- "planTitle": "INTO THE CLOSE AND THE HALF DAY",
+ "planTitle": "INTO THURSDAY'S HALF DAY",
  "means": [
-  "The S&P perp at <b>7,362</b> is above Monday's close of 7,349, inside today's priced range of <b>7,281 to 7,355</b>.",
-  "Options magnets are <b>7,365</b> and <b>7,375</b>, with put walls at <b>7,350</b> and <b>7,355</b> (Unusual Whales).",
-  "Breadth is the strongest in a week and chips have joined; the market looked through a hot core PCE. That is our reading.",
-  "Tomorrow is a half day with a 1:00pm close; implied volatility has fallen sharply."
+  "The S&P closed at <b>7,378.44</b>, above today's priced range of 7,281 to 7,355 and Monday's 7,349 close.",
+  "Options price about <b>±0.36%</b> for Thursday's half day, roughly <b>7,352 to 7,405</b>. Strikes are heaviest at <b>7,375 to 7,380</b>.",
+  "Stocks looked past a hot core reading and weak housing; the VIX fell to 15.77. That is our reading of a risk on day.",
+  "Thursday has jobless claims at 8:30am and a 1:00pm close; Friday is closed."
  ],
- "calTitle": "TODAY AND THIS WEEK · ET",
+ "calTitle": "TONIGHT AND THIS WEEK · ET",
  "calendar": [
   [
-   "Done 8:30am",
-   "PCE 3.8% y/y, core 3.4%; Q3 GDP 4.3%, as expected"
-  ],
-  [
-   "Done 10:00am",
-   "New home sales; result not found"
-  ],
-  [
-   "Day",
-   "2 year floating rate note and 5 year TIPS reopenings"
-  ],
-  [
    "Thu 8:30am",
-   "Jobless claims. NYSE closes at 1:00pm"
+   "Jobless claims"
+  ],
+  [
+   "Thu 1:00pm",
+   "NYSE early close for Christmas Eve"
+  ],
+  [
+   "Thu evening",
+   "Tokyo core CPI, 3.2% expected"
   ],
   [
    "Fri",
    "Closed for Christmas"
+  ],
+  [
+   "Any time",
+   "Trump on the chip bill"
+  ],
+  [
+   "Done today",
+   "PCE 3.8%, core 3.4%; GDP 4.3%; new home sales 562K; durable goods weaker"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,318.07 (AP). Moves are Hyperliquid perps at 3:14pm; the Since column is from 12:00pm. Stock and ETF moves are Unusual Whales prices at about 3:13pm. Up and down counts are ours from the Unusual Whales screener; 4 members had no price. Index levels disagree within the Motley Fool page: its text has the S&P at 7,330 (+0.16%) at 11:31am and its quote widget 7,348.56 (+0.42%). Core PCE expectations differ: 3.3% (Oninvest) vs in line (Reuters via Shattered). Durable goods and new home sales results were not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is the S&P 500 close of 7,378.44 from the Yahoo Finance quote after the close; the evening update will check it against AP. Moves are Hyperliquid perps at 4:17pm; the Since column is from the 9:30am open. Core ETF and stock closes are Unusual Whales daily rows; other stock moves are Unusual Whales prices at about 4:15pm. Q3 GDP sources differ: Yahoo Finance calls 4.3% a surprise, Reuters via Shattered says it matched forecasts. Durable goods figures were not found. The VIX is the Yahoo Finance quote. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
-  "label": "Tue close",
-  "ts": "2026-12-22T16:00:00-05:00",
-  "spx": 7318.07,
+  "label": "Wed close",
+  "ts": "2026-12-23T16:00:00-05:00",
+  "spx": 7378.44,
   "closes": {
-   "xyz:SP500": 7318.07,
-   "xyz:NVDA": 134.91,
-   "xyz:AMD": 475.51,
-   "xyz:MU": 773.92,
-   "xyz:SMH": 443.95,
-   "xyz:AVGO": 389.5,
-   "xyz:TSM": 347.68,
-   "xyz:LRCX": 180.56,
-   "xyz:SNDK": 86.38,
-   "xyz:WDC": 351.0,
-   "xyz:ASML": 1350.97,
-   "xyz:AMAT": 301.0,
-   "xyz:ORCL": 118.25,
-   "xyz:AAPL": 341.87,
-   "xyz:MSFT": 458.3,
-   "xyz:GOOGL": 289.92,
-   "xyz:AMZN": 272.62,
-   "xyz:META": 732.5,
-   "xyz:TSLA": 392.52
+   "xyz:SP500": 7378.44,
+   "xyz:NVDA": 140.72,
+   "xyz:AMD": 487.37,
+   "xyz:MU": 770.41,
+   "xyz:SMH": 451.83,
+   "xyz:AVGO": 400.02,
+   "xyz:TSM": 350.89,
+   "xyz:LRCX": 181.4,
+   "xyz:SNDK": 87.31,
+   "xyz:WDC": 363.63,
+   "xyz:ASML": 1369.4,
+   "xyz:AMAT": 303.17,
+   "xyz:ORCL": 118.14,
+   "xyz:AAPL": 342.5,
+   "xyz:MSFT": 460.4,
+   "xyz:GOOGL": 289.67,
+   "xyz:AMZN": 273.3,
+   "xyz:META": 730.01,
+   "xyz:TSLA": 394.37
   },
   "perp": {
-   "xyz:SP500": 7317.2,
-   "xyz:XYZ100": 27520.0,
-   "xyz:JP225": 60664.0,
-   "xyz:KR200": 790.52,
-   "xyz:NVDA": 134.98,
-   "xyz:AMD": 475.62,
-   "xyz:MU": 773.72,
-   "xyz:SNDK": 86.383,
-   "xyz:WDC": 351.25,
-   "xyz:AVGO": 389.13,
-   "xyz:TSM": 346.93,
-   "xyz:ASML": 1350.6,
-   "xyz:AMAT": 300.37,
-   "xyz:SMH": 443.99,
-   "xyz:SKHX": 881.58,
-   "xyz:SMSN": 133.69,
-   "xyz:KIOXIA": 56.214,
-   "xyz:ORCL": 118.05,
-   "xyz:AAPL": 341.53,
-   "xyz:MSFT": 458.61,
-   "xyz:GOOGL": 289.91,
-   "xyz:AMZN": 272.89,
-   "xyz:META": 732.19,
-   "xyz:TSLA": 392.21,
-   "xyz:GOLD": 3601.6,
-   "xyz:SILVER": 41.47,
-   "xyz:BRENTOIL": 91.352,
-   "xyz:CL": 84.437,
-   "xyz:COPPER": 5.4745,
-   "xyz:JPY": 161.62,
-   "xyz:EUR": 1.0705,
-   "BTC": 47038.0,
-   "ETH": 1524.7,
-   "SOL": 59.892,
-   "xyz:HOOD": 75.343,
-   "xyz:INTC": 56.88,
-   "xyz:PLTR": 205.38,
-   "xyz:COIN": 97.114,
-   "xyz:MSTR": 61.469,
-   "xyz:CRCL": 46.631,
-   "xyz:NFLX": 63.229,
-   "xyz:COST": 1049.1,
-   "xyz:LLY": 1322.3,
-   "xyz:RIVN": 13.145,
-   "xyz:BABA": 84.692,
-   "xyz:CRWV": 52.285,
-   "xyz:GME": 20.538,
-   "xyz:HIMS": 13.141,
-   "xyz:DKNG": 17.277,
-   "xyz:LITE": 632.53,
-   "xyz:BX": 114.35,
-   "xyz:MRVL": 161.51,
-   "xyz:RKLB": 56.275,
-   "xyz:ZM": 87.741,
-   "xyz:EBAY": 101.16,
-   "xyz:ARM": 187.29,
-   "xyz:DELL": 348.58,
-   "xyz:IBM": 280.92,
-   "xyz:NOW": 78.725,
-   "xyz:NBIS": 93.092,
-   "xyz:NOK": 8.1545,
-   "xyz:BE": 206.83,
-   "xyz:QCOM": 161.71,
-   "xyz:IREN": 12.337,
-   "xyz:NET": 388.47,
-   "xyz:CRWD": 253.12,
-   "xyz:RDDT": 114.29,
-   "xyz:AAOI": 31.708,
-   "xyz:MRNA": 249.31,
-   "xyz:CVX": 208.32,
-   "xyz:GLW": 106.98,
-   "xyz:TTWO": 212.31,
-   "xyz:ICE": 180.08,
-   "xyz:PANW": 492.99,
-   "xyz:SMCI": 26.01,
-   "xyz:RBLX": 75.699
+   "xyz:SP500": 7374.7,
+   "xyz:XYZ100": 27845.0,
+   "xyz:JP225": 60929.0,
+   "xyz:KR200": 809.39,
+   "xyz:NVDA": 140.77,
+   "xyz:AMD": 487.54,
+   "xyz:MU": 770.98,
+   "xyz:SNDK": 87.296,
+   "xyz:WDC": 362.48,
+   "xyz:AVGO": 399.55,
+   "xyz:TSM": 349.82,
+   "xyz:ASML": 1367.6,
+   "xyz:LRCX": 181.55,
+   "xyz:AMAT": 302.51,
+   "xyz:SMH": 451.62,
+   "xyz:SKHX": 898.05,
+   "xyz:SMSN": 136.67,
+   "xyz:KIOXIA": 58.674,
+   "xyz:ORCL": 117.88,
+   "xyz:AAPL": 342.29,
+   "xyz:MSFT": 460.12,
+   "xyz:GOOGL": 289.47,
+   "xyz:AMZN": 273.17,
+   "xyz:META": 730.09,
+   "xyz:TSLA": 393.85,
+   "xyz:GOLD": 3623.5,
+   "xyz:SILVER": 42.006,
+   "xyz:BRENTOIL": 88.54,
+   "xyz:CL": 81.411,
+   "xyz:COPPER": 5.495,
+   "xyz:JPY": 161.78,
+   "xyz:EUR": 1.068,
+   "BTC": 47191.0,
+   "ETH": 1522.3,
+   "SOL": 59.27,
+   "xyz:HOOD": 75.784,
+   "xyz:INTC": 57.969,
+   "xyz:PLTR": 207.74,
+   "xyz:COIN": 98.273,
+   "xyz:MSTR": 61.354,
+   "xyz:CRCL": 46.841,
+   "xyz:NFLX": 64.737,
+   "xyz:COST": 1047.1,
+   "xyz:LLY": 1330.1,
+   "xyz:RIVN": 13.108,
+   "xyz:BABA": 85.235,
+   "xyz:CRWV": 55.709,
+   "xyz:GME": 21.387,
+   "xyz:HIMS": 13.342,
+   "xyz:LITE": 644.15,
+   "xyz:BX": 113.55,
+   "xyz:MRVL": 164.44,
+   "xyz:RKLB": 57.391,
+   "xyz:ZM": 88.34,
+   "xyz:ARM": 187.48,
+   "xyz:DELL": 360.51,
+   "xyz:IBM": 279.83,
+   "xyz:NBIS": 95.293,
+   "xyz:NOK": 8.2908,
+   "xyz:BE": 217.23,
+   "xyz:QCOM": 164.14,
+   "xyz:GEV": 814.18,
+   "xyz:IREN": 12.634,
+   "xyz:NET": 395.26,
+   "xyz:CRWD": 256.56,
+   "xyz:RDDT": 115.21,
+   "xyz:AAOI": 32.278,
+   "xyz:MRNA": 252.02,
+   "xyz:UMC": 12.86,
+   "xyz:GLW": 109.34,
+   "xyz:TTWO": 211.37,
+   "xyz:PANW": 496.42,
+   "xyz:SMCI": 27.46,
+   "xyz:RBLX": 76.609
   },
-  "closesSrc": "S&P 500 7,318.07 (−31.09), Dow 49,781.23 (−18.60) and Nasdaq 24,745.98 (−271.30) from AP. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices at about 4:15pm. Russell 2000 and Nasdaq 100 closes not found.",
-  "prevChg": 0.66
+  "closesSrc": "S&P 500 7,378.44 (+60.37), Dow 50,106.46 (+325.23), Nasdaq 25,028.96 (+282.98) and Russell 2000 2,686.51 (+9.64) from Yahoo Finance quotes after the close. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices at about 4:15pm.",
+  "prevChg": -0.42
  },
  "anchor": {
-  "label": "Since 12:00pm",
-  "ts": "2026-12-23T12:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-23T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7328.8,
-   "xyz:XYZ100": 27629.0,
-   "xyz:JP225": 60305.0,
-   "xyz:KR200": 797.71,
-   "xyz:NVDA": 135.65,
-   "xyz:AMD": 474.49,
-   "xyz:MU": 763.65,
-   "xyz:SNDK": 85.186,
-   "xyz:WDC": 354.18,
-   "xyz:STX": 595.61,
-   "xyz:AVGO": 395.43,
-   "xyz:TSM": 344.67,
-   "xyz:ASML": 1347.9,
-   "xyz:LRCX": 177.38,
-   "xyz:AMAT": 294.78,
-   "xyz:SMH": 442.55,
-   "xyz:SKHX": 877.87,
-   "xyz:SMSN": 134.39,
-   "xyz:KIOXIA": 57.158,
-   "xyz:ORCL": 117.02,
-   "xyz:AAPL": 341.46,
-   "xyz:MSFT": 457.3,
-   "xyz:GOOGL": 288.08,
-   "xyz:AMZN": 270.6,
-   "xyz:META": 727.23,
-   "xyz:TSLA": 390.86,
-   "xyz:GOLD": 3592.5,
-   "xyz:SILVER": 41.498,
-   "xyz:BRENTOIL": 88.799,
-   "xyz:CL": 81.621,
-   "xyz:COPPER": 5.4494,
-   "xyz:JPY": 161.84,
-   "xyz:EUR": 1.0677,
-   "BTC": 46746.0,
-   "ETH": 1502.0,
-   "SOL": 58.587,
-   "xyz:HOOD": 75.232,
-   "xyz:INTC": 56.423,
-   "xyz:PLTR": 207.64,
-   "xyz:COIN": 96.959,
-   "xyz:MSTR": 60.034,
-   "xyz:CRCL": 46.15,
-   "xyz:NFLX": 64.57,
-   "xyz:COST": 1048.2,
-   "xyz:LLY": 1329.1,
-   "xyz:RIVN": 13.064,
-   "xyz:BABA": 84.56,
-   "xyz:CRWV": 52.863,
-   "xyz:GME": 21.251,
-   "xyz:HIMS": 12.976,
-   "xyz:DKNG": 17.297,
-   "xyz:LITE": 625.26,
-   "xyz:BX": 112.82,
-   "xyz:MRVL": 159.71,
-   "xyz:RKLB": 56.345,
-   "xyz:ZM": 88.006,
-   "xyz:EBAY": 98.737,
-   "xyz:ARM": 184.43,
-   "xyz:DELL": 351.7,
-   "xyz:IBM": 279.35,
-   "xyz:NOW": 78.413,
-   "xyz:NBIS": 92.666,
-   "xyz:NOK": 8.204,
-   "xyz:BE": 209.17,
-   "xyz:QCOM": 163.03,
-   "xyz:GEV": 802.19,
-   "xyz:IREN": 12.156,
-   "xyz:NET": 393.96,
-   "xyz:CRWD": 256.92,
-   "xyz:RDDT": 115.86,
-   "xyz:AAOI": 30.894,
-   "xyz:MRNA": 244.51,
-   "xyz:CVX": 209.22,
-   "xyz:UMC": 12.578,
-   "xyz:GLW": 106.07,
-   "xyz:TTWO": 210.06,
-   "xyz:PANW": 498.5,
-   "xyz:SMCI": 26.701,
-   "xyz:RBLX": 76.985
+   "xyz:SP500": 7313.0,
+   "xyz:XYZ100": 27471.0,
+   "xyz:JP225": 60217.0,
+   "xyz:KR200": 794.38,
+   "xyz:NVDA": 134.0,
+   "xyz:AMD": 470.06,
+   "xyz:MU": 761.09,
+   "xyz:SNDK": 84.908,
+   "xyz:WDC": 353.2,
+   "xyz:STX": 587.47,
+   "xyz:AVGO": 385.04,
+   "xyz:TSM": 339.69,
+   "xyz:ASML": 1339.6,
+   "xyz:LRCX": 177.33,
+   "xyz:AMAT": 295.52,
+   "xyz:SMH": 439.67,
+   "xyz:SKHX": 872.73,
+   "xyz:SMSN": 133.65,
+   "xyz:KIOXIA": 56.927,
+   "xyz:ORCL": 117.01,
+   "xyz:AAPL": 342.5,
+   "xyz:MSFT": 458.27,
+   "xyz:GOOGL": 289.79,
+   "xyz:AMZN": 273.04,
+   "xyz:META": 735.34,
+   "xyz:TSLA": 391.49,
+   "xyz:GOLD": 3580.7,
+   "xyz:SILVER": 40.77,
+   "xyz:BRENTOIL": 88.4,
+   "xyz:CL": 81.382,
+   "xyz:COPPER": 5.4254,
+   "xyz:JPY": 161.78,
+   "xyz:EUR": 1.0674,
+   "BTC": 46729.0,
+   "ETH": 1501.8,
+   "SOL": 58.657,
+   "xyz:HOOD": 75.879,
+   "xyz:INTC": 56.042,
+   "xyz:PLTR": 205.23,
+   "xyz:COIN": 96.999,
+   "xyz:MSTR": 60.947,
+   "xyz:CRCL": 46.254,
+   "xyz:NFLX": 63.541,
+   "xyz:COST": 1050.6,
+   "xyz:LLY": 1328.6,
+   "xyz:RIVN": 13.172,
+   "xyz:BABA": 84.883,
+   "xyz:CRWV": 51.862,
+   "xyz:GME": 20.502,
+   "xyz:HIMS": 13.112,
+   "xyz:DKNG": 17.154,
+   "xyz:LITE": 619.09,
+   "xyz:BX": 113.39,
+   "xyz:MRVL": 158.12,
+   "xyz:RKLB": 56.124,
+   "xyz:ZM": 87.486,
+   "xyz:EBAY": 100.43,
+   "xyz:ARM": 184.56,
+   "xyz:DELL": 342.41,
+   "xyz:IBM": 281.46,
+   "xyz:NOW": 78.8,
+   "xyz:NBIS": 91.988,
+   "xyz:NOK": 8.1367,
+   "xyz:BE": 205.93,
+   "xyz:QCOM": 160.86,
+   "xyz:GEV": 795.79,
+   "xyz:IREN": 12.18,
+   "xyz:NET": 385.45,
+   "xyz:CRWD": 253.61,
+   "xyz:RDDT": 113.95,
+   "xyz:AAOI": 31.023,
+   "xyz:MRNA": 248.4,
+   "xyz:CVX": 206.95,
+   "xyz:UMC": 12.532,
+   "xyz:GLW": 105.39,
+   "xyz:TTWO": 212.66,
+   "xyz:ICE": 180.08,
+   "xyz:PANW": 494.06,
+   "xyz:SMCI": 25.928,
+   "xyz:RBLX": 75.624,
+   "xyz:SNOW": 293.7
   }
  },
  "ladder": {
-  "bull": 7355,
-  "floor": 7281,
+  "bull": 7405,
+  "floor": 7352,
   "marks": [
    [
-    7281,
-    "Wed implied low 7,281",
-    1
-   ],
-   [
-    7318.07,
-    "Tue close 7,318",
-    0
-   ],
-   [
-    7325.4,
-    "OI gamma flip 7,325",
+    7326.72,
+    "OI gamma flip 7,327",
     1
    ],
    [
@@ -386,75 +380,85 @@
     0
    ],
    [
-    7350,
-    "OI put wall 7,350",
+    7352,
+    "Thu implied low 7,352",
     1
-   ],
-   [
-    7365,
-    "Vol magnet 7,365",
-    0
    ],
    [
     7375,
-    "OI magnet 7,375",
+    "Put walls 7,375",
+    0
+   ],
+   [
+    7378.44,
+    "Wed close 7,378",
     1
    ],
    [
-    7355,
-    "Wed implied high 7,355",
+    7380,
+    "Gamma magnet 7,380",
+    0
+   ],
+   [
+    7385,
+    "Vol call wall 7,385",
+    1
+   ],
+   [
+    7405,
+    "Thu implied high 7,405",
     0
    ]
   ],
-  "bullText": "Over 7,355, the top of today's range, the rebound is extending into the half day.",
-  "rangeText": "Options priced ±0.51% for today, about 7,281 to 7,355; about ±0.08% remains in today's options (Unusual Whales). The perp is 7,362.",
-  "riskText": "Under 7,349, Monday's close, the gain starts to fade. Then 7,325, the OI gamma flip."
+  "bullText": "Over 7,405, the top of Thursday's range, the year end rally is extending.",
+  "rangeText": "Options price about ±0.36% for Thursday's half day, about 7,352 to 7,405 from the close (Unusual Whales, about 4:15pm).",
+  "riskText": "Under 7,352, Wednesday's gain starts to unwind. Then 7,327, the OI gamma flip."
  },
  "chart": {
-  "title": "PATH · SINCE TUE 4PM CLOSE",
-  "start": "2026-12-22T16:00:00-05:00",
-  "startLabel": "Tue 4pm",
+  "title": "PATH · SINCE WED 4PM CLOSE",
+  "start": "2026-12-23T16:00:00-05:00",
+  "startLabel": "Wed 4pm",
   "marker": [
-   "2026-12-23T08:30:00-05:00",
-   "8:30am: core PCE 3.4%"
+   "2026-12-23T16:00:00-05:00",
+   "4:00pm: close 7,378.44"
   ]
  },
  "opt": {
-  "asof": "Wed about 3:13pm intraday (Unusual Whales)",
-  "base": 7318.07,
+  "asof": "Wed about 4:15pm, after the close (Unusual Whales)",
+  "base": 7378.44,
   "em": [
    [
-    "Rest of today",
-    0.078,
-    "Dec 23 expiry",
-    "SPXW",
-    "2026-12-23"
-   ],
-   [
-    "Christmas Eve half day",
-    0.34,
+    "Thursday half day",
+    0.357,
     "Dec 24 expiry",
     "SPXW",
     "2026-12-24"
    ],
    [
+    "Monday Dec 28",
+    0.58,
+    "Dec 28 expiry",
+    "SPXW",
+    "2026-12-28"
+   ],
+   [
     "Year end",
-    1.087,
+    1.077,
     "Dec 31 expiry",
     "SPXW",
     "2026-12-31"
    ],
    [
     "January monthly",
-    2.123,
+    2.108,
     "Jan 15 expiry",
     "SPX",
     "2027-01-15"
    ]
   ],
   "vix": {
-   "asof": "VIX9D and VIX3M: Monday Dec 21 closes (Cboe history). VIX: Friday's Cboe close; Yahoo Finance had 17.02 at 3:50pm Monday. Futures: Wednesday Dec 16 settlements (SquawkFlow)",
-   "asofTs": "2026-12-21T16:15:00-05:00",
+   "asof": "VIX: Yahoo Finance quote after Wednesday's close. VIX9D and VIX3M: Monday Dec 21 closes (Cboe history). Futures: Wednesday Dec 16 settlements (SquawkFlow)",
+   "asofTs": "2026-12-23T16:00:00-05:00",
    "idx": [
     [
      "9D",
@@ -464,7 +468,7 @@
     [
      "VIX",
      30,
-     17.02
+     15.77
     ],
     [
      "3M",
@@ -512,121 +516,121 @@
   },
   "levels": [
    [
+    "OI call wall",
+    7500,
+    "g"
+   ],
+   [
     "Vol gamma flip",
-    7454.82,
+    7389.7,
     "b"
    ],
    [
-    "OI call wall and magnet",
+    "Vol call wall",
+    7385,
+    "g"
+   ],
+   [
+    "Gamma magnet",
+    7380,
+    "a"
+   ],
+   [
+    "OI and vol put wall",
     7375,
-    "g"
-   ],
-   [
-    "Vol call wall and magnet",
-    7365,
-    "g"
-   ],
-   [
-    "Vol put wall",
-    7355,
-    "r"
-   ],
-   [
-    "OI put wall",
-    7350,
     "r"
    ],
    [
     "OI gamma flip",
-    7325.4,
+    7326.72,
     "b"
    ]
   ],
   "gex": [
    [
     7200,
-    6456,
-    -12044
+    6098,
+    -11493
    ],
    [
     7250,
-    8458,
-    -14417
+    7784,
+    -13293
    ],
    [
     7300,
-    11995,
-    -17617
+    10729,
+    -16153
    ],
    [
     7350,
-    17302,
-    -11853
-   ],
-   [
-    7360,
-    8946,
-    -1853
+    12136,
+    -10658
    ],
    [
     7375,
-    14082,
-    -3906
+    24652,
+    -4535
+   ],
+   [
+    7380,
+    32053,
+    -1856
    ],
    [
     7400,
-    27608,
-    -18038
+    27936,
+    -18743
    ],
    [
     7450,
-    10219,
-    -5154
+    11158,
+    -5231
    ],
    [
     7500,
-    18242,
-    -9452
+    19444,
+    -9753
    ],
    [
     7600,
-    12789,
-    -5963
+    13667,
+    -6266
    ]
   ],
   "emSpy": [
    [
-    "Rest of today",
-    0.095,
-    "Dec 23 expiry"
-   ],
-   [
     "Thursday Dec 24",
-    0.343,
+    0.363,
     "Dec 24 expiry"
    ],
    [
+    "Monday Dec 28",
+    0.572,
+    "Dec 28 expiry"
+   ],
+   [
     "Friday Jan 15",
-    2.13,
+    2.108,
     "Jan 15 expiry"
    ]
   ],
-  "spyBase": 733.1,
-  "emSrc": "Unusual Whales implied moves at about 3:13pm, measured from current prices.",
-  "asofTs": "2026-12-23T15:13:00-05:00",
+  "spyBase": 734.46,
+  "emSrc": "Unusual Whales implied moves at about 4:15pm, measured from the 7,378.44 close and SPY 734.46.",
+  "asofTs": "2026-12-23T16:15:00-05:00",
   "skew": {
-   "asof": "Wed chains, last trade about 3:13pm (Unusual Whales)",
-   "asofTs": "2026-12-23T15:13:00-05:00",
+   "asof": "Wed chains, last trade about 4:15pm (Unusual Whales)",
+   "asofTs": "2026-12-23T16:15:00-05:00",
    "rows": [
     [
      "Dec 24 weekly",
-     10.6,
-     10.0,
-     9.8
+     10.9,
+     10.1,
+     10.0
     ],
     [
      "Jan 15 monthly",
-     14.6,
+     14.5,
      11.9,
      10.5
     ]
@@ -635,7 +639,7 @@
   "ivchg": [
    [
     "Dec 24 weekly ATM",
-    10.0,
+    10.1,
     12.6
    ],
    [
@@ -643,57 +647,18 @@
     11.9,
     13.5
    ]
-  ],
-  "zero": {
-   "asof": "Wed about 3:13pm (Unusual Whales)",
-   "expiry": "Dec 23, SPXW",
-   "note": "Largest strikes within 2% of spot. Calls dominate, heaviest at 7,365, just over the index.",
-   "rows": [
-    [
-     7350,
-     3848,
-     -578
-    ],
-    [
-     7355,
-     3362,
-     -273
-    ],
-    [
-     7360,
-     6189,
-     -463
-    ],
-    [
-     7365,
-     7445,
-     -372
-    ],
-    [
-     7370,
-     4606,
-     -314
-    ],
-    [
-     7375,
-     5076,
-     -334
-    ],
-    [
-     7380,
-     2402,
-     -87
-    ],
-    [
-     7400,
-     1494,
-     -107
-    ]
-   ]
-  }
+  ]
  },
- "recapLabel": "Tue recap",
+ "recapLabel": "Wed recap",
  "sources": [
+  [
+   "Stock market today, Dec 23: closing quotes, housing, Anthropic, Fed odds (Yahoo Finance live)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  ],
+  [
+   "Wall Street drifts higher in its last full day of trading this week (AP via BNN Bloomberg)",
+   "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+  ],
   [
    "Stock market midday, Dec 23 (Motley Fool)",
    "https://fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high"
@@ -1569,61 +1534,61 @@
  ],
  "top3": [
   [
-   "Stocks look past hot inflation",
-   "Core PCE 3.4% and headline 3.8%, yet 372 S&P members rise and the S&P is back over Monday's close."
+   "A broad rally past hot inflation",
+   "S&P +0.82% to 7,378.44, Nasdaq +1.14%, Dow over 50,000. 404 S&P members rose."
   ],
   [
-   "Nvidia rebounds",
-   "+3.6%, with Broadcom +2.3%; Reuters says Trump wants only Blackwell and newer chips curbed. No source ties the gain to it."
+   "Chips rebound",
+   "Nvidia +4.3% and Broadcom +2.8% after Tuesday's export bill selloff; the bill still awaits Trump."
   ],
   [
-   "Oil falls on Iran comments",
-   "Brent futures −3.5% after Trump said there were no immediate plans for military action."
+   "Housing weakens",
+   "New home sales 562K, the lowest since 2022. The VIX fell to 15.77 and oil 3.5%."
   ]
  ],
  "risks": [
   [
-   "Into the close",
-   "A fade under 7,349, Monday's close."
-  ],
-  [
    "Any time",
-   "Trump signs the chip bill, or China acts on rare earths or chips."
+   "Trump signs the chip bill, or China acts on rare earths."
   ],
   [
-   "Any time",
-   "Yields over 5% after the hot core reading."
+   "Thu 8:30am",
+   "A jobless claims surprise before the half day."
   ],
   [
-   "Thu 1:00pm",
-   "A half day with thin trading."
+   "Thu",
+   "Thin half day trading can exaggerate moves."
   ],
   [
    "Any time",
    "Renewed Gulf attacks reverse oil's drop."
+  ],
+  [
+   "Next week",
+   "Yields over 5% with January hike odds near 83%."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Breadth holds and the S&P closes over 7,355.",
-   "confirm": "Chips keep leading into the bell.",
-   "risk": "Yields near 5% cap valuations.",
-   "inval": "A move under 7,349."
+   "cond": "The rally extends and the S&P closes over 7,405 on the half day.",
+   "confirm": "Chips and breadth keep leading.",
+   "risk": "Thin trading and yields over 5%.",
+   "inval": "A move under 7,352."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P closes between 7,318 and 7,355, pinned near 7,365.",
-   "confirm": "Options pinning into expiry.",
-   "risk": "Thin holiday trading.",
-   "inval": "A close outside 7,318 to 7,355."
+   "cond": "The S&P holds between 7,352 and 7,405, pinned near 7,375 to 7,380.",
+   "confirm": "Options pinning into the Dec 24 expiry.",
+   "risk": "Holiday flows.",
+   "inval": "A close outside 7,352 to 7,405."
   },
   {
    "n": "Bearish",
-   "cond": "Yields climb and the S&P closes under Tuesday's 7,318.07.",
-   "confirm": "Breadth turns negative.",
-   "risk": "Broad buying can absorb selling.",
-   "inval": "A move over 7,350."
+   "cond": "Selling returns and the S&P closes under 7,352.",
+   "confirm": "Chips reverse and the VIX rises.",
+   "risk": "Seasonal support into year end.",
+   "inval": "A move over 7,390."
   }
  ],
  "events7": [
@@ -1645,7 +1610,7 @@
    "DATA",
    "GDP 4.3%; durable goods −0.5% (Trading Economics)",
    "GDP 4.3%; durable goods +0.2%",
-   "GDP 4.3%, as expected (Reuters via Shattered); durable goods not found"
+   "GDP 4.3%; durable goods weaker than expected (AP)"
   ],
   [
    "2026-12-23",
@@ -1655,7 +1620,7 @@
    "DATA",
    "649K (Global View)",
    "701K",
-   "Result not found"
+   "562K, lowest since Sept 2022 (Yahoo Finance)"
   ],
   [
    "2026-12-23",
@@ -1709,8 +1674,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Wed about 3:13pm (Unusual Whales); Fed odds: CME FedWatch via Oninvest, Wednesday",
-  "asofTs": "2026-12-23T15:13:00-05:00",
+  "asof": "Options: Wed about 4:15pm, after the close (Unusual Whales); Fed odds: CME FedWatch via Yahoo Finance, Wednesday",
+  "asofTs": "2026-12-23T16:15:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1719,7 +1684,7 @@
    ],
    [
     "Jan 27 FOMC",
-    "About 85% odds of a 25bp hike (CME FedWatch via Oninvest, Wednesday).",
+    "About 82.7% odds of a 25bp hike (CME FedWatch via Yahoo Finance, Wednesday); 85% earlier (Oninvest).",
     "exp"
    ],
    [
@@ -1734,7 +1699,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.04% at 11:31am, up almost 2bp (Motley Fool), from 5.01% Tuesday (AP).",
+    "10 year 5.03% from 5.02% late Tuesday (AP); 4.84% a little over a week ago.",
     "conf"
    ],
    [
@@ -1852,32 +1817,32 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.08% for the rest of today, ±0.34% for the Dec 24 half day, ±1.09% to year end (Unusual Whales, 3:13pm).",
+    "SPXW ±0.36% for Thursday's half day, about 7,352 to 7,405; ±0.58% to Dec 28; ±1.08% to year end (Unusual Whales, 4:15pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.50% for Tuesday, 7,312 to 7,386. The S&P fell 0.42% to 7,318.07, inside the range, after a midday dip to about 7,280.",
+    "Options priced ±0.51% for Wednesday, 7,281 to 7,355. The S&P rose 0.82% to 7,378.44, above the top.",
     "conf"
    ],
    [
     "Gamma",
-    "OI: put wall 7,350, flip 7,325, call wall and magnet 7,375. Vol: put wall 7,355, call wall and magnet 7,365, flip 7,455 (Unusual Whales, 3:13pm).",
+    "OI: put wall 7,375, magnet 7,380, flip 7,327, call wall 7,500. Vol: put wall 7,375, magnet 7,380, call wall 7,385, flip 7,390 (Unusual Whales, 4:15pm). Per strike GEX still includes today's expiry.",
     "conf"
    ],
    [
     "Skew",
-    "Dec 24 weekly 25 delta puts 10.6% vs calls 9.8%, ATM 10.0%, from 12.6% Tuesday. Jan 15 ATM 11.9% from 13.5% (Unusual Whales chains).",
+    "Dec 24 weekly 25 delta puts 10.9% vs calls 10.0%, ATM 10.1%, from 12.6% Tuesday. Jan 15 ATM 11.9% from 13.5% (Unusual Whales chains, 4:15pm).",
     "conf"
    ],
    [
     "VIX",
-    "17.02 at 3:50pm (Yahoo Finance), from 17.39 Friday. Monday's Cboe closes: VIX9D 14.83, VIX3M 19.89.",
+    "15.77, −9.1% Wednesday (Yahoo Finance quote), from 17.02 on Monday.",
     "conf"
    ],
    [
     "Oil",
-    "Brent futures −3.5% Wednesday after Trump's Iran comments (Reuters via Shattered); Tuesday's close was $93.90 (AP).",
+    "Brent $88.13, −3.5% (AP), after Trump said there were no immediate plans for action against Iran. US crude about $81.39, −3.5% (Yahoo Finance quote).",
     "conf"
    ],
    [
@@ -1914,59 +1879,59 @@
  },
  "qa": [
   [
-   "Why are stocks up after hot inflation?",
-   "The Motley Fool says strong consumer spending kept buyers in. Spending rose 0.4% and real spending 0.3% (BEA).",
-   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
+   "How did stocks end?",
+   "Higher. S&P 500 7,378.44, +0.82%; Nasdaq 25,028.96, +1.14%; Dow 50,106.46, +0.65%; Russell 2000 +0.36% (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
   ],
   [
-   "How hot was PCE?",
-   "Headline 3.8% y/y vs 3.7% expected; core 3.4%, a three year high per Oninvest, vs 3.3% expected there. Reuters via Shattered calls core in line.",
-   "https://en.oninvest.com/article/the%2Dmarket%2Dshrugged%2Doff%2Dthe%2Dhigher%2Dthan%2Dexpected%2Dinflation%2Dfigures%2Dwhat%2Dcan%2Dwe%2Dexpect%2Dfrom%2Dthe%2Dfed"
+   "Why did stocks rise after hot inflation?",
+   "Yahoo Finance says investors digested the hotter PCE data; the Motley Fool credited strong spending. AP says the market followed chip stocks, which held firmer.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
   ],
   [
-   "How broad is the rally?",
-   "Very. 372 S&P members are up and 124 down; all 11 sectors rise. RSP is +0.5%.",
+   "Was our call right?",
+   "Yes. The briefs called up for Wednesday vs 7,318.07 and the S&P rose 0.82%. Tuesday's recap base case of 7,281 to 7,355 was too low; the close landed in its bull case.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
+  ],
+  [
+   "How did chips do?",
+   "Rebounded: Nvidia +4.3%, Broadcom +2.8%, AMD +2.5%, KLA +2.0%; SMH +1.8% (Unusual Whales).",
    "https://unusualwhales.com/"
   ],
   [
-   "Why is Nvidia up?",
-   "No source states a cause. It is +3.6%; Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed, and the NYT reports SpaceX plans large Nvidia purchases (via Shattered).",
-   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+   "Why did Anthropic jump?",
+   "It rose 10.9%, recovering after an 11% two day drop; Yahoo Finance cites profit taking and lockup share supply for the earlier drop.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
   ],
   [
-   "What did GDP show?",
-   "Q3 growth was confirmed at 4.3%, matching expectations (Reuters via Shattered).",
-   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+   "How weak was housing?",
+   "New home sales fell to 562K, down 26% y/y and the lowest since September 2022; October was revised down to 632K (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
+  ],
+  [
+   "What about durable goods and GDP?",
+   "AP says durable orders weakened more than expected; figures were not found. Q3 GDP was 4.3%.",
+   "https://www.bnnbloomberg.ca/markets/dow%2Djones/2026/12/23/wall%2Dstreet%2Ddrifts%2Dhigher%2Din%2Dits%2Dlast%2Dfull%2Dday%2Dof%2Dtrading%2Dthis%2Dweek/"
+  ],
+  [
+   "Where are yields and Fed odds?",
+   "The 10 year is 5.03% (AP). January hike odds are 82.7% (CME FedWatch via Yahoo Finance).",
+   "https://www.bnnbloomberg.ca/markets/dow%2Djones/2026/12/23/wall%2Dstreet%2Ddrifts%2Dhigher%2Din%2Dits%2Dlast%2Dfull%2Dday%2Dof%2Dtrading%2Dthis%2Dweek/"
   ],
   [
    "Why did oil fall?",
-   "Brent futures fell 3.5% after Trump said there were \"no immediate plans\" for military action against Iran (Reuters via Shattered).",
-   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+   "Brent fell 3.5% to $88.13 after Trump said there were no immediate plans for new military action against Iran (AP).",
+   "https://www.bnnbloomberg.ca/markets/dow%2Djones/2026/12/23/wall%2Dstreet%2Ddrifts%2Dhigher%2Din%2Dits%2Dlast%2Dfull%2Dday%2Dof%2Dtrading%2Dthis%2Dweek/"
   ],
   [
-   "What moved Disney?",
-   "It rose about 2% to a 52 week high after Morgan Stanley named it an \"AI safe\" stock (Motley Fool).",
-   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
-  ],
-  [
-   "Why are rare earth stocks up?",
-   "A Reuters report that China is considering new rare earth export limits: MP Materials +5.8%, USA Rare Earth +7% (Shattered).",
-   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
-  ],
-  [
-   "Where are yields?",
-   "The 10 year is 5.04%, up almost 2bp at 11:31am (Motley Fool). January hike odds about 85%.",
-   "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh"
-  ],
-  [
-   "What do options price?",
-   "About ±0.08% left today and ±0.34% for the half day. Today's strikes are heaviest at 7,365.",
+   "What do options price for Thursday?",
+   "About ±0.36%, roughly 7,352 to 7,405, with strikes heaviest at 7,375 to 7,380.",
    "https://unusualwhales.com/"
   ],
   [
-   "How did KB Home do?",
-   "Reuters via Shattered reports lower adjusted Q4 profit and a 3% drop early; it is +1.3% at 3:13pm (Unusual Whales).",
-   "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+   "Will Trump sign the chip bill?",
+   "Not yet. Yahoo Finance says he signaled some resistance to signing.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
   ],
   [
    "Any bank failures?",
@@ -1976,20 +1941,20 @@
  ],
  "stories": [
   {
-   "t": "3:13pm",
-   "h": "The rally widens; the S&P is back over Monday's close",
-   "what": "The S&P perp is 7,362, +0.60% vs Tuesday and +0.5% since noon. 372 S&P members are up and 124 down; all 11 sector ETFs rise. Nvidia +3.6%, Broadcom +2.3%, KLA +0.9% (Unusual Whales).",
-   "why": "A hot core PCE did not dent demand for stocks; the Motley Fool credits strong spending.",
-   "assets": "SPX, NVDA, AVGO, RSP",
+   "t": "4:00pm",
+   "h": "The S&P rises 0.82% to 7,378.44; the Dow tops 50,000",
+   "what": "S&P 500 +60.37 to 7,378.44, Nasdaq +282.98 to 25,028.96, Dow +325.23 to 50,106.46, Russell 2000 +9.64 to 2,686.51 (Yahoo Finance). 404 S&P members rose and 94 fell, our count.",
+   "why": "It reverses Tuesday's chip led loss and puts the S&P above Monday's close, a day before the half day.",
+   "assets": "SPX, NDX, NVDA, SMH",
    "impl": "bull",
-   "read": "Motley Fool: stocks rose \"despite hotter than expected inflation as consumer spending remains strong.\"",
-   "reacted": "SPY is +0.6% and RSP +0.5%.",
+   "read": "Yahoo Finance: stocks turned higher \"as investors digested hotter than expected PCE inflation data.\"",
+   "reacted": "The S&P perp is 7,378, +0.0% since 4:00pm (Hyperliquid). The VIX fell 9.1% to 15.77.",
    "known": "new",
-   "confirm": "A close over 7,349, Monday's close.",
-   "invalid": "A close under 7,318.07.",
-   "src": "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh",
+   "confirm": "A Thursday close over 7,405.",
+   "invalid": "A close under 7,352.",
+   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html",
    "material": true,
-   "changes": "It supports the up call."
+   "changes": "The up call for Wednesday was right."
   },
   {
    "t": "8:30am",
@@ -2006,6 +1971,22 @@
    "src": "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf",
    "material": true,
    "changes": "Stocks looked past it."
+  },
+  {
+   "t": "10:00am",
+   "h": "New home sales drop to 562K, lowest since 2022",
+   "what": "November new home sales were 562,000 at an annual rate, down 26% from a year earlier and the lowest since September 2022; October was revised to 632,000 from 701,000 (Yahoo Finance). AP says durable goods orders weakened more than expected.",
+   "why": "Housing is slowing with mortgage rates tied to a 10 year above 5%.",
+   "assets": "XHB, KBH, Treasuries",
+   "impl": "bear",
+   "read": "Consensus was about 650,000.",
+   "reacted": "KB Home ended +2.2% (Unusual Whales).",
+   "known": "new",
+   "confirm": "Further weak housing data.",
+   "invalid": "A rebound in December sales.",
+   "src": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html",
+   "material": false,
+   "changes": "No change to the call."
   },
   {
    "t": "Tue evening",
@@ -2038,27 +2019,11 @@
    "src": "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/",
    "material": false,
    "changes": "No change to the call."
-  },
-  {
-   "t": "Tue",
-   "h": "S&P Global cuts Nvidia's credit rating",
-   "what": "S&P Global cut Nvidia's long term issuer credit rating by one notch, citing management oversight failures as it faces investigations into possible export control violations (Reuters; AP).",
-   "why": "It adds a legal and credit angle to the export bill pressure on the largest S&P weight.",
-   "assets": "NVDA, SMH, SPX",
-   "impl": "bear",
-   "read": "AP reports the downgrade with Nvidia down 4.6% on the day.",
-   "reacted": "The Nvidia perp is +0.3% since 4:00pm (Hyperliquid).",
-   "known": "known",
-   "confirm": "Nvidia under Tuesday's low of 133.89.",
-   "invalid": "Nvidia recovering Monday's 141.44.",
-   "src": "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs",
-   "material": true,
-   "changes": "A new risk for chips at Wednesday's open."
   }
  ],
  "semis": {
-  "asof": "Prices at about 3:13pm (Unusual Whales); Asia closes Wednesday; spot memory prices Dec 16",
-  "asofTs": "2026-12-23T15:13:00-05:00",
+  "asof": "Wednesday closes and prices at about 4:15pm (Unusual Whales); Asia Wednesday; spot memory prices Dec 16",
+  "asofTs": "2026-12-23T16:17:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2079,13 +2044,13 @@
   "notes": [
    [
     "DEMAND",
-    "At 3:13pm: NVDA +3.6%, AVGO +2.3%, STX +2.5%, WDC +2.9%, AMD +1.1%, MU −0.4%, SNDK +0.7%, TSM +0.3%, INTC +0.7%, SMH +1.1% (Unusual Whales).",
+    "Closes: NVDA +4.3%, AVGO +2.8%, AMD +2.5%, WDC +3.5%, STX +3.0%, SNDK +1.1%, TSM +1.1%, INTC +1.8%, MU −0.5%, SMH +1.8% (Unusual Whales).",
     "https://unusualwhales.com/"
    ],
    [
     "EXPORT",
-    "Reuters says Trump told the WSJ only Blackwell and future elite chips should be curbed. Tool makers: Applied +0.0%, Lam +0.1%, KLA +0.9%.",
-    "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+    "Tool makers: KLA +2.0%, ASML +1.4%, Applied +1.1%, Lam +0.7%. Yahoo Finance says Trump signaled some resistance to signing the bill.",
+    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
    ],
    [
     "TAIWAN",
@@ -2106,21 +2071,21 @@
  },
  "forecast": {
   "dir": "up",
-  "date": "2026-12-23",
-  "ref": 7318.07,
+  "date": "2026-12-24",
+  "ref": 7378.44,
   "regime": "",
-  "basis": "The S&P perp, at 7,362, is +0.60%, breadth is strong and every sector is up. Hot core PCE and a 5.04% 10 year argue the other way. A close under 7,318.07 makes it wrong."
+  "basis": "Broad breadth, a falling VIX and Christmas Eve seasonality lean up for the half day. Against that, the S&P closed above its priced range, yields are over 5% and trading will be thin. The edge is thin. A Thursday close under 7,378.44 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-23T15:14:50-05:00",
-  "happened": "Stocks dipped after the 8:30am data, then rose all day; the S&P perp is 7,362, +0.60%, above Monday's close. 372 S&P members are up and Nvidia is +3.6%.",
-  "cause": "The Motley Fool ties the gain to strong consumer spending despite hot inflation.",
-  "causeSrc": "https://fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/23/stock%2Dmarket%2Dmidday%2Ddec%2D23%2Dmarkets%2Dedge%2Dhigher%2Ddisney%2Dsets%2Dnew%2D52%2Dweek%2Dhigh",
-  "since": "New since 1:16pm: the perp is +0.5% since noon and chips have turned higher. Confirmed so far: the up call.",
+  "asofTs": "2026-12-23T16:17:24-05:00",
+  "happened": "The S&P rose 0.82% to 7,378.44, the Nasdaq 1.14% and the Dow 0.65% to 50,106.46. Nvidia rose 4.3% and 404 S&P members gained, despite a 3.4% core PCE and weak home sales.",
+  "cause": "Yahoo Finance says investors digested the hotter PCE data; AP says the market followed chip stocks, which held firmer.",
+  "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html",
+  "since": "New since 3:14pm: closing levels, new home sales and durable goods. Confirmed: the up call for Wednesday.",
   "expected": [
    [
     "Core PCE y/y (Nov)",
-    "3.3% (Oninvest)",
+    "3.3%",
     "3.4%",
     "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
    ],
@@ -2131,55 +2096,55 @@
     "https://www.bea.gov/sites/default/files/2026%2D12/pi1126.pdf"
    ],
    [
-    "Q3 GDP, third estimate",
-    "4.3%",
-    "4.3%",
-    "https://shattered.io/pce%2Dinflation%2D3%2D8%2Dpercent%2Dwall%2Dst%2Dsubdued%2Dopen%2Dai%2Dworries%2Dlinger%2Ddec%2D23/"
+    "New home sales (Nov)",
+    "about 650K",
+    "562K",
+    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D23%2Ddow%2Dsp%2D500%2Dnasdaq%2D090642629.html"
    ]
   ],
   "affected": [
    [
     "Nvidia",
     "up",
-    "+3.6%."
+    "+4.3%."
    ],
    [
-    "Broadcom",
+    "Broadcom, AMD",
     "up",
-    "+2.3%."
+    "+2.8% and +2.5%."
    ],
    [
-    "KLA, ASML",
+    "Anthropic",
     "up",
-    "+0.9% and +0.8%."
+    "+10.9% after a two day drop."
    ],
    [
-    "Disney",
+    "KB Home",
     "up",
-    "About +2% on Morgan Stanley's call."
-   ],
-   [
-    "Rare earths",
-    "up",
-    "MP +5.8% on China export report."
+    "+2.2%."
    ],
    [
     "Oil",
     "down",
-    "Brent futures −3.5%."
+    "Brent −3.5% to $88.13."
+   ],
+   [
+    "VIX",
+    "down",
+    "−9.1% to 15.77."
    ]
   ],
-  "priced": "±0.08% left today, ±0.34% for the half day (SPXW, Unusual Whales, 3:13pm). January hike odds about 85% (CME FedWatch via Oninvest).",
+  "priced": "±0.36% for Thursday's half day, about 7,352 to 7,405 (SPXW, Unusual Whales, 4:15pm). January hike odds 82.7% (CME FedWatch via Yahoo Finance).",
   "catalysts": [
-   [
-    "4:00pm",
-    "Close",
-    "7,318.07 decides today's call."
-   ],
    [
     "Thu 8:30am",
     "Jobless claims",
     "Before the half day."
+   ],
+   [
+    "Thu 1:00pm",
+    "Early close",
+    "Thin trading."
    ],
    [
     "Any time",
@@ -2187,68 +2152,74 @@
     "A signature makes the curbs law."
    ]
   ],
-  "invalid": "A close under 7,318.07 makes the up call wrong."
+  "invalid": "A Thursday close under 7,378.44 makes the up call wrong. A move under 7,352 would signal the rally is fading."
  },
  "internals": [
   [
-   "S&P 500 members up vs down, 3:13pm",
-   "372 up, 124 down, 2 flat; 4 without a price",
+   "Index closes",
+   "S&P 500 7,378.44 (+0.82%), Dow 50,106.46 (+0.65%), Nasdaq 25,028.96 (+1.14%), Russell 2000 2,686.51 (+0.36%)",
+   "Yahoo Finance",
+   "2026-12-23T16:00:00-05:00"
+  ],
+  [
+   "S&P 500 members up vs down, close",
+   "404 up, 94 down; 4 without a price",
    "Our count from the Unusual Whales screener",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
    "Sector ETFs",
-   "11 of 11 up: XLI +1.0%, XLK +0.9%, XLRE +0.7%, XLV +0.6%, XLB +0.5%, XLU +0.5%, XLF +0.4%, XLP +0.3%, XLC +0.2%, XLY +0.2%, XLE +0.0%",
+   "11 of 11 up: XLK +1.3%, XLI +1.2%, XLB +1.0%, XLRE +0.9%, XLV +0.7%, XLU +0.6%, XLF +0.6%, XLP +0.5%, XLC +0.4%, XLY +0.3%, XLE +0.2%",
    "Unusual Whales",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP +0.5% (215.50), IWM +0.3% (266.25), QQQ +1.0% (675.61) vs SPY +0.6% (733.10)",
+   "RSP +0.68% (215.99), IWM +0.45% (266.78), QQQ +1.20% (677.23) vs SPY +0.79% (734.46)",
    "Unusual Whales",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:00:00-05:00"
   ],
   [
    "SPY range",
-   "High 733.16, low 726.95, last 733.10",
+   "Open 728.48, low 726.95, high 734.81, close 734.46",
    "Unusual Whales",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:00:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 53% of members over the 200 day and 45% over the 50 day",
+   "About 54% of members over the 200 day and 46% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
    "New highs vs lows",
-   "7 S&P members at a 52 week high, 0 at a low",
+   "4 S&P members at a 52 week high, 0 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Up: Coherent +4.5%, Super Micro +4.4%, Nvidia +3.6%, Southwest +3.5%, Bloom Energy +3.5%. Down: CoStar −2.9%, Rocket −2.5%, Expedia −2.5%, eBay −2.3%, First Solar −1.9%",
+   "Up: Coherent +5.8%, Super Micro +5.5%, Bloom Energy +5.1%, Nvidia +4.3%, SharkNinja +3.8%. Down: CoStar −3.5%, eBay −2.6%, Expedia −2.5%, Rocket −2.4%, GoDaddy −2.0%",
    "Our count from the Unusual Whales screener",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
-   "Index levels, 11:31am",
-   "S&P 500 7,330 (+0.16%), Nasdaq 24,833 (+0.35%), Dow 49,851 (+0.14%); the same page's quotes later showed the S&P at 7,348.56 (+0.42%)",
-   "Motley Fool",
-   "2026-12-23T11:31:00-05:00"
+   "VIX",
+   "15.77 (−9.1%)",
+   "Yahoo Finance",
+   "2026-12-23T16:00:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 60.81 (+0.3%)",
+   "KRE 61.10 (+0.8%)",
    "Unusual Whales",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ],
   [
    "SPY options volume",
-   "6.11M calls vs 4.57M puts, put call ratio 0.75",
+   "7.11M calls vs 5.33M puts, put call ratio 0.75",
    "Unusual Whales",
-   "2026-12-23T15:13:00-05:00"
+   "2026-12-23T16:17:00-05:00"
   ]
  ],
  "gaps": []

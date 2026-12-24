@@ -1,82 +1,88 @@
 {
- "updated": "2026-12-24T07:14:18-05:00",
- "updatedLabel": "Thu 7:14am ET",
- "next": "9:12am",
- "kicker": "MORNING · THU DEC 24 · US AND CHINA EXTEND TRADE TRUCE TO JULY 10 · TAIEX +2.1% · TSMC +2.7% · S&P PERP 7,393 (+0.20%) · HALF DAY, 1:00PM CLOSE",
- "headline": "The US and China extended their trade truce to July 10, and Asian shares rose, led by Taiwan's 2.1% gain (AP; MLQ). The S&P perp is 7,393, +0.20% vs Wednesday's close, ahead of a 1:00pm half day.",
- "lede": "Treasury Secretary Bessent and trade representative Greer announced the extension Wednesday; China's Commerce Ministry confirmed it Thursday. The truce had been due to end Jan 10. China has signaled it would retaliate if the chip export bill becomes law (AP).",
+ "updated": "2026-12-24T09:14:47-05:00",
+ "updatedLabel": "Thu 9:14am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · THU DEC 24 · HALF DAY, 1:00PM CLOSE · S&P PERP 7,395 (+0.23%) · NO DATA TODAY · CLAIMS 181K CAME WEDNESDAY · TRUCE TO JULY 10",
+ "headline": "Stocks are set for a quiet Christmas Eve half day: the S&P perp is 7,395, +0.23% vs Wednesday's close. There is no data today; jobless claims came out Wednesday at 181K, under the 190K estimate.",
+ "lede": "The US China trade truce extension to July 10 lifted Asia overnight, with Taiwan up 2.1%. The NYSE closes at 1:00pm and is shut Friday. Options price about ±0.36% for the session.",
  "pills": [
   [
    "g",
-   "US China truce to July 10"
-  ],
-  [
-   "g",
-   "Taiex +2.1% · TSMC +2.7%"
-  ],
-  [
-   "g",
-   "Nikkei +0.7% · Kospi +0.4%"
-  ],
-  [
-   "g",
-   "S&P perp 7,393 · +0.20%"
-  ],
-  [
-   "g",
-   "Bitcoin perp +2.3%"
+   "S&P perp 7,395 · +0.23%"
   ],
   [
    "a",
    "Close 1:00pm"
+  ],
+  [
+   "g",
+   "Claims 181K vs 190K"
+  ],
+  [
+   "g",
+   "Truce to July 10"
+  ],
+  [
+   "g",
+   "Bitcoin perp +2.9%"
+  ],
+  [
+   "g",
+   "Brent perp −0.9%"
   ]
  ],
  "drivers": [
   [
    "g",
-   "TRADE TRUCE EXTENDED",
-   "Bessent and Greer announced Wednesday that the truce with China runs until July 10, six months past its Jan 10 expiry; China's Commerce Ministry confirmed it (AP). Terms beyond the length were not reported."
+   "QUIET HOLIDAY SESSION",
+   "The S&P perp is +0.3% since Wednesday's close and +0.1% since 7:00am; Microsoft +0.8%, Apple +0.5%, Nvidia −0.3% (Hyperliquid)."
   ],
   [
    "g",
-   "ASIA RISES",
-   "Taiex +2.06% to 38,040.02, Nikkei +0.70% to 60,615.39, Kospi +0.44%, Hang Seng +0.46% in a morning session, ASX 200 +0.65% (MLQ). TSMC +2.7%, Tokyo Electron +1.3%, Samsung +1.6% (AP)."
+   "LABOR MARKET STILL TIGHT",
+   "Initial claims were 181,000 for the week ended Dec 19, unchanged and under the 190K estimate; the four week average fell to 184,500 and continuing claims to 1.652M (Labor Department via GSM; investingLive). The release came Wednesday because of the holiday."
+  ],
+  [
+   "g",
+   "TRUCE EXTENDED",
+   "The US and China extended their trade truce to July 10; Taiex +2.06%, Nikkei +0.70% (AP; MLQ). The chip bill still awaits Trump."
   ],
   [
    "a",
-   "CHIP BILL STILL PENDING",
-   "The chip curbs cleared Congress but Trump has not signed; China has indicated it would retaliate, and analysts point to rare earth limits (AP)."
-  ],
-  [
-   "g",
-   "PERPS EDGE HIGHER",
-   "Since Wednesday's close: S&P +0.2%, Nasdaq 100 +0.3%, Microsoft +0.9%, TSMC +0.5%; SK hynix −1.4% (Hyperliquid). Brent $87.81, −0.7% (AP)."
+   "OIL KEEPS SLIDING",
+   "Brent perp −0.9% and WTI −1.2% since Wednesday's close (Hyperliquid); Brent futures were $87.81 in Asia (AP)."
   ]
  ],
  "picks": [
   [
-   "7:14am",
+   "9:14am",
    "FUT",
    "up",
-   "Perps since Wednesday's close: S&P +0.2%, Nasdaq 100 +0.3%, Nvidia −0.2%, TSMC +0.5%, Microsoft +0.9%, SK hynix −1.4%; bitcoin +2.3%, gold +0.5% (Hyperliquid). New."
+   "Perps: S&P 7,395, +0.23% vs Wednesday; Nasdaq 100 +0.3%, Microsoft +0.8%, Apple +0.5%, Nvidia −0.3%; bitcoin +2.9%, Brent −0.9% (Hyperliquid). New."
+  ],
+  [
+   "Wed 8:30am",
+   "MACRO",
+   "up",
+   "Initial claims 181K vs 190K estimate, unchanged; four week average 184,500; continuing claims 1.652M; released a day early for the holiday (GSM; investingLive). New."
   ],
   [
    "Asia close",
    "ASIA",
    "up",
-   "Taiex +2.06% to 38,040.02; Nikkei +0.70% to 60,615.39; Kospi +0.44% to 5,246.43; Hang Seng +0.46% (morning only); Shanghai +0.14%; ASX 200 +0.65% (MLQ). New."
+   "Taiex +2.06% to 38,040.02; Nikkei +0.70% to 60,615.39; Kospi +0.44% to 5,246.43; Hang Seng +0.46% (morning only); Shanghai +0.14%; ASX 200 +0.65% (MLQ). Known."
   ],
   [
    "Wed",
    "MACRO",
    "up",
-   "US and China extend their trade truce until July 10 from Jan 10, announced by Bessent and Greer; China's Commerce Ministry confirmed (AP). New."
+   "US and China extend their trade truce until July 10 from Jan 10, announced by Bessent and Greer; China's Commerce Ministry confirmed (AP). Known."
   ],
   [
    "Overnight",
    "OIL",
    "",
-   "Brent $87.81, −0.7%, after Trump said there was no immediate plan for new military action against Iran (AP). 10 year about 5.01%; dollar 161.92 yen. New."
+   "Brent $87.81, −0.7%, after Trump said there was no immediate plan for new military action against Iran (AP). 10 year about 5.01%; dollar 161.92 yen. Known."
   ],
   [
    "Wed 4:00pm",
@@ -127,22 +133,22 @@
    "Q3 GDP third estimate 4.3%, matching expectations (Reuters via Shattered). Durable goods not found. Known."
   ]
  ],
- "planTitle": "INTO THE HALF DAY",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,393</b> is inside today's priced range of <b>7,352 to 7,405</b>. Strikes are heaviest at <b>7,375 to 7,380</b>.",
-  "The truce extension removes a January deadline; the chip bill and possible Chinese retaliation remain. That is our reading.",
-  "Jobless claims at <b>8:30am</b> are the only data; the market closes at <b>1:00pm</b> and is shut Friday.",
-  "Thin holiday volume can exaggerate small moves."
+  "The S&P perp at <b>7,395</b> is inside today's priced range of <b>7,352 to 7,405</b>; strikes are heaviest at <b>7,375 to 7,380</b>.",
+  "With no data and a 1:00pm close, options pinning and thin volume may dominate. That is our reading.",
+  "Claims at <b>181K</b> keep the labor market tight and January hike odds high.",
+  "Watch for any Trump action on the chip bill or Chinese retaliation."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "8:30am",
-   "Jobless claims"
+   "9:30am",
+   "Open; no US data today"
   ],
   [
    "1:00pm",
-   "NYSE early close for Christmas Eve"
+   "NYSE early close"
   ],
   [
    "Evening",
@@ -153,15 +159,11 @@
    "Closed for Christmas"
   ],
   [
-   "Any time",
-   "Trump on the chip bill"
-  ],
-  [
    "Done Wed",
-   "S&P +0.8% to 7,378.44; US China truce extended"
+   "Jobless claims 181K vs 190K; S&P +0.8%"
   ]
  ],
- "impNote": "Base is Wednesday's S&P 500 close of 7,378.44 (AP). Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Wednesday. Asian closes are MLQ figures; the Hang Seng traded a morning session only. Terms of the truce beyond its length were not reported. The jobless claims forecast was not found. Options levels are Wednesday's 4:15pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Wednesday's S&P 500 close of 7,378.44 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:00am. Jobless claims were released Wednesday, Dec 23, a day early; the 190K estimate comes from the investingLive headline only. Options levels are Wednesday's 4:15pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-23T16:00:00-05:00",
@@ -267,83 +269,90 @@
   "prevChg": -0.42
  },
  "anchor": {
-  "label": "Since 4:00pm Wed",
-  "ts": "2026-12-23T16:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-24T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7374.7,
-   "xyz:XYZ100": 27845.0,
-   "xyz:JP225": 60929.0,
-   "xyz:KR200": 809.39,
-   "xyz:NVDA": 140.77,
-   "xyz:AMD": 487.54,
-   "xyz:MU": 770.98,
-   "xyz:SNDK": 87.296,
-   "xyz:WDC": 362.48,
-   "xyz:AVGO": 399.55,
-   "xyz:TSM": 349.82,
-   "xyz:ASML": 1367.6,
-   "xyz:LRCX": 181.55,
-   "xyz:AMAT": 302.51,
-   "xyz:SMH": 451.62,
-   "xyz:SKHX": 898.05,
-   "xyz:SMSN": 136.67,
-   "xyz:KIOXIA": 58.674,
-   "xyz:ORCL": 117.88,
-   "xyz:AAPL": 342.29,
-   "xyz:MSFT": 460.12,
-   "xyz:GOOGL": 289.47,
-   "xyz:AMZN": 273.17,
-   "xyz:META": 730.09,
-   "xyz:TSLA": 393.85,
-   "xyz:GOLD": 3623.5,
-   "xyz:SILVER": 42.006,
-   "xyz:BRENTOIL": 88.54,
-   "xyz:CL": 81.411,
-   "xyz:COPPER": 5.495,
-   "xyz:JPY": 161.78,
-   "xyz:EUR": 1.068,
-   "BTC": 47191.0,
-   "ETH": 1522.3,
-   "SOL": 59.27,
-   "xyz:HOOD": 75.784,
-   "xyz:INTC": 57.969,
-   "xyz:PLTR": 207.74,
-   "xyz:COIN": 98.273,
-   "xyz:MSTR": 61.354,
-   "xyz:CRCL": 46.841,
-   "xyz:NFLX": 64.737,
-   "xyz:COST": 1047.1,
-   "xyz:LLY": 1330.1,
-   "xyz:RIVN": 13.108,
-   "xyz:BABA": 85.235,
-   "xyz:CRWV": 55.709,
-   "xyz:GME": 21.387,
-   "xyz:HIMS": 13.342,
-   "xyz:LITE": 644.15,
-   "xyz:BX": 113.55,
-   "xyz:MRVL": 164.44,
-   "xyz:RKLB": 57.391,
-   "xyz:ZM": 88.34,
-   "xyz:ARM": 187.48,
-   "xyz:DELL": 360.51,
-   "xyz:IBM": 279.83,
-   "xyz:NBIS": 95.293,
-   "xyz:NOK": 8.2908,
-   "xyz:BE": 217.23,
-   "xyz:QCOM": 164.14,
-   "xyz:GEV": 814.18,
-   "xyz:IREN": 12.634,
-   "xyz:NET": 395.26,
-   "xyz:CRWD": 256.56,
-   "xyz:RDDT": 115.21,
-   "xyz:AAOI": 32.278,
-   "xyz:MRNA": 252.02,
-   "xyz:UMC": 12.86,
-   "xyz:GLW": 109.34,
-   "xyz:TTWO": 211.37,
-   "xyz:PANW": 496.42,
-   "xyz:SMCI": 27.46,
-   "xyz:RBLX": 76.609
+   "xyz:SP500": 7389.6,
+   "xyz:XYZ100": 27921.0,
+   "xyz:JP225": 60786.0,
+   "xyz:KR200": 805.0,
+   "xyz:NVDA": 140.83,
+   "xyz:AMD": 488.37,
+   "xyz:MU": 768.45,
+   "xyz:SNDK": 86.887,
+   "xyz:WDC": 362.7,
+   "xyz:STX": 609.42,
+   "xyz:AVGO": 400.41,
+   "xyz:TSM": 351.48,
+   "xyz:ASML": 1366.1,
+   "xyz:LRCX": 182.48,
+   "xyz:AMAT": 303.41,
+   "xyz:SMH": 452.13,
+   "xyz:SKHX": 886.01,
+   "xyz:SMSN": 136.5,
+   "xyz:KIOXIA": 55.202,
+   "xyz:ORCL": 120.99,
+   "xyz:AAPL": 342.99,
+   "xyz:MSFT": 463.87,
+   "xyz:GOOGL": 290.34,
+   "xyz:AMZN": 274.43,
+   "xyz:META": 729.92,
+   "xyz:TSLA": 395.62,
+   "xyz:GOLD": 3644.3,
+   "xyz:SILVER": 42.424,
+   "xyz:BRENTOIL": 88.31,
+   "xyz:CL": 81.128,
+   "xyz:COPPER": 5.5083,
+   "xyz:JPY": 161.88,
+   "xyz:EUR": 1.0695,
+   "BTC": 48300.0,
+   "ETH": 1563.3,
+   "SOL": 60.461,
+   "xyz:HOOD": 77.29,
+   "xyz:INTC": 57.892,
+   "xyz:PLTR": 207.47,
+   "xyz:COIN": 100.73,
+   "xyz:MSTR": 63.381,
+   "xyz:CRCL": 48.101,
+   "xyz:NFLX": 65.19,
+   "xyz:COST": 1048.0,
+   "xyz:LLY": 1334.6,
+   "xyz:RIVN": 13.191,
+   "xyz:BABA": 85.62,
+   "xyz:CRWV": 55.885,
+   "xyz:GME": 21.439,
+   "xyz:HIMS": 13.411,
+   "xyz:DKNG": 17.238,
+   "xyz:LITE": 647.03,
+   "xyz:BX": 114.36,
+   "xyz:MRVL": 164.83,
+   "xyz:RKLB": 57.584,
+   "xyz:ZM": 88.128,
+   "xyz:EBAY": 98.703,
+   "xyz:ARM": 188.23,
+   "xyz:DELL": 360.66,
+   "xyz:IBM": 281.36,
+   "xyz:NOW": 78.79,
+   "xyz:NBIS": 95.886,
+   "xyz:NOK": 8.3027,
+   "xyz:BE": 217.55,
+   "xyz:QCOM": 164.43,
+   "xyz:GEV": 816.75,
+   "xyz:IREN": 12.748,
+   "xyz:NET": 396.64,
+   "xyz:CRWD": 258.91,
+   "xyz:RDDT": 115.57,
+   "xyz:AAOI": 32.43,
+   "xyz:MRNA": 252.85,
+   "xyz:CVX": 208.23,
+   "xyz:UMC": 12.605,
+   "xyz:GLW": 109.33,
+   "xyz:TTWO": 212.01,
+   "xyz:ICE": 180.61,
+   "xyz:PANW": 500.13,
+   "xyz:SMCI": 27.413,
+   "xyz:RBLX": 77.361,
+   "xyz:SNOW": 292.92
   }
  },
  "ladder": {
@@ -392,7 +401,7 @@
    ]
   ],
   "bullText": "Over 7,405, the top of Thursday's range, the year end rally is extending.",
-  "rangeText": "Options price about ±0.36% for today's half day, about 7,352 to 7,405 from the 7,378.44 close (Unusual Whales, Wednesday). The perp is 7,393.",
+  "rangeText": "Options price about ±0.36% for today's half day, about 7,352 to 7,405 from the 7,378.44 close (Unusual Whales, Wednesday). The perp is 7,395.",
   "riskText": "Under 7,352, Wednesday's gain starts to unwind. Then 7,327, the OI gamma flip."
  },
  "chart": {
@@ -400,8 +409,8 @@
   "start": "2026-12-23T16:00:00-05:00",
   "startLabel": "Wed 4pm",
   "marker": [
-   "2026-12-23T20:00:00-05:00",
-   "Asia opens; truce extended"
+   "2026-12-24T09:30:00-05:00",
+   "9:30am: half day open"
   ]
  },
  "opt": {
@@ -632,6 +641,14 @@
  },
  "recapLabel": "Wed recap",
  "sources": [
+  [
+   "Jobless claims hold at 181,000; continuing claims 1.652M (GSM Global News)",
+   "https://gsmglobalnews.com/article/d20261223-gap0557-claims1.html"
+  ],
+  [
+   "US initial jobless claims 181K vs 190K estimate (investingLive)",
+   "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
+  ],
   [
    "Shares advance on US China trade truce extension (AP via KSAT)",
    "https://www.ksat.com/business/2026/12/24/shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
@@ -1527,16 +1544,16 @@
  ],
  "top3": [
   [
-   "The US China truce is extended",
-   "To July 10 from Jan 10, announced by Bessent and Greer and confirmed by Beijing (AP)."
+   "A quiet half day",
+   "S&P perp 7,395, +0.23%; close at 1:00pm, no data."
   ],
   [
-   "Asia rallies on chips",
-   "Taiex +2.1% with TSMC +2.7%; Nikkei +0.7% (MLQ; AP)."
+   "Claims stay low",
+   "181K vs 190K expected; continuing claims 1.652M."
   ],
   [
-   "A short session",
-   "Jobless claims at 8:30am, close at 1:00pm. The S&P perp is 7,393."
+   "Truce extended",
+   "US China truce to July 10; Asia rose, Taiwan +2.1%."
   ]
  ],
  "risks": [
@@ -1586,14 +1603,14 @@
  ],
  "events7": [
   [
-   "2026-12-24",
+   "2026-12-23",
    "8:30am",
    "Jobless claims",
    1,
    "DATA",
-   "",
+   "190K (investingLive)",
    "181K",
-   ""
+   "181K, unchanged; released a day early"
   ],
   [
    "2026-12-24",
@@ -1757,6 +1774,14 @@
     "Core +0.3% m/m",
     "Core +0.2% m/m, 3.4% y/y; headline 3.8% y/y",
     "Core m/m in line; y/y at the top of forecasts (BEA)"
+   ],
+   [
+    "Jobless claims (week to Dec 19)",
+    "Wed Dec 23 8:30am",
+    "190K",
+    "181K",
+    "181K",
+    "Under the estimate (GSM; investingLive)"
    ]
   ],
   "earn": [
@@ -1832,29 +1857,29 @@
  },
  "qa": [
   [
-   "What did the US and China agree?",
-   "To extend their trade truce until July 10, six months past the Jan 10 expiry. Bessent and Greer announced it; China's Commerce Ministry confirmed (AP).",
+   "Is there any data today?",
+   "No. Jobless claims came out Wednesday, a day early for the holiday: 181K, unchanged, vs a 190K estimate (GSM; investingLive).",
+   "https://gsmglobalnews.com/article/d20261223%2Dgap0557%2Dclaims1.html"
+  ],
+  [
+   "What else did claims show?",
+   "The four week average fell 2,500 to 184,500 and continuing claims fell 19,000 to 1.652M; the insured unemployment rate held at 1.1% (GSM).",
+   "https://gsmglobalnews.com/article/d20261223%2Dgap0557%2Dclaims1.html"
+  ],
+  [
+   "When does trading end?",
+   "1:00pm today; markets are closed Friday for Christmas.",
    "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
   ],
   [
-   "How did Asia react?",
-   "Taiex +2.06%, Nikkei +0.70%, Kospi +0.44%, Hang Seng +0.46% in a morning session, ASX 200 +0.65% (MLQ).",
-   "https://mlq.ai/news/nikkei%2Dopens%2D09%2Dhigher%2Dand%2Dkospi%2D13%2Das%2Dus%2Dchina%2Dtruce%2Dlifts%2Dasia/"
-  ],
-  [
-   "Which chip stocks moved?",
-   "TSMC +2.7%, Hon Hai +2.5%, Tokyo Electron +1.3%, Samsung +1.6% (AP; MLQ).",
-   "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
-  ],
-  [
-   "What about the chip bill?",
-   "It cleared Congress but Trump has not signed. China has indicated it would retaliate; analysts point to rare earth limits (AP).",
-   "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
-  ],
-  [
-   "Where are US perps?",
-   "S&P +0.2%, Nasdaq 100 +0.3% since Wednesday's close (Hyperliquid). AP says US futures also gained.",
+   "Where are futures?",
+   "The S&P perp is 7,395, +0.23% vs Wednesday's close (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "What lifted Asia?",
+   "The US China truce extension to July 10. Taiex +2.06%, Nikkei +0.70%, Kospi +0.44% (AP; MLQ).",
+   "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
   ],
   [
    "How did stocks close Wednesday?",
@@ -1862,23 +1887,18 @@
    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D213131036.html"
   ],
   [
-   "Where is oil?",
-   "Brent $87.81, −0.7%, after Trump said there was no immediate plan for new action against Iran (AP).",
-   "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
-  ],
-  [
-   "What time does trading end?",
-   "The NYSE closes at 1:00pm today and is closed Friday for Christmas.",
-   "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
-  ],
-  [
    "What do options price?",
-   "About ±0.36% for today, roughly 7,352 to 7,405.",
+   "About ±0.36% for today, roughly 7,352 to 7,405, with strikes heaviest at 7,375 to 7,380.",
    "https://unusualwhales.com/"
   ],
   [
-   "Where are yields and the yen?",
-   "10 year about 5.01%; the dollar at 161.92 yen (AP).",
+   "Where is oil?",
+   "Brent perp −0.9% since Wednesday's close (Hyperliquid); Brent futures were $87.81 in Asia (AP).",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "Will Trump sign the chip bill?",
+   "No action found; China has indicated it would retaliate (AP).",
    "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/"
   ],
   [
@@ -1953,20 +1973,20 @@
    "changes": "No change to the call."
   },
   {
-   "t": "Tue evening",
-   "h": "Trump stops short of endorsing the chip bill: \"We'll see\"",
-   "what": "Asked whether he would sign the bill banning advanced AI chip sales to China, Trump said \"We'll see\" and \"I'm looking at it now. I just got it.\" Reuters says he told the WSJ it could harm the US chip industry if it becomes law.",
-   "why": "A veto or a long delay would ease pressure on chipmakers; a signature would make the curbs law.",
-   "assets": "NVDA, AMD, ASML, AMAT, LRCX, KLAC, TSM",
-   "impl": "bull",
-   "read": "Reuters says Trump told the WSJ the US should only curb sales of Blackwell and future elite chips to China (via Shattered).",
-   "reacted": "Nvidia is +3.6% at 3:13pm (Unusual Whales).",
+   "t": "Wed 8:30am",
+   "h": "Jobless claims hold at 181K, under the 190K estimate",
+   "what": "Initial claims for the week ended Dec 19 were 181,000, unchanged. The four week average fell to 184,500; continuing claims fell to 1.652M from a revised 1.671M; the insured unemployment rate held at 1.1% (GSM; investingLive).",
+   "why": "A tight labor market supports the Fed's hike path; January odds are near 83%.",
+   "assets": "Treasuries, SPX",
+   "impl": "mixed",
+   "read": "The release was moved up a day because of Christmas (GSM).",
+   "reacted": "It came out with PCE and GDP Wednesday; stocks rose 0.8% that day.",
    "known": "known",
-   "confirm": "A veto threat or White House objections to parts of the bill.",
-   "invalid": "A signing announcement.",
-   "src": "https://www.brecorder.com/news/40454930/asia%2Dstocks%2Dedge%2Dhigher%2Das%2Dtrump%2Dcasts%2Ddoubts%2Don%2Dsweeping%2Dchip%2Dcurbs",
-   "material": true,
-   "changes": "It adds upside risk for chips today."
+   "confirm": "Claims staying under 200K.",
+   "invalid": "A jump in claims in January.",
+   "src": "https://gsmglobalnews.com/article/d20261223%2Dgap0557%2Dclaims1.html",
+   "material": false,
+   "changes": "No change to the call."
   }
  ],
  "semis": {
@@ -2022,53 +2042,60 @@
   "date": "2026-12-24",
   "ref": 7378.44,
   "regime": "",
-  "basis": "The truce extension, Asia's rally, a perp at 7,393 and Christmas Eve seasonality lean up. Against that, trading is thin and the chip bill is unresolved. The edge is thin. A close under 7,378.44 makes it wrong."
+  "basis": "The truce extension, perps at 7,395 (+0.23%) and Christmas Eve seasonality lean up. Against that, trading is thin and the chip bill is unresolved. The edge is thin. A close under 7,378.44 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-24T07:14:18-05:00",
-  "happened": "Overnight the US and China extended their truce to July 10 and Asia rose, Taiwan +2.1%. The S&P perp is 7,393, +0.20%.",
+  "asofTs": "2026-12-24T09:14:47-05:00",
+  "happened": "Perps are slightly higher before a 1:00pm half day: S&P 7,395, +0.23%. Jobless claims, released Wednesday, held at 181K.",
   "cause": "AP ties Asia's gains to the truce extension and Wednesday's US rally.",
   "causeSrc": "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/",
-  "since": "New since 8:14pm: the truce extension and Asia's closes. Unchanged: the up call for today vs 7,378.44.",
-  "expected": [],
+  "since": "New since 7:14am: the claims details found and the perps. Unchanged: the up call vs 7,378.44.",
+  "expected": [
+   [
+    "Initial jobless claims",
+    "190K",
+    "181K",
+    "https://investinglive.com/news/us%2Dinitial%2Djobless%2Dclaims%2D190k%2Dvs%2D190k%2Destimate/"
+   ]
+  ],
   "affected": [
-   [
-    "Taiex",
-    "up",
-    "+2.06% (MLQ)."
-   ],
-   [
-    "TSMC",
-    "up",
-    "+2.7% (AP)."
-   ],
-   [
-    "Nikkei",
-    "up",
-    "+0.70% (MLQ)."
-   ],
    [
     "S&P perp",
     "up",
-    "7,393, +0.20%."
+    "7,395, +0.23%."
+   ],
+   [
+    "Microsoft perp",
+    "up",
+    "+0.8%."
+   ],
+   [
+    "Nvidia perp",
+    "down",
+    "−0.3%."
    ],
    [
     "Bitcoin perp",
     "up",
-    "+2.3%."
+    "+2.9%."
+   ],
+   [
+    "Brent perp",
+    "down",
+    "−0.9%."
    ]
   ],
   "priced": "±0.36% for today, about 7,352 to 7,405 (SPXW, Unusual Whales, Wednesday). January hike odds about 83%.",
   "catalysts": [
    [
-    "8:30am",
-    "Jobless claims",
-    "The only data today."
+    "9:30am",
+    "Open",
+    "Thin half day."
    ],
    [
     "1:00pm",
     "Early close",
-    "Christmas Eve half day."
+    "Last session before Christmas."
    ],
    [
     "Any time",

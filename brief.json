@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T15:14:57-05:00",
- "updatedLabel": "Thu 3:14pm ET",
+ "updated": "2026-12-24T16:14:10-05:00",
+ "updatedLabel": "Thu 4:14pm ET",
  "next": "7:12am",
- "kicker": "EVENING · THU DEC 24 · S&P CLOSED 7,430.93 (+0.7%) · DOW 50,539 · WEEK +1.8% · YEAR +8.6% · S&P PERP 7,413 (−0.24%) · CLOSED FRIDAY, REOPENS MON DEC 28",
- "headline": "AP has the S&P 500 at 7,430.93, up 0.7% in the half day, for a second straight weekly gain of 1.8%. The Dow closed at 50,539.15. Perps are slightly lower since: S&P −0.24%, bitcoin −2.7%.",
+ "kicker": "EVENING · THU DEC 24 · S&P CLOSED 7,430.93 (+0.7%) · WEEK +1.8% · YEAR +8.6% · S&P PERP 7,419 (−0.16%) · CHIP BILL COULD DIE UNSIGNED · REOPENS MON DEC 28",
+ "headline": "The S&P 500 closed at 7,430.93, up 0.7%, for a 1.8% weekly gain (AP). The chip export bill could die unsigned if presented after Dec 22, Tech Times notes; perps are slightly lower, S&P −0.16%.",
  "lede": "The S&P is up 8.6% for 2026 and back within 5% of its record, per AP. The official close is about 4 points under the 7,435 implied from SPY at 1:17pm. US markets are closed Friday and reopen Monday Dec 28; Hyperliquid perps trade through the holiday.",
  "pills": [
   [
@@ -20,11 +20,11 @@
   ],
   [
    "a",
-   "S&P perp 7,413 · −0.24%"
+   "S&P perp 7,419 · −0.16%"
   ],
   [
    "r",
-   "Bitcoin perp −2.7%"
+   "Bitcoin perp −2.1%"
   ],
   [
    "a",
@@ -45,20 +45,26 @@
   [
    "a",
    "QUIET AFTER THE BELL",
-   "Perps since 1:00pm: S&P −0.2%, Nasdaq 100 −0.1%, Nvidia −1.1%, SMH −0.5%, bitcoin −2.7% (Hyperliquid)."
+   "Perps since 1:00pm: S&P −0.1%, Nasdaq 100 −0.1%, Nvidia −0.8%, SMH −0.4%, bitcoin −2.1% (Hyperliquid)."
   ],
   [
    "a",
-   "THE WEEKEND RISKS",
-   "The chip bill awaits Trump and China has indicated it would retaliate (AP). Gulf tensions eased after Trump said there were no immediate plans against Iran."
+   "A POSSIBLE POCKET VETO",
+   "Trump has 10 days, Sundays excepted, after the bill is presented. If presentment came after Dec 22, the window runs past the end of this Congress on Jan 3 and the bill could die unsigned; the presentment date was not reported (Tech Times)."
   ]
  ],
  "picks": [
   [
-   "3:14pm",
+   "4:14pm",
    "FUT",
    "dn",
-   "Perps since 1:00pm: S&P −0.2%, Nasdaq 100 −0.1%, Nvidia −1.1%, SMH −0.5%, bitcoin −2.7%, gold +0.2%, Brent +0.2% (Hyperliquid). New."
+   "Perps since 1:00pm: S&P −0.1%, Nasdaq 100 −0.1%, Nvidia −0.8%, SMH −0.4%, bitcoin −2.1%, gold +0.2%, Brent +0.3% (Hyperliquid). New."
+  ],
+  [
+   "Dec 22",
+   "AI",
+   "",
+   "The chip bill could die unsigned: Trump has 10 days after presentment, Sundays excepted, and the Congress ends Jan 3; whether pro forma sessions block a pocket veto is disputed (Tech Times). The presentment date was not reported. New."
   ],
   [
    "1:00pm",
@@ -131,19 +137,13 @@
    "AI",
    "up",
    "Closes: Nvidia +4.3%, Broadcom +2.8%, AMD +2.5%, KLA +2.0%, ASML +1.4%, Applied +1.1%, MU −0.5%, SMH +1.8%; Anthropic +10.9% (Unusual Whales; Yahoo Finance). Known."
-  ],
-  [
-   "Wed 10:00am",
-   "MACRO",
-   "dn",
-   "New home sales 562K vs about 650K expected, the lowest since September 2022; October revised to 632K from 701K (Yahoo Finance). Durable goods weakened more than expected (AP). Known."
   ]
  ],
  "planTitle": "INTO THE LONG WEEKEND",
  "means": [
   "Options price about <b>±0.40%</b> for Monday, about <b>7,402 to 7,460</b> from the 7,430.93 close.",
   "Breadth was the widest of the week; chips lagged. Leadership is broadening, our reading.",
-  "Weekend risks: the chip bill, Chinese retaliation and the Gulf. Perps and bitcoin trade through the holiday.",
+  "Weekend risks: the chip bill, which could also lapse unsigned, Chinese retaliation and the Gulf. Perps and bitcoin trade through the holiday.",
   "Year end trading next week is thin; Thursday Dec 31 is the last session of 2026."
  ],
  "calTitle": "THE LONG WEEKEND AND NEXT WEEK · ET",
@@ -173,7 +173,7 @@
    "S&P +0.7% to 7,430.93; week +1.8%"
   ]
  ],
- "impNote": "Base is the S&P 500's official close of 7,430.93 (AP), which corrects the about 7,435 implied from SPY at 1:17pm. Moves are Hyperliquid perps at 3:14pm; the Since column is from 1:00pm. Options levels are from about 1:15pm, applied to the official close. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is the S&P 500's official close of 7,430.93 (AP), which corrects the about 7,435 implied from SPY at 1:17pm. Moves are Hyperliquid perps at 4:14pm; the Since column is from 1:00pm. The pocket veto analysis is Tech Times', published Dec 22; the bill's presentment date was not found. Options levels are from about 1:15pm, applied to the official close. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-24T13:00:00-05:00",
@@ -397,7 +397,7 @@
    ]
   ],
   "bullText": "Over 7,460, the top of Monday's range, the year end rally is extending.",
-  "rangeText": "Options price about ±0.40% for Monday, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, about 1:15pm). The perp is 7,413.",
+  "rangeText": "Options price about ±0.40% for Monday, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, about 1:15pm). The perp is 7,419.",
   "riskText": "Under 7,402, Thursday's gain unwinds. Then 7,378, Wednesday's close."
  },
  "chart": {
@@ -632,6 +632,10 @@
  },
  "recapLabel": "Thu recap",
  "sources": [
+  [
+   "Chip export bill can die unsigned if Trump gets it after Tuesday (Tech Times)",
+   "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+  ],
   [
    "How major US stock indexes fared Thursday (AP via Yahoo Finance)",
    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
@@ -1555,8 +1559,8 @@
    "S&P +1.8% for the week and +8.6% for 2026, within 5% of its record (AP)."
   ],
   [
-   "Closed until Monday",
-   "Options price 7,402 to 7,460 for Monday; the chip bill awaits Trump."
+   "The chip bill's fate",
+   "It awaits Trump; Tech Times notes it could die unsigned if presented after Dec 22, since this Congress ends Jan 3."
   ]
  ],
  "risks": [
@@ -1876,7 +1880,7 @@
   ],
   [
    "How are perps trading?",
-   "Slightly lower since the bell: S&P −0.2%, Nvidia −1.1%, bitcoin −2.7% (Hyperliquid).",
+   "Slightly lower since the bell: S&P −0.1%, Nvidia −0.8%, bitcoin −2.1% (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
   ],
   [
@@ -1891,8 +1895,8 @@
   ],
   [
    "Will Trump sign the chip bill?",
-   "No action found; China has indicated it would retaliate (AP).",
-   "https://spectrumlocalnews.com/nys/central%2Dny/business/2026/12/24/u%2Ds%2D%2Dstocks%2Dtick%2Dhigher%2Dchristmas%2Deve"
+   "No action found. Tech Times notes it could die unsigned if presented after Dec 22, as this Congress ends Jan 3; whether pro forma sessions prevent that is disputed.",
+   "https://www.techtimes.com/articles/332842/20261222/chip%2Dexport%2Dbill%2Dpassed%2D331%2D0%2Dcan%2Ddie%2Dunsigned%2Dif%2Ddonald%2Dtrump%2Dgets%2Dit%2Dafter%2Dtuesday.htm"
   ],
   [
    "Any bank failures?",
@@ -1909,13 +1913,29 @@
    "assets": "SPX, RSP, SMH",
    "impl": "bull",
    "read": "Reuters via GSM: stocks rose \"lifted by news that the United States and China agreed to extend their trade truce.\"",
-   "reacted": "The S&P perp is 7,413, −0.2% since 1:00pm (Hyperliquid).",
+   "reacted": "The S&P perp is 7,419, −0.1% since 1:00pm (Hyperliquid).",
    "known": "known",
    "confirm": "A Monday close over 7,465.",
    "invalid": "A Monday close under 7,406.",
    "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html",
    "material": true,
    "changes": "Thursday's up call was right."
+  },
+  {
+   "t": "Dec 22",
+   "h": "The chip bill could lapse unsigned in a pocket veto",
+   "what": "A president has 10 days, Sundays excepted, to act after a bill is presented. If presented after Dec 22, that window runs past Jan 3, when this Congress ends, and the bill could die unsigned; Congress cannot override that. The Senate has pro forma sessions through Jan 3, and whether they block a pocket veto is disputed (Tech Times).",
+   "why": "It gives Trump a way to stop the curbs without a veto that Congress could override.",
+   "assets": "NVDA, AMD, ASML, AMAT, LRCX, KLAC",
+   "impl": "mixed",
+   "read": "The White House has not said whether Trump will sign or veto (Tech Times).",
+   "reacted": "Nvidia perp −0.8% since 1:00pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "No signing by early January.",
+   "invalid": "A signing announcement.",
+   "src": "https://www.techtimes.com/articles/332842/20261222/chip%2Dexport%2Dbill%2Dpassed%2D331%2D0%2Dcan%2Ddie%2Dunsigned%2Dif%2Ddonald%2Dtrump%2Dgets%2Dit%2Dafter%2Dtuesday.htm",
+   "material": true,
+   "changes": "A chip risk that could resolve either way by early January."
   },
   {
    "t": "Wed",
@@ -1967,8 +1987,8 @@
   }
  ],
  "semis": {
-  "asof": "Thursday closes (Unusual Whales); perps at 3:14pm; spot memory prices Dec 16",
-  "asofTs": "2026-12-24T15:14:57-05:00",
+  "asof": "Thursday closes (Unusual Whales); perps at 4:14pm; spot memory prices Dec 16",
+  "asofTs": "2026-12-24T16:14:10-05:00",
   "memory": [
    [
     "DRAM",
@@ -1987,6 +2007,11 @@
    ]
   ],
   "notes": [
+   [
+    "EXPORT",
+    "The chip bill could die unsigned if presented after Dec 22, as this Congress ends Jan 3 (Tech Times).",
+    "https://www.techtimes.com/articles/332842/20261222/chip%2Dexport%2Dbill%2Dpassed%2D331%2D0%2Dcan%2Ddie%2Dunsigned%2Dif%2Ddonald%2Dtrump%2Dgets%2Dit%2Dafter%2Dtuesday.htm"
+   ],
    [
     "DEMAND",
     "Closes: NVDA +0.7%, AVGO −0.6%, AMD −1.3%, MU −1.3%, WDC −1.3%, STX −0.7%, SNDK +0.1%, TSM −0.5%, INTC −1.8%, SMH −0.7% (Unusual Whales).",
@@ -2022,8 +2047,8 @@
   "basis": "Wide breadth, the truce extension and the year end seasonal window lean up. Against that, chips lagged, yields are over 5% and the long weekend carries chip bill and Gulf risk. The edge is thin. The reference moves to the official close: a Monday close under 7,430.93 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-24T15:14:57-05:00",
-  "happened": "AP confirmed the S&P's 0.7% gain to 7,430.93 and a 1.8% weekly gain. Since the close, perps are slightly lower: S&P −0.2%.",
+  "asofTs": "2026-12-24T16:14:10-05:00",
+  "happened": "AP confirmed the S&P's 0.7% gain to 7,430.93 and a 1.8% weekly gain. Since the close, perps are slightly lower: S&P −0.1%.",
   "cause": "Reuters via GSM ties the gain to the truce extension; AP adds the dip in oil.",
   "causeSrc": "https://gsmglobalnews.com/article/d20261224%2Dsub14686%2Dxmaseve1.html",
   "since": "New: AP's final closes and weekly totals. Corrected: the S&P closed at 7,430.93, not the about 7,435 used at 1:17pm; the forecast reference moves to 7,430.93. Confirmed: Thursday's up call.",
@@ -2032,22 +2057,22 @@
    [
     "S&P perp",
     "down",
-    "7,413, −0.2%."
+    "7,419, −0.1%."
    ],
    [
     "Nvidia perp",
     "down",
-    "−1.1%."
+    "−0.8%."
    ],
    [
     "SMH perp",
     "down",
-    "−0.5%."
+    "−0.4%."
    ],
    [
     "Bitcoin perp",
     "down",
-    "−2.7%."
+    "−2.1%."
    ],
    [
     "Gold perp",

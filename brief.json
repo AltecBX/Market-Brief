@@ -1,76 +1,82 @@
 {
- "updated": "2026-12-28T09:14:45-05:00",
- "updatedLabel": "Mon 9:14am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · MON DEC 28 · S&P FUTURES −0.55% AT 6:41AM · NASDAQ 100 −1.0% · NVIDIA −2.7% PREMARKET · GOODS DEFICIT RECORD $162.7B · US STRIKES CUBA · S&P PERP 7,397 (−0.46%)",
- "headline": "Stocks are set to open lower after the US strike on Cuba and as the chip bill becomes law: S&P futures −0.55%, Nasdaq 100 −1.01% at 6:41am (Reuters). The November goods deficit hit a record $162.7B vs $145.7B expected. The S&P perp is 7,397, −0.46%.",
- "lede": "Premarket, Nvidia and Intel fell 2.7% and Micron 3.3%, while rare earth stocks jumped: MP Materials +3.1%, USA Rare Earth +9.1% (Reuters). Reuters also reported China is weighing rare earth export curbs in retaliation. Options priced 7,402 to 7,460 for today.",
+ "updated": "2026-12-28T13:18:12-05:00",
+ "updatedLabel": "Mon 1:18pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · MON DEC 28 · S&P ≈7,402 (−0.39%) · MICRON −2.6% · NVIDIA −1.1% · ASML +2.7% · 235 UP, 265 DOWN · DEFENSIVES LEAD · US STRIKES CUBA",
+ "headline": "Stocks hold modest losses at midday: SPY −0.4% and QQQ −0.7%, putting the S&P near 7,402. Micron −2.6%, AMD −2.0% and Nvidia −1.1% fall, while ASML +2.7% and Lam +1.0% gain; 235 S&P members are up and 265 down.",
+ "lede": "The selloff is milder than futures signaled before the open. Staples and health care rise while tech and consumer discretionary lag. Cruise lines fall after the US strike on Cuba, and the FAA closed Cuban airspace to US airlines until 2:00pm (Yahoo Finance live). No midday source states a cause for the moves.",
  "pills": [
   [
    "r",
-   "S&P perp 7,397 · −0.46%"
+   "S&P ≈7,402 · −0.39%"
   ],
   [
    "r",
-   "Nvidia −2.7% premarket"
+   "MU −2.6% · NVDA −1.1%"
   ],
   [
    "g",
-   "Rare earths up: MP +3.1%"
-  ],
-  [
-   "r",
-   "Goods deficit $162.7B"
-  ],
-  [
-   "r",
-   "US strikes Cuba"
+   "ASML +2.7% · LRCX +1.0%"
   ],
   [
    "a",
-   "Fed minutes Wed 2:00pm"
+   "235 up, 265 down"
+  ],
+  [
+   "g",
+   "XLP +0.5% · XLE +0.3%"
+  ],
+  [
+   "r",
+   "Cruise lines: CCL −2.1%"
   ]
  ],
  "drivers": [
   [
    "r",
-   "CHIPS LEAD PREMARKET DECLINES",
-   "Nvidia −2.7%, Intel −2.7%, Micron −3.3%, Alphabet −1.8%, Meta −1.3% (Reuters, 6:41am). Perps since 7:00am: S&P +0.1%, Nvidia +1.2% (Hyperliquid)."
+   "MILD RISK OFF",
+   "SPY −0.4%, QQQ −0.7%, RSP −0.2%, IWM −0.4% at about 1:14pm (Unusual Whales). The S&P perp is +0.1% since 9:30am, recovering part of the early drop (Hyperliquid)."
   ],
   [
    "r",
-   "CUBA AND CHINA",
-   "Reuters cites the US strikes on Havana and the chip bill becoming law, with China weighing rare earth export curbs in retaliation. Trump said Cuban leaders \"knew it was coming\" and were \"ready to talk.\""
-  ],
-  [
-   "r",
-   "RECORD GOODS DEFICIT",
-   "The November advance goods deficit was $162.7B, the widest on record, vs $145.7B expected and $149.7B in October; exports fell $6.6B to $210.9B (EconoTimes; TokenPost)."
+   "CHIPS SPLIT",
+   "Micron −2.6%, AMD −2.0%, TSMC −1.1%, Nvidia −1.1%; tool makers rise: ASML +2.7%, Lam +1.0%, Applied +0.5%. No source states why tool makers gained."
   ],
   [
    "g",
-   "RARE EARTHS RALLY",
-   "MP Materials +3.1%, Critical Metals +10.5%, USA Rare Earth +9.1% premarket (Reuters)."
+   "DEFENSIVES LEAD",
+   "XLP +0.5%, XLE +0.3%, XLV +0.1%; XLK −0.8%, XLC −0.7%, XLY −0.6%. Dollar Tree +3.6%, Hershey +3.4%, Dollar General +2.5% lead the S&P, our count."
+  ],
+  [
+   "a",
+   "CUBA AND TRAVEL",
+   "Cruise lines fall: Carnival −2.1%, Royal Caribbean −2.3%. The FAA barred US airlines from Cuban airspace until 2:00pm; officials say no more strikes are planned unless Cuba retaliates (Yahoo Finance live)."
   ]
  ],
  "picks": [
   [
-   "9:14am",
+   "1:18pm",
    "FUT",
    "dn",
-   "Perps: S&P 7,397, −0.46% vs Thursday (+0.1% since 7:00am); Nasdaq 100 −0.5%, Nvidia −1.7%, MU −4.1%, AMD −1.8%; bitcoin −2.0%, gold −0.9% (Hyperliquid). New."
+   "S&P ≈7,402, −0.39% vs Thursday, implied from SPY −0.4%; perp 7,403, +0.1% since 9:30am. QQQ −0.7%, RSP −0.2%, IWM −0.4%; 235 up, 265 down (Unusual Whales; Hyperliquid). New."
   ],
   [
-   "6:41am",
-   "FUT",
+   "1:14pm",
+   "AI",
    "dn",
-   "Futures: S&P −41.25 points (−0.55%), Nasdaq 100 −285.75 (−1.01%), Dow −198 (−0.39%). Premarket Nvidia −2.7%, Intel −2.7%, Micron −3.3%; MP Materials +3.1%, USA Rare Earth +9.1% (Reuters). New."
+   "Chips: MU −2.6%, AMD −2.0%, TSM −1.1%, NVDA −1.1%, WDC −1.0%, SMH −0.8%; ASML +2.7%, LRCX +1.0%, AMAT +0.5% (Unusual Whales). New."
+  ],
+  [
+   "1:14pm",
+   "MACRO",
+   "",
+   "Rare earths and defense: MP +2.1%, Lockheed +0.2%, Northrop +0.0%, RTX −0.2%; cruise lines CCL −2.1%, RCL −2.3% (Unusual Whales). New."
   ],
   [
    "8:30am",
    "MACRO",
    "dn",
-   "November advance goods deficit $162.7B, a record, vs $145.7B consensus and $149.7B prior; exports −$6.6B to $210.9B (EconoTimes; TokenPost). investingLive's headline used a $147.2B estimate. New."
+   "November advance goods deficit $162.7B, a record, vs $145.7B consensus and $149.7B prior; exports −$6.6B to $210.9B (EconoTimes; TokenPost). investingLive's headline used a $147.2B estimate. Known."
   ],
   [
    "2:00am",
@@ -133,41 +139,41 @@
    "US and China extend their trade truce until July 10 from Jan 10, announced by Bessent and Greer; China's Commerce Ministry confirmed (AP). Known."
   ]
  ],
- "planTitle": "WHAT TO WATCH AT THE OPEN",
+ "planTitle": "INTO THE AFTERNOON",
  "means": [
-  "The S&P perp at <b>7,397</b> is below today's priced range of <b>7,402 to 7,460</b> from Thursday's close.",
-  "Chips and megacap AI names lead the declines; rare earth stocks gain on China retaliation talk. That is our reading.",
-  "A record goods deficit can trim fourth quarter GDP estimates; no other data today.",
-  "Watch for a Cuban response or Chinese countermeasures; Fed minutes come <b>Wednesday at 2:00pm</b>."
+  "The S&P near <b>7,402</b> sits at the bottom of today's priced range of <b>7,402 to 7,460</b>.",
+  "Options are heaviest at <b>7,400</b>; the OI put wall is <b>7,375</b> and the OI gamma flip <b>7,396</b> (Unusual Whales).",
+  "The drop is narrower than futures implied; defensives and tool makers absorb part of it. That is our reading.",
+  "Fed minutes come <b>Wednesday at 2:00pm</b>; Thursday is the last session of 2026."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "9:30am",
-   "Open"
+   "Done 8:30am",
+   "Goods deficit $162.7B vs $145.7B"
   ],
   [
-   "Wed 9:45am",
-   "Chicago PMI"
+   "2:00pm",
+   "FAA Cuba airspace ban ends"
+  ],
+  [
+   "4:00pm",
+   "Close"
   ],
   [
    "Wed 2:00pm",
    "Fed minutes"
   ],
   [
-   "Thu 8:30am",
+   "Thu",
    "Jobless claims; last session of 2026"
   ],
   [
    "Fri",
    "Closed for New Year's Day"
-  ],
-  [
-   "Done 8:30am",
-   "Goods deficit $162.7B vs $145.7B"
   ]
  ],
- "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:00am. Futures and premarket figures are Reuters at 6:41am. The goods trade consensus is $145.7B per EconoTimes and FXEmpire; investingLive's headline cites $147.2B. Imports and inventories were not found. Options levels are Thursday's readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). The S&P level is implied from SPY at about 1:14pm. Moves are Hyperliquid perps at 1:18pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:14pm. Up and down counts are ours from the Unusual Whales screener (502 members). SPXW daily implied moves were missing from Unusual Whales, so near term moves use SPY. The Yahoo Finance live page read was a premarket copy. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-24T13:00:00-05:00",
@@ -272,104 +278,114 @@
   "prevChg": 0.82
  },
  "anchor": {
-  "label": "Since 7:00am",
-  "ts": "2026-12-28T07:00:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-28T09:30:00-05:00",
   "prices": {
-   "xyz:SP500": 7385.9,
-   "xyz:XYZ100": 27694.0,
-   "xyz:JP225": 59883.0,
-   "xyz:KR200": 781.15,
-   "xyz:NVDA": 137.75,
-   "xyz:AMD": 466.02,
-   "xyz:MU": 730.2,
-   "xyz:SNDK": 83.416,
-   "xyz:WDC": 346.61,
-   "xyz:STX": 581.56,
-   "xyz:AVGO": 393.88,
-   "xyz:TSM": 342.75,
-   "xyz:ASML": 1340.8,
-   "xyz:LRCX": 175.19,
-   "xyz:AMAT": 290.55,
-   "xyz:SMH": 438.74,
-   "xyz:SKHX": 837.94,
-   "xyz:SMSN": 129.52,
-   "xyz:KIOXIA": 51.629,
-   "xyz:ORCL": 115.71,
-   "xyz:AAPL": 346.58,
-   "xyz:MSFT": 462.16,
-   "xyz:GOOGL": 287.27,
-   "xyz:AMZN": 271.81,
-   "xyz:META": 727.84,
-   "xyz:TSLA": 384.52,
-   "xyz:GOLD": 3598.6,
-   "xyz:SILVER": 41.824,
-   "xyz:BRENTOIL": 88.691,
-   "xyz:CL": 81.226,
-   "xyz:COPPER": 5.4801,
-   "xyz:JPY": 162.62,
-   "xyz:EUR": 1.0682,
-   "BTC": 48128.0,
-   "ETH": 1528.0,
-   "SOL": 58.511,
-   "xyz:HOOD": 73.976,
-   "xyz:INTC": 55.273,
-   "xyz:PLTR": 204.74,
-   "xyz:COIN": 97.285,
-   "xyz:MSTR": 62.703,
-   "xyz:CRCL": 45.902,
-   "xyz:NFLX": 65.701,
-   "xyz:COST": 1061.4,
-   "xyz:LLY": 1356.8,
-   "xyz:RIVN": 12.942,
-   "xyz:BABA": 82.943,
-   "xyz:CRWV": 53.93,
-   "xyz:GME": 22.087,
-   "xyz:HIMS": 12.905,
-   "xyz:DKNG": 17.576,
-   "xyz:LITE": 607.74,
-   "xyz:BX": 115.06,
-   "xyz:MRVL": 154.34,
-   "xyz:RKLB": 54.601,
-   "xyz:ZM": 87.738,
-   "xyz:EBAY": 98.253,
-   "xyz:ARM": 177.36,
-   "xyz:DELL": 354.89,
-   "xyz:IBM": 282.34,
-   "xyz:NOW": 79.026,
-   "xyz:NBIS": 90.507,
-   "xyz:NOK": 8.1339,
-   "xyz:BE": 204.29,
-   "xyz:QCOM": 162.47,
-   "xyz:GEV": 794.64,
-   "xyz:IREN": 12.95,
-   "xyz:NET": 385.59,
-   "xyz:CRWD": 255.25,
-   "xyz:RDDT": 112.33,
-   "xyz:AAOI": 30.844,
-   "xyz:MRNA": 249.11,
-   "xyz:CVX": 211.4,
-   "xyz:UMC": 12.338,
-   "xyz:GLW": 103.98,
-   "xyz:TTWO": 209.63,
-   "xyz:ICE": 183.6,
-   "xyz:PANW": 495.11,
-   "xyz:SMCI": 26.091,
-   "xyz:RBLX": 76.2,
-   "xyz:SNOW": 293.21
+   "xyz:SP500": 7392.9,
+   "xyz:XYZ100": 27809.0,
+   "xyz:JP225": 60054.0,
+   "xyz:KR200": 783.91,
+   "xyz:NVDA": 138.72,
+   "xyz:AMD": 473.55,
+   "xyz:MU": 726.44,
+   "xyz:SNDK": 83.461,
+   "xyz:WDC": 352.74,
+   "xyz:STX": 585.76,
+   "xyz:AVGO": 399.06,
+   "xyz:TSM": 345.19,
+   "xyz:ASML": 1356.2,
+   "xyz:LRCX": 177.66,
+   "xyz:AMAT": 295.01,
+   "xyz:SMH": 442.77,
+   "xyz:SKHX": 839.35,
+   "xyz:SMSN": 129.76,
+   "xyz:KIOXIA": 51.889,
+   "xyz:ORCL": 117.11,
+   "xyz:AAPL": 346.68,
+   "xyz:MSFT": 465.6,
+   "xyz:GOOGL": 289.31,
+   "xyz:AMZN": 272.31,
+   "xyz:META": 726.74,
+   "xyz:TSLA": 388.91,
+   "xyz:GOLD": 3595.4,
+   "xyz:SILVER": 41.901,
+   "xyz:BRENTOIL": 88.5,
+   "xyz:CL": 80.8,
+   "xyz:COPPER": 5.4586,
+   "xyz:JPY": 162.55,
+   "xyz:EUR": 1.0674,
+   "BTC": 48418.0,
+   "ETH": 1536.3,
+   "SOL": 58.88,
+   "xyz:HOOD": 74.055,
+   "xyz:INTC": 55.981,
+   "xyz:PLTR": 205.71,
+   "xyz:COIN": 97.281,
+   "xyz:MSTR": 63.029,
+   "xyz:CRCL": 46.102,
+   "xyz:NFLX": 65.067,
+   "xyz:COST": 1055.5,
+   "xyz:LLY": 1348.9,
+   "xyz:RIVN": 12.954,
+   "xyz:BABA": 83.107,
+   "xyz:CRWV": 54.895,
+   "xyz:GME": 22.236,
+   "xyz:HIMS": 12.823,
+   "xyz:DKNG": 17.513,
+   "xyz:LITE": 613.91,
+   "xyz:BX": 114.62,
+   "xyz:MRVL": 156.7,
+   "xyz:RKLB": 54.96,
+   "xyz:ZM": 87.886,
+   "xyz:EBAY": 98.185,
+   "xyz:ARM": 180.01,
+   "xyz:DELL": 361.71,
+   "xyz:IBM": 283.37,
+   "xyz:NOW": 78.527,
+   "xyz:NBIS": 91.675,
+   "xyz:NOK": 8.1717,
+   "xyz:BE": 208.12,
+   "xyz:QCOM": 163.53,
+   "xyz:GEV": 807.39,
+   "xyz:IREN": 13.015,
+   "xyz:NET": 393.72,
+   "xyz:CRWD": 257.19,
+   "xyz:RDDT": 112.51,
+   "xyz:AAOI": 30.981,
+   "xyz:MRNA": 241.59,
+   "xyz:CVX": 211.01,
+   "xyz:UMC": 12.37,
+   "xyz:GLW": 105.08,
+   "xyz:TTWO": 209.03,
+   "xyz:ICE": 182.12,
+   "xyz:PANW": 501.97,
+   "xyz:SMCI": 26.55,
+   "xyz:RBLX": 77.016,
+   "xyz:SNOW": 297.83
   }
  },
  "ladder": {
   "bull": 7460,
-  "floor": 7402,
+  "floor": 7375,
   "marks": [
    [
-    7355,
-    "OI gamma flip 7,355",
+    7375,
+    "OI put wall 7,375",
     1
    ],
    [
-    7378.44,
-    "Wed close 7,378",
+    7395,
+    "Vol put wall 7,395",
+    0
+   ],
+   [
+    7395.98,
+    "OI gamma flip 7,396",
+    1
+   ],
+   [
+    7400,
+    "Gamma magnet 7,400",
     0
    ],
    [
@@ -378,8 +394,8 @@
     1
    ],
    [
-    7425,
-    "Put walls 7,425",
+    7405,
+    "Vol call wall 7,405",
     0
    ],
    [
@@ -388,19 +404,14 @@
     1
    ],
    [
-    7440,
-    "Vol call wall 7,440",
-    0
-   ],
-   [
     7460,
     "Mon implied high 7,460",
-    1
+    0
    ]
   ],
-  "bullText": "Over 7,460, the top of Monday's range, the year end rally is extending.",
-  "rangeText": "Options price about ±0.40% for today, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, Thursday). The perp is 7,397.",
-  "riskText": "Under 7,402, Thursday's gain unwinds. Then 7,378, Wednesday's close."
+  "bullText": "Over 7,431, Thursday's close, the up call is right.",
+  "rangeText": "Options priced ±0.40% for today, about 7,402 to 7,460; SPY prices about ±0.11% for the rest of today (Unusual Whales). The S&P is near 7,402; the perp is 7,403.",
+  "riskText": "Under 7,396, the OI gamma flip, moves can speed up. Then 7,375, the OI put wall."
  },
  "chart": {
   "title": "PATH · SINCE THU 1PM CLOSE",
@@ -408,37 +419,16 @@
   "startLabel": "Thu 1pm",
   "marker": [
    "2026-12-28T09:30:00-05:00",
-   "9:30am: open"
+   "9:30am: open after Cuba strike"
   ]
  },
  "opt": {
-  "asof": "Thu about 1:15pm, after the half day close (Unusual Whales)",
+  "asof": "Mon about 1:14pm intraday (Unusual Whales)",
   "base": 7430.93,
   "em": [
    [
-    "Monday Dec 28",
-    0.395,
-    "Dec 28 expiry",
-    "SPXW",
-    "2026-12-28"
-   ],
-   [
-    "Wednesday Dec 30",
-    0.713,
-    "Dec 30 expiry",
-    "SPXW",
-    "2026-12-30"
-   ],
-   [
-    "Year end",
-    0.887,
-    "Dec 31 expiry",
-    "SPXW",
-    "2026-12-31"
-   ],
-   [
     "January monthly",
-    1.913,
+    1.837,
     "Jan 15 expiry",
     "SPX",
     "2027-01-15"
@@ -510,130 +500,191 @@
    ],
    [
     "Vol call wall",
-    7440,
+    7405,
     "g"
    ],
    [
-    "OI gamma magnet",
-    7430,
+    "Gamma magnet",
+    7400,
     "a"
    ],
    [
-    "Vol gamma flip",
-    7427.77,
+    "OI gamma flip",
+    7395.98,
     "b"
    ],
    [
-    "OI and vol put wall",
-    7425,
+    "Vol put wall",
+    7395,
     "r"
    ],
    [
-    "OI gamma flip",
-    7355,
+    "OI put wall",
+    7375,
+    "r"
+   ],
+   [
+    "Vol gamma flip",
+    7479.99,
     "b"
    ]
   ],
   "gex": [
    [
     7200,
-    5153,
-    -10229
+    5389,
+    -11058
    ],
    [
     7250,
-    5904,
-    -10665
+    6254,
+    -11751
    ],
    [
     7300,
-    8024,
-    -13744
+    8774,
+    -15430
    ],
    [
     7350,
-    8867,
-    -9474
+    10025,
+    -12556
+   ],
+   [
+    7375,
+    6382,
+    -5235
    ],
    [
     7400,
-    24422,
-    -17787
+    36649,
+    -31698
    ],
    [
     7425,
-    23713,
-    -3257
-   ],
-   [
-    7430,
-    51332,
-    -3684
+    7939,
+    -5867
    ],
    [
     7450,
-    14199,
-    -5814
+    16379,
+    -9799
    ],
    [
     7500,
-    23750,
-    -10841
+    23171,
+    -11111
    ],
    [
     7600,
-    16441,
-    -7027
+    15024,
+    -6606
    ]
   ],
   "emSpy": [
    [
-    "Monday Dec 28",
-    0.412,
+    "Rest of today",
+    0.114,
     "Dec 28 expiry"
    ],
    [
-    "Thursday Dec 31",
-    0.907,
+    "Tuesday Dec 29",
+    0.422,
+    "Dec 29 expiry"
+   ],
+   [
+    "Year end",
+    0.787,
     "Dec 31 expiry"
    ],
    [
     "Friday Jan 15",
-    1.946,
+    1.885,
     "Jan 15 expiry"
    ]
   ],
-  "spyBase": 740.11,
-  "emSrc": "Unusual Whales implied moves at about 1:15pm, applied to the 7,430.93 close and SPY 740.11.",
-  "asofTs": "2026-12-24T13:15:00-05:00",
+  "spyBase": 737.36,
+  "emSrc": "Unusual Whales implied moves at about 1:14pm; SPXW dailies were missing, so near term moves are SPY.",
+  "asofTs": "2026-12-28T13:14:00-05:00",
   "skew": {
-   "asof": "Thu chains, last trade about 1:15pm (Unusual Whales)",
-   "asofTs": "2026-12-24T13:15:00-05:00",
+   "asof": "Mon chains, last trade about 1:14pm (Unusual Whales)",
+   "asofTs": "2026-12-28T13:14:00-05:00",
    "rows": [
     [
-     "Dec 31 weekly",
-     10.8,
-     9.3,
-     8.6
+     "Dec 29 weekly",
+     12.0,
+     11.0,
+     10.6
     ],
     [
      "Jan 15 monthly",
-     13.4,
-     11.1,
-     9.9
+     14.3,
+     11.9,
+     10.6
     ]
    ]
   },
   "ivchg": [
    [
     "Jan 15 monthly ATM",
-    11.1,
-    11.9
+    11.9,
+    11.1
    ]
-  ]
+  ],
+  "zero": {
+   "asof": "Mon about 1:14pm (Unusual Whales)",
+   "expiry": "Dec 28, SPXW",
+   "note": "Largest strikes within 2% of spot. Gamma is concentrated at 7,400, at the index.",
+   "rows": [
+    [
+     7395,
+     698,
+     -1633
+    ],
+    [
+     7400,
+     10902,
+     -10807
+    ],
+    [
+     7405,
+     2163,
+     -1839
+    ],
+    [
+     7410,
+     2511,
+     -2244
+    ],
+    [
+     7415,
+     648,
+     -2167
+    ],
+    [
+     7420,
+     1607,
+     -1274
+    ],
+    [
+     7425,
+     1806,
+     -1788
+    ],
+    [
+     7430,
+     1286,
+     -737
+    ]
+   ]
+  }
  },
  "recapLabel": "Thu recap",
  "sources": [
+  [
+   "Stock market today, Dec 28, premarket live blog (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  ],
   [
    "US stock futures dip as China chip curbs, strikes on Cuba weigh (Reuters via Yahoo Finance)",
    "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
@@ -1609,61 +1660,61 @@
  ],
  "top3": [
   [
-   "A lower open",
-   "S&P futures −0.55%, Nasdaq 100 −1.01% at 6:41am; perp 7,397."
+   "A milder selloff",
+   "SPY −0.4%, S&P near 7,402; 235 up, 265 down."
   ],
   [
-   "Chips lead losses",
-   "Nvidia −2.7%, Micron −3.3% premarket; rare earths rise (Reuters)."
+   "Chips split",
+   "MU −2.6%, NVDA −1.1%; ASML +2.7%, LRCX +1.0%."
   ],
   [
-   "Record goods deficit",
-   "$162.7B vs $145.7B expected (EconoTimes)."
+   "Defensives lead",
+   "XLP +0.5%; cruise lines fall after the Cuba strike."
   ]
  ],
  "risks": [
+  [
+   "This afternoon",
+   "A break under 7,396, the OI gamma flip, then 7,375."
+  ],
   [
    "Any time",
    "Cuba retaliates or the US strikes again."
   ],
   [
    "Any time",
-   "China announces countermeasures, possibly on rare earths."
-  ],
-  [
-   "Today",
-   "Thin year end trading can exaggerate moves."
+   "China announces countermeasures on the chip law."
   ],
   [
    "Wed 2:00pm",
    "Fed minutes with January hike odds high."
   ],
   [
-   "Any time",
-   "Renewed Gulf attacks lift oil."
+   "Today",
+   "Thin year end trading."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The year end rally extends and the S&P closes Monday over 7,465.",
-   "confirm": "Chips rejoin the rally and breadth stays wide.",
-   "risk": "Yields over 5% and thin trading.",
-   "inval": "A move under 7,406."
+   "cond": "Chips stabilize and the S&P closes over Thursday's 7,430.93.",
+   "confirm": "Tool makers keep leading and breadth turns positive.",
+   "risk": "Cuba or China headlines.",
+   "inval": "A move under 7,396."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,406 and 7,465 on Monday.",
-   "confirm": "Quiet holiday trading near 7,425 to 7,440.",
-   "risk": "Weekend headlines.",
-   "inval": "A close outside 7,406 to 7,465."
+   "cond": "The S&P closes between 7,396 and 7,431, pinned near 7,400.",
+   "confirm": "Options pinning at 7,400 into expiry.",
+   "risk": "Thin trading.",
+   "inval": "A close outside 7,396 to 7,431."
   },
   {
    "n": "Bearish",
-   "cond": "Weekend news hits and the S&P closes Monday under 7,406.",
-   "confirm": "Chip selling deepens and breadth narrows.",
-   "risk": "Seasonal support into year end.",
-   "inval": "A move over 7,460."
+   "cond": "Selling resumes and the S&P closes under 7,396.",
+   "confirm": "Memory and AI names extend losses.",
+   "risk": "Defensive buying cushions the drop.",
+   "inval": "A move over 7,431."
   }
  ],
  "events7": [
@@ -1739,8 +1790,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Thu about 1:15pm, after the half day close (Unusual Whales); Fed odds: CME FedWatch via Yahoo Finance, Wednesday",
-  "asofTs": "2026-12-24T13:15:00-05:00",
+  "asof": "Options: Mon about 1:14pm (Unusual Whales)",
+  "asofTs": "2026-12-28T13:14:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1898,22 +1949,22 @@
   "other": [
    [
     "Next moves",
-    "SPXW ±0.40% for Monday Dec 28, about 7,402 to 7,460 from the 7,430.93 close; ±0.89% to year end (Unusual Whales, 1:15pm).",
+    "SPY ±0.11% for the rest of today, ±0.42% for Tuesday, ±0.79% to year end; SPX Jan 15 ±1.84% (Unusual Whales, 1:14pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.36% for Thursday, 7,352 to 7,405. The S&P rose 0.71% to 7,430.93, above the top.",
+    "Options priced ±0.40% for today, 7,402 to 7,460. The S&P is near 7,402 at 1:14pm, at the bottom.",
     "conf"
    ],
    [
     "Gamma",
-    "OI: put wall 7,425, magnet 7,430, flip 7,355, call wall 7,500. Vol: put wall and magnet 7,425, flip 7,428, call wall 7,440 (Unusual Whales, 1:15pm).",
+    "OI: put wall 7,375, flip 7,396, call wall and magnet 7,500. Vol: put wall 7,395, magnet 7,400, call wall 7,405, flip 7,480 (Unusual Whales, 1:14pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 31 weekly 25 delta puts 10.8% vs calls 8.6%, ATM 9.3%. Jan 15 ATM 11.1% from 11.9% Wednesday (Unusual Whales chains, 1:15pm).",
+    "Dec 29 weekly 25 delta puts 12.0% vs calls 10.6%, ATM 11.0%. Jan 15 ATM 11.9% from 11.1% Thursday (Unusual Whales chains, 1:14pm).",
     "conf"
    ],
    [
@@ -1960,49 +2011,54 @@
  },
  "qa": [
   [
-   "Where are futures?",
-   "At 6:41am: S&P −0.55%, Nasdaq 100 −1.01%, Dow −0.39% (Reuters).",
-   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+   "How are stocks doing?",
+   "Modestly lower: SPY −0.4%, QQQ −0.7%, RSP −0.2%; the S&P is near 7,402.",
+   "https://unusualwhales.com/"
   ],
   [
-   "What is moving premarket?",
-   "Nvidia −2.7%, Intel −2.7%, Micron −3.3%, Alphabet −1.8%; MP Materials +3.1%, USA Rare Earth +9.1% (Reuters).",
-   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+   "Which chips are falling?",
+   "Micron −2.6%, AMD −2.0%, TSMC −1.1%, Nvidia −1.1%.",
+   "https://unusualwhales.com/"
   ],
   [
-   "What did the trade data show?",
-   "A record $162.7B November goods deficit vs $145.7B expected; exports fell $6.6B to $210.9B (EconoTimes; TokenPost).",
-   "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
+   "Which chips are rising?",
+   "Tool makers: ASML +2.7%, Lam +1.0%, Applied +0.5%. No source states why.",
+   "https://unusualwhales.com/"
   ],
   [
-   "Why are rare earth stocks up?",
-   "Reuters reported China is weighing rare earth export restrictions in retaliation for the chip curbs.",
-   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+   "What is leading?",
+   "Staples XLP +0.5%, energy XLE +0.3%, health care XLV +0.1%; Dollar Tree +3.6%, Hershey +3.4%.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "How is the Cuba strike hitting markets?",
+   "Cruise lines fall, Carnival −2.1%; the FAA closed Cuban airspace to US airlines until 2:00pm (Yahoo Finance live).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dmonday%2Ddecember%2D28%2Ddow%2Dsp%2D500%2Dnasdaq%2D122857576.html"
   ],
   [
    "What happened in Cuba?",
-   "Trump said US forces struck a military facility and naval shipyard in Havana early Monday; officials called it limited (Al Jazeera).",
+   "US forces struck a military facility and naval shipyard in Havana; officials called it limited (Al Jazeera).",
    "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba"
   ],
   [
    "What about the chip bill?",
-   "Trump won't sign it but lets it become law; China vowed \"resolute countermeasures\" (Yahoo Finance).",
+   "Trump won't sign it but lets it become law; China vowed countermeasures (Yahoo Finance).",
    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
   ],
   [
-   "How did Asia trade?",
-   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7% (Fortune).",
-   "https://fortune.com/2026/12/28/asian%2Dchip%2Dstocks%2Dslide%2Dtrump%2Dexport%2Dcontrol%2Dbill/"
+   "What did the trade data show?",
+   "A record $162.7B November goods deficit vs $145.7B expected (EconoTimes).",
+   "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
   ],
   [
    "What do options price?",
-   "About ±0.40% for today, roughly 7,402 to 7,460 (Unusual Whales, Thursday).",
+   "About ±0.11% left today on SPY; strikes are heaviest at 7,400.",
    "https://unusualwhales.com/"
   ],
   [
-   "How did stocks close Thursday?",
-   "S&P 500 7,430.93, +0.7%; Dow 50,539.15; Nasdaq 25,187.15 (AP).",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html"
+   "What is due this week?",
+   "Fed minutes Wednesday 2:00pm; jobless claims Thursday; closed Friday (FXEmpire).",
+   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
   ],
   [
    "Any bank failures?",
@@ -2011,6 +2067,22 @@
   ]
  ],
  "stories": [
+  {
+   "t": "1:14pm",
+   "h": "Stocks hold modest losses; chips split, defensives lead",
+   "what": "SPY −0.4%, QQQ −0.7%; the S&P is near 7,402. 235 S&P members are up and 265 down. Micron −2.6%, Nvidia −1.1%; ASML +2.7%, Lam +1.0% (Unusual Whales).",
+   "why": "Losses are smaller than futures signaled before the open. That is our reading.",
+   "assets": "SPX, MU, NVDA, ASML, XLP",
+   "impl": "bear",
+   "read": "No midday source states a cause; Reuters tied the premarket drop to chip curbs and the Cuba strikes.",
+   "reacted": "The S&P perp is +0.1% since 9:30am (Hyperliquid).",
+   "known": "new",
+   "confirm": "A close under 7,430.93.",
+   "invalid": "A close over 7,430.93.",
+   "src": "https://unusualwhales.com/",
+   "material": true,
+   "changes": "The up call is losing."
+  },
   {
    "t": "2:00am",
    "h": "The US strikes military targets in Havana",
@@ -2074,27 +2146,11 @@
    "src": "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179",
    "material": false,
    "changes": "No change to the call."
-  },
-  {
-   "t": "Wed",
-   "h": "US and China extend their trade truce to July 10",
-   "what": "Treasury Secretary Bessent and trade representative Greer announced the extension Wednesday; China's Commerce Ministry confirmed it Thursday. The truce had been due to expire Jan 10 (AP).",
-   "why": "It removed a January tariff deadline, but Trump now says China's farm purchase plan is \"DEAD\" (CBS).",
-   "assets": "SPX, FXI, TSM, chip stocks",
-   "impl": "bull",
-   "read": "AP says tensions may still rise in coming weeks; China has indicated it would retaliate against the chip curbs.",
-   "reacted": "The S&P was 7,419.90, +0.56%, at 9:56am (Reuters via GSM) and closed near 7,435.",
-   "known": "known",
-   "confirm": "Published terms that hold tariffs steady.",
-   "invalid": "A Chinese retaliation announcement.",
-   "src": "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/",
-   "material": true,
-   "changes": "It supports the up lean for today."
   }
  ],
  "semis": {
-  "asof": "Asia Monday (Fortune; AFP); premarket 5:22am (Reuters); perps at 7:15am; spot memory prices Dec 16",
-  "asofTs": "2026-12-28T07:15:09-05:00",
+  "asof": "Prices at about 1:14pm (Unusual Whales); Asia Monday (Fortune); spot memory prices Dec 16",
+  "asofTs": "2026-12-28T13:14:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2114,6 +2170,16 @@
   ],
   "notes": [
    [
+    "DEMAND",
+    "At 1:14pm: MU −2.6%, AMD −2.0%, TSM −1.1%, NVDA −1.1%, WDC −1.0%, SNDK −0.7%, AVGO +0.1%, INTC −0.2%, SMH −0.8% (Unusual Whales).",
+    "https://unusualwhales.com/"
+   ],
+   [
+    "EXPORT",
+    "The chip bill becomes law unsigned. Tool makers rise: ASML +2.7%, Lam +1.0%, Applied +0.5%, KLA +0.1%.",
+    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
+   ],
+   [
     "KOREA",
     "Samsung −2.7%, SK hynix −2.4%, Kospi −2% (Fortune).",
     "https://fortune.com/2026/12/28/asian%2Dchip%2Dstocks%2Dslide%2Dtrump%2Dexport%2Dcontrol%2Dbill/"
@@ -2127,16 +2193,6 @@
     "JAPAN",
     "Nikkei −0.5% (Fortune); Kioxia sharply lower (AFP).",
     "https://uk.finance.yahoo.com/news/asian%2Dstocks%2Dsink%2Dtrump%2Dallow%2D024553879.html"
-   ],
-   [
-    "EXPORT",
-    "The chip bill becomes law without Trump's signature; China vows countermeasures (Yahoo Finance).",
-    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
-   ],
-   [
-    "DEMAND",
-    "Premarket Nvidia −2.7%, Micron −3.4%, Intel −2.8% (Reuters). Perps: AMD −3.3%, AVGO −1.1%, TSM −1.7% (Hyperliquid).",
-    "https://kfgo.com/2026/12/28/us%2Dstock%2Dfutures%2Dfall%2Das%2Dcuba%2Dstrikes%2Dlooming%2Dchip%2Dcurbs%2Dsap%2Drisk%2Dappetite/"
    ]
   ]
  },
@@ -2145,14 +2201,14 @@
   "date": "2026-12-28",
   "ref": 7430.93,
   "regime": "",
-  "basis": "The up call for today was made Thursday. Since then the Cuba strike, the chip bill becoming law, a record goods deficit and futures down 0.55% lean against it. A close under 7,430.93 makes it wrong."
+  "basis": "The up call was made Thursday. At midday the S&P is near 7,402, −0.39%, after the Cuba strike and the chip law. A close under 7,430.93 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-28T09:14:45-05:00",
-  "happened": "Futures are lower before the open, led by chips; the goods deficit hit a record. The S&P perp is 7,397, −0.46%.",
-  "cause": "Reuters ties the decline to the chip curbs and US strikes on Cuba.",
+  "asofTs": "2026-12-28T13:18:12-05:00",
+  "happened": "Stocks opened lower and hold modest losses: SPY −0.4%, S&P near 7,402. Memory and AI chips fall; tool makers and staples rise.",
+  "cause": "Reuters tied the premarket drop to the chip curbs and the Cuba strikes; no midday source was read.",
   "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html",
-  "since": "New since 7:15am: the trade data, Reuters' 6:41am futures and rare earth gains. Unchanged: the up call vs 7,430.93, under pressure.",
+  "since": "New since 9:14am: the open, breadth of 235 up and 265 down, chips split and defensives lead. The up call is losing.",
   "expected": [
    [
     "Advance goods trade balance",
@@ -2163,117 +2219,111 @@
   ],
   "affected": [
    [
-    "S&P perp",
+    "Micron",
     "down",
-    "7,397, −0.46%."
+    "−2.6%."
    ],
    [
     "Nvidia",
     "down",
-    "−2.7% premarket (Reuters)."
+    "−1.1%."
    ],
    [
-    "Micron",
+    "ASML",
+    "up",
+    "+2.7%."
+   ],
+   [
+    "Staples",
+    "up",
+    "XLP +0.5%."
+   ],
+   [
+    "Cruise lines",
     "down",
-    "−3.3% premarket (Reuters)."
-   ],
-   [
-    "MP Materials",
-    "up",
-    "+3.1% premarket (Reuters)."
-   ],
-   [
-    "USA Rare Earth",
-    "up",
-    "+9.1% premarket (Reuters)."
+    "CCL −2.1%, RCL −2.3%."
    ]
   ],
-  "priced": "±0.40% for today, about 7,402 to 7,460 (SPXW, Unusual Whales, Thursday).",
+  "priced": "SPY ±0.11% left today; gamma heaviest at 7,400 (Unusual Whales, 1:14pm).",
   "catalysts": [
    [
-    "9:30am",
-    "Open",
-    "First session since Thursday."
+    "2:00pm",
+    "FAA Cuba airspace ban ends",
+    "Travel stocks."
+   ],
+   [
+    "4:00pm",
+    "Close",
+    "7,430.93 decides the call."
    ],
    [
     "Any time",
-    "Cuba",
-    "A response or more strikes."
-   ],
-   [
-    "Any time",
-    "China",
-    "Countermeasures on the chip law."
+    "Cuba or China",
+    "Retaliation headlines."
    ]
   ],
-  "invalid": "A close under 7,430.93 makes the up call wrong. A recovery above 7,460 would show the selling fading."
+  "invalid": "A close under 7,430.93 makes the up call wrong."
  },
  "internals": [
   [
-   "Index closes",
-   "S&P 500 7,430.93 (+0.7%), Dow 50,539.15 (+0.9%), Nasdaq 25,187.15 (+0.6%), Russell 2000 2,701.40 (+0.5%)",
-   "AP",
-   "2026-12-24T13:00:00-05:00"
-  ],
-  [
-   "S&P 500 members up vs down, close",
-   "437 up, 65 down",
+   "S&P 500 members up vs down, 1:14pm",
+   "235 up, 265 down, 2 flat",
    "Our count from the Unusual Whales screener",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "Sector ETFs",
-   "11 of 11 up: XLC +1.4%, XLRE +1.2%, XLV +1.2%, XLF +0.9%, XLE +0.9%, XLB +0.7%, XLP +0.7%, XLU +0.7%, XLI +0.6%, XLY +0.5%, XLK +0.2%",
+   "6 of 11 up: XLP +0.5%, XLE +0.3%, XLV +0.1%, XLRE +0.1%, XLU +0.1%, XLB +0.0%, XLI −0.1%, XLF −0.1%, XLY −0.6%, XLC −0.7%, XLK −0.8%",
    "Unusual Whales",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP +0.82% (217.84), IWM +0.49% (268.09), QQQ +0.52% (680.77) vs SPY +0.77% (740.11)",
+   "RSP −0.2% (217.45), IWM −0.4% (266.87), QQQ −0.7% (676.03) vs SPY −0.4% (737.36)",
    "Unusual Whales",
-   "2026-12-24T13:00:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "SPY range",
-   "Open 736.64, low 736.28 at the open, high 740.47 at about 12:25pm, close 740.11",
+   "High 737.69, low 734.78, last 737.36",
    "Unusual Whales",
-   "2026-12-24T13:00:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "S&P 500 above averages",
    "About 57% of members over the 200 day and 52% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "New highs vs lows",
-   "11 S&P members at a 52 week high, 0 at a low",
+   "9 S&P members at a 52 week high, 0 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Up: Generac +6.5%, Tapestry +5.8%, UDR +5.3%, Las Vegas Sands +4.0%, Axon +3.9%. Down: IDEX −5.6%, Bloom Energy −3.0%, Teradyne −2.8%, Lumentum −2.6%, Ciena −2.6%",
+   "Up: Dollar Tree +3.6%, Hershey +3.4%, Dollar General +2.5%, Target +2.3%, Best Buy +1.8%. Down: Moderna −8.8%, Dell −4.4%, Coinbase −4.2%, Super Micro −3.8%, Robinhood −3.6%",
    "Our count from the Unusual Whales screener",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
-   "Index levels, 9:56am",
-   "S&P 500 7,419.90 (+0.56%), Dow 50,370.68 (+0.53%), Nasdaq 25,204.50 (+0.70%)",
-   "Reuters via GSM",
-   "2026-12-24T09:56:00-05:00"
+   "Havens",
+   "GLD −1.1%, TLT −0.2%, HYG −0.1%, USO −0.7%",
+   "Unusual Whales",
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 61.52 (+0.9%)",
+   "KRE 61.48 (−0.1%)",
    "Unusual Whales",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ],
   [
    "SPY options volume",
-   "5.81M calls vs 3.42M puts, put call ratio 0.59",
+   "3.81M calls vs 3.53M puts, put call ratio 0.93",
    "Unusual Whales",
-   "2026-12-24T13:15:00-05:00"
+   "2026-12-28T13:14:00-05:00"
   ]
  ],
  "gaps": []

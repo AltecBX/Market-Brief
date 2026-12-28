@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-28T07:15:09-05:00",
- "updatedLabel": "Mon 7:15am ET",
- "next": "9:12am",
- "kicker": "MORNING · MON DEC 28 · US STRIKES CUBA · ASIAN CHIP STOCKS SLIDE AS CHIP BILL BECOMES LAW · KOSPI −2% · S&P FUTURES −0.45% AT 5:22AM · S&P PERP 7,382 (−0.66%) · NVIDIA −2.7%",
- "headline": "Futures fell after a US strike on Cuba and as Trump lets the chip export bill become law: S&P futures −0.45%, Nasdaq 100 −0.91% at 5:22am (Reuters). Asian chip stocks slid, Kospi −2% (Fortune). The S&P perp is 7,382, −0.66% vs Thursday's close.",
- "lede": "Trump said US F-35s hit a military facility and naval shipyard in Havana early Monday to eliminate Cuba's drone and missile program; Cuba called it a violation of international law (Al Jazeera; Fox News). In Asia, SMIC fell 5.6%, Samsung 2.7%, SK hynix 2.4% (Fortune).",
+ "updated": "2026-12-28T09:14:45-05:00",
+ "updatedLabel": "Mon 9:14am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · MON DEC 28 · S&P FUTURES −0.55% AT 6:41AM · NASDAQ 100 −1.0% · NVIDIA −2.7% PREMARKET · GOODS DEFICIT RECORD $162.7B · US STRIKES CUBA · S&P PERP 7,397 (−0.46%)",
+ "headline": "Stocks are set to open lower after the US strike on Cuba and as the chip bill becomes law: S&P futures −0.55%, Nasdaq 100 −1.01% at 6:41am (Reuters). The November goods deficit hit a record $162.7B vs $145.7B expected. The S&P perp is 7,397, −0.46%.",
+ "lede": "Premarket, Nvidia and Intel fell 2.7% and Micron 3.3%, while rare earth stocks jumped: MP Materials +3.1%, USA Rare Earth +9.1% (Reuters). Reuters also reported China is weighing rare earth export curbs in retaliation. Options priced 7,402 to 7,460 for today.",
  "pills": [
   [
    "r",
+   "S&P perp 7,397 · −0.46%"
+  ],
+  [
+   "r",
+   "Nvidia −2.7% premarket"
+  ],
+  [
+   "g",
+   "Rare earths up: MP +3.1%"
+  ],
+  [
+   "r",
+   "Goods deficit $162.7B"
+  ],
+  [
+   "r",
    "US strikes Cuba"
-  ],
-  [
-   "r",
-   "S&P perp 7,382 · −0.66%"
-  ],
-  [
-   "r",
-   "Kospi −2% · SMIC −5.6%"
-  ],
-  [
-   "r",
-   "Nvidia perp −2.7%"
-  ],
-  [
-   "r",
-   "Chip bill becomes law unsigned"
   ],
   [
    "a",
@@ -34,49 +34,55 @@
  "drivers": [
   [
    "r",
-   "US STRIKES CUBA",
-   "Trump said a \"precision strike\" hit a military facility and naval shipyard in Havana, aimed at drones; CBS reported it began at 2:00am ET and officials called it limited (Al Jazeera; Fox News)."
+   "CHIPS LEAD PREMARKET DECLINES",
+   "Nvidia −2.7%, Intel −2.7%, Micron −3.3%, Alphabet −1.8%, Meta −1.3% (Reuters, 6:41am). Perps since 7:00am: S&P +0.1%, Nvidia +1.2% (Hyperliquid)."
   ],
   [
    "r",
-   "CHIP BILL BECOMES LAW",
-   "Trump won't sign the Export Controls Modernization Act but lets it pass; China's Commerce Ministry vowed \"resolute countermeasures\" (Yahoo Finance; Fortune)."
+   "CUBA AND CHINA",
+   "Reuters cites the US strikes on Havana and the chip bill becoming law, with China weighing rare earth export curbs in retaliation. Trump said Cuban leaders \"knew it was coming\" and were \"ready to talk.\""
   ],
   [
    "r",
-   "ASIAN CHIPS SLIDE",
-   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7%, SK hynix −2.4% (Fortune). Hang Seng −1.0% early (AFP)."
+   "RECORD GOODS DEFICIT",
+   "The November advance goods deficit was $162.7B, the widest on record, vs $145.7B expected and $149.7B in October; exports fell $6.6B to $210.9B (EconoTimes; TokenPost)."
   ],
   [
-   "r",
-   "FUTURES LOWER",
-   "At 5:22am: S&P futures −0.45%, Nasdaq 100 −0.91%, Dow −0.28%; premarket Nvidia −2.7%, Micron −3.4%, Intel −2.8% (Reuters). Perps: Nvidia −2.7%, MU −4.0% (Hyperliquid)."
+   "g",
+   "RARE EARTHS RALLY",
+   "MP Materials +3.1%, Critical Metals +10.5%, USA Rare Earth +9.1% premarket (Reuters)."
   ]
  ],
  "picks": [
   [
-   "7:15am",
+   "9:14am",
    "FUT",
    "dn",
-   "Perps since Thursday's close: S&P −0.6%, Nasdaq 100 −1.1%, Nvidia −2.7%, MU −4.0%, AMD −3.3%, TSMC −1.7%, SK hynix −4.8%; bitcoin −2.8%, gold −1.0%, Brent +0.7% (Hyperliquid). New."
+   "Perps: S&P 7,397, −0.46% vs Thursday (+0.1% since 7:00am); Nasdaq 100 −0.5%, Nvidia −1.7%, MU −4.1%, AMD −1.8%; bitcoin −2.0%, gold −0.9% (Hyperliquid). New."
   ],
   [
-   "5:22am",
+   "6:41am",
    "FUT",
    "dn",
-   "Futures: S&P −34 points (−0.45%), Nasdaq 100 −258 (−0.91%), Dow −141 (−0.28%). Premarket: Nvidia −2.7%, Micron −3.4%, Intel −2.8%, Alphabet −1.6%, Meta −1.2%, Microsoft −0.9% (Reuters). New."
+   "Futures: S&P −41.25 points (−0.55%), Nasdaq 100 −285.75 (−1.01%), Dow −198 (−0.39%). Premarket Nvidia −2.7%, Intel −2.7%, Micron −3.3%; MP Materials +3.1%, USA Rare Earth +9.1% (Reuters). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "dn",
+   "November advance goods deficit $162.7B, a record, vs $145.7B consensus and $149.7B prior; exports −$6.6B to $210.9B (EconoTimes; TokenPost). investingLive's headline used a $147.2B estimate. New."
   ],
   [
    "2:00am",
    "MACRO",
    "dn",
-   "US F-35s struck four warehouse units in Havana holding military drones, per CBS via Al Jazeera; Trump said it was \"completely successful\" and warned of a \"much more powerful\" attack if Cuba responds (Fox News). New."
+   "US F-35s struck four warehouse units in Havana holding military drones, per CBS via Al Jazeera; Trump said it was \"completely successful\" and warned of a \"much more powerful\" attack if Cuba responds (Fox News). Known."
   ],
   [
    "Asia",
    "ASIA",
    "dn",
-   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7%, SK hynix −2.4% (Fortune). Early: Hang Seng −1.0%, Shanghai −0.2%; Kioxia and TSMC sharply lower (AFP). New."
+   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7%, SK hynix −2.4% (Fortune). Early: Hang Seng −1.0%, Shanghai −0.2%; Kioxia and TSMC sharply lower (AFP). Known."
   ],
   [
    "Sun",
@@ -127,22 +133,22 @@
    "US and China extend their trade truce until July 10 from Jan 10, announced by Bessent and Greer; China's Commerce Ministry confirmed (AP). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,382</b> is below the <b>7,402 to 7,460</b> range options priced for today from Thursday's close.",
-  "Two new risks: a US military strike on Cuba and chip curbs that become law. Chips lead the declines. That is our reading.",
-  "Goods trade at <b>8:30am</b> is the only data; Fed minutes come <b>Wednesday at 2:00pm</b>.",
-  "Thin year end volume can exaggerate moves."
+  "The S&P perp at <b>7,397</b> is below today's priced range of <b>7,402 to 7,460</b> from Thursday's close.",
+  "Chips and megacap AI names lead the declines; rare earth stocks gain on China retaliation talk. That is our reading.",
+  "A record goods deficit can trim fourth quarter GDP estimates; no other data today.",
+  "Watch for a Cuban response or Chinese countermeasures; Fed minutes come <b>Wednesday at 2:00pm</b>."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "8:30am",
-   "Goods trade balance"
+   "9:30am",
+   "Open"
   ],
   [
-   "9:30am",
-   "First session since Thursday"
+   "Wed 9:45am",
+   "Chicago PMI"
   ],
   [
    "Wed 2:00pm",
@@ -157,11 +163,11 @@
    "Closed for New Year's Day"
   ],
   [
-   "Done Sun",
-   "Trump lets chip bill become law; US strikes Cuba"
+   "Done 8:30am",
+   "Goods deficit $162.7B vs $145.7B"
   ]
  ],
- "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). Moves are Hyperliquid perps at 7:15am; the Since column is from 1:00pm Thursday. Futures levels are Reuters at 5:22am. Asian figures are Fortune (Monday) and AFP (about 9:30pm ET); exact closes were not read. Casualties from the Cuba strike were not reported. Fortune says the chip bill becomes law Jan 1; Yahoo Finance says only that the 10 day window ends before Jan 3. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:00am. Futures and premarket figures are Reuters at 6:41am. The goods trade consensus is $145.7B per EconoTimes and FXEmpire; investingLive's headline cites $147.2B. Imports and inventories were not found. Options levels are Thursday's readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-24T13:00:00-05:00",
@@ -266,82 +272,90 @@
   "prevChg": 0.82
  },
  "anchor": {
-  "label": "Since 1:00pm Thu",
-  "ts": "2026-12-24T13:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-28T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7428.4,
-   "xyz:XYZ100": 27983.0,
-   "xyz:JP225": 60840.0,
-   "xyz:KR200": 804.0,
-   "xyz:NVDA": 141.89,
-   "xyz:AMD": 481.42,
-   "xyz:MU": 760.35,
-   "xyz:SNDK": 87.399,
-   "xyz:WDC": 360.11,
-   "xyz:AVGO": 398.37,
-   "xyz:TSM": 348.51,
-   "xyz:ASML": 1345.6,
-   "xyz:LRCX": 178.94,
-   "xyz:AMAT": 297.76,
-   "xyz:SMH": 448.48,
-   "xyz:SKHX": 877.98,
-   "xyz:SMSN": 135.5,
-   "xyz:KIOXIA": 54.662,
-   "xyz:ORCL": 119.92,
-   "xyz:AAPL": 345.61,
-   "xyz:MSFT": 466.3,
-   "xyz:GOOGL": 293.03,
-   "xyz:AMZN": 274.25,
-   "xyz:META": 737.21,
-   "xyz:TSLA": 393.25,
-   "xyz:GOLD": 3631.4,
-   "xyz:SILVER": 42.472,
-   "xyz:BRENTOIL": 87.689,
-   "xyz:CL": 80.506,
-   "xyz:COPPER": 5.5095,
-   "xyz:JPY": 161.83,
-   "xyz:EUR": 1.0715,
-   "BTC": 49578.0,
-   "ETH": 1571.7,
-   "SOL": 61.14,
-   "xyz:HOOD": 76.643,
-   "xyz:INTC": 57.094,
-   "xyz:PLTR": 208.21,
-   "xyz:COIN": 101.65,
-   "xyz:MSTR": 65.708,
-   "xyz:CRCL": 47.959,
-   "xyz:NFLX": 65.637,
-   "xyz:COST": 1051.8,
-   "xyz:LLY": 1349.1,
-   "xyz:RIVN": 13.139,
-   "xyz:BABA": 85.406,
-   "xyz:CRWV": 57.085,
-   "xyz:GME": 22.185,
-   "xyz:HIMS": 13.266,
-   "xyz:DKNG": 17.691,
-   "xyz:LITE": 632.34,
-   "xyz:MRVL": 160.74,
-   "xyz:RKLB": 56.467,
-   "xyz:EBAY": 98.598,
-   "xyz:ARM": 184.84,
-   "xyz:DELL": 368.99,
-   "xyz:IBM": 284.44,
-   "xyz:NOW": 80.237,
-   "xyz:NBIS": 95.18,
-   "xyz:BE": 212.6,
-   "xyz:QCOM": 165.01,
-   "xyz:GEV": 813.81,
-   "xyz:IREN": 13.739,
-   "xyz:NET": 396.01,
-   "xyz:CRWD": 259.62,
-   "xyz:RDDT": 115.4,
-   "xyz:AAOI": 32.191,
-   "xyz:MRNA": 250.87,
-   "xyz:CVX": 209.52,
-   "xyz:GLW": 106.92,
-   "xyz:TTWO": 211.01,
-   "xyz:PANW": 500.99,
-   "xyz:RBLX": 77.47
+   "xyz:SP500": 7385.9,
+   "xyz:XYZ100": 27694.0,
+   "xyz:JP225": 59883.0,
+   "xyz:KR200": 781.15,
+   "xyz:NVDA": 137.75,
+   "xyz:AMD": 466.02,
+   "xyz:MU": 730.2,
+   "xyz:SNDK": 83.416,
+   "xyz:WDC": 346.61,
+   "xyz:STX": 581.56,
+   "xyz:AVGO": 393.88,
+   "xyz:TSM": 342.75,
+   "xyz:ASML": 1340.8,
+   "xyz:LRCX": 175.19,
+   "xyz:AMAT": 290.55,
+   "xyz:SMH": 438.74,
+   "xyz:SKHX": 837.94,
+   "xyz:SMSN": 129.52,
+   "xyz:KIOXIA": 51.629,
+   "xyz:ORCL": 115.71,
+   "xyz:AAPL": 346.58,
+   "xyz:MSFT": 462.16,
+   "xyz:GOOGL": 287.27,
+   "xyz:AMZN": 271.81,
+   "xyz:META": 727.84,
+   "xyz:TSLA": 384.52,
+   "xyz:GOLD": 3598.6,
+   "xyz:SILVER": 41.824,
+   "xyz:BRENTOIL": 88.691,
+   "xyz:CL": 81.226,
+   "xyz:COPPER": 5.4801,
+   "xyz:JPY": 162.62,
+   "xyz:EUR": 1.0682,
+   "BTC": 48128.0,
+   "ETH": 1528.0,
+   "SOL": 58.511,
+   "xyz:HOOD": 73.976,
+   "xyz:INTC": 55.273,
+   "xyz:PLTR": 204.74,
+   "xyz:COIN": 97.285,
+   "xyz:MSTR": 62.703,
+   "xyz:CRCL": 45.902,
+   "xyz:NFLX": 65.701,
+   "xyz:COST": 1061.4,
+   "xyz:LLY": 1356.8,
+   "xyz:RIVN": 12.942,
+   "xyz:BABA": 82.943,
+   "xyz:CRWV": 53.93,
+   "xyz:GME": 22.087,
+   "xyz:HIMS": 12.905,
+   "xyz:DKNG": 17.576,
+   "xyz:LITE": 607.74,
+   "xyz:BX": 115.06,
+   "xyz:MRVL": 154.34,
+   "xyz:RKLB": 54.601,
+   "xyz:ZM": 87.738,
+   "xyz:EBAY": 98.253,
+   "xyz:ARM": 177.36,
+   "xyz:DELL": 354.89,
+   "xyz:IBM": 282.34,
+   "xyz:NOW": 79.026,
+   "xyz:NBIS": 90.507,
+   "xyz:NOK": 8.1339,
+   "xyz:BE": 204.29,
+   "xyz:QCOM": 162.47,
+   "xyz:GEV": 794.64,
+   "xyz:IREN": 12.95,
+   "xyz:NET": 385.59,
+   "xyz:CRWD": 255.25,
+   "xyz:RDDT": 112.33,
+   "xyz:AAOI": 30.844,
+   "xyz:MRNA": 249.11,
+   "xyz:CVX": 211.4,
+   "xyz:UMC": 12.338,
+   "xyz:GLW": 103.98,
+   "xyz:TTWO": 209.63,
+   "xyz:ICE": 183.6,
+   "xyz:PANW": 495.11,
+   "xyz:SMCI": 26.091,
+   "xyz:RBLX": 76.2,
+   "xyz:SNOW": 293.21
   }
  },
  "ladder": {
@@ -385,7 +399,7 @@
    ]
   ],
   "bullText": "Over 7,460, the top of Monday's range, the year end rally is extending.",
-  "rangeText": "Options price about ±0.40% for today, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, Thursday). The perp is 7,382.",
+  "rangeText": "Options price about ±0.40% for today, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, Thursday). The perp is 7,397.",
   "riskText": "Under 7,402, Thursday's gain unwinds. Then 7,378, Wednesday's close."
  },
  "chart": {
@@ -393,8 +407,8 @@
   "start": "2026-12-24T13:00:00-05:00",
   "startLabel": "Thu 1pm",
   "marker": [
-   "2026-12-28T02:00:00-05:00",
-   "US strike on Cuba"
+   "2026-12-28T09:30:00-05:00",
+   "9:30am: open"
   ]
  },
  "opt": {
@@ -620,6 +634,22 @@
  },
  "recapLabel": "Thu recap",
  "sources": [
+  [
+   "US stock futures dip as China chip curbs, strikes on Cuba weigh (Reuters via Yahoo Finance)",
+   "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  ],
+  [
+   "US goods trade deficit widens to $162.7B in November (EconoTimes)",
+   "https://econotimes.com/U-S-Goods-Trade-Deficit-Widens-to-162-7-Billion-in-November-1790179"
+  ],
+  [
+   "US goods trade deficit widens to $162.7B (TokenPost)",
+   "https://www.tokenpost.com/news/business/83023"
+  ],
+  [
+   "US advance goods trade balance, headline (investingLive)",
+   "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
+  ],
   [
    "US stock futures fall as Cuba strikes, chip curbs weigh (Reuters via KFGO)",
    "https://kfgo.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
@@ -1579,16 +1609,16 @@
  ],
  "top3": [
   [
-   "US strikes Cuba",
-   "F-35s hit drone sites in Havana; Trump warns of more if Cuba responds (Fox News)."
+   "A lower open",
+   "S&P futures −0.55%, Nasdaq 100 −1.01% at 6:41am; perp 7,397."
   ],
   [
-   "Chip stocks slide",
-   "Kospi −2%, SMIC −5.6%; Nvidia −2.7% premarket (Fortune; Reuters)."
+   "Chips lead losses",
+   "Nvidia −2.7%, Micron −3.3% premarket; rare earths rise (Reuters)."
   ],
   [
-   "Futures lower",
-   "S&P futures −0.45% at 5:22am; perp 7,382."
+   "Record goods deficit",
+   "$162.7B vs $145.7B expected (EconoTimes)."
   ]
  ],
  "risks": [
@@ -1643,9 +1673,9 @@
    "Goods trade balance (Nov)",
    1,
    "MACRO",
-   "−$145.7B (FXEmpire)",
+   "−$145.7B (EconoTimes; FXEmpire)",
    "−$149.7B",
-   ""
+   "−$162.7B, a record"
   ],
   [
    "2026-12-29",
@@ -1847,6 +1877,14 @@
     "181K",
     "181K",
     "Under the estimate (GSM; investingLive)"
+   ],
+   [
+    "Advance goods trade balance (Nov)",
+    "Mon Dec 28 8:30am",
+    "−$145.7B",
+    "−$149.7B",
+    "−$162.7B",
+    "Wider than expected, a record (EconoTimes; TokenPost)"
    ]
   ],
   "earn": [
@@ -1922,24 +1960,29 @@
  },
  "qa": [
   [
-   "What happened in Cuba?",
-   "Trump said US forces struck a military facility and naval shipyard in Havana early Monday to eliminate drones; officials called it limited (Al Jazeera; Fox News).",
-   "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba"
-  ],
-  [
-   "How did Cuba respond?",
-   "Its communications ministry said \"This aggression violates international law\"; no military response was reported (Al Jazeera).",
-   "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba"
-  ],
-  [
    "Where are futures?",
-   "At 5:22am: S&P futures −0.45%, Nasdaq 100 −0.91%, Dow −0.28% (Reuters).",
-   "https://kfgo.com/2026/12/28/us%2Dstock%2Dfutures%2Dfall%2Das%2Dcuba%2Dstrikes%2Dlooming%2Dchip%2Dcurbs%2Dsap%2Drisk%2Dappetite/"
+   "At 6:41am: S&P −0.55%, Nasdaq 100 −1.01%, Dow −0.39% (Reuters).",
+   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
   ],
   [
-   "Which chip stocks fell?",
-   "Premarket Nvidia −2.7%, Micron −3.4%, Intel −2.8% (Reuters); in Asia SMIC −5.6%, Samsung −2.7%, SK hynix −2.4% (Fortune).",
-   "https://kfgo.com/2026/12/28/us%2Dstock%2Dfutures%2Dfall%2Das%2Dcuba%2Dstrikes%2Dlooming%2Dchip%2Dcurbs%2Dsap%2Drisk%2Dappetite/"
+   "What is moving premarket?",
+   "Nvidia −2.7%, Intel −2.7%, Micron −3.3%, Alphabet −1.8%; MP Materials +3.1%, USA Rare Earth +9.1% (Reuters).",
+   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+  ],
+  [
+   "What did the trade data show?",
+   "A record $162.7B November goods deficit vs $145.7B expected; exports fell $6.6B to $210.9B (EconoTimes; TokenPost).",
+   "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
+  ],
+  [
+   "Why are rare earth stocks up?",
+   "Reuters reported China is weighing rare earth export restrictions in retaliation for the chip curbs.",
+   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+  ],
+  [
+   "What happened in Cuba?",
+   "Trump said US forces struck a military facility and naval shipyard in Havana early Monday; officials called it limited (Al Jazeera).",
+   "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba"
   ],
   [
    "What about the chip bill?",
@@ -1948,13 +1991,8 @@
   ],
   [
    "How did Asia trade?",
-   "Kospi −2%, Nikkei −0.5% (Fortune); Hang Seng −1.0% early (AFP).",
+   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7% (Fortune).",
    "https://fortune.com/2026/12/28/asian%2Dchip%2Dstocks%2Dslide%2Dtrump%2Dexport%2Dcontrol%2Dbill/"
-  ],
-  [
-   "Where are perps?",
-   "S&P −0.6%, Nasdaq 100 −1.1%, Nvidia −2.7% since Thursday's close (Hyperliquid).",
-   "https://app.hyperliquid.xyz/"
   ],
   [
    "What do options price?",
@@ -1965,11 +2003,6 @@
    "How did stocks close Thursday?",
    "S&P 500 7,430.93, +0.7%; Dow 50,539.15; Nasdaq 25,187.15 (AP).",
    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html"
-  ],
-  [
-   "What data is due this week?",
-   "Goods trade today; Chicago PMI and Fed minutes Wednesday; jobless claims Thursday (FXEmpire).",
-   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
   ],
   [
    "Any bank failures?",
@@ -1986,7 +2019,7 @@
    "assets": "SPX, oil, defense, cruise lines",
    "impl": "bear",
    "read": "Trump: \"If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them\" (Fox News).",
-   "reacted": "S&P futures −0.45% at 5:22am (Reuters); perp −0.6% since Thursday.",
+   "reacted": "S&P futures −0.55% at 6:41am (Reuters); perp −0.4% since Thursday.",
    "known": "new",
    "confirm": "A Cuban military response or more US strikes.",
    "invalid": "Officials confirm no further strikes and futures recover.",
@@ -2027,6 +2060,22 @@
    "changes": "Thursday's up call was right."
   },
   {
+   "t": "8:30am",
+   "h": "November goods deficit widens to a record $162.7B",
+   "what": "The advance goods trade deficit was $162.7B vs a $145.7B consensus and $149.7B in October. Exports fell $6.6B to $210.9B (EconoTimes; TokenPost). The full report is due Jan 7.",
+   "why": "A wider deficit subtracts from GDP; it adds to a risk off morning. That is our reading.",
+   "assets": "USD, Treasuries, SPX",
+   "impl": "bear",
+   "read": "Imports were not reported in the sources read.",
+   "reacted": "The S&P perp is +0.1% since 7:00am (Hyperliquid).",
+   "known": "new",
+   "confirm": "GDP trackers cut fourth quarter estimates.",
+   "invalid": "Revisions narrow the gap on Jan 7.",
+   "src": "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179",
+   "material": false,
+   "changes": "No change to the call."
+  },
+  {
    "t": "Wed",
    "h": "US and China extend their trade truce to July 10",
    "what": "Treasury Secretary Bessent and trade representative Greer announced the extension Wednesday; China's Commerce Ministry confirmed it Thursday. The truce had been due to expire Jan 10 (AP).",
@@ -2041,22 +2090,6 @@
    "src": "https://www.ksat.com/business/2026/12/24/shares%2Dadvance%2Don%2Dus%2Dchina%2Dtrade%2Dtruce%2Dextension%2Dand%2Da%2Drally%2Dby%2Dus%2Dstocks/",
    "material": true,
    "changes": "It supports the up lean for today."
-  },
-  {
-   "t": "Thu 1:00pm",
-   "h": "Final close: the S&P rises 0.8% to 7,378.44",
-   "what": "S&P 500 +60.37 to 7,378.44, Dow +325.23 to 50,106.46, Nasdaq +282.98 to 25,028.96, Russell 2000 +11.91 to 2,688.78 (AP). The S&P is up 7.8% for the year.",
-   "why": "It reverses Tuesday's chip led loss and puts the S&P above Monday's close, a day before the half day.",
-   "assets": "SPX, NDX, NVDA, SMH",
-   "impl": "bull",
-   "read": "AP: stocks followed chip stocks led by Nvidia, and easing oil helped airlines.",
-   "reacted": "The S&P perp is 7,409, −0.3% since Thursday's close (Hyperliquid).",
-   "known": "known",
-   "confirm": "A Thursday close over 7,405.",
-   "invalid": "A close under 7,352.",
-   "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D213131036.html",
-   "material": true,
-   "changes": "Wednesday's up call was right."
   }
  ],
  "semis": {
@@ -2112,20 +2145,27 @@
   "date": "2026-12-28",
   "ref": 7430.93,
   "regime": "",
-  "basis": "The up call for today was made Thursday. Since then the Cuba strike, the chip bill becoming law and lower futures lean against it. A close under 7,430.93 makes it wrong."
+  "basis": "The up call for today was made Thursday. Since then the Cuba strike, the chip bill becoming law, a record goods deficit and futures down 0.55% lean against it. A close under 7,430.93 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-28T07:15:09-05:00",
-  "happened": "Overnight the US struck military targets in Havana and Asian chip stocks slid as the chip bill heads into law. The S&P perp is 7,382, −0.66%.",
-  "cause": "Reuters ties lower futures to the Cuba strikes and looming chip curbs.",
-  "causeSrc": "https://kfgo.com/2026/12/28/us%2Dstock%2Dfutures%2Dfall%2Das%2Dcuba%2Dstrikes%2Dlooming%2Dchip%2Dcurbs%2Dsap%2Drisk%2Dappetite/",
-  "since": "New since 8:14pm: the Cuba strike, Asia's chip selloff and premarket declines. Unchanged: the up call vs 7,430.93, now under pressure.",
-  "expected": [],
+  "asofTs": "2026-12-28T09:14:45-05:00",
+  "happened": "Futures are lower before the open, led by chips; the goods deficit hit a record. The S&P perp is 7,397, −0.46%.",
+  "cause": "Reuters ties the decline to the chip curbs and US strikes on Cuba.",
+  "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html",
+  "since": "New since 7:15am: the trade data, Reuters' 6:41am futures and rare earth gains. Unchanged: the up call vs 7,430.93, under pressure.",
+  "expected": [
+   [
+    "Advance goods trade balance",
+    "−$145.7B",
+    "−$162.7B",
+    "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
+   ]
+  ],
   "affected": [
    [
     "S&P perp",
     "down",
-    "7,382, −0.66%."
+    "7,397, −0.46%."
    ],
    [
     "Nvidia",
@@ -2135,25 +2175,25 @@
    [
     "Micron",
     "down",
-    "−3.4% premarket (Reuters)."
+    "−3.3% premarket (Reuters)."
    ],
    [
-    "Kospi",
-    "down",
-    "−2% (Fortune)."
+    "MP Materials",
+    "up",
+    "+3.1% premarket (Reuters)."
    ],
    [
-    "SMIC",
-    "down",
-    "−5.6% (Fortune)."
+    "USA Rare Earth",
+    "up",
+    "+9.1% premarket (Reuters)."
    ]
   ],
   "priced": "±0.40% for today, about 7,402 to 7,460 (SPXW, Unusual Whales, Thursday).",
   "catalysts": [
    [
-    "8:30am",
-    "Goods trade balance",
-    "The only data today."
+    "9:30am",
+    "Open",
+    "First session since Thursday."
    ],
    [
     "Any time",

@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-27T09:14:25-05:00",
- "updatedLabel": "Sun 9:14am ET",
- "next": "8:12pm",
- "kicker": "WEEKEND · SUN DEC 27 · S&P CLOSED 7,430.93 THURSDAY · WEEK +1.8% · S&P PERP 7,404 (−0.37%) · TRUMP SAYS HE WILL SIGN CHIP BILL · NIKKEI −0.6% FRIDAY · BITCOIN PERP +0.4% · REOPENS MON DEC 28",
- "headline": "US stocks reopen Monday after a 1.8% weekly gain to 7,430.93. Trump said Thursday he will sign the chip export bill (AP). Perps since Thursday's close: S&P −0.3%, Nasdaq 100 −0.3%, Nvidia −0.1%.",
- "lede": "Trump told NBC News on Thursday he would not veto the chip export bill: \"I'm going to sign it\" (AP via PBS). No signing was found by Sunday morning. China says the bill would \"severely disrupt\" trade. Asia slipped Friday: Nikkei −0.6%, Shanghai −0.8% (AP summary, TLDR Daily News).",
+ "updated": "2026-12-27T20:14:53-05:00",
+ "updatedLabel": "Sun 8:14pm ET",
+ "next": "7:12am",
+ "kicker": "SUNDAY EVENING BRIEF · SUN DEC 27 · TRUMP WON'T SIGN CHIP BILL BUT LETS IT BECOME LAW · CHINA VOWS COUNTERMEASURES · S&P PERP 7,409 (−0.3%) · NVIDIA −0.7% · FED MINUTES WED 2PM",
+ "headline": "Trump says he won't sign the chip export bill but will let it become law, saying it does \"serious damage\" to ties with China (Yahoo Finance). Perps since Thursday's close: S&P −0.3%, Nasdaq 100 −0.5%, Nvidia −0.7%.",
+ "lede": "The bill still becomes law because his 10 day window ends before this Congress concludes on Jan 3 (Yahoo Finance). China's Commerce Ministry said it \"will resolutely take countermeasures\" and is reportedly weighing wider rare earth limits. This week: Fed minutes Wednesday at 2:00pm; markets close Friday for New Year's Day.",
  "pills": [
   [
    "a",
-   "S&P perp 7,404 · −0.37%"
-  ],
-  [
-   "g",
-   "Week +1.8% · Year +8.6%"
+   "S&P perp 7,409 · −0.3%"
   ],
   [
    "r",
-   "Nikkei −0.6% Friday"
+   "Trump won't sign, bill becomes law"
+  ],
+  [
+   "r",
+   "China vows countermeasures"
   ],
   [
    "a",
-   "Bitcoin perp +0.4%"
+   "Nvidia perp −0.7%"
+  ],
+  [
+   "a",
+   "Fed minutes Wed 2:00pm"
   ],
   [
    "g",
    "No bank failure found"
-  ],
-  [
-   "a",
-   "Reopens Mon Dec 28"
   ]
  ],
  "drivers": [
@@ -38,33 +38,39 @@
    "S&P 500 +1.8% for the week to 7,430.93, Dow +1.9% to 50,539.15, Nasdaq +1.2%; the S&P is up 8.6% in 2026 and within 5% of its record (AP)."
   ],
   [
-   "r",
-   "ASIA SLIPS ON CHRISTMAS",
-   "Nikkei −0.6% to 60,245.04 and Shanghai −0.8% to 3,557.74 on Friday, citing mixed US China signals (TLDR Daily News, summarizing AP)."
+   "a",
+   "A SHORT FINAL WEEK",
+   "Fed minutes Wednesday at 2:00pm, Chicago PMI Wednesday, jobless claims Thursday (forecast 189K); closed Friday. No notable earnings (FXEmpire)."
   ],
   [
    "a",
    "PERPS DRIFT LOWER",
-   "Since Thursday's close: S&P −0.3%, Nasdaq 100 −0.3%, Nikkei −0.7%, Nvidia −0.1%, SMH −0.1%, TSMC −0.5% (Hyperliquid). No source explains the moves."
+   "Since Thursday's close: S&P −0.3%, Nasdaq 100 −0.5%, Nikkei −1.1%, Nvidia −0.7%, SMH −0.9%, TSMC −0.6% (Hyperliquid). No source explains the moves."
   ],
   [
-   "a",
-   "TRUMP SAYS HE WILL SIGN",
-   "He told NBC News Thursday: \"I'm not going to do a veto.\" No signing was found by Sunday morning. China says it would \"severely disrupt\" trade order (AP via PBS)."
+   "r",
+   "TRUMP WON'T SIGN THE CHIP BILL",
+   "He posted Sunday it is \"not necessary\" and will let it \"move forward\"; it becomes law without his signature. He said China's farm purchases are \"DEAD\" (CBS; Yahoo Finance)."
   ]
  ],
  "picks": [
   [
-   "9:14am",
+   "8:14pm",
    "FUT",
    "dn",
-   "Perps since Thursday's close: S&P −0.3%, Nasdaq 100 −0.3%, Nikkei −0.7%, Korea 200 −0.1%, Nvidia −0.1%, SMH −0.1%, bitcoin +0.4%, gold +0.4%, Brent +0.8% (Hyperliquid). New."
+   "Perps since Thursday's close: S&P −0.3%, Nasdaq 100 −0.5%, Nikkei −1.1%, Korea 200 −1.0%, Nvidia −0.7%, SMH −0.9%, bitcoin −0.8%, gold +0.3%, Brent −0.5% (Hyperliquid). New."
   ],
   [
-   "Thu",
+   "Sun",
    "AI",
+   "dn",
+   "Trump reversed Thursday's pledge: he won't sign the chip export bill but lets it become law. China's Commerce Ministry: it \"will resolutely take countermeasures\" (Yahoo Finance; CBS). New."
+  ],
+  [
+   "Week",
+   "FED",
    "",
-   "Trump said he will sign the chip export bill, calling it one \"that can cause lots of problems\" (AP via PBS). Earlier weekend briefs missed this and said it could lapse unsigned. New."
+   "Fed minutes Wed 2:00pm; Chicago PMI Wed 9:45am (forecast 56.1, prior 57.4); claims Thu 8:30am (189K vs 181K); Case Shiller Tue (FXEmpire). New."
   ],
   [
    "Fri",
@@ -131,49 +137,43 @@
    "OIL",
    "",
    "Brent $87.81, −0.7%, after Trump said there was no immediate plan for new military action against Iran (AP). 10 year about 5.01%; dollar 161.92 yen. Known."
-  ],
-  [
-   "Wed 4:00pm",
-   "FUT",
-   "up",
-   "For the week: S&P +1.1%, Dow +1.1%, Nasdaq +0.6%. For the year: S&P +7.8%, Nasdaq +7.7%, Dow +4.3%, Russell 2000 +8.3% (AP). Known."
   ]
  ],
- "planTitle": "WHAT MONDAY OPENS ON",
+ "planTitle": "INTO MONDAY",
  "means": [
-  "The S&P perp at <b>7,404</b> is −0.37% vs Thursday's close; options priced about <b>7,402 to 7,460</b> for Monday.",
-  "Trump says he will sign the chip bill; no signing was found yet. A signature puts the curbs into law, and China has warned of disruption.",
+  "The S&P perp at <b>7,409</b> is −0.30% vs Thursday's close; options priced about <b>7,402 to 7,460</b> for Monday.",
+  "The chip curbs become law without a signature; China has vowed countermeasures, and wider rare earth limits are reportedly under study.",
   "Year end trading is thin; Thursday Dec 31 is the last session of 2026.",
-  "Gulf shipping attacks have eased oil from $94 to about $88 this week; renewed attacks would reverse that."
+  "Fed minutes Wednesday show the December debate after a hike to 4.00% to 4.25% (FXEmpire)."
  ],
- "calTitle": "NEXT WEEK · ET",
+ "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
-   "Sun 6:00pm",
-   "Futures reopen"
+   "Mon 8:30am",
+   "Goods trade balance"
   ],
   [
-   "Mon Dec 28",
-   "Markets reopen"
+   "Tue 9:00am",
+   "Case Shiller home prices"
   ],
   [
-   "Thu Dec 31",
-   "Last trading day of 2026"
+   "Wed 9:45am",
+   "Chicago PMI"
   ],
   [
-   "Fri Jan 1",
-   "Markets closed for New Year's Day"
+   "Wed 2:00pm",
+   "Fed minutes"
   ],
   [
-   "Any time",
-   "Trump on the chip bill"
+   "Thu 8:30am",
+   "Jobless claims; last session of 2026"
   ],
   [
-   "Done Thu",
-   "S&P +0.7% to 7,430.93; week +1.8%"
+   "Fri",
+   "Closed for New Year's Day"
   ]
  ],
- "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from Thursday's 1:00pm close. Friday's Asian closes come from TLDR Daily News, an AI assisted summary of AP that warns of possible errors; its claim that Trump is set to sign the chip bill was not confirmed elsewhere. Options and internals are Thursday's readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27. Correction: Friday and Saturday briefs said the chip bill awaited Trump and could lapse unsigned; AP reported Thursday that Trump said he will sign it. Some aggregator sites say he signed it; no major outlet confirmed that.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,430.93 (AP). Moves are Hyperliquid perps at 8:14pm; the Since column is from Thursday's 1:00pm close. Friday's Asian closes come from TLDR Daily News, an AI assisted summary of AP that warns of possible errors; its claim that Trump is set to sign the chip bill was not confirmed elsewhere. Options and internals are Thursday's readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27. This morning's brief reported Trump would sign the chip bill (AP, Thursday); on Sunday he said he won't sign it but will let it become law (Yahoo Finance; CBS). Calendar forecasts are from FXEmpire, one source.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-24T13:00:00-05:00",
@@ -397,7 +397,7 @@
    ]
   ],
   "bullText": "Over 7,460, the top of Monday's range, the year end rally is extending.",
-  "rangeText": "Options price about ±0.40% for Monday, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, about 1:15pm). The perp is 7,404.",
+  "rangeText": "Options price about ±0.40% for Monday, about 7,402 to 7,460 from the 7,430.93 close (Unusual Whales, about 1:15pm). The perp is 7,409.",
   "riskText": "Under 7,402, Thursday's gain unwinds. Then 7,378, Wednesday's close."
  },
  "chart": {
@@ -633,12 +633,24 @@
  "recapLabel": "Thu recap",
  "sources": [
   [
-   "Trump says he'll sign chips export bill (AP via PBS)",
-   "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+   "Trump won't sign chip export bill (Yahoo Finance)",
+   "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+  ],
+  [
+   "Trump won't sign but lets chip bill move forward (CBS News)",
+   "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+  ],
+  [
+   "Week ahead: Fed minutes, holiday week (FXEmpire)",
+   "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
   ],
   [
    "Asian markets slip on Christmas Day (TLDR Daily News, summarizing AP)",
    "https://tldrdailynews.com/news/business/business/asian-markets-slip-on-christmas-day-as-chip-curbs-and-trade-truce-clash-ewz1hqcs5w"
+  ],
+  [
+   "Trump says he'll sign chips export bill (AP via PBS)",
+   "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
   ],
   [
    "Chip export bill can die unsigned if Trump gets it after Tuesday (Tech Times)",
@@ -1564,11 +1576,11 @@
   ],
   [
    "Perps drift lower",
-   "S&P perp −0.37%, Nikkei −0.6% Friday."
+   "S&P perp −0.30%, Nikkei −0.6% Friday."
   ],
   [
-   "Trump says he will sign",
-   "He told NBC News Thursday he would not veto the chip bill (AP)."
+   "Chip bill becomes law unsigned",
+   "Trump won't sign it; China vows countermeasures (Yahoo Finance)."
   ]
  ],
  "risks": [
@@ -1619,12 +1631,52 @@
  "events7": [
   [
    "2026-12-28",
-   "9:30am",
-   "US markets reopen after Christmas",
+   "8:30am",
+   "Goods trade balance (Nov)",
    1,
    "MACRO",
+   "−$145.7B (FXEmpire)",
+   "−$149.7B",
+   ""
+  ],
+  [
+   "2026-12-29",
+   "9:00am",
+   "Case Shiller 20 city home prices y/y",
+   1,
+   "MACRO",
+   "2.4% (FXEmpire)",
+   "2.6%",
+   ""
+  ],
+  [
+   "2026-12-30",
+   "9:45am",
+   "Chicago PMI (Dec)",
+   2,
+   "MACRO",
+   "56.1 (FXEmpire)",
+   "57.4",
+   ""
+  ],
+  [
+   "2026-12-30",
+   "2:00pm",
+   "Fed minutes (December meeting)",
+   3,
+   "FED",
    "",
    "",
+   ""
+  ],
+  [
+   "2026-12-31",
+   "8:30am",
+   "Jobless claims",
+   2,
+   "MACRO",
+   "189K (FXEmpire)",
+   "181K",
    ""
   ],
   [
@@ -1872,6 +1924,11 @@
    "https://tldrdailynews.com/news/business/business/asian%2Dmarkets%2Dslip%2Don%2Dchristmas%2Dday%2Das%2Dchip%2Dcurbs%2Dand%2Dtrade%2Dtruce%2Dclash%2Dewz1hqcs5w"
   ],
   [
+   "How did Asia trade Friday?",
+   "Nikkei −0.6% to 60,245.04 and Shanghai −0.8% to 3,557.74, per an AP summary on TLDR Daily News.",
+   "https://tldrdailynews.com/news/business/business/asian%2Dmarkets%2Dslip%2Don%2Dchristmas%2Dday%2Das%2Dchip%2Dcurbs%2Dand%2Dtrade%2Dtruce%2Dclash%2Dewz1hqcs5w"
+  ],
+  [
    "What were the final closes?",
    "S&P 500 7,430.93, +52.49; Dow 50,539.15, +432.69; Nasdaq 25,187.15, +158.19; Russell 2000 2,701.40, +12.62 (AP).",
    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html"
@@ -1898,7 +1955,7 @@
   ],
   [
    "How are perps trading?",
-   "Slightly lower since Thursday: S&P −0.3%, Nikkei −0.7%, Nvidia −0.1%, bitcoin +0.4% (Hyperliquid).",
+   "Slightly lower since Thursday: S&P −0.3%, Nikkei −1.1%, Nvidia −0.7%, bitcoin −0.8% (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
   ],
   [
@@ -1908,18 +1965,13 @@
   ],
   [
    "When do markets reopen?",
-   "Monday Dec 28; futures reopen Sunday at 6:00pm.",
+   "Futures reopened at 6:00pm Sunday; stocks open Monday at 9:30am. Friday is closed for New Year's Day.",
    "https://spectrumlocalnews.com/nys/central%2Dny/business/2026/12/24/u%2Ds%2D%2Dstocks%2Dtick%2Dhigher%2Dchristmas%2Deve"
   ],
   [
    "Will Trump sign the chip bill?",
-   "He says he will: \"I'm not going to do a veto\" (AP via PBS, Thursday). No signing was found as of Sunday morning.",
-   "https://www.pbs.org/newshour/politics/trump%2Dsays%2Dhell%2Dsign%2Dchips%2Dexport%2Dbill%2Dafter%2Dannouncing%2Dextension%2Dof%2Dtrade%2Dtruce%2Dwith%2Dchina"
-  ],
-  [
-   "Any bank failures?",
-   "None found since United Fidelity Bank on Nov 27 in news searches. The FDIC list was not read.",
-   "https://dayssincelastbank.fail/"
+   "No. He said Sunday he won't sign it but will let it become law; his 10 day window ends before Jan 3 (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
   ]
  ],
  "stories": [
@@ -1931,7 +1983,7 @@
    "assets": "SPX, RSP, SMH",
    "impl": "bull",
    "read": "Reuters via GSM: stocks rose \"lifted by news that the United States and China agreed to extend their trade truce.\"",
-   "reacted": "The S&P perp is 7,404, −0.3% since Thursday's close (Hyperliquid).",
+   "reacted": "The S&P perp is 7,409, −0.3% since Thursday's close (Hyperliquid).",
    "known": "known",
    "confirm": "A Monday close over 7,465.",
    "invalid": "A Monday close under 7,406.",
@@ -1940,26 +1992,26 @@
    "changes": "Thursday's up call was right."
   },
   {
-   "t": "Thu",
-   "h": "Trump says he will sign the chip export bill",
-   "what": "Trump told NBC News Thursday he plans to let the bill become law: \"I'm not going to do a veto.\" It passed both chambers unanimously. China's Foreign Ministry said it would \"severely disrupt\" trade order (AP via PBS).",
-   "why": "It makes the curbs likely to become law, which AP says would likely limit chip industry revenue growth.",
+   "t": "Sun",
+   "h": "Trump won't sign the chip bill but lets it become law",
+   "what": "Trump posted Sunday he will not sign the Export Controls Modernization Act because it \"does serious damage to our relationship with China,\" but will let it move forward. It becomes law as his 10 day window ends before Jan 3 (Yahoo Finance; CBS).",
+   "why": "It reverses Thursday's pledge to sign, and he said China's plan to double farm purchases is now \"DEAD\" (CBS).",
    "assets": "NVDA, AMD, ASML, AMAT, LRCX, KLAC",
-   "impl": "mixed",
-   "read": "Trump also said the bill \"can cause lots of problems\" (AP via PBS). No signing date was given.",
-   "reacted": "Nvidia perp −0.1% since Thursday's close (Hyperliquid).",
+   "impl": "bear",
+   "read": "China's Commerce Ministry said it \"will resolutely take countermeasures\"; it is reportedly weighing wider rare earth limits (Yahoo Finance).",
+   "reacted": "Nvidia perp −0.7%, SMH −0.9% since Thursday's close (Hyperliquid).",
    "known": "new",
-   "confirm": "A signing reported by AP or Reuters.",
-   "invalid": "A veto, or no signature before Jan 3.",
-   "src": "https://www.pbs.org/newshour/politics/trump%2Dsays%2Dhell%2Dsign%2Dchips%2Dexport%2Dbill%2Dafter%2Dannouncing%2Dextension%2Dof%2Dtrade%2Dtruce%2Dwith%2Dchina",
+   "confirm": "Chinese countermeasures announced.",
+   "invalid": "A veto, or no law by Jan 3.",
+   "src": "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html",
    "material": true,
-   "changes": "A chip risk that now points to the curbs becoming law."
+   "changes": "The curbs now look set to become law, with China retaliation the open risk."
   },
   {
    "t": "Wed",
    "h": "US and China extend their trade truce to July 10",
    "what": "Treasury Secretary Bessent and trade representative Greer announced the extension Wednesday; China's Commerce Ministry confirmed it Thursday. The truce had been due to expire Jan 10 (AP).",
-   "why": "It removes a January tariff deadline as Trump says he will sign the chip export bill.",
+   "why": "It removed a January tariff deadline, but Trump now says China's farm purchase plan is \"DEAD\" (CBS).",
    "assets": "SPX, FXI, TSM, chip stocks",
    "impl": "bull",
    "read": "AP says tensions may still rise in coming weeks; China has indicated it would retaliate against the chip curbs.",
@@ -1979,7 +2031,7 @@
    "assets": "SPX, NDX, NVDA, SMH",
    "impl": "bull",
    "read": "AP: stocks followed chip stocks led by Nvidia, and easing oil helped airlines.",
-   "reacted": "The S&P perp is 7,404, −0.3% since Thursday's close (Hyperliquid).",
+   "reacted": "The S&P perp is 7,409, −0.3% since Thursday's close (Hyperliquid).",
    "known": "known",
    "confirm": "A Thursday close over 7,405.",
    "invalid": "A close under 7,352.",
@@ -2005,8 +2057,8 @@
   }
  ],
  "semis": {
-  "asof": "Thursday closes (Unusual Whales); perps at 9:14am; spot memory prices Dec 16",
-  "asofTs": "2026-12-27T09:14:25-05:00",
+  "asof": "Thursday closes (Unusual Whales); perps at 8:14pm; spot memory prices Dec 16",
+  "asofTs": "2026-12-27T20:14:53-05:00",
   "memory": [
    [
     "DRAM",
@@ -2027,8 +2079,8 @@
   "notes": [
    [
     "EXPORT",
-    "Trump says he will sign the chip export bill; no signing found yet (AP via PBS).",
-    "https://www.pbs.org/newshour/politics/trump%2Dsays%2Dhell%2Dsign%2Dchips%2Dexport%2Dbill%2Dafter%2Dannouncing%2Dextension%2Dof%2Dtrade%2Dtruce%2Dwith%2Dchina"
+    "Trump won't sign the chip bill but lets it become law; China vows countermeasures (Yahoo Finance).",
+    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
    ],
    [
     "DEMAND",
@@ -2037,7 +2089,7 @@
    ],
    [
     "EXPORT",
-    "Tool makers lagged: Applied −1.9%, Lam −1.6%, KLA −1.5%, ASML −1.6%. Trump says he will sign the chip bill; AP says it would likely limit industry revenue growth.",
+    "Tool makers lagged: Applied −1.9%, Lam −1.6%, KLA −1.5%, ASML −1.6%. The chip bill becomes law without Trump's signature; AP says it would likely limit industry revenue growth.",
     "https://spectrumlocalnews.com/nys/central%2Dny/business/2026/12/24/u%2Ds%2D%2Dstocks%2Dtick%2Dhigher%2Dchristmas%2Deve"
    ],
    [
@@ -2065,17 +2117,17 @@
   "basis": "Wide breadth, the truce extension and the year end seasonal window lean up. Against that, chips lagged, yields are over 5% and the long weekend carries chip bill and Gulf risk. The edge is thin. The reference moves to the official close: a Monday close under 7,430.93 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-27T09:14:25-05:00",
-  "happened": "Since Thursday's close, US markets were shut for Christmas. Asia slipped Friday (Nikkei −0.6%) and perps are slightly lower: S&P −0.3%.",
+  "asofTs": "2026-12-27T20:14:53-05:00",
+  "happened": "Futures reopened at 6:00pm. Trump said Sunday he won't sign the chip bill but will let it become law; China vowed countermeasures. Perps since Thursday: S&P −0.3%, Nvidia −0.7%.",
   "cause": "Reuters via GSM ties the gain to the truce extension; AP adds the dip in oil.",
   "causeSrc": "https://gsmglobalnews.com/article/d20261224%2Dsub14686%2Dxmaseve1.html",
-  "since": "New since Saturday: AP reported Thursday that Trump will sign the chip bill, which earlier briefs missed. Unchanged: the up call for Monday vs 7,430.93; no bank failure found.",
+  "since": "New since this morning: Trump reversed his pledge to sign; the bill becomes law unsigned. This morning's brief said he would sign. Unchanged: no bank failure found.",
   "expected": [],
   "affected": [
    [
     "S&P perp",
     "down",
-    "7,404, −0.3%."
+    "7,409, −0.3%."
    ],
    [
     "Nikkei",
@@ -2085,17 +2137,17 @@
    [
     "Nvidia perp",
     "down",
-    "−0.1%."
+    "−0.7%."
    ],
    [
     "Bitcoin perp",
-    "up",
-    "+0.4%."
+    "down",
+    "−0.8%."
    ],
    [
     "Gold perp",
     "up",
-    "+0.4%."
+    "+0.3%."
    ]
   ],
   "priced": "±0.40% for Monday, about 7,402 to 7,460 (SPXW, Unusual Whales, 1:15pm). January hike odds about 83%.",

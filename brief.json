@@ -1,88 +1,100 @@
 {
- "updated": "2026-12-29T07:14:27-05:00",
- "updatedLabel": "Tue 7:14am ET",
- "next": "9:12am",
- "kicker": "MORNING · TUE DEC 29 · ASIAN CHIPS REBOUND · TAIEX +2.4% · KOSPI +1.9% · NIKKEI +1.4% · SK HYNIX +2% ON HBM4E · S&P FUTURES −0.12% AT 5:45AM · 10 YEAR OVER 5% · S&P PERP 7,406 (−0.18%)",
- "headline": "Asian chip stocks rebounded, Taiwan +2.4%, Kospi +1.9%, Nikkei +1.4% (AP), but US futures edged lower with the 10 year back over 5%: S&P E minis −0.12% at 5:45am (Reuters). The S&P perp is 7,406, −0.18% vs Monday's 7,418.97.",
- "lede": "SK hynix rose 2% after starting early mass production of HBM4E memory; Tokyo Electron +2.9%, Advantest +3.3%, MediaTek +5.8% (AP). Reuters says the absence of Cuban military retaliation is helping investors look past the tensions. Fed minutes come Wednesday.",
+ "updated": "2026-12-29T09:14:34-05:00",
+ "updatedLabel": "Tue 9:14am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · TUE DEC 29 · S&P PERP 7,413 (−0.07%) · 10 YEAR 5.06% AT 8:31AM · CASE SHILLER 2.4%, AS EXPECTED · 7 YEAR AUCTION 1:00PM · CHINA REPEATS COUNTERMEASURE WARNING",
+ "headline": "Stocks are set for a flat to slightly lower open: the S&P perp is 7,413, −0.07% vs Monday, as the 10 year eased to 5.06% from an early 5.105% (StockTitan). Case Shiller home prices rose 2.4% y/y in October, matching forecasts (TokenPost; FXEmpire).",
+ "lede": "China's foreign ministry urged the US to halt the chip bill or face \"resolute countermeasures\" (StockTitan, citing Reuters). A UN Security Council meeting on the Cuba strike is set for 10:00am. A $44B 7 year note auction closes at 1:00pm.",
  "pills": [
   [
-   "g",
-   "Taiex +2.4% · Kospi +1.9%"
-  ],
-  [
-   "g",
-   "Nikkei +1.4%"
-  ],
-  [
-   "g",
-   "SK hynix +2% on HBM4E"
+   "a",
+   "S&P perp 7,413 · −0.07%"
   ],
   [
    "r",
-   "S&P perp 7,406 · −0.18%"
-  ],
-  [
-   "r",
-   "10 year over 5%"
+   "10 year 5.06%"
   ],
   [
    "a",
-   "Fed minutes Wed 2:00pm"
+   "Case Shiller 2.4% y/y"
+  ],
+  [
+   "g",
+   "IonQ +6.5% premarket"
+  ],
+  [
+   "r",
+   "China warns again"
+  ],
+  [
+   "a",
+   "7 year auction 1:00pm"
   ]
  ],
  "drivers": [
   [
-   "g",
-   "ASIAN CHIPS REBOUND",
-   "Nikkei +1.4% to 60,755.81, Kospi +1.9% to 5,238.44, Taiex +2.4%, Hang Seng +0.8%, Shanghai +0.3% (AP). Tokyo Electron +2.9%, Advantest +3.3%, Samsung +1.7%, MediaTek +5.8%."
-  ],
-  [
-   "g",
-   "SK HYNIX HBM4E",
-   "SK hynix rose 2% after saying Sunday it started early mass production of HBM4E memory chips (AP). CXMT rose 0.8% after the Pentagon removed it from its Chinese military companies list."
-  ],
-  [
    "r",
-   "YIELDS AND FUTURES",
-   "At 5:45am: S&P E minis −0.12%, Nasdaq 100 −0.23%, Dow −0.21%; the 10 year rose over 5% (Reuters). Intel −1.1%, AMD −0.6%, Broadcom −0.6% premarket."
+   "YIELDS OVER 5%",
+   "The 10 year hit 5.105% early and was 5.06% at 8:31am vs 5.036% Monday; the 30 year 5.46%. Monday's 2 and 5 year auctions drew higher yields than expected; a $44B 7 year sale is today (StockTitan)."
   ],
   [
    "a",
-   "CUBA CALMER",
-   "Cuba cut diplomatic ties after Monday's strikes, but Reuters says no military retaliation is helping investors. Perps since 4:00pm: Nvidia −0.4%, SK hynix +0.3%, Brent +0.0% (Hyperliquid)."
+   "HOME PRICES COOL",
+   "The Case Shiller 20 city index rose 2.4% y/y in October from 2.6%, matching the 2.4% forecast; +0.2% m/m adjusted (TokenPost; FXEmpire)."
+  ],
+  [
+   "r",
+   "CHINA AND CUBA",
+   "China repeated its countermeasure warning over the chip bill. The UN Security Council meets at 10:00am on the Cuba strike; American Airlines paused Cuba flights through Jan 1 (StockTitan)."
+  ],
+  [
+   "a",
+   "QUIET PREMARKET",
+   "At 8:31am: SPY −0.04%, QQQ −0.19%, SMH −0.64%, Intel −1.2%, AMD −0.88%, Nvidia +0.25%; IonQ +6.5% on S&P 400 entry (StockTitan). Perps since 7:00am: S&P +0.1% (Hyperliquid)."
   ]
  ],
  "picks": [
   [
-   "7:14am",
+   "9:14am",
    "FUT",
-   "dn",
-   "Perps since Monday's close: S&P −0.1%, Nasdaq 100 −0.3%, Nvidia −0.4%, MU −0.8%, TSMC −0.3%, SK hynix +0.3%; bitcoin −0.7%, gold −0.1%, Brent +0.0% (Hyperliquid). New."
+   "",
+   "Perps: S&P 7,413, −0.07% vs Monday (+0.1% since 7:00am); Nasdaq 100 −0.2%, Nvidia +0.1%, MU −0.8%, AMD −1.0%; bitcoin −0.8%, gold −0.1% (Hyperliquid). New."
   ],
   [
-   "5:45am",
-   "FUT",
+   "9:00am",
+   "MACRO",
+   "",
+   "Case Shiller 20 city +2.4% y/y in October vs 2.4% forecast and 2.6% prior; +0.2% m/m adjusted (TokenPost; FXEmpire). New."
+  ],
+  [
+   "8:31am",
+   "FED",
    "dn",
-   "E minis: S&P −8.75 points (−0.12%), Nasdaq 100 −65 (−0.23%), Dow −105 (−0.21%); 10 year over 5% for the first time since Dec 4. Intel −1.1%, AMD −0.6%, Broadcom −0.6%, IonQ +4.8% premarket (Reuters). New."
+   "10 year 5.06%, off an early 5.105%, vs 5.036% Monday; 30 year 5.46%. $44B 7 year note auction at 1:00pm (StockTitan). New."
+  ],
+  [
+   "8:31am",
+   "FUT",
+   "",
+   "Premarket: IonQ +6.5% (joins S&P 400 Jan 4), Aveanna +6.6%; Intel −1.2%, AMD −0.9%, SMH −0.6%; Nvidia +0.3% (StockTitan). New."
   ],
   [
    "Asia close",
    "ASIA",
    "up",
-   "Nikkei +1.4% to 60,755.81; Kospi +1.9% to 5,238.44; Taiex +2.4%; Hang Seng +0.8% to 22,586.43; Shanghai +0.3%; ASX 200 +0.6% (AP). New."
+   "Nikkei +1.4% to 60,755.81; Kospi +1.9% to 5,238.44; Taiex +2.4%; Hang Seng +0.8% to 22,586.43; Shanghai +0.3%; ASX 200 +0.6% (AP). Known."
   ],
   [
    "Sunday",
    "AI",
    "up",
-   "SK hynix started early mass production of HBM4E memory; shares +2%. Tokyo Electron +2.9%, Advantest +3.3%, MediaTek +5.8% (AP). New."
+   "SK hynix started early mass production of HBM4E memory; shares +2%. Tokyo Electron +2.9%, Advantest +3.3%, MediaTek +5.8% (AP). Known."
   ],
   [
    "Overnight",
    "OIL",
    "up",
-   "Brent +0.7% to $88.57, WTI +0.9% to $80.61; dollar 162.73 yen (AP). New."
+   "Brent +0.7% to $88.57, WTI +0.9% to $80.61; dollar 162.73 yen (AP). Known."
   ],
   [
    "Evening",
@@ -125,49 +137,43 @@
    "FED",
    "",
    "Fed minutes Wed 2:00pm; Chicago PMI Wed 9:45am (forecast 56.1, prior 57.4); claims Thu 8:30am (189K vs 181K); Case Shiller Tue (FXEmpire). Known."
-  ],
-  [
-   "Fri",
-   "ASIA",
-   "dn",
-   "Nikkei −0.6% to 60,245.04, Shanghai −0.8% to 3,557.74; Brent −0.3% to $88.22; 10 year 5.03% (TLDR Daily News, summarizing AP). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,406</b> is inside today's priced range of <b>7,389 to 7,449</b> from Monday's close.",
-  "Asia's chip rebound contrasts with softer US futures and yields back over 5%. That is our reading.",
-  "Case Shiller home prices at <b>9:00am</b>; Fed minutes <b>Wednesday at 2:00pm</b>.",
-  "The chip law takes effect Friday (AP); China retaliation remains the open risk."
+  "The S&P perp at <b>7,413</b> is inside today's priced range of <b>7,389 to 7,449</b>.",
+  "Yields over 5% are the main weight; the 7 year auction at <b>1:00pm</b> tests demand after weak 2 and 5 year sales. That is our reading.",
+  "Asia's chip rebound has not carried into US premarket chips.",
+  "Fed minutes come <b>Wednesday at 2:00pm</b>; the chip law takes effect Friday."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "9:00am",
-   "Case Shiller home prices"
+   "9:30am",
+   "Open"
   ],
   [
-   "Wed 9:45am",
-   "Chicago PMI"
+   "10:00am",
+   "UN Security Council on Cuba"
+  ],
+  [
+   "1:00pm",
+   "$44B 7 year note auction"
   ],
   [
    "Wed 2:00pm",
    "Fed minutes"
   ],
   [
-   "Thu 8:30am",
+   "Thu",
    "Jobless claims; last session of 2026"
   ],
   [
-   "Fri",
-   "Closed; chip law takes effect"
-  ],
-  [
-   "Done Mon",
-   "S&P −0.16% to 7,418.97"
+   "Done 9:00am",
+   "Case Shiller 2.4% y/y, as expected"
   ]
  ],
- "impNote": "Base is Monday's S&P 500 close of 7,418.97 (AP). Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Monday. E mini levels are Reuters at 5:45am. Asian closes are AP figures; the Taiex level was not given. AP gives the 10 year at 5.03% late Monday while Reuters says it rose over 5% this morning. Options levels are Monday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Monday's S&P 500 close of 7,418.97 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:00am. Yields, premarket moves and the Cuba and China items are from StockTitan's AI generated live page using CNBC data and Reuters; treat them as secondary. The Case Shiller forecast is FXEmpire's. Options levels are Monday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Mon close",
   "ts": "2026-12-28T16:00:00-05:00",
@@ -270,80 +276,87 @@
   "prevChg": -0.16
  },
  "anchor": {
-  "label": "Since 4:00pm Mon",
-  "ts": "2026-12-28T16:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-29T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7415.7,
-   "xyz:XYZ100": 27906.0,
-   "xyz:JP225": 60647.0,
-   "xyz:KR200": 793.56,
-   "xyz:NVDA": 141.9,
-   "xyz:AMD": 484.22,
-   "xyz:MU": 746.42,
-   "xyz:SNDK": 87.7,
-   "xyz:WDC": 358.74,
-   "xyz:STX": 606.75,
-   "xyz:AVGO": 404.27,
-   "xyz:TSM": 348.0,
-   "xyz:ASML": 1401.0,
-   "xyz:LRCX": 186.14,
-   "xyz:AMAT": 304.01,
-   "xyz:SMH": 451.88,
-   "xyz:SKHX": 858.65,
-   "xyz:SMSN": 132.1,
-   "xyz:KIOXIA": 53.613,
-   "xyz:ORCL": 117.72,
-   "xyz:AAPL": 343.61,
-   "xyz:MSFT": 463.72,
-   "xyz:GOOGL": 290.26,
-   "xyz:AMZN": 274.03,
-   "xyz:META": 728.76,
-   "xyz:TSLA": 385.66,
-   "xyz:GOLD": 3595.5,
-   "xyz:SILVER": 41.864,
-   "xyz:BRENTOIL": 88.201,
-   "xyz:CL": 80.207,
-   "xyz:COPPER": 5.4814,
-   "xyz:JPY": 162.67,
-   "xyz:EUR": 1.0671,
-   "BTC": 48657.0,
-   "ETH": 1554.4,
-   "SOL": 59.242,
-   "xyz:HOOD": 73.895,
-   "xyz:INTC": 58.421,
-   "xyz:PLTR": 206.7,
-   "xyz:COIN": 98.048,
-   "xyz:MSTR": 63.623,
-   "xyz:CRCL": 46.306,
-   "xyz:NFLX": 64.593,
-   "xyz:COST": 1054.0,
-   "xyz:LLY": 1347.4,
-   "xyz:RIVN": 12.733,
-   "xyz:BABA": 83.245,
-   "xyz:CRWV": 57.74,
-   "xyz:GME": 21.51,
-   "xyz:HIMS": 12.825,
-   "xyz:LITE": 633.41,
-   "xyz:MRVL": 161.86,
-   "xyz:RKLB": 54.273,
-   "xyz:EBAY": 97.311,
-   "xyz:ARM": 187.16,
-   "xyz:DELL": 357.11,
-   "xyz:IBM": 281.71,
-   "xyz:NOW": 79.63,
-   "xyz:NBIS": 93.921,
-   "xyz:NOK": 8.2232,
-   "xyz:BE": 214.05,
-   "xyz:QCOM": 164.54,
-   "xyz:GEV": 816.6,
-   "xyz:IREN": 13.978,
-   "xyz:NET": 393.64,
-   "xyz:CRWD": 259.24,
-   "xyz:AAOI": 31.856,
-   "xyz:MRNA": 234.8,
-   "xyz:GLW": 107.24,
-   "xyz:TTWO": 210.3,
-   "xyz:PANW": 499.47
+   "xyz:SP500": 7404.3,
+   "xyz:XYZ100": 27804.0,
+   "xyz:JP225": 60606.0,
+   "xyz:KR200": 795.62,
+   "xyz:NVDA": 141.37,
+   "xyz:AMD": 478.94,
+   "xyz:MU": 742.15,
+   "xyz:SNDK": 86.668,
+   "xyz:WDC": 356.58,
+   "xyz:STX": 604.84,
+   "xyz:AVGO": 400.95,
+   "xyz:TSM": 346.74,
+   "xyz:ASML": 1389.7,
+   "xyz:LRCX": 184.1,
+   "xyz:AMAT": 301.71,
+   "xyz:SMH": 448.25,
+   "xyz:SKHX": 862.66,
+   "xyz:SMSN": 134.17,
+   "xyz:KIOXIA": 53.323,
+   "xyz:ORCL": 117.59,
+   "xyz:AAPL": 343.45,
+   "xyz:MSFT": 464.45,
+   "xyz:GOOGL": 289.4,
+   "xyz:AMZN": 272.74,
+   "xyz:META": 725.14,
+   "xyz:TSLA": 384.02,
+   "xyz:GOLD": 3592.2,
+   "xyz:SILVER": 42.4,
+   "xyz:BRENTOIL": 88.364,
+   "xyz:CL": 80.244,
+   "xyz:COPPER": 5.4908,
+   "xyz:JPY": 162.73,
+   "xyz:EUR": 1.0684,
+   "BTC": 48269.0,
+   "ETH": 1548.0,
+   "SOL": 59.506,
+   "xyz:HOOD": 73.378,
+   "xyz:INTC": 57.553,
+   "xyz:PLTR": 205.87,
+   "xyz:COIN": 97.435,
+   "xyz:MSTR": 62.858,
+   "xyz:CRCL": 45.932,
+   "xyz:NFLX": 64.33,
+   "xyz:COST": 1050.4,
+   "xyz:LLY": 1347.6,
+   "xyz:RIVN": 12.682,
+   "xyz:BABA": 83.077,
+   "xyz:CRWV": 57.906,
+   "xyz:GME": 21.467,
+   "xyz:HIMS": 12.789,
+   "xyz:DKNG": 17.869,
+   "xyz:LITE": 631.69,
+   "xyz:BX": 114.72,
+   "xyz:MRVL": 160.21,
+   "xyz:RKLB": 54.017,
+   "xyz:EBAY": 97.141,
+   "xyz:ARM": 185.56,
+   "xyz:DELL": 355.63,
+   "xyz:IBM": 282.4,
+   "xyz:NOW": 80.214,
+   "xyz:NBIS": 93.379,
+   "xyz:NOK": 8.2211,
+   "xyz:BE": 213.01,
+   "xyz:QCOM": 162.92,
+   "xyz:GEV": 814.47,
+   "xyz:IREN": 13.883,
+   "xyz:NET": 394.99,
+   "xyz:CRWD": 261.26,
+   "xyz:RDDT": 111.37,
+   "xyz:AAOI": 31.754,
+   "xyz:MRNA": 233.74,
+   "xyz:CVX": 214.8,
+   "xyz:UMC": 12.817,
+   "xyz:GLW": 106.56,
+   "xyz:TTWO": 209.83,
+   "xyz:PANW": 503.28,
+   "xyz:RBLX": 78.595,
+   "xyz:SNOW": 302.84
   }
  },
  "ladder": {
@@ -392,7 +405,7 @@
    ]
   ],
   "bullText": "Over 7,449, the top of Tuesday's range, Monday's dip is fully reversed.",
-  "rangeText": "Options price about ±0.40% for today, about 7,389 to 7,449 from the 7,418.97 close (SPY, Unusual Whales, Monday). The perp is 7,406.",
+  "rangeText": "Options price about ±0.40% for today, about 7,389 to 7,449 from the 7,418.97 close (SPY, Unusual Whales, Monday). The perp is 7,413.",
   "riskText": "Under 7,400, the OI put wall, Monday's lows near 7,376 come back into view."
  },
  "chart": {
@@ -400,8 +413,8 @@
   "start": "2026-12-28T16:00:00-05:00",
   "startLabel": "Mon 4pm",
   "marker": [
-   "2026-12-28T19:00:00-05:00",
-   "Asia opens; chips rebound"
+   "2026-12-29T09:30:00-05:00",
+   "9:30am: open"
   ]
  },
  "opt": {
@@ -616,6 +629,14 @@
  },
  "recapLabel": "Mon recap",
  "sources": [
+  [
+   "Case Shiller 20 city growth slows to 2.4% in October (TokenPost)",
+   "https://www.tokenpost.com/news/investing/83598"
+  ],
+  [
+   "Stock market today live, Dec 29 (StockTitan, AI generated, CNBC data)",
+   "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  ],
   [
    "Asian shares mostly advance despite US tech losses after strikes on Cuba (AP via KSAT)",
    "https://www.ksat.com/business/2026/12/29/asian-shares-mostly-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
@@ -1611,16 +1632,16 @@
  ],
  "top3": [
   [
-   "Asian chips rebound",
-   "Taiex +2.4%, Kospi +1.9%; SK hynix +2% on HBM4E (AP)."
+   "A flat open",
+   "S&P perp 7,413, −0.07%; 10 year 5.06%."
   ],
   [
-   "Futures soften",
-   "S&P E minis −0.12% at 5:45am; 10 year over 5% (Reuters)."
+   "Home prices cool",
+   "Case Shiller 2.4% y/y, as expected."
   ],
   [
-   "Cuba quieter",
-   "Ties cut, but no military retaliation (Reuters)."
+   "China warns again",
+   "\"Resolute countermeasures\" if the chip bill proceeds."
   ]
  ],
  "risks": [
@@ -1677,7 +1698,7 @@
    "MACRO",
    "2.4% (FXEmpire)",
    "2.6%",
-   ""
+   "2.4%, as expected (TokenPost)"
   ],
   [
    "2026-12-30",
@@ -1756,7 +1777,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.03% Monday, from 5.04% late Thursday (AP).",
+    "10 year 5.06% at 8:31am, off an early 5.105%, vs 5.036% Monday; 30 year 5.46% (StockTitan, CNBC data).",
     "conf"
    ],
    [
@@ -1877,6 +1898,14 @@
     "−$149.7B",
     "−$162.7B",
     "Wider than expected, a record (EconoTimes; TokenPost)"
+   ],
+   [
+    "Case Shiller 20 city y/y (Oct)",
+    "Tue Dec 29 9:00am",
+    "2.4%",
+    "2.6%",
+    "2.4%",
+    "As expected (TokenPost; FXEmpire)"
    ]
   ],
   "earn": [
@@ -1952,49 +1981,44 @@
  },
  "qa": [
   [
-   "How did Asia trade?",
-   "Nikkei +1.4% to 60,755.81, Kospi +1.9% to 5,238.44, Taiex +2.4%, Hang Seng +0.8%, Shanghai +0.3% (AP).",
-   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
-  ],
-  [
-   "Why did SK hynix rise?",
-   "It said Sunday it started early mass production of HBM4E memory chips; shares rose 2% (AP).",
-   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
-  ],
-  [
-   "Where are US futures?",
-   "At 5:45am: S&P −0.12%, Nasdaq 100 −0.23%, Dow −0.21% (Reuters).",
-   "https://wtaq.com/2026/12/29/us%2Dstock%2Dfutures%2Dslip%2Das%2Dai%2Dtrade%2Dand%2Dcuba%2Djitters%2Dpersist%2Dyields%2Djump/"
-  ],
-  [
-   "Why are futures lower?",
-   "Reuters cites AI trade worries, the coming chip curbs, Cuba uncertainty and the 10 year rising over 5%.",
-   "https://wtaq.com/2026/12/29/us%2Dstock%2Dfutures%2Dslip%2Das%2Dai%2Dtrade%2Dand%2Dcuba%2Djitters%2Dpersist%2Dyields%2Djump/"
-  ],
-  [
-   "What is happening with Cuba?",
-   "Cuba cut its remaining diplomatic ties after Monday's US strikes; Reuters says the lack of military retaliation is helping markets.",
-   "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/"
-  ],
-  [
-   "When does the chip law take effect?",
-   "Friday, per AP; China could retaliate.",
-   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
-  ],
-  [
-   "Where are perps?",
-   "S&P −0.1%, Nasdaq 100 −0.3%, Nvidia −0.4% since Monday's close (Hyperliquid).",
+   "Where are futures?",
+   "Little changed: the S&P perp is 7,413, −0.07% vs Monday (Hyperliquid); SPY −0.04% and QQQ −0.19% at 8:32am (StockTitan).",
    "https://app.hyperliquid.xyz/"
   ],
   [
-   "How did stocks close Monday?",
-   "S&P 500 7,418.97, −0.2%; Dow 50,481.92; Nasdaq 25,090.63, −0.4% (AP).",
-   "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html"
+   "What did home prices show?",
+   "Case Shiller 20 city +2.4% y/y in October, matching forecasts, from 2.6% in September (TokenPost).",
+   "https://www.tokenpost.com/news/investing/83598"
   ],
   [
-   "Where is oil?",
-   "Brent $88.57, +0.7%; WTI $80.61, +0.9% (AP).",
+   "Where are yields?",
+   "10 year 5.06% at 8:31am after an early 5.105%; Monday closed at 5.036% (StockTitan).",
+   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026"
+  ],
+  [
+   "What is moving premarket?",
+   "IonQ +6.5% and Aveanna +6.6% on index additions; Intel −1.2%, AMD −0.9% (StockTitan).",
+   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026"
+  ],
+  [
+   "What did China say?",
+   "Its foreign ministry urged the US to halt the chip bill or face \"resolute countermeasures\" (StockTitan, citing Reuters).",
+   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026"
+  ],
+  [
+   "What is next on Cuba?",
+   "A UN Security Council emergency meeting at 10:00am; American Airlines paused Cuba flights through Jan 1 (StockTitan).",
+   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026"
+  ],
+  [
+   "How did Asia trade?",
+   "Taiex +2.4%, Kospi +1.9%, Nikkei +1.4%; SK hynix +2% on HBM4E (AP).",
    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+  ],
+  [
+   "How did stocks close Monday?",
+   "S&P 500 7,418.97, −0.2%; Dow 50,481.92; Nasdaq 25,090.63 (AP).",
+   "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html"
   ],
   [
    "What do options price?",
@@ -2057,6 +2081,22 @@
    "changes": "The up call for Monday was wrong."
   },
   {
+   "t": "8:31am",
+   "h": "The 10 year holds over 5% before a 7 year auction",
+   "what": "The 10 year reached 5.105% early and was 5.06% at 8:31am vs 5.036% Monday; the 30 year 5.46%. Monday's 2 and 5 year auctions drew higher yields than expected; $44B of 7 year notes sell at 1:00pm (StockTitan).",
+   "why": "Higher yields weigh on stock valuations with Fed hikes expected. That is our reading.",
+   "assets": "Treasuries, SPX, QQQ",
+   "impl": "bear",
+   "read": "Reuters cites yields over 5% for the first time since Dec 4 (via WTAQ).",
+   "reacted": "The S&P perp is +0.1% since 7:00am (Hyperliquid).",
+   "known": "new",
+   "confirm": "A weak 7 year auction.",
+   "invalid": "Yields back under 5%.",
+   "src": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026",
+   "material": false,
+   "changes": "No change to the call."
+  },
+  {
    "t": "2:00am",
    "h": "The US strikes military targets in Havana",
    "what": "Trump said US forces hit a military facility and naval shipyard in Havana where Cuba built attack drones; Hegseth said F-35s carried it out. CBS reported it began at 2:00am ET and officials called it limited (Al Jazeera; Fox News).",
@@ -2071,22 +2111,6 @@
    "src": "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba",
    "material": true,
    "changes": "It adds a risk off driver to the open."
-  },
-  {
-   "t": "Sun",
-   "h": "Trump won't sign the chip bill but lets it become law",
-   "what": "Trump posted Sunday he will not sign the Export Controls Modernization Act because it \"does serious damage to our relationship with China,\" but will let it move forward. It becomes law as his 10 day window ends before Jan 3 (Yahoo Finance; CBS).",
-   "why": "It reverses Thursday's pledge to sign, and he said China's plan to double farm purchases is now \"DEAD\" (CBS).",
-   "assets": "NVDA, AMD, ASML, AMAT, LRCX, KLAC",
-   "impl": "bear",
-   "read": "China's Commerce Ministry said it \"will resolutely take countermeasures\"; it is reportedly weighing wider rare earth limits (Yahoo Finance).",
-   "reacted": "Kospi −2%, SMIC −5.6% (Fortune); Nvidia −2.7% premarket (Reuters).",
-   "known": "known",
-   "confirm": "Chinese countermeasures announced.",
-   "invalid": "A veto, or no law by Jan 3.",
-   "src": "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html",
-   "material": true,
-   "changes": "The curbs now look set to become law, with China retaliation the open risk."
   }
  ],
  "semis": {
@@ -2142,53 +2166,60 @@
   "date": "2026-12-29",
   "ref": 7418.97,
   "regime": "",
-  "basis": "Asia's chip rebound, Monday's late recovery and year end seasonality lean up. Against that, futures are slightly lower with the 10 year over 5%. The edge is thin. A close under 7,418.97 makes it wrong."
+  "basis": "Asia's chip rebound and year end seasonality lean up. Against that, yields over 5% and a flat premarket. The edge is thin. A close under 7,418.97 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-29T07:14:27-05:00",
-  "happened": "Overnight Asian chips rebounded, Taiwan +2.4%, while US futures slipped and the 10 year rose over 5%. The S&P perp is 7,406, −0.18%.",
-  "cause": "AP ties Asia's gains to a chip rebound including SK hynix's HBM4E news.",
-  "causeSrc": "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/",
-  "since": "New since 8:14pm: Asia's closes, SK hynix's HBM4E news and Reuters' 5:45am futures. Unchanged: the up call vs 7,418.97.",
-  "expected": [],
+  "asofTs": "2026-12-29T09:14:34-05:00",
+  "happened": "Futures are little changed before the open: S&P perp 7,413, −0.07%. Yields eased from early highs; Case Shiller matched forecasts.",
+  "cause": "StockTitan, citing Reuters, ties softness to chip curbs, Cuba uncertainty and yields.",
+  "causeSrc": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026",
+  "since": "New since 7:14am: Case Shiller, yields easing to 5.06%, China's repeated warning and the UN meeting. Unchanged: the up call vs 7,418.97.",
+  "expected": [
+   [
+    "Case Shiller 20 city y/y",
+    "2.4%",
+    "2.4%",
+    "https://www.tokenpost.com/news/investing/83598"
+   ]
+  ],
   "affected": [
-   [
-    "Taiex",
-    "up",
-    "+2.4% (AP)."
-   ],
-   [
-    "SK hynix",
-    "up",
-    "+2% (AP)."
-   ],
-   [
-    "Tokyo Electron",
-    "up",
-    "+2.9% (AP)."
-   ],
    [
     "S&P perp",
     "down",
-    "7,406, −0.18%."
+    "7,413, −0.07%."
+   ],
+   [
+    "IonQ",
+    "up",
+    "+6.5% premarket."
    ],
    [
     "Intel",
     "down",
-    "−1.1% premarket (Reuters)."
+    "−1.2% premarket."
+   ],
+   [
+    "10 year",
+    "up",
+    "5.06%."
+   ],
+   [
+    "SMH",
+    "down",
+    "−0.6% premarket."
    ]
   ],
   "priced": "±0.40% for today, about 7,389 to 7,449 (SPY, Unusual Whales, Monday).",
   "catalysts": [
    [
-    "9:00am",
-    "Case Shiller",
-    "Home prices."
+    "10:00am",
+    "UN on Cuba",
+    "Security Council meeting."
    ],
    [
-    "Any time",
-    "China",
-    "Countermeasures before Friday."
+    "1:00pm",
+    "7 year auction",
+    "Bond demand."
    ],
    [
     "Wed 2:00pm",

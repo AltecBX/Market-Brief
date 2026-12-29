@@ -1,88 +1,100 @@
 {
- "updated": "2026-12-28T20:14:35-05:00",
- "updatedLabel": "Mon 8:14pm ET",
- "next": "7:12am",
- "kicker": "EVENING · MON DEC 28 · S&P 500 7,418.97 (−0.16%) · DOW 50,481.92 · NASDAQ 25,090.63 (−0.4%) · CUBA CUTS DIPLOMATIC TIES · CHIP LAW TAKES EFFECT FRIDAY · S&P PERP 7,406 (−0.1%)",
- "headline": "The S&P 500 closed down 11.96 points at 7,418.97 (AP), off an early slide after the US strike on Cuba. Cuba has since cut its remaining diplomatic ties with the US (AP). Perps are quiet since the close: S&P −0.1%, Nikkei −0.4%, SK hynix +1.3%.",
- "lede": "AP's closes: Dow 50,481.92, −0.1%; Nasdaq 25,090.63, −0.4%; Russell 2000 2,692.19, −0.3%. AP says big tech and travel stocks fell, and the chip law takes effect Friday. Brent was $87.88 and the 10 year 5.03%. Fed minutes come Wednesday.",
+ "updated": "2026-12-29T07:14:27-05:00",
+ "updatedLabel": "Tue 7:14am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · TUE DEC 29 · ASIAN CHIPS REBOUND · TAIEX +2.4% · KOSPI +1.9% · NIKKEI +1.4% · SK HYNIX +2% ON HBM4E · S&P FUTURES −0.12% AT 5:45AM · 10 YEAR OVER 5% · S&P PERP 7,406 (−0.18%)",
+ "headline": "Asian chip stocks rebounded, Taiwan +2.4%, Kospi +1.9%, Nikkei +1.4% (AP), but US futures edged lower with the 10 year back over 5%: S&P E minis −0.12% at 5:45am (Reuters). The S&P perp is 7,406, −0.18% vs Monday's 7,418.97.",
+ "lede": "SK hynix rose 2% after starting early mass production of HBM4E memory; Tokyo Electron +2.9%, Advantest +3.3%, MediaTek +5.8% (AP). Reuters says the absence of Cuban military retaliation is helping investors look past the tensions. Fed minutes come Wednesday.",
  "pills": [
   [
-   "r",
-   "S&P 7,418.97 · −0.16%"
-  ],
-  [
-   "r",
-   "Nasdaq −0.4%"
-  ],
-  [
-   "r",
-   "Cuba cuts ties"
+   "g",
+   "Taiex +2.4% · Kospi +1.9%"
   ],
   [
    "g",
-   "Chip equipment led"
+   "Nikkei +1.4%"
   ],
   [
-   "a",
-   "S&P perp 7,406 · −0.1%"
+   "g",
+   "SK hynix +2% on HBM4E"
   ],
   [
    "r",
-   "Up call wrong"
+   "S&P perp 7,406 · −0.18%"
+  ],
+  [
+   "r",
+   "10 year over 5%"
+  ],
+  [
+   "a",
+   "Fed minutes Wed 2:00pm"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "CUBA ESCALATES",
-   "After the US strikes on Havana, Cuba severed its remaining diplomatic ties and ordered American diplomats out, accusing the US of violating international law (AP)."
+   "g",
+   "ASIAN CHIPS REBOUND",
+   "Nikkei +1.4% to 60,755.81, Kospi +1.9% to 5,238.44, Taiex +2.4%, Hang Seng +0.8%, Shanghai +0.3% (AP). Tokyo Electron +2.9%, Advantest +3.3%, Samsung +1.7%, MediaTek +5.8%."
   ],
   [
    "g",
-   "CHIP TOOLS RALLY",
-   "Lam +3.7%, ASML +4.1%, KLA +2.3%, Applied +2.1%, Intel +2.3%; SMH +0.7%. No source states why equipment makers rose."
+   "SK HYNIX HBM4E",
+   "SK hynix rose 2% after saying Sunday it started early mass production of HBM4E memory chips (AP). CXMT rose 0.8% after the Pentagon removed it from its Chinese military companies list."
   ],
   [
    "r",
-   "MEMORY AND MEGACAPS LAG",
-   "Micron −1.8%, Meta −1.2%, Tesla −2.0%, Oracle −2.2%, Alphabet −1.0%; Nvidia +0.0%, AMD +0.7%."
+   "YIELDS AND FUTURES",
+   "At 5:45am: S&P E minis −0.12%, Nasdaq 100 −0.23%, Dow −0.21%; the 10 year rose over 5% (Reuters). Intel −1.1%, AMD −0.6%, Broadcom −0.6% premarket."
   ],
   [
    "a",
-   "OFFICIAL CLOSES",
-   "S&P 500 7,418.97, −11.96; Dow 50,481.92, −57.23; Nasdaq 25,090.63, −96.52; Russell 2000 2,692.19, −9.20 (AP). The S&P is up 8.4% in 2026."
+   "CUBA CALMER",
+   "Cuba cut diplomatic ties after Monday's strikes, but Reuters says no military retaliation is helping investors. Perps since 4:00pm: Nvidia −0.4%, SK hynix +0.3%, Brent +0.0% (Hyperliquid)."
   ]
  ],
  "picks": [
   [
-   "4:13pm",
+   "7:14am",
    "FUT",
    "dn",
-   "AP closes: S&P 500 7,418.97 (−11.96, −0.2%), Dow 50,481.92 (−57.23), Nasdaq 25,090.63 (−96.52, −0.4%), Russell 2000 2,692.19 (−9.20). Year to date: S&P +8.4%, Nasdaq +8%. New."
+   "Perps since Monday's close: S&P −0.1%, Nasdaq 100 −0.3%, Nvidia −0.4%, MU −0.8%, TSMC −0.3%, SK hynix +0.3%; bitcoin −0.7%, gold −0.1%, Brent +0.0% (Hyperliquid). New."
   ],
   [
-   "8:14pm",
+   "5:45am",
    "FUT",
-   "",
-   "Perps since 4:00pm: S&P −0.1%, Nasdaq 100 −0.1%, Nikkei −0.4%, Korea 200 +0.2%, Nvidia +0.1%, SK hynix +1.3%, bitcoin +0.9%, gold +0.5%, Brent +0.5% (Hyperliquid). New."
+   "dn",
+   "E minis: S&P −8.75 points (−0.12%), Nasdaq 100 −65 (−0.23%), Dow −105 (−0.21%); 10 year over 5% for the first time since Dec 4. Intel −1.1%, AMD −0.6%, Broadcom −0.6%, IonQ +4.8% premarket (Reuters). New."
+  ],
+  [
+   "Asia close",
+   "ASIA",
+   "up",
+   "Nikkei +1.4% to 60,755.81; Kospi +1.9% to 5,238.44; Taiex +2.4%; Hang Seng +0.8% to 22,586.43; Shanghai +0.3%; ASX 200 +0.6% (AP). New."
+  ],
+  [
+   "Sunday",
+   "AI",
+   "up",
+   "SK hynix started early mass production of HBM4E memory; shares +2%. Tokyo Electron +2.9%, Advantest +3.3%, MediaTek +5.8% (AP). New."
+  ],
+  [
+   "Overnight",
+   "OIL",
+   "up",
+   "Brent +0.7% to $88.57, WTI +0.9% to $80.61; dollar 162.73 yen (AP). New."
   ],
   [
    "Evening",
    "MACRO",
    "dn",
-   "Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out of Havana (AP). New."
+   "Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out of Havana (AP). Known."
   ],
   [
    "4:00pm",
    "AI",
    "up",
    "Closes: LRCX +3.7%, ASML +4.1%, KLAC +2.3%, AMAT +2.1%, INTC +2.3%, AVGO +1.4%, SMH +0.7%; MU −1.8%, NVDA +0.0%, AMD +0.7%, SNDK +0.3% (Unusual Whales). Known."
-  ],
-  [
-   "9:40am",
-   "FUT",
-   "dn",
-   "SPY's low of 734.78, −0.74% vs Thursday, about 7,376 on the S&P (Unusual Whales). Known."
   ],
   [
    "8:30am",
@@ -119,37 +131,19 @@
    "ASIA",
    "dn",
    "Nikkei −0.6% to 60,245.04, Shanghai −0.8% to 3,557.74; Brent −0.3% to $88.22; 10 year 5.03% (TLDR Daily News, summarizing AP). Known."
-  ],
-  [
-   "Weekend",
-   "MACRO",
-   "",
-   "Bank failures: none found in news searches since United Fidelity Bank on Nov 27. The FDIC list was not read. Known."
-  ],
-  [
-   "1:00pm",
-   "AI",
-   "dn",
-   "Closes: SMH −0.7%, Applied −1.9%, Lam −1.6%, KLA −1.5%, ASML −1.6%, MU −1.3%, AMD −1.3%, Broadcom −0.6%; Nvidia +0.7% (Unusual Whales). Known."
-  ],
-  [
-   "Wed 8:30am",
-   "MACRO",
-   "up",
-   "Initial claims 181K vs 190K estimate, unchanged; four week average 184,500; continuing claims 1.652M; released a day early for the holiday (GSM; investingLive). Known."
   ]
  ],
- "planTitle": "INTO TUESDAY DEC 29",
+ "planTitle": "INTO THE OPEN",
  "means": [
-  "The S&P closed at <b>7,418.97</b>. Options price about <b>±0.40%</b> for Tuesday, roughly <b>7,389 to 7,449</b>.",
-  "Buyers absorbed the Cuba and chip law shock; equipment makers led while memory lagged. That is our reading.",
-  "The OI put wall is <b>7,400</b> and the OI gamma flip <b>7,417</b>, right at the close (Unusual Whales).",
-  "Fed minutes come <b>Wednesday at 2:00pm</b>; Thursday is the last session of 2026."
+  "The S&P perp at <b>7,406</b> is inside today's priced range of <b>7,389 to 7,449</b> from Monday's close.",
+  "Asia's chip rebound contrasts with softer US futures and yields back over 5%. That is our reading.",
+  "Case Shiller home prices at <b>9:00am</b>; Fed minutes <b>Wednesday at 2:00pm</b>.",
+  "The chip law takes effect Friday (AP); China retaliation remains the open risk."
  ],
- "calTitle": "THIS WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Tue 9:00am",
+   "9:00am",
    "Case Shiller home prices"
   ],
   [
@@ -166,14 +160,14 @@
   ],
   [
    "Fri",
-   "Closed for New Year's Day"
+   "Closed; chip law takes effect"
   ],
   [
-   "Done today",
-   "S&P down about 0.2% after Cuba strike"
+   "Done Mon",
+   "S&P −0.16% to 7,418.97"
   ]
  ],
- "impNote": "Base is the S&P 500 close of 7,418.97 (AP); the Close brief's implied 7,415.77 was 3.2 points low. Moves are Hyperliquid perps at 8:14pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows. Gamma levels and skew are from about 4:14pm; SPXW daily implied moves were missing, so Tuesday's range uses SPY. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Monday's S&P 500 close of 7,418.97 (AP). Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Monday. E mini levels are Reuters at 5:45am. Asian closes are AP figures; the Taiex level was not given. AP gives the 10 year at 5.03% late Monday while Reuters says it rose over 5% this morning. Options levels are Monday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Mon close",
   "ts": "2026-12-28T16:00:00-05:00",
@@ -276,7 +270,7 @@
   "prevChg": -0.16
  },
  "anchor": {
-  "label": "Since 4:00pm",
+  "label": "Since 4:00pm Mon",
   "ts": "2026-12-28T16:00:00-05:00",
   "prices": {
    "xyz:SP500": 7415.7,
@@ -398,7 +392,7 @@
    ]
   ],
   "bullText": "Over 7,449, the top of Tuesday's range, Monday's dip is fully reversed.",
-  "rangeText": "Options price about ±0.40% for Tuesday, about 7,389 to 7,449 from the 7,418.97 close (SPY, Unusual Whales, about 4:14pm). The perp is 7,406.",
+  "rangeText": "Options price about ±0.40% for today, about 7,389 to 7,449 from the 7,418.97 close (SPY, Unusual Whales, Monday). The perp is 7,406.",
   "riskText": "Under 7,400, the OI put wall, Monday's lows near 7,376 come back into view."
  },
  "chart": {
@@ -406,8 +400,8 @@
   "start": "2026-12-28T16:00:00-05:00",
   "startLabel": "Mon 4pm",
   "marker": [
-   "2026-12-28T16:00:00-05:00",
-   "4:00pm: close"
+   "2026-12-28T19:00:00-05:00",
+   "Asia opens; chips rebound"
   ]
  },
  "opt": {
@@ -622,6 +616,14 @@
  },
  "recapLabel": "Mon recap",
  "sources": [
+  [
+   "Asian shares mostly advance despite US tech losses after strikes on Cuba (AP via KSAT)",
+   "https://www.ksat.com/business/2026/12/29/asian-shares-mostly-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+  ],
+  [
+   "US stock futures slip as AI trade and Cuba jitters persist; yields jump (Reuters via WTAQ)",
+   "https://wtaq.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+  ],
   [
    "How major US stock indexes fared Monday (AP via myMotherLode)",
    "https://mymotherlode.com/news/national/11419271/how-major-us-stock-indexes-fared-monday-12-28-2026.html"
@@ -1609,26 +1611,30 @@
  ],
  "top3": [
   [
-   "A dip mostly bought",
-   "S&P 7,418.97, −0.16% (AP), after an early slide on the Cuba strike and chip law."
+   "Asian chips rebound",
+   "Taiex +2.4%, Kospi +1.9%; SK hynix +2% on HBM4E (AP)."
   ],
   [
-   "Chip tools rally",
-   "Lam +3.7%, ASML +4.1%; Micron −1.8%."
+   "Futures soften",
+   "S&P E minis −0.12% at 5:45am; 10 year over 5% (Reuters)."
   ],
   [
-   "Cuba cuts ties",
-   "It ordered American diplomats out of Havana (AP)."
+   "Cuba quieter",
+   "Ties cut, but no military retaliation (Reuters)."
   ]
  ],
  "risks": [
   [
    "Any time",
-   "Cuba escalates after cutting diplomatic ties, or the US strikes again."
+   "Cuba retaliates or the US strikes again."
   ],
   [
    "Any time",
-   "China announces countermeasures on the chip law."
+   "China announces countermeasures before the chip law starts Friday."
+  ],
+  [
+   "Today",
+   "Yields over 5% weigh on valuations."
   ],
   [
    "Wed 2:00pm",
@@ -1636,11 +1642,7 @@
   ],
   [
    "Year end",
-   "Thin trading can exaggerate moves."
-  ],
-  [
-   "Any time",
-   "Renewed Gulf attacks lift oil."
+   "Thin trading."
   ]
  ],
  "scenarios": [
@@ -1667,16 +1669,6 @@
   }
  ],
  "events7": [
-  [
-   "2026-12-28",
-   "8:30am",
-   "Goods trade balance (Nov)",
-   1,
-   "MACRO",
-   "−$145.7B (EconoTimes; FXEmpire)",
-   "−$149.7B",
-   "−$162.7B, a record"
-  ],
   [
    "2026-12-29",
    "9:00am",
@@ -1960,59 +1952,54 @@
  },
  "qa": [
   [
-   "How did stocks end?",
-   "Slightly lower. S&P 500 7,418.97, −11.96; Dow 50,481.92; Nasdaq 25,090.63, −0.4%; Russell 2000 2,692.19 (AP).",
-   "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html"
+   "How did Asia trade?",
+   "Nikkei +1.4% to 60,755.81, Kospi +1.9% to 5,238.44, Taiex +2.4%, Hang Seng +0.8%, Shanghai +0.3% (AP).",
+   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
   ],
   [
-   "Why did stocks open lower?",
-   "Reuters tied the premarket drop to the US strikes on Cuba and the chip curbs becoming law.",
-   "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html"
+   "Why did SK hynix rise?",
+   "It said Sunday it started early mass production of HBM4E memory chips; shares rose 2% (AP).",
+   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
   ],
   [
-   "Was our call right?",
-   "No. The call was up vs 7,430.93 and SPY fell 0.20%.",
-   "https://unusualwhales.com/"
+   "Where are US futures?",
+   "At 5:45am: S&P −0.12%, Nasdaq 100 −0.23%, Dow −0.21% (Reuters).",
+   "https://wtaq.com/2026/12/29/us%2Dstock%2Dfutures%2Dslip%2Das%2Dai%2Dtrade%2Dand%2Dcuba%2Djitters%2Dpersist%2Dyields%2Djump/"
   ],
   [
-   "How did chips do?",
-   "Split: Lam +3.7%, ASML +4.1%, KLA +2.3%; Micron −1.8%, Nvidia +0.0%. SMH +0.7%.",
-   "https://unusualwhales.com/"
+   "Why are futures lower?",
+   "Reuters cites AI trade worries, the coming chip curbs, Cuba uncertainty and the 10 year rising over 5%.",
+   "https://wtaq.com/2026/12/29/us%2Dstock%2Dfutures%2Dslip%2Das%2Dai%2Dtrade%2Dand%2Dcuba%2Djitters%2Dpersist%2Dyields%2Djump/"
   ],
   [
-   "How broad was the move?",
-   "Even: 245 S&P members rose and 255 fell. RSP −0.06%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "What happened in Cuba?",
-   "After US strikes on Havana, Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out (AP).",
+   "What is happening with Cuba?",
+   "Cuba cut its remaining diplomatic ties after Monday's US strikes; Reuters says the lack of military retaliation is helping markets.",
    "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/"
   ],
   [
    "When does the chip law take effect?",
-   "Friday, per AP, which says it could limit US chipmakers' revenue growth and could bring Chinese retaliation.",
-   "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/"
+   "Friday, per AP; China could retaliate.",
+   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
   ],
   [
-   "What about the chip bill?",
-   "Trump won't sign it but lets it become law; China vowed countermeasures (Yahoo Finance).",
-   "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
+   "Where are perps?",
+   "S&P −0.1%, Nasdaq 100 −0.3%, Nvidia −0.4% since Monday's close (Hyperliquid).",
+   "https://app.hyperliquid.xyz/"
   ],
   [
-   "What did the trade data show?",
-   "A record $162.7B November goods deficit vs $145.7B expected (EconoTimes).",
-   "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
+   "How did stocks close Monday?",
+   "S&P 500 7,418.97, −0.2%; Dow 50,481.92; Nasdaq 25,090.63, −0.4% (AP).",
+   "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html"
   ],
   [
-   "What do options price for Tuesday?",
-   "About ±0.40% on SPY, roughly 7,389 to 7,449; the OI put wall is 7,400.",
+   "Where is oil?",
+   "Brent $88.57, +0.7%; WTI $80.61, +0.9% (AP).",
+   "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+  ],
+  [
+   "What do options price?",
+   "About ±0.40% for today, roughly 7,389 to 7,449 (Unusual Whales, Monday).",
    "https://unusualwhales.com/"
-  ],
-  [
-   "What is due this week?",
-   "Fed minutes Wednesday 2:00pm; jobless claims Thursday; closed Friday (FXEmpire).",
-   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
   ],
   [
    "Any bank failures?",
@@ -2022,6 +2009,22 @@
  ],
  "stories": [
   {
+   "t": "Sunday",
+   "h": "SK hynix starts early mass production of HBM4E; Asian chips rebound",
+   "what": "SK hynix said it started early mass production of next generation HBM4E memory; shares rose 2%. Taiex +2.4%, Kospi +1.9%, Nikkei +1.4%; Tokyo Electron +2.9%, Advantest +3.3% (AP).",
+   "why": "It reverses Monday's Asian chip selloff on the US export law.",
+   "assets": "SKHX, MU, TSM, SMH",
+   "impl": "bull",
+   "read": "AP says US futures were little changed while Asian chips rallied.",
+   "reacted": "SK hynix perp +0.3%, Micron −0.8% since Monday's close (Hyperliquid).",
+   "known": "new",
+   "confirm": "US memory stocks follow at the open.",
+   "invalid": "Micron extends Monday's loss.",
+   "src": "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/",
+   "material": true,
+   "changes": "Supports the up call for chips."
+  },
+  {
    "t": "Evening",
    "h": "Cuba cuts its remaining diplomatic ties with the US",
    "what": "Cuba severed its remaining diplomatic ties, ordered American diplomats out of Havana and accused the US of violating international law after the strikes (AP).",
@@ -2030,7 +2033,7 @@
    "impl": "bear",
    "read": "Trump said the strikes were meant to \"eliminate\" Cuba's drone and missile program (AP).",
    "reacted": "S&P perp −0.1%, Brent +0.5% since 4:00pm (Hyperliquid).",
-   "known": "new",
+   "known": "known",
    "confirm": "Further US or Cuban military action.",
    "invalid": "Talks begin; Trump said Cuba was ready to talk (Reuters).",
    "src": "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/",
@@ -2084,27 +2087,11 @@
    "src": "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html",
    "material": true,
    "changes": "The curbs now look set to become law, with China retaliation the open risk."
-  },
-  {
-   "t": "Thu 1:00pm",
-   "h": "Final close: the S&P rises 0.7% to 7,430.93",
-   "what": "S&P 500 +52.49 to 7,430.93, Dow +432.69 to 50,539.15, Nasdaq +158.19 to 25,187.15, Russell 2000 +12.62 to 2,701.40 (AP). The S&P rose 1.8% for the week.",
-   "why": "It caps a second straight weekly gain, per AP, and leaves the S&P within about 5% of its record.",
-   "assets": "SPX, RSP, SMH",
-   "impl": "bull",
-   "read": "Reuters via GSM: stocks rose \"lifted by news that the United States and China agreed to extend their trade truce.\"",
-   "reacted": "The S&P perp is 7,409, −0.3% since Thursday's close (Hyperliquid).",
-   "known": "known",
-   "confirm": "A Monday close over 7,465.",
-   "invalid": "A Monday close under 7,406.",
-   "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html",
-   "material": true,
-   "changes": "Thursday's up call was right."
   }
  ],
  "semis": {
-  "asof": "Monday closes (Unusual Whales); Asia Monday (Fortune); spot memory prices Dec 16",
-  "asofTs": "2026-12-28T16:14:00-05:00",
+  "asof": "Asia closes Tuesday (AP); perps at 7:14am; spot memory prices Dec 16",
+  "asofTs": "2026-12-29T07:14:27-05:00",
   "memory": [
    [
     "DRAM",
@@ -2124,29 +2111,29 @@
   ],
   "notes": [
    [
-    "DEMAND",
-    "Closes: NVDA +0.0%, AMD +0.7%, MU −1.8%, SNDK +0.3%, AVGO +1.4%, TSM +0.0%, WDC −0.4%, STX +1.0%, INTC +2.3%, SMH +0.7% (Unusual Whales).",
-    "https://unusualwhales.com/"
-   ],
-   [
-    "EXPORT",
-    "The chip bill becomes law unsigned. Equipment makers rallied: Lam +3.7%, ASML +4.1%, KLA +2.3%, Applied +2.1%.",
-    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
-   ],
-   [
     "KOREA",
-    "Samsung −2.7%, SK hynix −2.4%, Kospi −2% (Fortune).",
-    "https://fortune.com/2026/12/28/asian%2Dchip%2Dstocks%2Dslide%2Dtrump%2Dexport%2Dcontrol%2Dbill/"
-   ],
-   [
-    "CHINA",
-    "SMIC −5.6% Monday afternoon (Fortune).",
-    "https://fortune.com/2026/12/28/asian%2Dchip%2Dstocks%2Dslide%2Dtrump%2Dexport%2Dcontrol%2Dbill/"
+    "SK hynix +2% on HBM4E early mass production; Samsung +1.7%; Kospi +1.9% (AP).",
+    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
    ],
    [
     "JAPAN",
-    "Nikkei −0.5% (Fortune); Kioxia sharply lower (AFP).",
-    "https://uk.finance.yahoo.com/news/asian%2Dstocks%2Dsink%2Dtrump%2Dallow%2D024553879.html"
+    "Tokyo Electron +2.9%, Advantest +3.3%; Nikkei +1.4% (AP).",
+    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+   ],
+   [
+    "TAIWAN",
+    "Taiex +2.4%; MediaTek +5.8% (AP).",
+    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+   ],
+   [
+    "EXPORT",
+    "The chip law takes effect Friday (AP). CXMT rose 0.8% after the Pentagon removed it from its Chinese military companies list.",
+    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+   ],
+   [
+    "DEMAND",
+    "US perps since Monday's close: Nvidia −0.4%, AMD −1.2%, MU −0.8%, AVGO −0.8%, TSM −0.3% (Hyperliquid). Premarket Intel −1.1%, AMD −0.6% (Reuters).",
+    "https://wtaq.com/2026/12/29/us%2Dstock%2Dfutures%2Dslip%2Das%2Dai%2Dtrade%2Dand%2Dcuba%2Djitters%2Dpersist%2Dyields%2Djump/"
    ]
   ]
  },
@@ -2155,65 +2142,58 @@
   "date": "2026-12-29",
   "ref": 7418.97,
   "regime": "",
-  "basis": "Monday's late recovery, chip equipment strength and the year end seasonal window lean up. Against that, Cuba cut diplomatic ties, China may retaliate on the chip law, and yields are over 5%. The edge is thin. A Tuesday close under 7,418.97 makes it wrong."
+  "basis": "Asia's chip rebound, Monday's late recovery and year end seasonality lean up. Against that, futures are slightly lower with the 10 year over 5%. The edge is thin. A close under 7,418.97 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-28T20:14:35-05:00",
-  "happened": "The S&P 500 closed down 0.16% at 7,418.97 after an early slide on the Cuba strike and chip law (AP). Cuba has since cut diplomatic ties with the US.",
-  "cause": "Reuters tied the early drop to the Cuba strikes and chip curbs; no source explains the recovery.",
-  "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html",
-  "since": "New since 4:17pm: AP's official closes (S&P 3.2 points above our implied level), Cuba's break in ties, and quiet perps: S&P −0.1%.",
-  "expected": [
-   [
-    "Advance goods trade balance",
-    "−$145.7B",
-    "−$162.7B",
-    "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179"
-   ]
-  ],
+  "asofTs": "2026-12-29T07:14:27-05:00",
+  "happened": "Overnight Asian chips rebounded, Taiwan +2.4%, while US futures slipped and the 10 year rose over 5%. The S&P perp is 7,406, −0.18%.",
+  "cause": "AP ties Asia's gains to a chip rebound including SK hynix's HBM4E news.",
+  "causeSrc": "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/",
+  "since": "New since 8:14pm: Asia's closes, SK hynix's HBM4E news and Reuters' 5:45am futures. Unchanged: the up call vs 7,418.97.",
+  "expected": [],
   "affected": [
    [
-    "Lam, ASML",
+    "Taiex",
     "up",
-    "+3.7% and +4.1%."
+    "+2.4% (AP)."
    ],
    [
-    "Micron",
-    "down",
-    "−1.8%."
-   ],
-   [
-    "Meta, Tesla",
-    "down",
-    "−1.2% and −2.0%."
-   ],
-   [
-    "Cruise lines",
-    "down",
-    "CCL −1.8%, RCL −2.3%."
-   ],
-   [
-    "Staples",
+    "SK hynix",
     "up",
-    "XLP +0.3%."
+    "+2% (AP)."
+   ],
+   [
+    "Tokyo Electron",
+    "up",
+    "+2.9% (AP)."
+   ],
+   [
+    "S&P perp",
+    "down",
+    "7,406, −0.18%."
+   ],
+   [
+    "Intel",
+    "down",
+    "−1.1% premarket (Reuters)."
    ]
   ],
-  "priced": "±0.40% for Tuesday on SPY, about 7,389 to 7,449 (Unusual Whales, 4:14pm).",
+  "priced": "±0.40% for today, about 7,389 to 7,449 (SPY, Unusual Whales, Monday).",
   "catalysts": [
    [
+    "9:00am",
+    "Case Shiller",
+    "Home prices."
+   ],
+   [
     "Any time",
-    "Cuba or China",
-    "Retaliation headlines."
+    "China",
+    "Countermeasures before Friday."
    ],
    [
     "Wed 2:00pm",
     "Fed minutes",
     "Hike debate."
-   ],
-   [
-    "Thu",
-    "Year end",
-    "Last session of 2026."
    ]
   ],
   "invalid": "A Tuesday close under 7,418.97 makes the up call wrong."

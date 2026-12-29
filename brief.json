@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-28T16:17:42-05:00",
- "updatedLabel": "Mon 4:17pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE · MON DEC 28 · S&P 500 ABOUT 7,416 (−0.20%) · OFF A −0.74% LOW · US STRIKES CUBA · CHIP LAW · LAM +3.7% · ASML +4.1% · MICRON −1.8% · 245 UP, 255 DOWN",
- "headline": "The S&P 500 slipped about 0.20% to near 7,416 after recovering most of an early 0.74% drop that followed the US strike on Cuba and the chip export law. Chip equipment makers rallied, Lam +3.7% and ASML +4.1%, while Micron fell 1.8%.",
- "lede": "SPY closed at 738.72, −0.20%, after a low of 734.78 at 9:40am and a high of 739.12 at 3:20pm. The index level is implied from SPY; the official close was not out by 4:17pm. Our up call vs 7,430.93 was wrong. Breadth was even, 245 up and 255 down.",
+ "updated": "2026-12-28T20:14:35-05:00",
+ "updatedLabel": "Mon 8:14pm ET",
+ "next": "7:12am",
+ "kicker": "EVENING · MON DEC 28 · S&P 500 7,418.97 (−0.16%) · DOW 50,481.92 · NASDAQ 25,090.63 (−0.4%) · CUBA CUTS DIPLOMATIC TIES · CHIP LAW TAKES EFFECT FRIDAY · S&P PERP 7,406 (−0.1%)",
+ "headline": "The S&P 500 closed down 11.96 points at 7,418.97 (AP), off an early slide after the US strike on Cuba. Cuba has since cut its remaining diplomatic ties with the US (AP). Perps are quiet since the close: S&P −0.1%, Nikkei −0.4%, SK hynix +1.3%.",
+ "lede": "AP's closes: Dow 50,481.92, −0.1%; Nasdaq 25,090.63, −0.4%; Russell 2000 2,692.19, −0.3%. AP says big tech and travel stocks fell, and the chip law takes effect Friday. Brent was $87.88 and the 10 year 5.03%. Fed minutes come Wednesday.",
  "pills": [
   [
    "r",
-   "S&P about 7,416 · −0.20%"
-  ],
-  [
-   "a",
-   "245 up, 255 down"
-  ],
-  [
-   "g",
-   "LRCX +3.7% · ASML +4.1%"
+   "S&P 7,418.97 · −0.16%"
   ],
   [
    "r",
-   "MU −1.8% · TSLA −2.0%"
+   "Nasdaq −0.4%"
+  ],
+  [
+   "r",
+   "Cuba cuts ties"
   ],
   [
    "g",
-   "SMH +0.7%"
+   "Chip equipment led"
+  ],
+  [
+   "a",
+   "S&P perp 7,406 · −0.1%"
   ],
   [
    "r",
@@ -34,8 +34,8 @@
  "drivers": [
   [
    "r",
-   "CUBA AND CHIP LAW",
-   "Reuters tied the premarket drop to the US strikes on Havana and the chip curbs becoming law. SPY fell 0.74% by 9:40am, then climbed for most of the day (Unusual Whales)."
+   "CUBA ESCALATES",
+   "After the US strikes on Havana, Cuba severed its remaining diplomatic ties and ordered American diplomats out, accusing the US of violating international law (AP)."
   ],
   [
    "g",
@@ -49,28 +49,40 @@
   ],
   [
    "a",
-   "EVEN BREADTH",
-   "245 S&P members rose and 255 fell, our count; RSP −0.06%, IWM −0.32%, QQQ −0.31%. Staples and materials led; communication services lagged."
+   "OFFICIAL CLOSES",
+   "S&P 500 7,418.97, −11.96; Dow 50,481.92, −57.23; Nasdaq 25,090.63, −96.52; Russell 2000 2,692.19, −9.20 (AP). The S&P is up 8.4% in 2026."
   ]
  ],
  "picks": [
   [
-   "4:00pm",
+   "4:13pm",
    "FUT",
    "dn",
-   "SPY closed at 738.72, −0.20%; QQQ −0.31%, RSP −0.06%, IWM −0.32% (Unusual Whales). The S&P is about 7,416, implied from SPY; the official close was not found by 4:17pm. New."
+   "AP closes: S&P 500 7,418.97 (−11.96, −0.2%), Dow 50,481.92 (−57.23), Nasdaq 25,090.63 (−96.52, −0.4%), Russell 2000 2,692.19 (−9.20). Year to date: S&P +8.4%, Nasdaq +8%. New."
+  ],
+  [
+   "8:14pm",
+   "FUT",
+   "",
+   "Perps since 4:00pm: S&P −0.1%, Nasdaq 100 −0.1%, Nikkei −0.4%, Korea 200 +0.2%, Nvidia +0.1%, SK hynix +1.3%, bitcoin +0.9%, gold +0.5%, Brent +0.5% (Hyperliquid). New."
+  ],
+  [
+   "Evening",
+   "MACRO",
+   "dn",
+   "Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out of Havana (AP). New."
   ],
   [
    "4:00pm",
    "AI",
    "up",
-   "Closes: LRCX +3.7%, ASML +4.1%, KLAC +2.3%, AMAT +2.1%, INTC +2.3%, AVGO +1.4%, SMH +0.7%; MU −1.8%, NVDA +0.0%, AMD +0.7%, SNDK +0.3% (Unusual Whales). New."
+   "Closes: LRCX +3.7%, ASML +4.1%, KLAC +2.3%, AMAT +2.1%, INTC +2.3%, AVGO +1.4%, SMH +0.7%; MU −1.8%, NVDA +0.0%, AMD +0.7%, SNDK +0.3% (Unusual Whales). Known."
   ],
   [
    "9:40am",
    "FUT",
    "dn",
-   "SPY's low of 734.78, −0.74% vs Thursday, about 7,376 on the S&P (Unusual Whales). New."
+   "SPY's low of 734.78, −0.74% vs Thursday, about 7,376 on the S&P (Unusual Whales). Known."
   ],
   [
    "8:30am",
@@ -125,23 +137,11 @@
    "MACRO",
    "up",
    "Initial claims 181K vs 190K estimate, unchanged; four week average 184,500; continuing claims 1.652M; released a day early for the holiday (GSM; investingLive). Known."
-  ],
-  [
-   "Asia close",
-   "ASIA",
-   "up",
-   "Taiex +2.06% to 38,040.02; Nikkei +0.70% to 60,615.39; Kospi +0.44% to 5,246.43; Hang Seng +0.46% (morning only); Shanghai +0.14%; ASX 200 +0.65% (MLQ). Known."
-  ],
-  [
-   "Wed",
-   "MACRO",
-   "up",
-   "US and China extend their trade truce until July 10 from Jan 10, announced by Bessent and Greer; China's Commerce Ministry confirmed (AP). Known."
   ]
  ],
  "planTitle": "INTO TUESDAY DEC 29",
  "means": [
-  "The S&P closed near <b>7,416</b>. Options price about <b>±0.40%</b> for Tuesday, roughly <b>7,386 to 7,445</b>.",
+  "The S&P closed at <b>7,418.97</b>. Options price about <b>±0.40%</b> for Tuesday, roughly <b>7,389 to 7,449</b>.",
   "Buyers absorbed the Cuba and chip law shock; equipment makers led while memory lagged. That is our reading.",
   "The OI put wall is <b>7,400</b> and the OI gamma flip <b>7,417</b>, right at the close (Unusual Whales).",
   "Fed minutes come <b>Wednesday at 2:00pm</b>; Thursday is the last session of 2026."
@@ -173,13 +173,13 @@
    "S&P down about 0.2% after Cuba strike"
   ]
  ],
- "impNote": "Base is the S&P 500 at about 7,415.77, implied from SPY's close of 738.72 vs 740.23 and Thursday's 7,430.93; the official close was not found by 4:17pm and the next update will check it. Moves are Hyperliquid perps at 4:17pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows; other stock moves are Unusual Whales prices just after the close. Gamma levels and skew are from about 4:14pm. SPXW daily implied moves were missing, so Tuesday's range uses SPY. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is the S&P 500 close of 7,418.97 (AP); the Close brief's implied 7,415.77 was 3.2 points low. Moves are Hyperliquid perps at 8:14pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows. Gamma levels and skew are from about 4:14pm; SPXW daily implied moves were missing, so Tuesday's range uses SPY. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Mon close",
   "ts": "2026-12-28T16:00:00-05:00",
-  "spx": 7415.77,
+  "spx": 7418.97,
   "closes": {
-   "xyz:SP500": 7415.77,
+   "xyz:SP500": 7418.97,
    "xyz:NVDA": 141.87,
    "xyz:AMD": 484.4,
    "xyz:MU": 746.16,
@@ -272,8 +272,8 @@
    "xyz:TTWO": 210.3,
    "xyz:PANW": 499.47
   },
-  "closesSrc": "S&P 500 about 7,415.77, implied from the SPY close; the official close was not found by 4:17pm. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
-  "prevChg": -0.2
+  "closesSrc": "S&P 500 7,418.97 (AP). Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
+  "prevChg": -0.16
  },
  "anchor": {
   "label": "Since 4:00pm",
@@ -353,8 +353,8 @@
   }
  },
  "ladder": {
-  "bull": 7445,
-  "floor": 7386,
+  "bull": 7449,
+  "floor": 7389,
   "marks": [
    [
     7376,
@@ -362,8 +362,8 @@
     1
    ],
    [
-    7386,
-    "Tue implied low 7,386",
+    7389,
+    "Tue implied low 7,389",
     0
    ],
    [
@@ -382,8 +382,8 @@
     1
    ],
    [
-    7425,
-    "Vol call wall 7,425",
+    7418.97,
+    "Mon close 7,419",
     0
    ],
    [
@@ -392,13 +392,13 @@
     1
    ],
    [
-    7445,
-    "Tue implied high 7,445",
+    7449,
+    "Tue implied high 7,449",
     0
    ]
   ],
-  "bullText": "Over 7,445, the top of Tuesday's range, Monday's dip is fully reversed.",
-  "rangeText": "Options price about ±0.40% for Tuesday, about 7,386 to 7,445 from the close (SPY, Unusual Whales, about 4:14pm).",
+  "bullText": "Over 7,449, the top of Tuesday's range, Monday's dip is fully reversed.",
+  "rangeText": "Options price about ±0.40% for Tuesday, about 7,389 to 7,449 from the 7,418.97 close (SPY, Unusual Whales, about 4:14pm). The perp is 7,406.",
   "riskText": "Under 7,400, the OI put wall, Monday's lows near 7,376 come back into view."
  },
  "chart": {
@@ -412,7 +412,7 @@
  },
  "opt": {
   "asof": "Mon about 4:14pm, after the close (Unusual Whales)",
-  "base": 7415.77,
+  "base": 7418.97,
   "em": [
    [
     "January monthly",
@@ -622,6 +622,14 @@
  },
  "recapLabel": "Mon recap",
  "sources": [
+  [
+   "How major US stock indexes fared Monday (AP via myMotherLode)",
+   "https://mymotherlode.com/news/national/11419271/how-major-us-stock-indexes-fared-monday-12-28-2026.html"
+  ],
+  [
+   "US stocks lower after US strikes on Cuba (AP via WFLX)",
+   "https://www.wflx.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+  ],
   [
    "Stock market today, Dec 28, premarket live blog (Yahoo Finance)",
    "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
@@ -1602,21 +1610,21 @@
  "top3": [
   [
    "A dip mostly bought",
-   "S&P about 7,416, −0.20%, after a −0.74% low on the Cuba strike and chip law."
+   "S&P 7,418.97, −0.16% (AP), after an early slide on the Cuba strike and chip law."
   ],
   [
    "Chip tools rally",
    "Lam +3.7%, ASML +4.1%; Micron −1.8%."
   ],
   [
-   "Up call wrong",
-   "The close was under Thursday's 7,430.93."
+   "Cuba cuts ties",
+   "It ordered American diplomats out of Havana (AP)."
   ]
  ],
  "risks": [
   [
    "Any time",
-   "Cuba retaliates or the US strikes again."
+   "Cuba escalates after cutting diplomatic ties, or the US strikes again."
   ],
   [
    "Any time",
@@ -1638,24 +1646,24 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The recovery extends and the S&P closes Tuesday over 7,445.",
+   "cond": "The recovery extends and the S&P closes Tuesday over 7,449.",
    "confirm": "Chips keep leading and breadth turns positive.",
    "risk": "Cuba or China headlines.",
    "inval": "A move under 7,400."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,386 and 7,445 on Tuesday.",
+   "cond": "The S&P holds between 7,389 and 7,449 on Tuesday.",
    "confirm": "Pinning near the 7,400 to 7,425 gamma strikes.",
    "risk": "Thin year end trading.",
-   "inval": "A close outside 7,386 to 7,445."
+   "inval": "A close outside 7,389 to 7,449."
   },
   {
    "n": "Bearish",
-   "cond": "Selling returns and the S&P closes Tuesday under 7,386.",
+   "cond": "Selling returns and the S&P closes Tuesday under 7,389.",
    "confirm": "Memory and megacaps extend losses.",
    "risk": "Year end seasonal support.",
-   "inval": "A move over 7,445."
+   "inval": "A move over 7,449."
   }
  ],
  "events7": [
@@ -1756,7 +1764,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.02% Thursday morning from 5.03% late Wednesday (AP via Spectrum News).",
+    "10 year 5.03% Monday, from 5.04% late Thursday (AP).",
     "conf"
    ],
    [
@@ -1890,12 +1898,12 @@
   "other": [
    [
     "Next moves",
-    "SPY ±0.40% for Tuesday, about 7,386 to 7,445 on the S&P; ±0.74% to year end; SPX Jan 15 ±1.84% (Unusual Whales, 4:14pm).",
+    "SPY ±0.40% for Tuesday, about 7,389 to 7,449 on the S&P; ±0.74% to year end; SPX Jan 15 ±1.84% (Unusual Whales, 4:14pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.40% for Monday, 7,402 to 7,460. The S&P slipped about 0.20% to near 7,416, inside; the low near 7,376 was under it.",
+    "Options priced ±0.40% for Monday, 7,402 to 7,460. The S&P fell 0.16% to 7,418.97 (AP), inside; the early low near 7,376 was under it.",
     "conf"
    ],
    [
@@ -1915,7 +1923,7 @@
    ],
    [
     "Oil",
-    "Brent $87.81, −0.7% Thursday morning (AP via Spectrum News), from nearly $94 two days earlier.",
+    "Brent $87.88, −0.4% Monday (AP).",
     "conf"
    ],
    [
@@ -1953,8 +1961,8 @@
  "qa": [
   [
    "How did stocks end?",
-   "Slightly lower. SPY fell 0.20% to 738.72, implying the S&P near 7,416, after a −0.74% low at 9:40am. Official closes were not out by 4:17pm.",
-   "https://unusualwhales.com/"
+   "Slightly lower. S&P 500 7,418.97, −11.96; Dow 50,481.92; Nasdaq 25,090.63, −0.4%; Russell 2000 2,692.19 (AP).",
+   "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html"
   ],
   [
    "Why did stocks open lower?",
@@ -1978,8 +1986,13 @@
   ],
   [
    "What happened in Cuba?",
-   "US forces struck a military facility and naval shipyard in Havana; officials called it limited (Al Jazeera).",
-   "https://www.aljazeera.com/news/2026/12/28/trump%2Dsays%2Dus%2Dlaunched%2Dstrike%2Dagainst%2Dcuba"
+   "After US strikes on Havana, Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out (AP).",
+   "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/"
+  ],
+  [
+   "When does the chip law take effect?",
+   "Friday, per AP, which says it could limit US chipmakers' revenue growth and could bring Chinese retaliation.",
+   "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/"
   ],
   [
    "What about the chip bill?",
@@ -1993,7 +2006,7 @@
   ],
   [
    "What do options price for Tuesday?",
-   "About ±0.40% on SPY, roughly 7,386 to 7,445; the OI put wall is 7,400.",
+   "About ±0.40% on SPY, roughly 7,389 to 7,449; the OI put wall is 7,400.",
    "https://unusualwhales.com/"
   ],
   [
@@ -2009,18 +2022,34 @@
  ],
  "stories": [
   {
+   "t": "Evening",
+   "h": "Cuba cuts its remaining diplomatic ties with the US",
+   "what": "Cuba severed its remaining diplomatic ties, ordered American diplomats out of Havana and accused the US of violating international law after the strikes (AP).",
+   "why": "It escalates the standoff after Monday's strikes.",
+   "assets": "Oil, defense, cruise lines, airlines",
+   "impl": "bear",
+   "read": "Trump said the strikes were meant to \"eliminate\" Cuba's drone and missile program (AP).",
+   "reacted": "S&P perp −0.1%, Brent +0.5% since 4:00pm (Hyperliquid).",
+   "known": "new",
+   "confirm": "Further US or Cuban military action.",
+   "invalid": "Talks begin; Trump said Cuba was ready to talk (Reuters).",
+   "src": "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/",
+   "material": true,
+   "changes": "Adds to geopolitical risk for Tuesday."
+  },
+  {
    "t": "4:00pm",
-   "h": "The S&P slips about 0.20% after recovering from a Cuba strike drop",
-   "what": "SPY closed at 738.72, −0.20%, implying the S&P near 7,416, after a −0.74% low at 9:40am. 245 S&P members rose and 255 fell; Lam +3.7%, Micron −1.8% (Unusual Whales).",
+   "h": "The S&P slips 0.16% to 7,418.97 after recovering from a Cuba strike drop",
+   "what": "S&P 500 7,418.97, −11.96; Dow 50,481.92, −57.23; Nasdaq 25,090.63, −96.52; Russell 2000 2,692.19 (AP). 245 S&P members rose and 255 fell, our count.",
    "why": "The market absorbed a military strike and a new chip law with a small loss. That is our reading.",
    "assets": "SPX, SMH, LRCX, MU",
    "impl": "mixed",
-   "read": "Reuters tied the premarket drop to the Cuba strikes and chip curbs; no source explains the recovery.",
-   "reacted": "The S&P perp is 7,419, +0.0% since 4:00pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "A Tuesday close over 7,445.",
-   "invalid": "A Tuesday close under 7,386.",
-   "src": "https://unusualwhales.com/",
+   "read": "AP: big tech and travel stocks fell after the US strikes on Cuba; cruise lines and airlines lagged.",
+   "reacted": "The S&P perp is 7,406, −0.1% since 4:00pm (Hyperliquid).",
+   "known": "known",
+   "confirm": "A Tuesday close over 7,449.",
+   "invalid": "A Tuesday close under 7,389.",
+   "src": "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html",
    "material": true,
    "changes": "The up call for Monday was wrong."
   },
@@ -2071,22 +2100,6 @@
    "src": "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D182648531.html",
    "material": true,
    "changes": "Thursday's up call was right."
-  },
-  {
-   "t": "8:30am",
-   "h": "November goods deficit widens to a record $162.7B",
-   "what": "The advance goods trade deficit was $162.7B vs a $145.7B consensus and $149.7B in October. Exports fell $6.6B to $210.9B (EconoTimes; TokenPost). The full report is due Jan 7.",
-   "why": "A wider deficit subtracts from GDP; it adds to a risk off morning. That is our reading.",
-   "assets": "USD, Treasuries, SPX",
-   "impl": "bear",
-   "read": "Imports were not reported in the sources read.",
-   "reacted": "The S&P perp is +0.1% since 7:00am (Hyperliquid).",
-   "known": "new",
-   "confirm": "GDP trackers cut fourth quarter estimates.",
-   "invalid": "Revisions narrow the gap on Jan 7.",
-   "src": "https://econotimes.com/U%2DS%2DGoods%2DTrade%2DDeficit%2DWidens%2Dto%2D162%2D7%2DBillion%2Din%2DNovember%2D1790179",
-   "material": false,
-   "changes": "No change to the call."
   }
  ],
  "semis": {
@@ -2140,16 +2153,16 @@
  "forecast": {
   "dir": "up",
   "date": "2026-12-29",
-  "ref": 7415.77,
+  "ref": 7418.97,
   "regime": "",
-  "basis": "Monday's late recovery, chip equipment strength and the year end seasonal window lean up. Against that, Cuba and China retaliation risk, a record trade deficit and yields over 5%. The edge is thin. A Tuesday close under Monday's close makes it wrong."
+  "basis": "Monday's late recovery, chip equipment strength and the year end seasonal window lean up. Against that, Cuba cut diplomatic ties, China may retaliate on the chip law, and yields are over 5%. The edge is thin. A Tuesday close under 7,418.97 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-28T16:17:42-05:00",
-  "happened": "Stocks fell 0.74% early after the US strike on Cuba and the chip law, then recovered to close about 0.20% lower near 7,416. Chip equipment makers rallied; memory and megacaps lagged.",
+  "asofTs": "2026-12-28T20:14:35-05:00",
+  "happened": "The S&P 500 closed down 0.16% at 7,418.97 after an early slide on the Cuba strike and chip law (AP). Cuba has since cut diplomatic ties with the US.",
   "cause": "Reuters tied the early drop to the Cuba strikes and chip curbs; no source explains the recovery.",
   "causeSrc": "https://finance.yahoo.com/markets/stocks/articles/us%2Dstock%2Dfutures%2Ddip%2Dchina%2D120107192.html",
-  "since": "New since 3:14pm: closing prices; the dip narrowed further into the close. The up call for Monday was wrong.",
+  "since": "New since 4:17pm: AP's official closes (S&P 3.2 points above our implied level), Cuba's break in ties, and quiet perps: S&P −0.1%.",
   "expected": [
    [
     "Advance goods trade balance",
@@ -2185,7 +2198,7 @@
     "XLP +0.3%."
    ]
   ],
-  "priced": "±0.40% for Tuesday on SPY, about 7,386 to 7,445 (Unusual Whales, 4:14pm).",
+  "priced": "±0.40% for Tuesday on SPY, about 7,389 to 7,449 (Unusual Whales, 4:14pm).",
   "catalysts": [
    [
     "Any time",
@@ -2203,14 +2216,14 @@
     "Last session of 2026."
    ]
   ],
-  "invalid": "A Tuesday close under Monday's close makes the up call wrong."
+  "invalid": "A Tuesday close under 7,418.97 makes the up call wrong."
  },
  "internals": [
   [
-   "S&P 500, implied from SPY",
-   "About 7,415.77 (−0.20%); official index closes not found by 4:17pm",
-   "Our calculation from Unusual Whales SPY closes",
-   "2026-12-28T16:00:00-05:00"
+   "S&P 500 close",
+   "7,418.97 (−0.16%); Dow 50,481.92; Nasdaq 25,090.63; Russell 2000 2,692.19",
+   "AP via myMotherLode",
+   "2026-12-28T16:13:00-05:00"
   ],
   [
    "S&P 500 members up vs down, close",

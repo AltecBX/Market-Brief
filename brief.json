@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30T13:16:00-05:00",
- "updatedLabel": "Wed 1:16pm ET",
- "next": "3:12pm",
- "kicker": "MIDDAY · WED DEC 30 · S&P ≈7,326 (−0.92%) · THIRD STRAIGHT LOSS · 49 UP, 453 DOWN · NVIDIA −2.7% · CYBERSECURITY RALLIES · CHICAGO PMI 53.9 MISSES · FED MINUTES 2PM",
- "headline": "Stocks slide for a third day with one of the weakest breadth readings of the month: SPY −0.9%, putting the S&P near 7,326, with only 49 S&P members up and 453 down. Chips and megacaps lead the drop, Nvidia −2.7%, Lam −3.2%, Meta −2.6%, while cybersecurity stocks rally.",
- "lede": "The Chicago PMI fell to 53.9 from 57.4, under the 56.2 forecast (Advisor Perspectives). The 10 year reached 5.08% this morning, its highest in nearly four weeks, and Brent fell about 2% toward $85 (Yahoo Finance). Fed minutes come at 2:00pm. No midday source states a cause for the slide.",
+ "updated": "2026-12-30T15:14:36-05:00",
+ "updatedLabel": "Wed 3:14pm ET",
+ "next": "4:12pm",
+ "kicker": "AFTERNOON · WED DEC 30 · S&P ≈7,310 (−1.13%) · FED MINUTES: ALMOST ALL SEE MORE HIKES · 45 UP, 457 DOWN · NVIDIA −3.0% · LAM −3.3% · AIRLINES UP",
+ "headline": "Stocks extend losses after the Fed minutes showed almost all officials expect more rate hikes, with a couple open to larger moves (Reuters via KELO; Quartz). SPY −1.1% puts the S&P near 7,310; only 45 S&P members are up and 457 down.",
+ "lede": "The minutes say most officials judged progress on inflation \"had stalled\"; the December hike to 4.00% to 4.25% was 12 to 0 (Reuters via KELO; Quartz). Chips and megacaps lead losses while airlines, Abbott and cybersecurity rise. The Chicago PMI fell to 53.9. No source yet ties the afternoon move to the minutes.",
  "pills": [
   [
    "r",
-   "S&P ≈7,326 · −0.92%"
+   "S&P ≈7,310 · −1.13%"
   ],
   [
    "r",
@@ -16,61 +16,85 @@
   ],
   [
    "r",
-   "NVDA −2.7% · LRCX −3.2%"
+   "NVDA −3.0% · LRCX −3.3%"
   ],
   [
    "g",
-   "CRWD +4.7% · PANW +3.9%"
+   "Airlines up · DAL +2.1%"
   ],
   [
    "r",
    "Chicago PMI 53.9"
   ],
   [
-   "a",
-   "Fed minutes 2:00pm"
+   "r",
+   "Minutes: more hikes"
   ]
  ],
  "drivers": [
   [
    "r",
    "BROAD SELLING",
-   "SPY −0.9%, QQQ −1.0%, RSP −0.8%, IWM −1.6% at about 1:14pm; none of the 11 sector ETFs is up (Unusual Whales). The S&P is below the 7,361 to 7,426 range options priced for today."
+   "SPY −1.1%, QQQ −1.1%, RSP −1.1%, IWM −1.8% at about 3:13pm; none of the 11 sector ETFs is up (Unusual Whales). The S&P is below the 7,361 to 7,426 range options priced for today."
   ],
   [
    "r",
    "CHIPS AND MEGACAPS",
-   "Nvidia −2.7%, Lam −3.2%, Applied −3.0%, Micron −2.4%, Intel −2.1%; Meta −2.6%, Alphabet −1.6%, Apple −1.3%. No source states a cause."
+   "Nvidia −3.0%, Lam −3.3%, Applied −3.0%, Micron −2.2%, Intel −1.8%; Meta −2.9%, Alphabet −1.6%, Apple −1.4%. No source states a cause."
   ],
   [
    "g",
-   "CYBER RALLY",
-   "Okta +7.4%, CrowdStrike +4.7%, Fortinet +4.1%, Palo Alto +3.9%; Yahoo Finance ties the gains to Google's disclosure that a hacker stole Gemini model code."
+   "CYBER AND AIRLINES",
+   "Okta +4.6%, CrowdStrike +3.1%, Palo Alto +2.4%; airlines Delta +2.1%, United +2.3%, Southwest +2.8%; Abbott +3.7% (Unusual Whales). No source states why airlines rose."
   ],
   [
    "r",
-   "WEAK PMI, HIGH YIELDS",
-   "Chicago PMI 53.9 vs 56.2 expected and 57.4 prior, still in expansion (Advisor Perspectives). The 10 year hit 5.08% (Yahoo Finance). Fed minutes at 2:00pm."
+   "HAWKISH MINUTES",
+   "\"Almost all participants\" saw further hikes as likely appropriate; \"a couple\" were open to moves larger than a quarter point if inflation stalls (Reuters via KELO). Most said inflation progress \"had stalled.\""
   ]
  ],
  "picks": [
   [
-   "1:16pm",
+   "3:14pm",
    "FUT",
    "dn",
-   "S&P ≈7,326, −0.92% vs Thursday, implied from SPY −0.9%; perp 7,323, −0.9% since 9:30am. QQQ −1.0%, RSP −0.8%, IWM −1.6%; 49 up, 453 down (Unusual Whales; Hyperliquid). New."
+   "S&P ≈7,310, −1.13% vs Thursday, implied from SPY −1.1%; perp 7,306, −1.1% since 9:30am. QQQ −1.1%, RSP −1.1%, IWM −1.8%; 45 up, 457 down (Unusual Whales; Hyperliquid). New."
   ],
   [
-   "1:14pm",
+   "2:00pm",
+   "FED",
+   "dn",
+   "Fed minutes: almost all officials expect further hikes; a couple open to bigger than 25bp moves; most say inflation progress stalled; December hike was 12 to 0 (Reuters via KELO; Quartz). New."
+  ],
+  [
+   "3:13pm",
    "AI",
    "dn",
-   "Chips: NVDA −2.7%, LRCX −3.2%, AMAT −3.0%, MU −2.4%, INTC −2.1%, KLAC −1.8%, SMH −1.7%; cybersecurity CRWD +4.7%, FTNT +4.1%, PANW +3.9% (Unusual Whales). New."
+   "Chips: NVDA −3.0%, LRCX −3.3%, AMAT −3.0%, MU −2.2%, INTC −1.8%, KLAC −2.3%, SMH −1.9%; cybersecurity CRWD +3.1%, FTNT +2.4%, PANW +2.4% (Unusual Whales). New."
   ],
   [
    "9:45am",
    "MACRO",
    "dn",
    "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). New."
+  ],
+  [
+   "1:16pm",
+   "FUT",
+   "dn",
+   "S&P ≈7,326, −0.92% vs Thursday, implied from SPY −0.9%; perp 7,323, −0.9% since 9:30am. QQQ −1.0%, RSP −0.8%, IWM −1.6%; 45 up, 457 down (Unusual Whales; Hyperliquid). Known."
+  ],
+  [
+   "3:13pm",
+   "AI",
+   "dn",
+   "Chips: NVDA −2.7%, LRCX −3.2%, AMAT −3.0%, MU −2.4%, INTC −2.1%, KLAC −1.8%, SMH −1.7%; cybersecurity CRWD +4.7%, FTNT +4.1%, PANW +3.9% (Unusual Whales). Known."
+  ],
+  [
+   "9:45am",
+   "MACRO",
+   "dn",
+   "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). Known."
   ],
   [
    "Early",
@@ -113,37 +137,13 @@
    "FED",
    "dn",
    "10 year 5.06% from 5.03%, after touching 5.10%; Brent −1% to $87.15 (AP). Known."
-  ],
-  [
-   "4:00pm",
-   "AI",
-   "dn",
-   "Closes: MU −4.5%, LRCX −2.6%, AMAT −2.0%, ASML −2.0%, AVGO −1.6%, AMD −1.5%, TSM −1.5%, NVDA −1.2%, SNDK −1.4%, SMH −1.7% (Unusual Whales). Known."
-  ],
-  [
-   "4:00pm",
-   "OIL",
-   "up",
-   "Energy: XLE +1.3%; Valero +3.2%, Marathon +3.2%, Phillips 66 +2.8%; USO −1.8% (Unusual Whales). Known."
-  ],
-  [
-   "9:00am",
-   "MACRO",
-   "",
-   "Case Shiller 20 city +2.4% y/y in October vs 2.4% forecast and 2.6% prior; +0.2% m/m adjusted (TokenPost; FXEmpire). Known."
-  ],
-  [
-   "Asia close",
-   "ASIA",
-   "up",
-   "Nikkei +1.4% to 60,755.81; Kospi +1.9% to 5,238.44; Taiex +2.4%; Hang Seng +0.8% to 22,586.43; Shanghai +0.3%; ASX 200 +0.6% (AP). Known."
   ]
  ],
- "planTitle": "INTO THE AFTERNOON",
+ "planTitle": "INTO THE CLOSE",
  "means": [
-  "The S&P near <b>7,326</b> is below today's priced range of <b>7,361 to 7,426</b>.",
-  "Volume gamma has shifted down: put wall and magnet <b>7,320</b>, call wall <b>7,350</b>; the OI flip is <b>7,282</b> (Unusual Whales).",
-  "Breadth of 49 up and 453 down is very weak; selling is broad before the Fed minutes. That is our reading.",
+  "The S&P near <b>7,310</b> is below today's priced range of <b>7,361 to 7,426</b>.",
+  "Volume gamma is now centered at <b>7,300</b> (put wall and magnet) with the call wall at <b>7,320</b>; the OI flip is <b>7,282</b> (Unusual Whales).",
+  "Hawkish minutes and yields over 5% add to a third day of broad selling. That is our reading.",
   "Thursday is the last session of 2026; Friday is closed."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
@@ -153,8 +153,8 @@
    "Chicago PMI 53.9 vs 56.2"
   ],
   [
-   "2:00pm",
-   "Fed minutes"
+   "Done 2:00pm",
+   "Fed minutes: more hikes likely"
   ],
   [
    "4:00pm",
@@ -169,7 +169,7 @@
    "Closed; chip law takes effect"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). The S&P level is implied from SPY at about 1:14pm. Moves are Hyperliquid perps at 1:16pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:14pm. Up and down counts are ours from the Unusual Whales screener (502 members). The Yahoo Finance live page read was a 9:37am copy. The Chicago PMI forecast differs: 56.2 (Advisor Perspectives) vs 56 (Yahoo Finance). SPXW daily implied moves were missing, so near term moves use SPY. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). The S&P level is implied from SPY at about 3:13pm. Moves are Hyperliquid perps at 3:14pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:14pm. Up and down counts are ours from the Unusual Whales screener (502 members). The Yahoo Finance live page read was a 9:37am copy. The Chicago PMI forecast differs: 56.2 (Advisor Perspectives) vs 56 (Yahoo Finance). SPXW daily implied moves were missing, so near term moves use SPY. The FDIC failed bank list was not read; news searches found no failure since Nov 27. The minutes coverage is from Reuters via KELO and Quartz; the Fed's own text was not read.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-29T16:00:00-05:00",
@@ -360,36 +360,36 @@
  },
  "ladder": {
   "bull": 7361,
-  "floor": 7280,
+  "floor": 7252,
   "marks": [
    [
-    7280,
-    "OI put wall 7,280",
+    7251.67,
+    "Vol gamma flip 7,252",
     1
    ],
    [
-    7282.39,
-    "OI gamma flip 7,282",
+    7280,
+    "OI put wall 7,280",
     0
    ],
    [
+    7282.04,
+    "OI gamma flip 7,282",
+    1
+   ],
+   [
     7300,
-    "OI gamma magnet 7,300",
+    "Vol put wall and magnet 7,300",
+    0
+   ],
+   [
+    7309.65,
+    "Now about 7,310",
     1
    ],
    [
     7320,
-    "Vol put wall and magnet 7,320",
-    0
-   ],
-   [
-    7329.42,
-    "Vol gamma flip 7,329",
-    1
-   ],
-   [
-    7350,
-    "Vol call wall 7,350",
+    "Vol call wall 7,320",
     0
    ],
    [
@@ -404,8 +404,8 @@
    ]
   ],
   "bullText": "Back over 7,361, the bottom of today's range, the slide eases.",
-  "rangeText": "Options priced ±0.44% for today, about 7,361 to 7,426; SPY prices about ±0.21% for the rest of today (Unusual Whales). The S&P is near 7,326.",
-  "riskText": "Under 7,300, the OI gamma magnet, the 7,280 put wall is next."
+  "rangeText": "Options priced ±0.44% for today, about 7,361 to 7,426; SPY prices about ±0.17% for the rest of today (Unusual Whales). The S&P is near 7,310.",
+  "riskText": "Under 7,280, the OI put wall and flip, the 7,252 volume flip is next."
  },
  "chart": {
   "title": "PATH · SINCE TUE 4PM CLOSE",
@@ -417,7 +417,7 @@
   ]
  },
  "opt": {
-  "asof": "Wed about 1:14pm intraday (Unusual Whales)",
+  "asof": "Wed about 3:13pm gamma levels; skew and 0DTE about 1:14pm (Unusual Whales)",
   "base": 7393.4,
   "em": [
    [
@@ -494,33 +494,28 @@
    ],
    [
     "Vol call wall",
-    7350,
+    7320,
     "g"
    ],
    [
-    "Vol gamma flip",
-    7329.42,
-    "b"
-   ],
-   [
     "Vol put wall and magnet",
-    7320,
-    "r"
-   ],
-   [
-    "OI gamma magnet",
     7300,
     "a"
    ],
    [
     "OI gamma flip",
-    7282.39,
+    7282.04,
     "b"
    ],
    [
     "OI put wall",
     7280,
     "r"
+   ],
+   [
+    "Vol gamma flip",
+    7251.67,
+    "b"
    ]
   ],
   "gex": [
@@ -578,31 +573,31 @@
   "emSpy": [
    [
     "Rest of today",
-    0.211,
+    0.167,
     "Dec 30 expiry"
    ],
    [
     "Thursday Dec 31",
-    0.621,
+    0.642,
     "Dec 31 expiry"
    ],
    [
     "Monday Jan 4",
-    0.852,
+    0.888,
     "Jan 4 expiry"
    ],
    [
     "Tuesday Jan 5",
-    0.997,
+    1.045,
     "Jan 5 expiry"
    ]
   ],
-  "spyBase": 729.51,
-  "emSrc": "Unusual Whales implied moves at about 1:14pm; SPXW dailies were missing, so near term moves are SPY.",
-  "asofTs": "2026-12-30T13:14:00-05:00",
+  "spyBase": 727.93,
+  "emSrc": "Unusual Whales implied moves at about 3:13pm; SPXW dailies were missing, so near term moves are SPY.",
+  "asofTs": "2026-12-30T15:13:00-05:00",
   "skew": {
    "asof": "Wed chains, last trade about 1:14pm (Unusual Whales)",
-   "asofTs": "2026-12-30T13:14:00-05:00",
+   "asofTs": "2026-12-30T15:13:00-05:00",
    "rows": [
     [
      "Dec 31 weekly",
@@ -675,6 +670,14 @@
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Fed December minutes show strong lean to more rate hikes (Reuters via KELO)",
+   "https://kelo.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
+  ],
+  [
+   "Fed minutes show nearly all officials see more hikes ahead (Quartz)",
+   "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
+  ],
   [
    "Chicago PMI expands for a fourth month, 53.9 (Advisor Perspectives)",
    "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026"
@@ -1711,21 +1714,21 @@
  "top3": [
   [
    "Third straight loss",
-   "SPY −0.9%, S&P near 7,326; 49 up, 453 down."
+   "SPY −1.1%, S&P near 7,310; 45 up, 457 down."
   ],
   [
    "Chips and megacaps lead",
-   "Nvidia −2.7%, Lam −3.2%, Meta −2.6%."
+   "Nvidia −3.0%, Lam −3.3%, Meta −2.9%."
   ],
   [
-   "Cyber rallies",
-   "CrowdStrike +4.7%, Okta +7.4% after the Gemini hack."
+   "Minutes lean hawkish",
+   "Almost all officials see more hikes; a couple open to bigger moves (Reuters via KELO)."
   ]
  ],
  "risks": [
   [
-   "2:00pm",
-   "Hawkish Fed minutes extend the slide."
+   "Into the close",
+   "Selling extends after hawkish minutes."
   ],
   [
    "This afternoon",
@@ -1816,8 +1819,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Tue about 1:14pm (Unusual Whales)",
-  "asofTs": "2026-12-30T13:14:00-05:00",
+  "asof": "Options: Wed about 3:13pm (Unusual Whales)",
+  "asofTs": "2026-12-30T15:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1826,7 +1829,7 @@
    ],
    [
     "Jan 27 FOMC",
-    "About 82.7% odds of a 25bp hike (CME FedWatch via Yahoo Finance, Wednesday); 85% earlier (Oninvest).",
+    "About 85% odds of a 25bp hike before the minutes (CME FedWatch via Reuters); Reuters says the minutes reinforced expectations of hikes in January and March or April.",
     "exp"
    ],
    [
@@ -1978,6 +1981,14 @@
     "57.4",
     "53.9",
     "Under the forecast (Advisor Perspectives)"
+   ],
+   [
+    "Chicago PMI (Dec)",
+    "Wed Dec 30 9:45am",
+    "56.2",
+    "57.4",
+    "53.9",
+    "Under the forecast (Advisor Perspectives)"
    ]
   ],
   "earn": [
@@ -1991,17 +2002,17 @@
   "other": [
    [
     "Next moves",
-    "SPY ±0.21% for the rest of today, ±0.62% for Thursday, ±0.85% to Jan 4; SPX Jan 15 ±1.88% (Unusual Whales, 1:14pm).",
+    "SPY ±0.17% for the rest of today, ±0.64% for Thursday, ±0.89% to Jan 4; SPX Jan 15 ±1.88% (Unusual Whales).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.44% for today, 7,361 to 7,426. The S&P is near 7,326 at 1:14pm, below the range.",
+    "Options priced ±0.44% for today, 7,361 to 7,426. The S&P is near 7,310 at 3:13pm, below the range.",
     "conf"
    ],
    [
     "Gamma",
-    "OI: put wall 7,280, flip 7,282, magnet 7,300, call wall 7,500. Vol: put wall and magnet 7,320, flip 7,329, call wall 7,350 (Unusual Whales, 1:14pm).",
+    "OI: put wall 7,280, flip 7,282, magnet 7,300, call wall 7,500. Vol: put wall and magnet 7,300, call wall 7,320, flip 7,252 (Unusual Whales, 3:13pm).",
     "conf"
    ],
    [
@@ -2054,17 +2065,22 @@
  "qa": [
   [
    "How are stocks doing?",
-   "Sharply lower with very weak breadth: SPY −0.9%, QQQ −1.0%, RSP −0.8%; 49 S&P members up, 453 down.",
+   "Sharply lower with very weak breadth: SPY −1.1%, QQQ −1.1%, RSP −1.1%; 49 S&P members up, 453 down.",
    "https://unusualwhales.com/"
   ],
   [
+   "What did the Fed minutes say?",
+   "Almost all officials judged further hikes likely appropriate; a couple were open to moves larger than 25bp if inflation stalls; most said inflation progress had stalled. The December vote was 12 to 0 (Reuters via KELO; Quartz).",
+   "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/"
+  ],
+  [
    "What is falling most?",
-   "Chips and megacaps: Nvidia −2.7%, Lam −3.2%, Applied −3.0%, Meta −2.6%; Skyworks −7.0%.",
+   "Chips and megacaps: Nvidia −3.0%, Lam −3.3%, Applied −3.0%, Meta −2.9%; Skyworks −7.0%.",
    "https://unusualwhales.com/"
   ],
   [
    "What is rising?",
-   "Cybersecurity: Okta +7.4%, CrowdStrike +4.7%, Fortinet +4.1%, Palo Alto +3.9%, after the Gemini code theft (Yahoo Finance).",
+   "Cybersecurity, Okta +4.6%, CrowdStrike +3.1%; airlines, Delta +2.1%, United +2.3%, Southwest +2.8%; Abbott +3.7%.",
    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html"
   ],
   [
@@ -2083,9 +2099,9 @@
    "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html"
   ],
   [
-   "When are the Fed minutes?",
-   "2:00pm today; January hike odds are about 85% (Reuters).",
-   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+   "How did rate expectations react?",
+   "Reuters says the minutes reinforced expectations of another hike in January and again in March or April; no updated odds were found.",
+   "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/"
   ],
   [
    "How did stocks close Tuesday?",
@@ -2094,7 +2110,7 @@
   ],
   [
    "What do options price?",
-   "About ±0.21% left today on SPY; volume put wall and magnet at 7,320.",
+   "About ±0.17% left today on SPY; volume put wall and magnet at 7,300.",
    "https://unusualwhales.com/"
   ],
   [
@@ -2105,9 +2121,41 @@
  ],
  "stories": [
   {
-   "t": "1:14pm",
-   "h": "Stocks slide a third day; 453 S&P members fall",
-   "what": "SPY −0.9%, QQQ −1.0%; the S&P is near 7,326. Only 49 S&P members are up. Nvidia −2.7%, Lam −3.2%; CrowdStrike +4.7% (Unusual Whales).",
+   "t": "3:13pm",
+   "h": "Stocks slide a third day; 457 S&P members fall",
+   "what": "SPY −1.1%, QQQ −1.1%; the S&P is near 7,310. Only 45 S&P members are up. Nvidia −3.0%, Lam −3.3%; CrowdStrike +3.1% (Unusual Whales).",
+   "why": "Broad selling into the Fed minutes takes the S&P below its priced range. That is our reading.",
+   "assets": "SPX, NVDA, SMH, CRWD",
+   "impl": "bear",
+   "read": "No midday source states a cause; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
+   "reacted": "The S&P perp is −1.1% since 9:30am (Hyperliquid).",
+   "known": "new",
+   "confirm": "A close under 7,418.97.",
+   "invalid": "A close over 7,418.97.",
+   "src": "https://unusualwhales.com/",
+   "material": true,
+   "changes": "The up call is losing."
+  },
+  {
+   "t": "2:00pm",
+   "h": "Fed minutes: almost all officials see more hikes ahead",
+   "what": "\"Almost all participants\" judged further increases likely appropriate; \"a couple\" were open to moves larger than 25bp if inflation fails to make progress. Most said progress toward 2% had stalled. The December hike to 4.00% to 4.25% was unanimous (Reuters via KELO; Quartz).",
+   "why": "It confirms a hawkish Fed into 2027 with yields already over 5%.",
+   "assets": "Treasuries, SPX, QQQ",
+   "impl": "bear",
+   "read": "Reuters: the minutes reinforced expectations of hikes in January and March or April.",
+   "reacted": "SPY −1.1% at 3:13pm vs −0.9% at 1:14pm (Unusual Whales).",
+   "known": "new",
+   "confirm": "Yields rise further.",
+   "invalid": "Yields fall back under 5%.",
+   "src": "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/",
+   "material": true,
+   "changes": "Adds to pressure on the up call."
+  },
+  {
+   "t": "3:13pm",
+   "h": "Stocks slide a third day; 457 S&P members fall",
+   "what": "SPY −0.9%, QQQ −1.0%; the S&P is near 7,326. Only 45 S&P members are up. Nvidia −2.7%, Lam −3.2%; CrowdStrike +4.7% (Unusual Whales).",
    "why": "Broad selling into the Fed minutes takes the S&P below its priced range. That is our reading.",
    "assets": "SPX, NVDA, SMH, CRWD",
    "impl": "bear",
@@ -2151,43 +2199,11 @@
    "src": "https://www.cmg%2Dplus.com/2026/12/29/the%2Dclosing%2Dbellstocks%2Dclose%2Dlower%2Don%2Dwall%2Dstreet%2Das%2Danother%2Dpullback%2Din%2Dbig%2Dtech%2Dshares%2Dweighs%2Don%2Dmarket/",
    "material": true,
    "changes": "The up call for Tuesday was wrong."
-  },
-  {
-   "t": "Sunday",
-   "h": "SK hynix starts early mass production of HBM4E; Asian chips rebound",
-   "what": "SK hynix said it started early mass production of next generation HBM4E memory; shares rose 2%. Taiex +2.4%, Kospi +1.9%, Nikkei +1.4%; Tokyo Electron +2.9%, Advantest +3.3% (AP).",
-   "why": "It reverses Monday's Asian chip selloff on the US export law.",
-   "assets": "SKHX, MU, TSM, SMH",
-   "impl": "bull",
-   "read": "AP says US futures were little changed while Asian chips rallied.",
-   "reacted": "SK hynix perp +0.3%, Micron −0.8% since Monday's close (Hyperliquid).",
-   "known": "new",
-   "confirm": "US memory stocks follow at the open.",
-   "invalid": "Micron extends Monday's loss.",
-   "src": "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/",
-   "material": true,
-   "changes": "Supports the up call for chips."
-  },
-  {
-   "t": "Evening",
-   "h": "Cuba cuts its remaining diplomatic ties with the US",
-   "what": "Cuba severed its remaining diplomatic ties, ordered American diplomats out of Havana and accused the US of violating international law after the strikes (AP).",
-   "why": "It escalates the standoff after Monday's strikes.",
-   "assets": "Oil, defense, cruise lines, airlines",
-   "impl": "bear",
-   "read": "Trump said the strikes were meant to \"eliminate\" Cuba's drone and missile program (AP).",
-   "reacted": "S&P perp −0.1%, Brent +0.5% since 4:00pm (Hyperliquid).",
-   "known": "known",
-   "confirm": "Further US or Cuban military action.",
-   "invalid": "Talks begin; Trump said Cuba was ready to talk (Reuters).",
-   "src": "https://www.wflx.com/2026/12/28/us%2Dstocks%2Dlower%2Dfollowing%2Dus%2Dstrikes%2Dcuba%2Dpullback%2Dbig%2Dtech%2Dstocks/",
-   "material": true,
-   "changes": "Adds to geopolitical risk for Tuesday."
   }
  ],
  "semis": {
-  "asof": "Prices at about 1:14pm (Unusual Whales); Asia Tuesday (AP); spot memory prices Dec 16",
-  "asofTs": "2026-12-30T13:14:00-05:00",
+  "asof": "Prices at about 3:13pm (Unusual Whales); Asia Wednesday (AP); spot memory prices Dec 16",
+  "asofTs": "2026-12-30T15:13:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2208,12 +2224,12 @@
   "notes": [
    [
     "DEMAND",
-    "At 1:14pm: NVDA −2.7%, MU −2.4%, AMD −1.1%, AVGO −1.0%, TSM −0.5%, INTC −2.1%, SNDK −1.4%, SMH −1.7% (Unusual Whales).",
+    "At 1:14pm: NVDA −3.0%, MU −2.2%, AMD −1.2%, AVGO −1.4%, TSM −0.6%, INTC −1.8%, SNDK −1.3%, SMH −1.9% (Unusual Whales).",
     "https://unusualwhales.com/"
    ],
    [
     "EXPORT",
-    "The chip law takes effect Friday. Equipment makers fall: Lam −3.2%, Applied −3.0%, KLA −1.8%, ASML −0.7%.",
+    "The chip law takes effect Friday. Equipment makers fall: Lam −3.3%, Applied −3.0%, KLA −2.3%, ASML −0.8%.",
     "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
    ],
    [
@@ -2238,14 +2254,14 @@
   "date": "2026-12-30",
   "ref": 7393.4,
   "regime": "",
-  "basis": "The up call was made Tuesday. At midday the S&P is near 7,326, −0.92%, with 453 members down. A close under 7,393.40 makes it wrong."
+  "basis": "The up call was made Tuesday. At midday the S&P is near 7,310, −1.13%, with 457 members down. A close under 7,393.40 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-30T13:16:00-05:00",
-  "happened": "Stocks slid for a third day: SPY −0.9%, S&P near 7,326, with 453 members down. Chips and megacaps led; cybersecurity rallied.",
+  "asofTs": "2026-12-30T15:14:36-05:00",
+  "happened": "Stocks slid for a third day: SPY −1.1%, S&P near 7,310, with 457 members down. Chips and megacaps led; cybersecurity rallied.",
   "cause": "No midday source states a cause; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
   "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html",
-  "since": "New since 9:14am: a broad selloff below the priced range, a Chicago PMI miss and a cyber rally. The up call is losing.",
+  "since": "New since 1:16pm: hawkish Fed minutes and a deeper slide, 45 up and 457 down. The up call is losing.",
   "expected": [
    [
     "Chicago PMI (Dec)",
@@ -2258,22 +2274,22 @@
    [
     "Nvidia",
     "down",
-    "−2.7%."
+    "−3.0%."
    ],
    [
     "Lam",
     "down",
-    "−3.2%."
+    "−3.3%."
    ],
    [
     "Meta",
     "down",
-    "−2.6%."
+    "−2.9%."
    ],
    [
     "CrowdStrike",
     "up",
-    "+4.7%."
+    "+3.1%."
    ],
    [
     "Okta",
@@ -2281,86 +2297,86 @@
     "+7.4%."
    ]
   ],
-  "priced": "SPY ±0.21% left today; volume put wall and magnet 7,320 (Unusual Whales, 1:14pm).",
+  "priced": "SPY ±0.21% left today; volume put wall and magnet 7,320 (Unusual Whales, 3:13pm).",
   "catalysts": [
-   [
-    "2:00pm",
-    "Fed minutes",
-    "Hike debate."
-   ],
    [
     "4:00pm",
     "Close",
     "7,393.40 decides the call."
    ],
    [
-    "Thu",
-    "Year end",
+    "Thu 8:30am",
+    "Jobless claims",
     "Last session of 2026."
+   ],
+   [
+    "Fri",
+    "Chip law",
+    "Takes effect."
    ]
   ],
   "invalid": "A close under 7,393.40 makes the up call wrong."
  },
  "internals": [
   [
-   "S&P 500 members up vs down, 1:14pm",
-   "49 up, 453 down",
+   "S&P 500 members up vs down, 3:13pm",
+   "45 up, 457 down",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "Sector ETFs",
-   "0 of 11 up: XLV −0.3%, XLE −0.6%, XLK −0.8%, XLF −0.8%, XLY −0.8%, XLI −0.8%, XLRE −0.9%, XLP −1.0%, XLU −1.1%, XLB −1.3%, XLC −1.4%",
+   "0 of 11 up: XLV −0.7%, XLE −0.9%, XLY −0.9%, XLF −1.0%, XLI −1.0%, XLK −1.1%, XLP −1.1%, XLRE −1.1%, XLU −1.4%, XLC −1.6%, XLB −1.6%",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP −0.8% (215.56), IWM −1.6% (262.25), QQQ −1.0% (668.08) vs SPY −0.9% (729.51)",
+   "RSP −1.1% (214.99), IWM −1.8% (261.69), QQQ −1.1% (667.18) vs SPY −1.1% (727.93)",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "SPY range",
-   "High 736.98, low 729.50, last 729.51",
+   "High 736.98, low 726.93, last 727.93",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 53% of members over the 200 day and 42% over the 50 day",
+   "About 53% of members over the 200 day and 41% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "New highs vs lows",
-   "12 S&P members at a 52 week high, 0 at a low",
+   "12 S&P members at a 52 week high, 2 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Up: Okta +7.4%, CrowdStrike +4.7%, Datadog +4.1%, Fortinet +4.1%, Akamai +3.9%. Down: Skyworks −7.0%, Constellation Energy −3.3%, Coinbase −3.3%, Ulta −3.3%, Lam −3.2%",
+   "Up: Okta +4.6%, Abbott +3.7%, Gen Digital +3.3%, CrowdStrike +3.1%, Southwest +2.8%. Down: Skyworks −5.8%, Fidelity National −3.9%, Constellation Energy −3.8%, eBay −3.8%, Rocket −3.7%",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "Havens",
-   "GLD −0.7%, TLT −0.2%, HYG −0.2%, USO −2.4%",
+   "GLD −0.7%, TLT −0.3%, HYG −0.3%, USO −2.8%",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 60.20 (−1.6%)",
+   "KRE 60.24 (−1.5%)",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ],
   [
    "SPY options volume",
-   "3.34M calls vs 5.05M puts, put call ratio 1.51",
+   "5.09M calls vs 7.55M puts, put call ratio 1.48",
    "Unusual Whales",
-   "2026-12-30T13:14:00-05:00"
+   "2026-12-30T15:13:00-05:00"
   ]
  ],
  "gaps": []

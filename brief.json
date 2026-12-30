@@ -1,76 +1,94 @@
 {
- "updated": "2026-12-29T20:14:17-05:00",
- "updatedLabel": "Tue 8:14pm ET",
- "next": "7:12am",
- "kicker": "EVENING · TUE DEC 29 · S&P 500 7,393.40 (−0.34%) · NASDAQ 24,936.33 (−0.6%) · 10 YEAR 5.06% · BRENT $87.15 · FED MINUTES WED 2PM · S&P PERP 7,390 (+0.0%)",
- "headline": "The S&P 500 fell 25.57 points to 7,393.40 as another pullback in big tech weighed and chipmakers fell ahead of Friday's export law (AP). The 10 year rose to 5.06%. Perps since the close: S&P +0.0%, Nvidia −0.2%, Nikkei +0.9%.",
- "lede": "AP's closes: Dow 50,455.94, −0.1%; Nasdaq 24,936.33, −0.6%; Russell 2000 2,686.33, −0.2%. For the week the S&P is down 0.5% and for 2026 up 8%. The 10 year briefly hit 5.10%, its highest in nearly four weeks; Brent fell 1% to $87.15 (AP). Fed minutes come Wednesday at 2:00pm.",
+ "updated": "2026-12-30T07:14:20-05:00",
+ "updatedLabel": "Wed 7:14am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · WED DEC 30 · ASIA MIXED ON FINAL DAYS · KOSPI −1.2%, UP 22.9% IN 2026 · NIKKEI +0.5% · SK HYNIX −2.9% · NASDAQ FUTURES +0.3% · BRENT $86 · FED MINUTES 2PM · S&P PERP 7,400 (+0.10%)",
+ "headline": "Asian shares were mixed in their last sessions of 2026: the Kospi fell 1.2% as SK hynix dropped 2.9%, while the Nikkei rose 0.5% (AP). Nasdaq 100 futures were +0.3% at 5:46am (Reuters). The S&P perp is 7,400, +0.10% vs Tuesday's 7,393.40; Fed minutes come at 2:00pm.",
+ "lede": "The Kospi still ended 2026 up 22.9% and the Nikkei about 21% (MLQ, citing Yonhap). Brent fell 1.4% to $86.00 (AP). Cybersecurity stocks rose premarket and Alphabet slipped after a disclosed theft of Gemini model code (Reuters). CME FedWatch puts January hike odds at 85%.",
  "pills": [
   [
    "r",
-   "S&P 7,393.40 · −0.34%"
-  ],
-  [
-   "r",
-   "Nasdaq −0.6%"
-  ],
-  [
-   "r",
-   "10 year 5.06%"
+   "Kospi −1.2% · SK hynix −2.9%"
   ],
   [
    "g",
-   "Energy led"
+   "Nikkei +0.5% · Taiex +0.8%"
+  ],
+  [
+   "g",
+   "Nasdaq futures +0.3%"
   ],
   [
    "a",
-   "S&P perp 7,390 · +0.0%"
+   "S&P perp 7,400 · +0.10%"
   ],
   [
-   "r",
-   "Up call wrong"
+   "g",
+   "Brent $86 · −1.4%"
+  ],
+  [
+   "a",
+   "Fed minutes 2:00pm"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "CHIPS REVERSE",
-   "Micron −4.5%, Lam −2.6%, Applied −2.0%, ASML −2.0%, Nvidia −1.2%, AMD −1.5%; SMH −1.7%. Asia's chip rally did not carry over; no source states why."
+   "a",
+   "ASIA MIXED",
+   "Nikkei +0.5% to 61,060.46, Kospi −1.2% to 5,177.80, Hang Seng +1% to 22,725.18, Shanghai +0.6%, Taiex +0.8% (AP). Japan and Korea are closed Thursday and reopen Jan 4."
   ],
   [
    "r",
-   "YIELDS AT 4 WEEK HIGH",
-   "The 10 year rose to 5.06% from 5.03% and briefly reached 5.10%, its highest in nearly four weeks (AP). Fed minutes Wednesday may show the hike debate."
+   "MEMORY WEAK IN SEOUL",
+   "SK hynix −2.9%, Samsung −2.8%; Kioxia +4.1%, Tokyo Electron −1% (AP). Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ)."
   ],
   [
    "g",
-   "ENERGY LEADS",
-   "XLE +1.3%; Valero +3.2%, Marathon +3.2%, Phillips 66 +2.8% (Unusual Whales). Moderna +7.0% and Okta +5.4% led the S&P, our count."
+   "FUTURES STEADY",
+   "At 5:46am: Nasdaq 100 E minis +0.3%, S&P flat, Dow −0.07%. CrowdStrike, Palo Alto and Fortinet up about 3.7%; Alphabet −0.5% after a Gemini code theft disclosure (Reuters)."
   ],
   [
    "a",
-   "OFFICIAL CLOSES",
-   "S&P 500 7,393.40, −25.57; Dow 50,455.94, −25.98; Nasdaq 24,936.33, −154.30; Russell 2000 2,686.33, −5.86 (AP). About 58% of S&P stocks fell."
+   "FED MINUTES TODAY",
+   "The minutes of the December hike come at 2:00pm; CME FedWatch shows 85% odds of a January hike (Reuters). Brent −1.4% to $86.00 (AP)."
   ]
  ],
  "picks": [
   [
-   "4:21pm",
-   "FUT",
-   "dn",
-   "AP closes: S&P 500 7,393.40 (−25.57, −0.3%), Dow 50,455.94 (−25.98), Nasdaq 24,936.33 (−154.30, −0.6%), Russell 2000 2,686.33 (−5.86). Week: S&P −0.5%. New."
-  ],
-  [
-   "8:14pm",
+   "7:14am",
    "FUT",
    "",
-   "Perps since 4:00pm: S&P +0.0%, Nasdaq 100 +0.1%, Nikkei +0.9%, Korea 200 +0.3%, Nvidia −0.2%, MU +0.1%, SK hynix −0.4%, bitcoin +0.1%, gold −0.2%, Brent −0.5% (Hyperliquid). New."
+   "Perps since Tuesday's close: S&P +0.1%, Nasdaq 100 +0.5%, Nvidia +0.3%, MU +0.8%, SK hynix +0.7%; bitcoin +1.6%, gold −0.2%, Brent −2.1% (Hyperliquid). New."
+  ],
+  [
+   "5:46am",
+   "FUT",
+   "up",
+   "E minis: Nasdaq 100 +83.25 points (+0.3%), S&P +0.5 (+0.01%), Dow −35 (−0.07%). CrowdStrike +3.7%, Palo Alto +3.7%, Fortinet +3.8%, Broadcom +1.1%; Alphabet −0.5% (Reuters). New."
+  ],
+  [
+   "Asia close",
+   "ASIA",
+   "",
+   "Nikkei +0.5% to 61,060.46; Kospi −1.2% to 5,177.80; Hang Seng +1% to 22,725.18; Shanghai +0.6% to 3,583.58; Taiex +0.8%; ASX little changed (AP). New."
+  ],
+  [
+   "2026",
+   "ASIA",
+   "up",
+   "Kospi ended 2026 up 22.9%, Nikkei about 21%, Taiex about 35%; Hang Seng about −11% and Shanghai about −10% year to date (MLQ, citing Yonhap). New."
+  ],
+  [
+   "Overnight",
+   "OIL",
+   "dn",
+   "Brent −1.4% to $86.00, WTI −1.3% to $77.93; dollar 162.43 yen (AP). New."
   ],
   [
    "Close",
    "FED",
    "dn",
-   "10 year 5.06% from 5.03%, after touching 5.10%; Brent −1% to $87.15 (AP). New."
+   "10 year 5.06% from 5.03%, after touching 5.10%; Brent −1% to $87.15 (AP). Known."
   ],
   [
    "4:00pm",
@@ -113,47 +131,23 @@
    "MACRO",
    "dn",
    "Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out of Havana (AP). Known."
-  ],
-  [
-   "4:00pm",
-   "AI",
-   "up",
-   "Closes: LRCX +3.7%, ASML +4.1%, KLAC +2.3%, AMAT +2.1%, INTC +2.3%, AVGO +1.4%, SMH +0.7%; MU −1.8%, NVDA +0.0%, AMD +0.7%, SNDK +0.3% (Unusual Whales). Known."
-  ],
-  [
-   "8:30am",
-   "MACRO",
-   "dn",
-   "November advance goods deficit $162.7B, a record, vs $145.7B consensus and $149.7B prior; exports −$6.6B to $210.9B (EconoTimes; TokenPost). investingLive's headline used a $147.2B estimate. Known."
-  ],
-  [
-   "2:00am",
-   "MACRO",
-   "dn",
-   "US F-35s struck four warehouse units in Havana holding military drones, per CBS via Al Jazeera; Trump said it was \"completely successful\" and warned of a \"much more powerful\" attack if Cuba responds (Fox News). Known."
-  ],
-  [
-   "Asia",
-   "ASIA",
-   "dn",
-   "Kospi −2%, Nikkei −0.5%; SMIC −5.6%, Samsung −2.7%, SK hynix −2.4% (Fortune). Early: Hang Seng −1.0%, Shanghai −0.2%; Kioxia and TSMC sharply lower (AFP). Known."
   ]
  ],
- "planTitle": "INTO WEDNESDAY DEC 30",
+ "planTitle": "INTO THE OPEN",
  "means": [
-  "The S&P closed at <b>7,393.40</b>. Options price about <b>±0.44%</b> for Wednesday, roughly <b>7,361 to 7,426</b>.",
-  "Two days of chip selling and yields over 5% set up Wednesday's Fed minutes. That is our reading.",
-  "The OI gamma flip is <b>7,398</b>, just above the close; volume walls sit at <b>7,390</b> and <b>7,400</b> (Unusual Whales).",
-  "Fed minutes <b>Wednesday at 2:00pm</b>; Thursday is the last session of 2026; the chip law takes effect Friday."
+  "The S&P perp at <b>7,400</b> is inside today's priced range of <b>7,361 to 7,426</b> from Tuesday's close.",
+  "Memory stocks stayed weak in Seoul while Nasdaq futures firmed; the Fed minutes at <b>2:00pm</b> are the main event. That is our reading.",
+  "Chicago PMI at <b>9:45am</b>; jobless claims Thursday; markets close Friday.",
+  "The chip law takes effect Friday; China has warned of countermeasures."
  ],
- "calTitle": "THIS WEEK · ET",
+ "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "Wed 9:45am",
+   "9:45am",
    "Chicago PMI"
   ],
   [
-   "Wed 2:00pm",
+   "2:00pm",
    "Fed minutes"
   ],
   [
@@ -165,11 +159,11 @@
    "Closed; chip law takes effect"
   ],
   [
-   "Done today",
-   "S&P down about 0.3%; Case Shiller 2.4%"
+   "Done Tue",
+   "S&P −0.34% to 7,393.40"
   ]
  ],
- "impNote": "Base is the S&P 500 close of 7,393.40 (AP); the Close brief's implied 7,395.57 was 2.2 points high. Moves are Hyperliquid perps at 8:14pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows. Gamma levels and skew are from about 4:14pm; SPXW daily implied moves were missing, so Wednesday's range uses SPY. The VIX of 15.55 is a Yahoo Finance quote after the close. The 7 year auction result was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Tuesday. E mini levels are Reuters at 5:46am. Asian closes are AP figures; MLQ's annual figures are its own calculations from Yonhap data and differ slightly from AP's levels. Options levels are Tuesday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-29T16:00:00-05:00",
@@ -272,7 +266,7 @@
   "prevChg": -0.34
  },
  "anchor": {
-  "label": "Since 4:00pm",
+  "label": "Since 4:00pm Tue",
   "ts": "2026-12-29T16:00:00-05:00",
   "prices": {
    "xyz:SP500": 7390.2,
@@ -394,7 +388,7 @@
    ]
   ],
   "bullText": "Over 7,426, the top of Wednesday's range, the two day slide is reversed.",
-  "rangeText": "Options price about ±0.44% for Wednesday, about 7,361 to 7,426 from the 7,393.40 close (SPY, Unusual Whales, about 4:14pm). The perp is 7,390.",
+  "rangeText": "Options price about ±0.44% for today, about 7,361 to 7,426 from the 7,393.40 close (SPY, Unusual Whales, Tuesday). The perp is 7,400.",
   "riskText": "Under 7,378, Tuesday's low, the slide extends toward 7,361."
  },
  "chart": {
@@ -402,8 +396,8 @@
   "start": "2026-12-29T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-29T16:00:00-05:00",
-   "4:00pm: close"
+   "2026-12-29T19:00:00-05:00",
+   "Asia opens"
   ]
  },
  "opt": {
@@ -618,6 +612,18 @@
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Asian shares mixed after tech pullback drags Wall St lower (AP via KSAT)",
+   "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+  ],
+  [
+   "Kospi ends 2026 up 22.9%; Nikkei gains 21% (MLQ)",
+   "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/"
+  ],
+  [
+   "Wall St futures subdued as AI jitters persist; Fed minutes on tap (Reuters via WTAQ)",
+   "https://wtaq.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/"
+  ],
   [
    "How major US stock indexes fared Tuesday (AP via Yahoo Finance)",
    "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
@@ -1629,22 +1635,22 @@
  ],
  "top3": [
   [
-   "A second loss",
-   "S&P 7,393.40, −0.34% (AP); big tech and chips weighed."
+   "Asia mixed",
+   "Kospi −1.2% on memory; Nikkei +0.5% (AP)."
   ],
   [
-   "Chips reverse",
-   "Micron −4.5%, Lam −2.6%; energy up."
+   "Futures steady",
+   "Nasdaq 100 +0.3% at 5:46am (Reuters)."
   ],
   [
-   "Yields at 4 week high",
-   "10 year 5.06%, briefly 5.10% (AP)."
+   "Fed minutes at 2:00pm",
+   "January hike odds 85% (CME FedWatch via Reuters)."
   ]
  ],
  "risks": [
   [
-   "Wed 2:00pm",
-   "Hawkish Fed minutes with yields over 5%."
+   "2:00pm",
+   "Hawkish Fed minutes push yields higher."
   ],
   [
    "Any time",
@@ -1655,12 +1661,12 @@
    "Cuba escalates."
   ],
   [
-   "Year end",
-   "Thin trading can exaggerate moves."
+   "Today",
+   "Memory stocks extend losses."
   ],
   [
-   "Any time",
-   "Memory stocks extend losses."
+   "Year end",
+   "Thin trading."
   ]
  ],
  "scenarios": [
@@ -1687,16 +1693,6 @@
   }
  ],
  "events7": [
-  [
-   "2026-12-29",
-   "9:00am",
-   "Case Shiller 20 city home prices y/y",
-   1,
-   "MACRO",
-   "2.4% (FXEmpire)",
-   "2.6%",
-   "2.4%, as expected"
-  ],
   [
    "2026-12-30",
    "9:45am",
@@ -1978,59 +1974,54 @@
  },
  "qa": [
   [
-   "How did stocks end?",
-   "Lower. S&P 500 7,393.40, −25.57; Dow 50,455.94; Nasdaq 24,936.33, −0.6%; Russell 2000 2,686.33 (AP).",
+   "How did Asia trade?",
+   "Mixed: Nikkei +0.5%, Hang Seng +1%, Taiex +0.8%, Shanghai +0.6%; Kospi −1.2% (AP).",
+   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
+  ],
+  [
+   "How did Asia do in 2026?",
+   "Kospi +22.9%, Nikkei about +21%, Taiex about +35%; Hang Seng about −11%, Shanghai about −10% (MLQ, citing Yonhap).",
+   "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/"
+  ],
+  [
+   "Why did Korean chips fall?",
+   "Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ); SK hynix −2.9%, Samsung −2.8% (AP).",
+   "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/"
+  ],
+  [
+   "Where are US futures?",
+   "At 5:46am: Nasdaq 100 +0.3%, S&P flat, Dow −0.07% (Reuters).",
+   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+  ],
+  [
+   "What is moving premarket?",
+   "CrowdStrike, Palo Alto and Fortinet up about 3.7%; Alphabet −0.5% after a Gemini code theft disclosure (Reuters).",
+   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+  ],
+  [
+   "What about the Fed?",
+   "December minutes at 2:00pm; CME FedWatch shows 85% odds of a January hike (Reuters).",
+   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+  ],
+  [
+   "Where is oil?",
+   "Brent −1.4% to $86.00, WTI −1.3% to $77.93 (AP).",
+   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
+  ],
+  [
+   "How did stocks close Tuesday?",
+   "S&P 500 7,393.40, −0.34%; Dow 50,455.94; Nasdaq 24,936.33 (AP).",
    "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D213323473.html"
   ],
   [
-   "Why did stocks fall?",
-   "AP says another pullback in big tech weighed and chipmakers fell ahead of Friday's export law; Alphabet −1.6%, Nvidia −1.2%.",
-   "https://www.cmg%2Dplus.com/2026/12/29/the%2Dclosing%2Dbellstocks%2Dclose%2Dlower%2Don%2Dwall%2Dstreet%2Das%2Danother%2Dpullback%2Din%2Dbig%2Dtech%2Dshares%2Dweighs%2Don%2Dmarket/"
-  ],
-  [
-   "Was our call right?",
-   "No. The call was up vs 7,418.97 and SPY fell 0.32%.",
+   "What do options price?",
+   "About ±0.44% for today, roughly 7,361 to 7,426 (Unusual Whales, Tuesday).",
    "https://unusualwhales.com/"
   ],
   [
-   "How did chips do?",
-   "Down: Micron −4.5%, Lam −2.6%, Applied −2.0%, Nvidia −1.2%; SMH −1.7%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "What rose?",
-   "Energy, XLE +1.3%, with refiners up about 3%; Moderna +7.0%, Okta +5.4%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "How broad was the move?",
-   "211 S&P members rose and 287 fell. RSP −0.15%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "Where are yields?",
-   "The 10 year rose to 5.06% from 5.03%, briefly 5.10%, the highest in nearly four weeks (AP).",
-   "https://www.cmg%2Dplus.com/2026/12/29/the%2Dclosing%2Dbellstocks%2Dclose%2Dlower%2Don%2Dwall%2Dstreet%2Das%2Danother%2Dpullback%2Din%2Dbig%2Dtech%2Dshares%2Dweighs%2Don%2Dmarket/"
-  ],
-  [
-   "What did home prices show?",
-   "Case Shiller 20 city +2.4% y/y in October, as expected (TokenPost).",
-   "https://www.tokenpost.com/news/investing/83598"
-  ],
-  [
-   "What do options price for Wednesday?",
-   "About ±0.44% on SPY, roughly 7,361 to 7,426.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "When does the chip law take effect?",
-   "Friday; China repeated its countermeasure warning (StockTitan, citing Reuters).",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026"
-  ],
-  [
-   "What is due this week?",
-   "Fed minutes Wednesday 2:00pm; jobless claims Thursday; closed Friday (FXEmpire).",
-   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
+   "When do markets close for the year?",
+   "Thursday is the last session of 2026; Friday is closed. Japan and Korea are already done for the year (AP).",
+   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
   ],
   [
    "Any bank failures?",
@@ -2039,6 +2030,22 @@
   ]
  ],
  "stories": [
+  {
+   "t": "Asia close",
+   "h": "Asia mixed in its last sessions of 2026; Kospi falls on memory",
+   "what": "Kospi −1.2% to 5,177.80 as SK hynix fell 2.9% and Samsung 2.8%; Nikkei +0.5% to 61,060.46, Hang Seng +1%, Taiex +0.8% (AP). The Kospi ended 2026 up 22.9% (MLQ).",
+   "why": "Memory stocks extend Tuesday's US selloff into Asia.",
+   "assets": "SKHX, MU, SMH",
+   "impl": "mixed",
+   "read": "Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ).",
+   "reacted": "SK hynix perp +0.7%, Micron +0.8% since Tuesday's close (Hyperliquid).",
+   "known": "new",
+   "confirm": "US memory stocks fall again at the open.",
+   "invalid": "Micron rebounds.",
+   "src": "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/",
+   "material": true,
+   "changes": "Little change to the call."
+  },
   {
    "t": "4:00pm",
    "h": "The S&P slips 0.34% to 7,393.40 as big tech and chips fall",
@@ -2102,27 +2109,11 @@
    "src": "https://mymotherlode.com/news/national/11419271/how%2Dmajor%2Dus%2Dstock%2Dindexes%2Dfared%2Dmonday%2D12%2D28%2D2026.html",
    "material": true,
    "changes": "The up call for Monday was wrong."
-  },
-  {
-   "t": "8:31am",
-   "h": "The 10 year holds over 5% before a 7 year auction",
-   "what": "The 10 year reached 5.105% early and was 5.06% at 8:31am vs 5.036% Monday; the 30 year 5.46%. Monday's 2 and 5 year auctions drew higher yields than expected; $44B of 7 year notes sell at 1:00pm (StockTitan).",
-   "why": "Higher yields weigh on stock valuations with Fed hikes expected. That is our reading.",
-   "assets": "Treasuries, SPX, QQQ",
-   "impl": "bear",
-   "read": "Reuters cites yields over 5% for the first time since Dec 4 (via WTAQ).",
-   "reacted": "The S&P perp is +0.1% since 7:00am (Hyperliquid).",
-   "known": "new",
-   "confirm": "A weak 7 year auction.",
-   "invalid": "Yields back under 5%.",
-   "src": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D29%2D2026",
-   "material": false,
-   "changes": "No change to the call."
   }
  ],
  "semis": {
-  "asof": "Tuesday closes (Unusual Whales); Asia Tuesday (AP); spot memory prices Dec 16",
-  "asofTs": "2026-12-29T16:14:00-05:00",
+  "asof": "Asia closes Wednesday (AP; MLQ); perps at 7:14am; spot memory prices Dec 16",
+  "asofTs": "2026-12-30T07:14:20-05:00",
   "memory": [
    [
     "DRAM",
@@ -2142,29 +2133,29 @@
   ],
   "notes": [
    [
-    "DEMAND",
-    "Closes: MU −4.5%, SNDK −1.4%, WDC −2.3%, NVDA −1.2%, AMD −1.5%, AVGO −1.6%, TSM −1.5%, INTC −1.6%, SMH −1.7% (Unusual Whales).",
-    "https://unusualwhales.com/"
-   ],
-   [
-    "EXPORT",
-    "The chip law takes effect Friday. Equipment makers fell: Lam −2.6%, Applied −2.0%, ASML −2.0%, KLA −1.6%.",
-    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
-   ],
-   [
     "KOREA",
-    "SK hynix +2% on HBM4E early mass production; Samsung +1.7%; Kospi +1.9% (AP).",
-    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+    "SK hynix −2.9%, Samsung −2.8%; Kospi −1.2% (AP). Samsung capped its worst quarter since 2000 (MLQ).",
+    "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
    ],
    [
     "JAPAN",
-    "Tokyo Electron +2.9%, Advantest +3.3%; Nikkei +1.4% (AP).",
-    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+    "Kioxia +4.1%, Tokyo Electron −1%; Nikkei +0.5% (AP).",
+    "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
    ],
    [
     "TAIWAN",
-    "Taiex +2.4%; MediaTek +5.8% (AP).",
-    "https://www.ksat.com/business/2026/12/29/asian%2Dshares%2Dmostly%2Dadvance%2Ddespite%2Dlosses%2Din%2Dus%2Dtechnology%2Dstocks%2Dafter%2Dstrikes%2Don%2Dcuba/"
+    "Taiex +0.8% to 39,075.91, up about 35% in 2026 (MLQ).",
+    "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/"
+   ],
+   [
+    "DEMAND",
+    "US perps since Tuesday's close: Nvidia +0.3%, AMD +1.0%, MU +0.8%, AVGO +1.2%, TSM +1.9% (Hyperliquid). Premarket Broadcom +1.1%, AMD +0.7% (Reuters).",
+    "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+   ],
+   [
+    "EXPORT",
+    "The chip law takes effect Friday (AP).",
+    "https://www.cmg%2Dplus.com/2026/12/29/the%2Dclosing%2Dbellstocks%2Dclose%2Dlower%2Don%2Dwall%2Dstreet%2Das%2Danother%2Dpullback%2Din%2Dbig%2Dtech%2Dshares%2Dweighs%2Don%2Dmarket/"
    ]
   ]
  },
@@ -2173,58 +2164,51 @@
   "date": "2026-12-30",
   "ref": 7393.4,
   "regime": "",
-  "basis": "The year end seasonal window and two straight losses into the range bottom lean slightly up. Against that, chips are weak, the 10 year is at a four week high and the Fed minutes could be hawkish. The edge is thin. A Wednesday close under 7,393.40 makes it wrong."
+  "basis": "Steady futures, two straight losses and year end seasonality lean slightly up. Against that, memory weakness and the Fed minutes. The edge is thin. A close under 7,393.40 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-29T20:14:17-05:00",
-  "happened": "The S&P 500 fell 0.34% to 7,393.40 as big tech and chips weighed and the 10 year rose to 5.06% (AP).",
-  "cause": "AP ties the drop to another pullback in big tech and chipmakers falling ahead of Friday's export law.",
-  "causeSrc": "https://www.cmg%2Dplus.com/2026/12/29/the%2Dclosing%2Dbellstocks%2Dclose%2Dlower%2Don%2Dwall%2Dstreet%2Das%2Danother%2Dpullback%2Din%2Dbig%2Dtech%2Dshares%2Dweighs%2Don%2Dmarket/",
-  "since": "New since 4:17pm: AP's official closes (S&P 2.2 points under our implied level) and quiet perps: S&P +0.0%.",
-  "expected": [
-   [
-    "Case Shiller 20 city y/y",
-    "2.4%",
-    "2.4%",
-    "https://www.tokenpost.com/news/investing/83598"
-   ]
-  ],
+  "asofTs": "2026-12-30T07:14:20-05:00",
+  "happened": "Overnight Asia was mixed, with Korean memory stocks down, while Nasdaq futures edged up. The S&P perp is 7,400, +0.10%.",
+  "cause": "Yonhap ties Seoul's drop to AI restriction worries, Cuba and the US chip law.",
+  "causeSrc": "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/",
+  "since": "New since 8:14pm: Asia's final closes of 2026, Reuters' 5:46am futures and oil's drop. Unchanged: the up call vs 7,393.40.",
+  "expected": [],
   "affected": [
    [
-    "Micron",
+    "Kospi",
     "down",
-    "−4.5%."
+    "−1.2% (AP)."
    ],
    [
-    "Lam",
+    "SK hynix",
     "down",
-    "−2.6%."
+    "−2.9% (AP)."
    ],
    [
-    "Energy",
+    "Nikkei",
     "up",
-    "XLE +1.3%."
+    "+0.5% (AP)."
    ],
    [
-    "Refiners",
+    "S&P perp",
     "up",
-    "Valero, Marathon +3.2%."
+    "7,400, +0.10%."
    ],
    [
-    "Moderna",
+    "Cybersecurity",
     "up",
-    "+7.0%."
+    "About +3.7% premarket (Reuters)."
    ]
   ],
-  "priced": "±0.44% for Wednesday on SPY, about 7,361 to 7,426 (Unusual Whales, 4:14pm).",
+  "priced": "±0.44% for today, about 7,361 to 7,426 (SPY, Unusual Whales, Tuesday).",
   "catalysts": [
    [
-    "Wed 9:45am",
+    "9:45am",
     "Chicago PMI",
     "Manufacturing."
    ],
    [
-    "Wed 2:00pm",
+    "2:00pm",
     "Fed minutes",
     "Hike debate."
    ],

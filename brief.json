@@ -1,88 +1,100 @@
 {
- "updated": "2026-12-30T07:14:20-05:00",
- "updatedLabel": "Wed 7:14am ET",
- "next": "9:12am",
- "kicker": "MORNING · WED DEC 30 · ASIA MIXED ON FINAL DAYS · KOSPI −1.2%, UP 22.9% IN 2026 · NIKKEI +0.5% · SK HYNIX −2.9% · NASDAQ FUTURES +0.3% · BRENT $86 · FED MINUTES 2PM · S&P PERP 7,400 (+0.10%)",
- "headline": "Asian shares were mixed in their last sessions of 2026: the Kospi fell 1.2% as SK hynix dropped 2.9%, while the Nikkei rose 0.5% (AP). Nasdaq 100 futures were +0.3% at 5:46am (Reuters). The S&P perp is 7,400, +0.10% vs Tuesday's 7,393.40; Fed minutes come at 2:00pm.",
- "lede": "The Kospi still ended 2026 up 22.9% and the Nikkei about 21% (MLQ, citing Yonhap). Brent fell 1.4% to $86.00 (AP). Cybersecurity stocks rose premarket and Alphabet slipped after a disclosed theft of Gemini model code (Reuters). CME FedWatch puts January hike odds at 85%.",
+ "updated": "2026-12-30T09:14:15-05:00",
+ "updatedLabel": "Wed 9:14am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · WED DEC 30 · S&P PERP 7,401 (+0.10%) · NO 8:30 DATA · CHICAGO PMI 9:45AM · FED MINUTES 2PM · 10 YEAR 5.08% · NASDAQ FUTURES +0.3%",
+ "headline": "Stocks are set for a slightly higher open before the Fed minutes: the S&P perp is 7,401, +0.10% vs Tuesday's 7,393.40, and Nasdaq 100 futures were +0.3% early (Reuters). The 10 year is near 5.08% (PremarketDaily).",
+ "lede": "There is no 8:30am data; Chicago PMI is at 9:45am (forecast 56.1, prior 57.4, per FXEmpire) and crude inventories at 10:30am. The minutes of the Dec 8 to 9 hike come at 2:00pm, with January hike odds about 85%. Cybersecurity stocks are up premarket (Reuters).",
  "pills": [
   [
-   "r",
-   "Kospi −1.2% · SK hynix −2.9%"
-  ],
-  [
    "g",
-   "Nikkei +0.5% · Taiex +0.8%"
+   "S&P perp 7,401 · +0.10%"
   ],
   [
    "g",
    "Nasdaq futures +0.3%"
   ],
   [
-   "a",
-   "S&P perp 7,400 · +0.10%"
+   "r",
+   "10 year 5.08%"
   ],
   [
-   "g",
-   "Brent $86 · −1.4%"
+   "a",
+   "Chicago PMI 9:45am"
   ],
   [
    "a",
    "Fed minutes 2:00pm"
+  ],
+  [
+   "g",
+   "Cybersecurity up premarket"
   ]
  ],
  "drivers": [
   [
-   "a",
-   "ASIA MIXED",
-   "Nikkei +0.5% to 61,060.46, Kospi −1.2% to 5,177.80, Hang Seng +1% to 22,725.18, Shanghai +0.6%, Taiex +0.8% (AP). Japan and Korea are closed Thursday and reopen Jan 4."
+   "g",
+   "STEADY FUTURES",
+   "The S&P perp is +0.1% since Tuesday's close and +0.0% since 7:00am; Nasdaq 100 +0.5%, Nvidia +0.7%, MU +1.0% (Hyperliquid). PremarketDaily says no headline explains the small gain."
   ],
   [
    "r",
-   "MEMORY WEAK IN SEOUL",
-   "SK hynix −2.9%, Samsung −2.8%; Kioxia +4.1%, Tokyo Electron −1% (AP). Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ)."
-  ],
-  [
-   "g",
-   "FUTURES STEADY",
-   "At 5:46am: Nasdaq 100 E minis +0.3%, S&P flat, Dow −0.07%. CrowdStrike, Palo Alto and Fortinet up about 3.7%; Alphabet −0.5% after a Gemini code theft disclosure (Reuters)."
+   "YIELDS STILL OVER 5%",
+   "The 10 year was 5.0785% early, after a 5.07% close; the 2 year 4.87% and 30 year 5.47% (PremarketDaily). AP had the 10 year at 5.06% Tuesday."
   ],
   [
    "a",
-   "FED MINUTES TODAY",
-   "The minutes of the December hike come at 2:00pm; CME FedWatch shows 85% odds of a January hike (Reuters). Brent −1.4% to $86.00 (AP)."
+   "FED MINUTES",
+   "The Dec 8 to 9 minutes at 2:00pm will show how widely officials backed more hikes; January hike odds are about 85% (PremarketDaily, citing CNBC; Reuters)."
+  ],
+  [
+   "g",
+   "CYBER RALLY",
+   "CrowdStrike, Palo Alto and Fortinet rose about 3.7% early after Alphabet disclosed a theft of Gemini model code; Alphabet −0.5% (Reuters)."
   ]
  ],
  "picks": [
   [
-   "7:14am",
+   "9:14am",
    "FUT",
+   "up",
+   "Perps: S&P 7,401, +0.10% vs Tuesday (+0.0% since 7:00am); Nasdaq 100 +0.5%, Nvidia +0.7%, MU +1.0%, AMD +1.1%; bitcoin +1.8%, gold +0.1%, Brent −1.8% (Hyperliquid). New."
+  ],
+  [
+   "Early",
+   "FED",
+   "dn",
+   "10 year 5.0785% early vs a 5.07% close; 2 year 4.87%; 30 year 5.47% (PremarketDaily). New."
+  ],
+  [
+   "Today",
+   "MACRO",
    "",
-   "Perps since Tuesday's close: S&P +0.1%, Nasdaq 100 +0.5%, Nvidia +0.3%, MU +0.8%, SK hynix +0.7%; bitcoin +1.6%, gold −0.2%, Brent −2.1% (Hyperliquid). New."
+   "Chicago PMI 9:45am (forecast 56.1, prior 57.4, FXEmpire); EIA crude 10:30am; Fed minutes 2:00pm (PremarketDaily). New."
   ],
   [
    "5:46am",
    "FUT",
    "up",
-   "E minis: Nasdaq 100 +83.25 points (+0.3%), S&P +0.5 (+0.01%), Dow −35 (−0.07%). CrowdStrike +3.7%, Palo Alto +3.7%, Fortinet +3.8%, Broadcom +1.1%; Alphabet −0.5% (Reuters). New."
+   "E minis: Nasdaq 100 +83.25 points (+0.3%), S&P +0.5 (+0.01%), Dow −35 (−0.07%). CrowdStrike +3.7%, Palo Alto +3.7%, Fortinet +3.8%, Broadcom +1.1%; Alphabet −0.5% (Reuters). Known."
   ],
   [
    "Asia close",
    "ASIA",
    "",
-   "Nikkei +0.5% to 61,060.46; Kospi −1.2% to 5,177.80; Hang Seng +1% to 22,725.18; Shanghai +0.6% to 3,583.58; Taiex +0.8%; ASX little changed (AP). New."
+   "Nikkei +0.5% to 61,060.46; Kospi −1.2% to 5,177.80; Hang Seng +1% to 22,725.18; Shanghai +0.6% to 3,583.58; Taiex +0.8%; ASX little changed (AP). Known."
   ],
   [
    "2026",
    "ASIA",
    "up",
-   "Kospi ended 2026 up 22.9%, Nikkei about 21%, Taiex about 35%; Hang Seng about −11% and Shanghai about −10% year to date (MLQ, citing Yonhap). New."
+   "Kospi ended 2026 up 22.9%, Nikkei about 21%, Taiex about 35%; Hang Seng about −11% and Shanghai about −10% year to date (MLQ, citing Yonhap). Known."
   ],
   [
    "Overnight",
    "OIL",
    "dn",
-   "Brent −1.4% to $86.00, WTI −1.3% to $77.93; dollar 162.43 yen (AP). New."
+   "Brent −1.4% to $86.00, WTI −1.3% to $77.93; dollar 162.43 yen (AP). Known."
   ],
   [
    "Close",
@@ -125,26 +137,28 @@
    "OIL",
    "up",
    "Brent +0.7% to $88.57, WTI +0.9% to $80.61; dollar 162.73 yen (AP). Known."
-  ],
-  [
-   "Evening",
-   "MACRO",
-   "dn",
-   "Cuba severed its remaining diplomatic ties with the US and ordered American diplomats out of Havana (AP). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,400</b> is inside today's priced range of <b>7,361 to 7,426</b> from Tuesday's close.",
-  "Memory stocks stayed weak in Seoul while Nasdaq futures firmed; the Fed minutes at <b>2:00pm</b> are the main event. That is our reading.",
-  "Chicago PMI at <b>9:45am</b>; jobless claims Thursday; markets close Friday.",
-  "The chip law takes effect Friday; China has warned of countermeasures."
+  "The S&P perp at <b>7,401</b> is inside today's priced range of <b>7,361 to 7,426</b>.",
+  "The minutes at <b>2:00pm</b> are the main risk; with yields over 5%, a hawkish tilt could weigh on tech. That is our reading.",
+  "Monday's close of <b>7,418.97</b> is the level buyers need back; Tuesday's <b>7,393.40</b> is the first support (PremarketDaily).",
+  "Thursday is the last session of 2026; Friday is closed."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
+   "9:30am",
+   "Open"
+  ],
+  [
    "9:45am",
    "Chicago PMI"
+  ],
+  [
+   "10:30am",
+   "EIA crude inventories"
   ],
   [
    "2:00pm",
@@ -157,13 +171,9 @@
   [
    "Fri",
    "Closed; chip law takes effect"
-  ],
-  [
-   "Done Tue",
-   "S&P −0.34% to 7,393.40"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Tuesday. E mini levels are Reuters at 5:46am. Asian closes are AP figures; MLQ's annual figures are its own calculations from Yonhap data and differ slightly from AP's levels. Options levels are Tuesday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:00am. Yields and the calendar are from PremarketDaily, not fully verified; the Chicago PMI forecast is FXEmpire's. Futures levels are Reuters at 5:46am. Options levels are Tuesday's 4:14pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Tue close",
   "ts": "2026-12-29T16:00:00-05:00",
@@ -266,80 +276,89 @@
   "prevChg": -0.34
  },
  "anchor": {
-  "label": "Since 4:00pm Tue",
-  "ts": "2026-12-29T16:00:00-05:00",
+  "label": "Since 7:00am",
+  "ts": "2026-12-30T07:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7390.2,
-   "xyz:XYZ100": 27741.0,
-   "xyz:JP225": 60559.0,
-   "xyz:KR200": 781.85,
-   "xyz:NVDA": 140.17,
-   "xyz:AMD": 476.77,
-   "xyz:MU": 712.66,
-   "xyz:SNDK": 86.517,
-   "xyz:WDC": 351.06,
-   "xyz:STX": 603.26,
-   "xyz:AVGO": 398.12,
-   "xyz:TSM": 343.0,
-   "xyz:ASML": 1377.3,
-   "xyz:LRCX": 180.87,
-   "xyz:AMAT": 297.36,
-   "xyz:SMH": 444.35,
-   "xyz:SKHX": 839.85,
-   "xyz:SMSN": 131.35,
-   "xyz:KIOXIA": 52.011,
-   "xyz:ORCL": 115.26,
-   "xyz:AAPL": 343.3,
-   "xyz:MSFT": 461.58,
-   "xyz:GOOGL": 285.66,
-   "xyz:AMZN": 274.05,
-   "xyz:META": 722.05,
-   "xyz:TSLA": 384.09,
-   "xyz:GOLD": 3545.4,
-   "xyz:SILVER": 41.159,
-   "xyz:BRENTOIL": 86.958,
-   "xyz:CL": 78.774,
-   "xyz:JPY": 162.66,
-   "xyz:EUR": 1.0631,
-   "BTC": 47949.0,
-   "ETH": 1534.6,
-   "SOL": 59.0,
-   "xyz:HOOD": 72.068,
-   "xyz:INTC": 57.531,
-   "xyz:PLTR": 208.42,
-   "xyz:COIN": 96.43,
-   "xyz:MSTR": 62.556,
-   "xyz:CRCL": 45.022,
-   "xyz:NFLX": 63.086,
-   "xyz:LLY": 1351.3,
-   "xyz:RIVN": 12.894,
-   "xyz:BABA": 81.715,
-   "xyz:CRWV": 56.437,
-   "xyz:GME": 21.118,
-   "xyz:HIMS": 12.596,
-   "xyz:LITE": 626.81,
-   "xyz:MRVL": 159.53,
-   "xyz:RKLB": 53.688,
-   "xyz:ARM": 179.74,
-   "xyz:DELL": 357.3,
-   "xyz:IBM": 284.59,
-   "xyz:NOW": 80.252,
-   "xyz:NBIS": 91.168,
-   "xyz:NOK": 8.2422,
-   "xyz:BE": 208.77,
-   "xyz:QCOM": 163.03,
-   "xyz:GEV": 811.36,
-   "xyz:IREN": 14.146,
-   "xyz:NET": 396.95,
-   "xyz:CRWD": 262.77,
-   "xyz:AAOI": 30.853,
-   "xyz:MRNA": 250.85,
-   "xyz:CVX": 215.16,
-   "xyz:UMC": 12.564,
-   "xyz:GLW": 105.76,
-   "xyz:TTWO": 208.44,
-   "xyz:PANW": 507.18,
-   "xyz:SNOW": 303.37
+   "xyz:SP500": 7399.3,
+   "xyz:XYZ100": 27870.0,
+   "xyz:JP225": 60972.0,
+   "xyz:KR200": 787.89,
+   "xyz:NVDA": 140.68,
+   "xyz:AMD": 481.88,
+   "xyz:MU": 718.52,
+   "xyz:SNDK": 88.187,
+   "xyz:WDC": 354.76,
+   "xyz:STX": 609.05,
+   "xyz:AVGO": 402.5,
+   "xyz:TSM": 349.76,
+   "xyz:ASML": 1385.6,
+   "xyz:LRCX": 182.27,
+   "xyz:AMAT": 300.25,
+   "xyz:SMH": 448.0,
+   "xyz:SKHX": 846.01,
+   "xyz:SMSN": 132.64,
+   "xyz:KIOXIA": 55.71,
+   "xyz:ORCL": 116.2,
+   "xyz:AAPL": 342.6,
+   "xyz:MSFT": 461.74,
+   "xyz:GOOGL": 285.13,
+   "xyz:AMZN": 274.5,
+   "xyz:META": 718.65,
+   "xyz:TSLA": 386.13,
+   "xyz:GOLD": 3536.0,
+   "xyz:SILVER": 40.797,
+   "xyz:BRENTOIL": 85.062,
+   "xyz:CL": 76.767,
+   "xyz:COPPER": 5.5011,
+   "xyz:JPY": 162.41,
+   "xyz:EUR": 1.0609,
+   "BTC": 48653.0,
+   "ETH": 1579.0,
+   "SOL": 60.361,
+   "xyz:HOOD": 72.438,
+   "xyz:INTC": 58.032,
+   "xyz:PLTR": 209.89,
+   "xyz:COIN": 97.316,
+   "xyz:MSTR": 63.578,
+   "xyz:CRCL": 45.619,
+   "xyz:NFLX": 63.0,
+   "xyz:COST": 1055.8,
+   "xyz:LLY": 1350.2,
+   "xyz:RIVN": 12.835,
+   "xyz:BABA": 82.893,
+   "xyz:CRWV": 57.051,
+   "xyz:GME": 21.074,
+   "xyz:HIMS": 12.659,
+   "xyz:DKNG": 17.866,
+   "xyz:LITE": 632.65,
+   "xyz:BX": 115.28,
+   "xyz:MRVL": 160.8,
+   "xyz:RKLB": 54.047,
+   "xyz:ZM": 88.44,
+   "xyz:EBAY": 98.133,
+   "xyz:ARM": 181.78,
+   "xyz:DELL": 360.14,
+   "xyz:IBM": 285.72,
+   "xyz:NOW": 80.772,
+   "xyz:NBIS": 92.232,
+   "xyz:NOK": 8.302,
+   "xyz:BE": 211.18,
+   "xyz:QCOM": 163.63,
+   "xyz:GEV": 812.67,
+   "xyz:IREN": 14.287,
+   "xyz:NET": 408.38,
+   "xyz:CRWD": 271.99,
+   "xyz:RDDT": 107.5,
+   "xyz:AAOI": 31.063,
+   "xyz:MRNA": 252.38,
+   "xyz:CVX": 213.73,
+   "xyz:UMC": 12.69,
+   "xyz:GLW": 106.16,
+   "xyz:TTWO": 208.11,
+   "xyz:PANW": 523.05,
+   "xyz:SMCI": 26.6,
+   "xyz:RBLX": 79.93,
+   "xyz:SNOW": 306.06
   }
  },
  "ladder": {
@@ -388,7 +407,7 @@
    ]
   ],
   "bullText": "Over 7,426, the top of Wednesday's range, the two day slide is reversed.",
-  "rangeText": "Options price about ±0.44% for today, about 7,361 to 7,426 from the 7,393.40 close (SPY, Unusual Whales, Tuesday). The perp is 7,400.",
+  "rangeText": "Options price about ±0.44% for today, about 7,361 to 7,426 from the 7,393.40 close (SPY, Unusual Whales, Tuesday). The perp is 7,401.",
   "riskText": "Under 7,378, Tuesday's low, the slide extends toward 7,361."
  },
  "chart": {
@@ -396,8 +415,8 @@
   "start": "2026-12-29T16:00:00-05:00",
   "startLabel": "Tue 4pm",
   "marker": [
-   "2026-12-29T19:00:00-05:00",
-   "Asia opens"
+   "2026-12-30T09:30:00-05:00",
+   "9:30am: open"
   ]
  },
  "opt": {
@@ -612,6 +631,10 @@
  },
  "recapLabel": "Tue recap",
  "sources": [
+  [
+   "Premarket: Fed minutes due with 10 year above 5% (PremarketDaily)",
+   "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+  ],
   [
    "Asian shares mixed after tech pullback drags Wall St lower (AP via KSAT)",
    "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
@@ -1635,16 +1658,16 @@
  ],
  "top3": [
   [
-   "Asia mixed",
-   "Kospi −1.2% on memory; Nikkei +0.5% (AP)."
+   "A steady open",
+   "S&P perp 7,401, +0.10%; Nasdaq futures +0.3%."
   ],
   [
-   "Futures steady",
-   "Nasdaq 100 +0.3% at 5:46am (Reuters)."
+   "Yields over 5%",
+   "10 year near 5.08% (PremarketDaily)."
   ],
   [
-   "Fed minutes at 2:00pm",
-   "January hike odds 85% (CME FedWatch via Reuters)."
+   "Fed minutes 2:00pm",
+   "January hike odds about 85%."
   ]
  ],
  "risks": [
@@ -1770,7 +1793,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.06% Tuesday from 5.03%, after touching 5.10% (AP).",
+    "10 year 5.0785% early Wednesday vs a 5.07% close; 2 year 4.87%; 30 year 5.47% (PremarketDaily).",
     "conf"
    ],
    [
@@ -1974,24 +1997,24 @@
  },
  "qa": [
   [
-   "How did Asia trade?",
-   "Mixed: Nikkei +0.5%, Hang Seng +1%, Taiex +0.8%, Shanghai +0.6%; Kospi −1.2% (AP).",
-   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
+   "Where are futures?",
+   "Slightly higher: the S&P perp is 7,401, +0.10% vs Tuesday (Hyperliquid); Nasdaq 100 futures +0.3% at 5:46am (Reuters).",
+   "https://app.hyperliquid.xyz/"
   ],
   [
-   "How did Asia do in 2026?",
-   "Kospi +22.9%, Nikkei about +21%, Taiex about +35%; Hang Seng about −11%, Shanghai about −10% (MLQ, citing Yonhap).",
-   "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/"
+   "Is there data this morning?",
+   "No 8:30am data. Chicago PMI is at 9:45am (forecast 56.1, prior 57.4) and EIA crude at 10:30am (PremarketDaily; FXEmpire).",
+   "https://premarketdaily.com/2026/12/30/benchmark%2Dtreasury%2Dyield%2Dabove%2D5%2Dsets%2Dthe%2Dbar%2Dfor%2Dstocks%2Dbefore%2Dfed%2Dminutes/"
   ],
   [
-   "Why did Korean chips fall?",
-   "Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ); SK hynix −2.9%, Samsung −2.8% (AP).",
-   "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/"
+   "What will the Fed minutes show?",
+   "How widely officials backed further hikes at the Dec 8 to 9 meeting; January hike odds are about 85% (PremarketDaily, citing CNBC).",
+   "https://premarketdaily.com/2026/12/30/benchmark%2Dtreasury%2Dyield%2Dabove%2D5%2Dsets%2Dthe%2Dbar%2Dfor%2Dstocks%2Dbefore%2Dfed%2Dminutes/"
   ],
   [
-   "Where are US futures?",
-   "At 5:46am: Nasdaq 100 +0.3%, S&P flat, Dow −0.07% (Reuters).",
-   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+   "Where are yields?",
+   "10 year 5.0785% early after a 5.07% close; 2 year 4.87% (PremarketDaily).",
+   "https://premarketdaily.com/2026/12/30/benchmark%2Dtreasury%2Dyield%2Dabove%2D5%2Dsets%2Dthe%2Dbar%2Dfor%2Dstocks%2Dbefore%2Dfed%2Dminutes/"
   ],
   [
    "What is moving premarket?",
@@ -1999,14 +2022,14 @@
    "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
   ],
   [
-   "What about the Fed?",
-   "December minutes at 2:00pm; CME FedWatch shows 85% odds of a January hike (Reuters).",
-   "https://wtaq.com/2026/12/30/wall%2Dst%2Dfutures%2Dsubdued%2Das%2Dai%2Djitters%2Dpersist%2Dfed%2Dminutes%2Don%2Dtap/"
+   "How did Asia close?",
+   "Mixed: Nikkei +0.5%, Kospi −1.2%; Kospi ended 2026 up 22.9% (AP; MLQ).",
+   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
   ],
   [
-   "Where is oil?",
-   "Brent −1.4% to $86.00, WTI −1.3% to $77.93 (AP).",
-   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
+   "What levels matter?",
+   "Monday's 7,418.97 overhead; Tuesday's 7,393.40 as first support (PremarketDaily).",
+   "https://premarketdaily.com/2026/12/30/benchmark%2Dtreasury%2Dyield%2Dabove%2D5%2Dsets%2Dthe%2Dbar%2Dfor%2Dstocks%2Dbefore%2Dfed%2Dminutes/"
   ],
   [
    "How did stocks close Tuesday?",
@@ -2017,11 +2040,6 @@
    "What do options price?",
    "About ±0.44% for today, roughly 7,361 to 7,426 (Unusual Whales, Tuesday).",
    "https://unusualwhales.com/"
-  ],
-  [
-   "When do markets close for the year?",
-   "Thursday is the last session of 2026; Friday is closed. Japan and Korea are already done for the year (AP).",
-   "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/"
   ],
   [
    "Any bank failures?",
@@ -2164,40 +2182,40 @@
   "date": "2026-12-30",
   "ref": 7393.4,
   "regime": "",
-  "basis": "Steady futures, two straight losses and year end seasonality lean slightly up. Against that, memory weakness and the Fed minutes. The edge is thin. A close under 7,393.40 makes it wrong."
+  "basis": "Steady futures (+0.10%), two straight losses and year end seasonality lean slightly up. Against that, yields over 5% and Fed minutes risk. The edge is thin. A close under 7,393.40 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-30T07:14:20-05:00",
-  "happened": "Overnight Asia was mixed, with Korean memory stocks down, while Nasdaq futures edged up. The S&P perp is 7,400, +0.10%.",
-  "cause": "Yonhap ties Seoul's drop to AI restriction worries, Cuba and the US chip law.",
-  "causeSrc": "https://mlq.ai/news/kospi%2Dends%2D2026%2Dup%2D229%2Dafter%2Dfinal%2Dday%2Ddrop%2Dnikkei%2Dgains%2D21/",
-  "since": "New since 8:14pm: Asia's final closes of 2026, Reuters' 5:46am futures and oil's drop. Unchanged: the up call vs 7,393.40.",
+  "asofTs": "2026-12-30T09:14:15-05:00",
+  "happened": "Futures are slightly higher before the open: S&P perp 7,401, +0.10%. Yields are still over 5% ahead of the Fed minutes.",
+  "cause": "PremarketDaily says no confirmed headline explains the small gain.",
+  "causeSrc": "https://premarketdaily.com/2026/12/30/benchmark%2Dtreasury%2Dyield%2Dabove%2D5%2Dsets%2Dthe%2Dbar%2Dfor%2Dstocks%2Dbefore%2Dfed%2Dminutes/",
+  "since": "New since 7:14am: early yields and today's calendar. Unchanged: the up call vs 7,393.40.",
   "expected": [],
   "affected": [
    [
-    "Kospi",
-    "down",
-    "−1.2% (AP)."
-   ],
-   [
-    "SK hynix",
-    "down",
-    "−2.9% (AP)."
-   ],
-   [
-    "Nikkei",
-    "up",
-    "+0.5% (AP)."
-   ],
-   [
     "S&P perp",
     "up",
-    "7,400, +0.10%."
+    "7,401, +0.10%."
+   ],
+   [
+    "Nasdaq 100 perp",
+    "up",
+    "+0.5%."
+   ],
+   [
+    "10 year",
+    "up",
+    "5.08%."
    ],
    [
     "Cybersecurity",
     "up",
-    "About +3.7% premarket (Reuters)."
+    "About +3.7% (Reuters)."
+   ],
+   [
+    "Alphabet",
+    "down",
+    "−0.5% (Reuters)."
    ]
   ],
   "priced": "±0.44% for today, about 7,361 to 7,426 (SPY, Unusual Whales, Tuesday).",

@@ -1,94 +1,94 @@
 {
- "updated": "2026-12-30T15:14:36-05:00",
- "updatedLabel": "Wed 3:14pm ET",
- "next": "4:12pm",
- "kicker": "AFTERNOON · WED DEC 30 · S&P ≈7,310 (−1.13%) · FED MINUTES: ALMOST ALL SEE MORE HIKES · 45 UP, 457 DOWN · NVIDIA −3.0% · LAM −3.3% · AIRLINES UP",
- "headline": "Stocks extend losses after the Fed minutes showed almost all officials expect more rate hikes, with a couple open to larger moves (Reuters via KELO; Quartz). SPY −1.1% puts the S&P near 7,310; only 45 S&P members are up and 457 down.",
- "lede": "The minutes say most officials judged progress on inflation \"had stalled\"; the December hike to 4.00% to 4.25% was 12 to 0 (Reuters via KELO; Quartz). Chips and megacaps lead losses while airlines, Abbott and cybersecurity rise. The Chicago PMI fell to 53.9. No source yet ties the afternoon move to the minutes.",
+ "updated": "2026-12-30T16:25:02-05:00",
+ "updatedLabel": "Wed 4:25pm ET",
+ "next": "8:12pm",
+ "kicker": "CLOSE · WED DEC 30 · S&P 500 ABOUT 7,327 (−0.90%) · THIRD STRAIGHT LOSS · HAWKISH FED MINUTES · NVDA −2.5% · SMH −1.6% · 68 UP, 434 DOWN · UP CALL WRONG",
+ "headline": "The S&P 500 fell about 0.90% to near 7,327, a third straight loss, on a day the Fed minutes showed almost all officials expect more hikes. Only 68 S&P members rose; Nvidia −2.5%, SMH −1.6%, while cybersecurity and airlines gained.",
+ "lede": "SPY closed at 729.61, −0.90%, after a high of 736.98 at 9:45am and a low of 726.93 at 2:40pm, then pared losses into the close. The index level is implied from SPY; the official close was not out by 4:25pm. Our up call vs 7,393.40 was wrong. Thursday is the last session of 2026.",
  "pills": [
   [
    "r",
-   "S&P ≈7,310 · −1.13%"
+   "S&P about 7,327 · −0.90%"
   ],
   [
    "r",
-   "49 up, 453 down"
+   "68 up, 434 down"
   ],
   [
    "r",
-   "NVDA −3.0% · LRCX −3.3%"
+   "Hawkish minutes"
+  ],
+  [
+   "r",
+   "NVDA −2.5% · LRCX −3.0%"
   ],
   [
    "g",
-   "Airlines up · DAL +2.1%"
+   "CRWD +3.7% · OKTA +5.3%"
   ],
   [
    "r",
-   "Chicago PMI 53.9"
-  ],
-  [
-   "r",
-   "Minutes: more hikes"
+   "Up call wrong"
   ]
  ],
  "drivers": [
   [
    "r",
    "BROAD SELLING",
-   "SPY −1.1%, QQQ −1.1%, RSP −1.1%, IWM −1.8% at about 3:13pm; none of the 11 sector ETFs is up (Unusual Whales). The S&P is below the 7,361 to 7,426 range options priced for today."
-  ],
-  [
-   "r",
-   "CHIPS AND MEGACAPS",
-   "Nvidia −3.0%, Lam −3.3%, Applied −3.0%, Micron −2.2%, Intel −1.8%; Meta −2.9%, Alphabet −1.6%, Apple −1.4%. No source states a cause."
-  ],
-  [
-   "g",
-   "CYBER AND AIRLINES",
-   "Okta +4.6%, CrowdStrike +3.1%, Palo Alto +2.4%; airlines Delta +2.1%, United +2.3%, Southwest +2.8%; Abbott +3.7% (Unusual Whales). No source states why airlines rose."
+   "68 S&P members rose and 434 fell; none of the 11 sector ETFs rose. RSP −0.92%, IWM −1.55%, QQQ −0.75% (Unusual Whales)."
   ],
   [
    "r",
    "HAWKISH MINUTES",
    "\"Almost all participants\" saw further hikes as likely appropriate; \"a couple\" were open to moves larger than a quarter point if inflation stalls (Reuters via KELO). Most said inflation progress \"had stalled.\""
+  ],
+  [
+   "r",
+   "CHIPS AND MEGACAPS",
+   "Nvidia −2.5%, Lam −3.0%, Applied −2.6%, Micron −2.0%, KLA −2.1%; Meta −2.4%, Alphabet −1.3%. No source states a cause."
+  ],
+  [
+   "g",
+   "CYBER AND AIRLINES",
+   "Okta +5.3%, CrowdStrike +3.7%, Fortinet +3.4%, Palo Alto +3.1%; Delta +1.6%, United +1.9%, Southwest +2.2%; Abbott +4.2% (Unusual Whales). No source states why."
   ]
  ],
  "picks": [
   [
-   "3:14pm",
+   "4:00pm",
    "FUT",
    "dn",
-   "S&P ≈7,310, −1.13% vs Thursday, implied from SPY −1.1%; perp 7,306, −1.1% since 9:30am. QQQ −1.1%, RSP −1.1%, IWM −1.8%; 45 up, 457 down (Unusual Whales; Hyperliquid). New."
+   "SPY closed at 729.61, −0.90%; QQQ −0.75%, RSP −0.92%, IWM −1.55% (Unusual Whales). The S&P is about 7,327, implied from SPY; the official close was not found by 4:25pm. New."
+  ],
+  [
+   "4:00pm",
+   "AI",
+   "dn",
+   "Closes: NVDA −2.5%, LRCX −3.0%, AMAT −2.6%, MU −2.0%, KLAC −2.1%, AVGO −1.2%, SNDK −1.1%, AMD −0.8%, ASML −0.6%, TSM −0.3%, SMH −1.6% (Unusual Whales). New."
+  ],
+  [
+   "4:00pm",
+   "FUT",
+   "up",
+   "Gainers: Okta +5.3%, Gen Digital +4.9%, Datadog +4.2%, Abbott +4.2%, CrowdStrike +3.7%; airlines Delta +1.6%, United +1.9% (Unusual Whales). New."
   ],
   [
    "2:00pm",
    "FED",
    "dn",
-   "Fed minutes: almost all officials expect further hikes; a couple open to bigger than 25bp moves; most say inflation progress stalled; December hike was 12 to 0 (Reuters via KELO; Quartz). New."
-  ],
-  [
-   "3:13pm",
-   "AI",
-   "dn",
-   "Chips: NVDA −3.0%, LRCX −3.3%, AMAT −3.0%, MU −2.2%, INTC −1.8%, KLAC −2.3%, SMH −1.9%; cybersecurity CRWD +3.1%, FTNT +2.4%, PANW +2.4% (Unusual Whales). New."
+   "Fed minutes: almost all officials expect further hikes; a couple open to bigger than 25bp moves; most say inflation progress stalled; December hike was 12 to 0 (Reuters via KELO; Quartz). Known."
   ],
   [
    "9:45am",
    "MACRO",
    "dn",
-   "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). New."
+   "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). Known."
   ],
   [
    "1:16pm",
    "FUT",
    "dn",
    "S&P ≈7,326, −0.92% vs Thursday, implied from SPY −0.9%; perp 7,323, −0.9% since 9:30am. QQQ −1.0%, RSP −0.8%, IWM −1.6%; 45 up, 457 down (Unusual Whales; Hyperliquid). Known."
-  ],
-  [
-   "3:13pm",
-   "AI",
-   "dn",
-   "Chips: NVDA −2.7%, LRCX −3.2%, AMAT −3.0%, MU −2.4%, INTC −2.1%, KLAC −1.8%, SMH −1.7%; cybersecurity CRWD +4.7%, FTNT +4.1%, PANW +3.9% (Unusual Whales). Known."
   ],
   [
    "9:45am",
@@ -139,290 +139,284 @@
    "10 year 5.06% from 5.03%, after touching 5.10%; Brent −1% to $87.15 (AP). Known."
   ]
  ],
- "planTitle": "INTO THE CLOSE",
+ "planTitle": "INTO THURSDAY DEC 31",
  "means": [
-  "The S&P near <b>7,310</b> is below today's priced range of <b>7,361 to 7,426</b>.",
-  "Volume gamma is now centered at <b>7,300</b> (put wall and magnet) with the call wall at <b>7,320</b>; the OI flip is <b>7,282</b> (Unusual Whales).",
-  "Hawkish minutes and yields over 5% add to a third day of broad selling. That is our reading.",
-  "Thursday is the last session of 2026; Friday is closed."
+  "The S&P closed near <b>7,327</b>. Options price about <b>±0.58%</b> for Thursday, roughly <b>7,284 to 7,369</b>.",
+  "Three straight losses and hawkish minutes go into the last session of 2026. That is our reading.",
+  "The OI gamma flip is <b>7,284</b> and the OI magnet <b>7,300</b>, just under the close; the volume flip is <b>7,312</b> (Unusual Whales).",
+  "Jobless claims <b>Thursday 8:30am</b>; markets are closed Friday, when the chip law takes effect."
  ],
- "calTitle": "TODAY AND THIS WEEK · ET",
+ "calTitle": "THIS WEEK · ET",
  "calendar": [
   [
-   "Done 9:45am",
-   "Chicago PMI 53.9 vs 56.2"
-  ],
-  [
-   "Done 2:00pm",
-   "Fed minutes: more hikes likely"
-  ],
-  [
-   "4:00pm",
-   "Close"
-  ],
-  [
    "Thu 8:30am",
-   "Jobless claims; last session of 2026"
+   "Jobless claims; 189K expected"
+  ],
+  [
+   "Thu 4:00pm",
+   "Last session of 2026"
   ],
   [
    "Fri",
    "Closed; chip law takes effect"
+  ],
+  [
+   "Done today",
+   "S&P down about 0.9%; Fed minutes; Chicago PMI 53.9"
   ]
  ],
- "impNote": "Base is Tuesday's S&P 500 close of 7,393.40 (AP). The S&P level is implied from SPY at about 3:13pm. Moves are Hyperliquid perps at 3:14pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:14pm. Up and down counts are ours from the Unusual Whales screener (502 members). The Yahoo Finance live page read was a 9:37am copy. The Chicago PMI forecast differs: 56.2 (Advisor Perspectives) vs 56 (Yahoo Finance). SPXW daily implied moves were missing, so near term moves use SPY. The FDIC failed bank list was not read; news searches found no failure since Nov 27. The minutes coverage is from Reuters via KELO and Quartz; the Fed's own text was not read.",
+ "impNote": "Base is the S&P 500 at about 7,326.52, implied from SPY's close of 729.61 vs 736.27 and Tuesday's 7,393.40; the official close was not found by 4:25pm and the next update will check it. Moves are Hyperliquid perps at 4:25pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows; other stock moves are Unusual Whales prices just after the close. Gamma levels and skew are from about 4:16pm. SPXW daily implied moves were missing, so Thursday's range uses SPY. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
-  "label": "Tue close",
-  "ts": "2026-12-29T16:00:00-05:00",
-  "spx": 7393.4,
+  "label": "Wed close",
+  "ts": "2026-12-30T16:00:00-05:00",
+  "spx": 7326.52,
   "closes": {
-   "xyz:SP500": 7393.4,
-   "xyz:NVDA": 140.1,
-   "xyz:AMD": 477.06,
-   "xyz:MU": 712.35,
-   "xyz:SMH": 444.12,
-   "xyz:AVGO": 397.77,
-   "xyz:TSM": 342.94,
-   "xyz:LRCX": 181.15,
-   "xyz:SNDK": 86.51,
-   "xyz:WDC": 350.26,
-   "xyz:ASML": 1374.33,
-   "xyz:AMAT": 297.8,
-   "xyz:ORCL": 115.15,
-   "xyz:AAPL": 343.2,
-   "xyz:MSFT": 461.29,
-   "xyz:GOOGL": 285.55,
-   "xyz:AMZN": 273.84,
-   "xyz:META": 721.62,
-   "xyz:TSLA": 384.12
+   "xyz:SP500": 7326.52,
+   "xyz:NVDA": 136.67,
+   "xyz:AMD": 473.05,
+   "xyz:MU": 698.22,
+   "xyz:SMH": 437.14,
+   "xyz:AVGO": 393.2,
+   "xyz:TSM": 341.45,
+   "xyz:LRCX": 175.84,
+   "xyz:SNDK": 85.55,
+   "xyz:WDC": 351.8,
+   "xyz:ASML": 1367.67,
+   "xyz:AMAT": 290.41,
+   "xyz:ORCL": 113.15,
+   "xyz:AAPL": 340.1,
+   "xyz:MSFT": 461.09,
+   "xyz:GOOGL": 281.85,
+   "xyz:AMZN": 271.9,
+   "xyz:META": 705.0,
+   "xyz:TSLA": 387.38
   },
   "perp": {
-   "xyz:SP500": 7390.2,
-   "xyz:XYZ100": 27741.0,
-   "xyz:JP225": 60559.0,
-   "xyz:KR200": 781.85,
-   "xyz:NVDA": 140.17,
-   "xyz:AMD": 476.77,
-   "xyz:MU": 712.66,
-   "xyz:SNDK": 86.517,
-   "xyz:WDC": 351.06,
-   "xyz:STX": 603.26,
-   "xyz:AVGO": 398.12,
-   "xyz:TSM": 343.0,
-   "xyz:ASML": 1377.3,
-   "xyz:LRCX": 180.87,
-   "xyz:AMAT": 297.36,
-   "xyz:SMH": 444.35,
-   "xyz:SKHX": 839.85,
-   "xyz:SMSN": 131.35,
-   "xyz:KIOXIA": 52.011,
-   "xyz:ORCL": 115.26,
-   "xyz:AAPL": 343.3,
-   "xyz:MSFT": 461.58,
-   "xyz:GOOGL": 285.66,
-   "xyz:AMZN": 274.05,
-   "xyz:META": 722.05,
-   "xyz:TSLA": 384.09,
-   "xyz:GOLD": 3545.4,
-   "xyz:SILVER": 41.159,
-   "xyz:BRENTOIL": 86.958,
-   "xyz:CL": 78.774,
-   "xyz:JPY": 162.66,
-   "xyz:EUR": 1.0631,
-   "BTC": 47949.0,
-   "ETH": 1534.6,
-   "SOL": 59.0,
-   "xyz:HOOD": 72.068,
-   "xyz:INTC": 57.531,
-   "xyz:PLTR": 208.42,
-   "xyz:COIN": 96.43,
-   "xyz:MSTR": 62.556,
-   "xyz:CRCL": 45.022,
-   "xyz:NFLX": 63.086,
-   "xyz:LLY": 1351.3,
-   "xyz:RIVN": 12.894,
-   "xyz:BABA": 81.715,
-   "xyz:CRWV": 56.437,
-   "xyz:GME": 21.118,
-   "xyz:HIMS": 12.596,
-   "xyz:LITE": 626.81,
-   "xyz:MRVL": 159.53,
-   "xyz:RKLB": 53.688,
-   "xyz:ARM": 179.74,
-   "xyz:DELL": 357.3,
-   "xyz:IBM": 284.59,
-   "xyz:NOW": 80.252,
-   "xyz:NBIS": 91.168,
-   "xyz:NOK": 8.2422,
-   "xyz:BE": 208.77,
-   "xyz:QCOM": 163.03,
-   "xyz:GEV": 811.36,
-   "xyz:IREN": 14.146,
-   "xyz:NET": 396.95,
-   "xyz:CRWD": 262.77,
-   "xyz:AAOI": 30.853,
-   "xyz:MRNA": 250.85,
-   "xyz:CVX": 215.16,
-   "xyz:UMC": 12.564,
-   "xyz:GLW": 105.76,
-   "xyz:TTWO": 208.44,
-   "xyz:PANW": 507.18,
-   "xyz:SNOW": 303.37
+   "xyz:SP500": 7325.9,
+   "xyz:XYZ100": 27537.0,
+   "xyz:JP225": 60468.0,
+   "xyz:KR200": 775.26,
+   "xyz:NVDA": 136.63,
+   "xyz:AMD": 472.74,
+   "xyz:MU": 698.1,
+   "xyz:SNDK": 85.523,
+   "xyz:WDC": 352.38,
+   "xyz:AVGO": 393.73,
+   "xyz:TSM": 341.83,
+   "xyz:ASML": 1368.2,
+   "xyz:LRCX": 176.19,
+   "xyz:AMAT": 291.34,
+   "xyz:SMH": 437.59,
+   "xyz:SKHX": 822.6,
+   "xyz:SMSN": 129.65,
+   "xyz:KIOXIA": 54.278,
+   "xyz:ORCL": 113.41,
+   "xyz:AAPL": 339.67,
+   "xyz:MSFT": 461.64,
+   "xyz:GOOGL": 281.96,
+   "xyz:AMZN": 271.78,
+   "xyz:META": 704.65,
+   "xyz:TSLA": 387.33,
+   "xyz:GOLD": 3523.2,
+   "xyz:SILVER": 40.434,
+   "xyz:BRENTOIL": 85.06,
+   "xyz:CL": 77.115,
+   "xyz:COPPER": 5.4842,
+   "xyz:JPY": 162.33,
+   "xyz:EUR": 1.0602,
+   "BTC": 48279.0,
+   "ETH": 1558.2,
+   "SOL": 58.762,
+   "xyz:HOOD": 70.262,
+   "xyz:INTC": 56.563,
+   "xyz:PLTR": 212.81,
+   "xyz:COIN": 93.391,
+   "xyz:MSTR": 62.425,
+   "xyz:CRCL": 43.364,
+   "xyz:NFLX": 62.313,
+   "xyz:COST": 1053.8,
+   "xyz:LLY": 1340.0,
+   "xyz:RIVN": 12.718,
+   "xyz:BABA": 81.637,
+   "xyz:CRWV": 53.815,
+   "xyz:GME": 20.922,
+   "xyz:HIMS": 12.313,
+   "xyz:DKNG": 17.369,
+   "xyz:LITE": 620.3,
+   "xyz:BX": 113.46,
+   "xyz:MRVL": 157.96,
+   "xyz:RKLB": 53.448,
+   "xyz:ZM": 88.049,
+   "xyz:EBAY": 95.437,
+   "xyz:ARM": 175.4,
+   "xyz:DELL": 359.22,
+   "xyz:IBM": 285.82,
+   "xyz:NOW": 81.148,
+   "xyz:NBIS": 88.263,
+   "xyz:NOK": 8.2692,
+   "xyz:BE": 210.39,
+   "xyz:QCOM": 160.65,
+   "xyz:IREN": 13.071,
+   "xyz:NET": 416.55,
+   "xyz:CRWD": 272.0,
+   "xyz:RDDT": 107.55,
+   "xyz:AAOI": 30.069,
+   "xyz:MRNA": 259.73,
+   "xyz:UMC": 12.438,
+   "xyz:TTWO": 205.87,
+   "xyz:PANW": 521.72,
+   "xyz:SMCI": 26.09,
+   "xyz:SNOW": 306.92
   },
-  "closesSrc": "S&P 500 7,393.40 (AP). Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
-  "prevChg": -0.34
+  "closesSrc": "S&P 500 about 7,326.52, implied from the SPY close; the official close was not found by 4:25pm. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
+  "prevChg": -0.9
  },
  "anchor": {
-  "label": "Since 9:30am",
-  "ts": "2026-12-30T09:30:00-05:00",
+  "label": "Since 4:00pm",
+  "ts": "2026-12-30T16:00:00-05:00",
   "prices": {
-   "xyz:SP500": 7389.8,
-   "xyz:XYZ100": 27809.0,
-   "xyz:JP225": 60867.0,
-   "xyz:KR200": 789.26,
-   "xyz:NVDA": 140.45,
-   "xyz:AMD": 479.69,
-   "xyz:MU": 716.45,
-   "xyz:SNDK": 88.008,
-   "xyz:WDC": 351.96,
-   "xyz:STX": 606.11,
-   "xyz:AVGO": 399.37,
-   "xyz:TSM": 347.85,
-   "xyz:ASML": 1384.5,
-   "xyz:LRCX": 181.34,
-   "xyz:AMAT": 299.46,
-   "xyz:SMH": 446.96,
-   "xyz:SKHX": 845.2,
-   "xyz:SMSN": 132.2,
-   "xyz:KIOXIA": 55.575,
-   "xyz:ORCL": 115.87,
-   "xyz:AAPL": 342.17,
-   "xyz:MSFT": 460.65,
-   "xyz:GOOGL": 285.2,
-   "xyz:AMZN": 274.41,
-   "xyz:META": 721.23,
-   "xyz:TSLA": 387.89,
-   "xyz:GOLD": 3545.5,
-   "xyz:SILVER": 41.173,
-   "xyz:BRENTOIL": 85.457,
-   "xyz:CL": 77.249,
-   "xyz:COPPER": 5.5278,
-   "xyz:JPY": 162.35,
-   "xyz:EUR": 1.0616,
-   "BTC": 48970.0,
-   "ETH": 1589.3,
-   "SOL": 60.603,
-   "xyz:HOOD": 72.546,
-   "xyz:INTC": 57.819,
-   "xyz:PLTR": 210.01,
-   "xyz:COIN": 97.778,
-   "xyz:MSTR": 64.274,
-   "xyz:CRCL": 45.807,
-   "xyz:NFLX": 62.809,
-   "xyz:COST": 1054.0,
-   "xyz:LLY": 1350.0,
-   "xyz:RIVN": 12.855,
-   "xyz:BABA": 82.875,
-   "xyz:CRWV": 56.603,
-   "xyz:GME": 21.077,
-   "xyz:HIMS": 12.671,
-   "xyz:DKNG": 17.874,
-   "xyz:LITE": 627.41,
-   "xyz:BX": 115.16,
-   "xyz:MRVL": 160.12,
-   "xyz:RKLB": 53.732,
-   "xyz:ZM": 88.577,
-   "xyz:EBAY": 98.316,
-   "xyz:ARM": 180.89,
-   "xyz:DELL": 359.26,
-   "xyz:IBM": 284.9,
-   "xyz:NOW": 80.579,
-   "xyz:NBIS": 91.515,
-   "xyz:NOK": 8.3041,
-   "xyz:BE": 209.9,
-   "xyz:QCOM": 163.98,
-   "xyz:GEV": 810.32,
-   "xyz:IREN": 14.475,
-   "xyz:NET": 408.17,
-   "xyz:CRWD": 271.51,
-   "xyz:RDDT": 107.68,
-   "xyz:AAOI": 30.945,
-   "xyz:MRNA": 252.35,
-   "xyz:CVX": 214.0,
-   "xyz:UMC": 12.647,
-   "xyz:GLW": 106.8,
-   "xyz:TTWO": 209.15,
-   "xyz:ICE": 183.57,
-   "xyz:PANW": 517.8,
-   "xyz:SMCI": 26.603,
-   "xyz:RBLX": 79.175,
-   "xyz:SNOW": 308.22
+   "xyz:SP500": 7325.9,
+   "xyz:XYZ100": 27537.0,
+   "xyz:JP225": 60468.0,
+   "xyz:KR200": 775.26,
+   "xyz:NVDA": 136.63,
+   "xyz:AMD": 472.74,
+   "xyz:MU": 698.1,
+   "xyz:SNDK": 85.523,
+   "xyz:WDC": 352.38,
+   "xyz:AVGO": 393.73,
+   "xyz:TSM": 341.83,
+   "xyz:ASML": 1368.2,
+   "xyz:LRCX": 176.19,
+   "xyz:AMAT": 291.34,
+   "xyz:SMH": 437.59,
+   "xyz:SKHX": 822.6,
+   "xyz:SMSN": 129.65,
+   "xyz:KIOXIA": 54.278,
+   "xyz:ORCL": 113.41,
+   "xyz:AAPL": 339.67,
+   "xyz:MSFT": 461.64,
+   "xyz:GOOGL": 281.96,
+   "xyz:AMZN": 271.78,
+   "xyz:META": 704.65,
+   "xyz:TSLA": 387.33,
+   "xyz:GOLD": 3523.2,
+   "xyz:SILVER": 40.434,
+   "xyz:BRENTOIL": 85.06,
+   "xyz:CL": 77.115,
+   "xyz:COPPER": 5.4842,
+   "xyz:JPY": 162.33,
+   "xyz:EUR": 1.0602,
+   "BTC": 48279.0,
+   "ETH": 1558.2,
+   "SOL": 58.762,
+   "xyz:HOOD": 70.262,
+   "xyz:INTC": 56.563,
+   "xyz:PLTR": 212.81,
+   "xyz:COIN": 93.391,
+   "xyz:MSTR": 62.425,
+   "xyz:CRCL": 43.364,
+   "xyz:NFLX": 62.313,
+   "xyz:COST": 1053.8,
+   "xyz:LLY": 1340.0,
+   "xyz:RIVN": 12.718,
+   "xyz:BABA": 81.637,
+   "xyz:CRWV": 53.815,
+   "xyz:GME": 20.922,
+   "xyz:HIMS": 12.313,
+   "xyz:DKNG": 17.369,
+   "xyz:LITE": 620.3,
+   "xyz:BX": 113.46,
+   "xyz:MRVL": 157.96,
+   "xyz:RKLB": 53.448,
+   "xyz:ZM": 88.049,
+   "xyz:EBAY": 95.437,
+   "xyz:ARM": 175.4,
+   "xyz:DELL": 359.22,
+   "xyz:IBM": 285.82,
+   "xyz:NOW": 81.148,
+   "xyz:NBIS": 88.263,
+   "xyz:NOK": 8.2692,
+   "xyz:BE": 210.39,
+   "xyz:QCOM": 160.65,
+   "xyz:IREN": 13.071,
+   "xyz:NET": 416.55,
+   "xyz:CRWD": 272.0,
+   "xyz:RDDT": 107.55,
+   "xyz:AAOI": 30.069,
+   "xyz:MRNA": 259.73,
+   "xyz:UMC": 12.438,
+   "xyz:TTWO": 205.87,
+   "xyz:PANW": 521.72,
+   "xyz:SMCI": 26.09,
+   "xyz:SNOW": 306.92
   }
  },
  "ladder": {
-  "bull": 7361,
-  "floor": 7252,
+  "bull": 7369,
+  "floor": 7284,
   "marks": [
    [
-    7251.67,
-    "Vol gamma flip 7,252",
+    7284,
+    "Thu implied low 7,284",
     1
    ],
    [
-    7280,
-    "OI put wall 7,280",
+    7283.52,
+    "OI gamma flip 7,284",
     0
    ],
    [
-    7282.04,
-    "OI gamma flip 7,282",
+    7300,
+    "Wed low about 7,300",
     1
    ],
    [
     7300,
-    "Vol put wall and magnet 7,300",
+    "OI gamma magnet 7,300",
     0
    ],
    [
-    7309.65,
-    "Now about 7,310",
+    7312.06,
+    "Vol gamma flip 7,312",
     1
    ],
    [
     7320,
-    "Vol call wall 7,320",
+    "Vol put wall 7,320",
     0
    ],
    [
-    7361,
-    "Wed implied low 7,361",
+    7330,
+    "Vol call wall 7,330",
     1
    ],
    [
-    7393.4,
-    "Tue close 7,393",
+    7369,
+    "Thu implied high 7,369",
     0
    ]
   ],
-  "bullText": "Back over 7,361, the bottom of today's range, the slide eases.",
-  "rangeText": "Options priced ±0.44% for today, about 7,361 to 7,426; SPY prices about ±0.17% for the rest of today (Unusual Whales). The S&P is near 7,310.",
-  "riskText": "Under 7,280, the OI put wall and flip, the 7,252 volume flip is next."
+  "bullText": "Over 7,369, the top of Thursday's range, the S&P recovers part of the three day slide.",
+  "rangeText": "Options price about ±0.58% for Thursday, about 7,284 to 7,369 from the close (SPY, Unusual Whales, about 4:16pm).",
+  "riskText": "Under 7,300, Wednesday's low, and the 7,284 gamma flip, the slide extends toward 7,284."
  },
  "chart": {
-  "title": "PATH · SINCE TUE 4PM CLOSE",
-  "start": "2026-12-29T16:00:00-05:00",
-  "startLabel": "Tue 4pm",
+  "title": "PATH · SINCE WED 4PM CLOSE",
+  "start": "2026-12-30T16:00:00-05:00",
+  "startLabel": "Wed 4pm",
   "marker": [
-   "2026-12-29T09:30:00-05:00",
-   "9:30am: open"
+   "2026-12-30T16:00:00-05:00",
+   "4:00pm: close"
   ]
  },
  "opt": {
-  "asof": "Wed about 3:13pm gamma levels; skew and 0DTE about 1:14pm (Unusual Whales)",
-  "base": 7393.4,
+  "asof": "Wed about 4:16pm, after the close (Unusual Whales)",
+  "base": 7326.52,
   "em": [
    [
     "January monthly",
-    1.876,
+    1.898,
     "Jan 15 expiry",
     "SPX",
     "2027-01-15"
@@ -494,181 +488,144 @@
    ],
    [
     "Vol call wall",
-    7320,
+    7330,
     "g"
    ],
    [
-    "Vol put wall and magnet",
+    "Vol gamma magnet",
+    7330,
+    "a"
+   ],
+   [
+    "Vol put wall",
+    7320,
+    "r"
+   ],
+   [
+    "Vol gamma flip",
+    7312.06,
+    "b"
+   ],
+   [
+    "OI gamma magnet",
     7300,
     "a"
    ],
    [
     "OI gamma flip",
-    7282.04,
+    7283.52,
     "b"
    ],
    [
     "OI put wall",
     7280,
     "r"
-   ],
-   [
-    "Vol gamma flip",
-    7251.67,
-    "b"
    ]
   ],
   "gex": [
    [
     7200,
-    6934,
-    -13678
+    6791,
+    -13379
    ],
    [
     7250,
-    9500,
-    -22311
+    9021,
+    -21259
    ],
    [
     7300,
-    12873,
-    -27338
+    12217,
+    -25844
    ],
    [
     7325,
-    3825,
-    -8963
+    4064,
+    -9786
+   ],
+   [
+    7330,
+    2582,
+    -14816
    ],
    [
     7350,
-    12682,
-    -21303
-   ],
-   [
-    7375,
-    5626,
-    -5978
+    11907,
+    -18358
    ],
    [
     7400,
-    22817,
-    -20184
+    21757,
+    -19493
    ],
    [
     7450,
-    11740,
-    -8760
+    11199,
+    -8422
    ],
    [
     7500,
-    17467,
-    -9698
+    17389,
+    -9684
    ],
    [
     7600,
-    11533,
-    -5120
+    11530,
+    -5119
    ]
   ],
   "emSpy": [
    [
-    "Rest of today",
-    0.167,
-    "Dec 30 expiry"
-   ],
-   [
     "Thursday Dec 31",
-    0.642,
+    0.577,
     "Dec 31 expiry"
    ],
    [
     "Monday Jan 4",
-    0.888,
+    0.831,
     "Jan 4 expiry"
    ],
    [
-    "Tuesday Jan 5",
-    1.045,
-    "Jan 5 expiry"
+    "Friday Jan 8",
+    1.406,
+    "Jan 8 expiry"
+   ],
+   [
+    "Friday Jan 15",
+    1.934,
+    "Jan 15 expiry"
    ]
   ],
-  "spyBase": 727.93,
-  "emSrc": "Unusual Whales implied moves at about 3:13pm; SPXW dailies were missing, so near term moves are SPY.",
-  "asofTs": "2026-12-30T15:13:00-05:00",
+  "spyBase": 729.61,
+  "emSrc": "Unusual Whales implied moves at about 4:16pm; SPXW dailies were missing, so near term moves are SPY, measured from 729.61.",
+  "asofTs": "2026-12-30T16:16:00-05:00",
   "skew": {
-   "asof": "Wed chains, last trade about 1:14pm (Unusual Whales)",
-   "asofTs": "2026-12-30T15:13:00-05:00",
+   "asof": "Wed chains, last trade about 4:16pm (Unusual Whales)",
+   "asofTs": "2026-12-30T16:16:00-05:00",
    "rows": [
     [
      "Dec 31 weekly",
-     18.4,
-     16.6,
-     15.4
+     17.2,
+     15.7,
+     14.9
     ],
     [
      "Jan 15 monthly",
-     15.7,
-     13.0,
-     11.4
+     15.6,
+     13.1,
+     11.5
     ]
    ]
   },
   "ivchg": [
    [
     "Jan 15 monthly ATM",
-    13.0,
+    13.1,
     11.7
    ]
-  ],
-  "zero": {
-   "asof": "Wed about 1:14pm (Unusual Whales)",
-   "expiry": "Dec 30, SPXW",
-   "note": "Largest strikes within 2% of spot. Puts dominate, heaviest at 7,350 and 7,300.",
-   "rows": [
-    [
-     7300,
-     1169,
-     -2512
-    ],
-    [
-     7310,
-     217,
-     -2130
-    ],
-    [
-     7320,
-     354,
-     -1411
-    ],
-    [
-     7325,
-     637,
-     -2947
-    ],
-    [
-     7330,
-     225,
-     -2026
-    ],
-    [
-     7335,
-     542,
-     -1538
-    ],
-    [
-     7340,
-     606,
-     -1891
-    ],
-    [
-     7350,
-     1713,
-     -5275
-    ]
-   ]
-  }
+  ]
  },
- "recapLabel": "Tue recap",
+ "recapLabel": "Wed recap",
  "sources": [
   [
    "Fed December minutes show strong lean to more rate hikes (Reuters via KELO)",
@@ -1713,57 +1670,61 @@
  ],
  "top3": [
   [
-   "Third straight loss",
-   "SPY −1.1%, S&P near 7,310; 45 up, 457 down."
+   "A third loss",
+   "S&P about 7,327, −0.90%; 68 up, 434 down."
   ],
   [
-   "Chips and megacaps lead",
-   "Nvidia −3.0%, Lam −3.3%, Meta −2.9%."
+   "Hawkish minutes",
+   "Almost all officials see more hikes ahead."
   ],
   [
-   "Minutes lean hawkish",
-   "Almost all officials see more hikes; a couple open to bigger moves (Reuters via KELO)."
+   "Up call wrong",
+   "The close was under Tuesday's 7,393.40."
   ]
  ],
  "risks": [
   [
-   "Into the close",
-   "Selling extends after hawkish minutes."
-  ],
-  [
-   "This afternoon",
-   "A break under 7,300 toward the 7,280 put wall."
+   "Thu 8:30am",
+   "Jobless claims surprise with the Fed leaning to hikes."
   ],
   [
    "Any time",
-   "China countermeasures before Friday."
+   "Yields push further over 5%."
+  ],
+  [
+   "Any time",
+   "China countermeasures before the chip law starts Friday."
   ],
   [
    "Year end",
-   "Thin trading exaggerates moves."
+   "Thin trading can exaggerate moves."
+  ],
+  [
+   "Any time",
+   "Chip selling extends."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "Buyers return after the minutes and the S&P closes over 7,361.",
-   "confirm": "Chips stabilize and breadth improves.",
+   "cond": "The S&P bounces and closes Thursday over 7,369.",
+   "confirm": "Chips and megacaps rebound.",
    "risk": "Yields over 5%.",
    "inval": "A move under 7,300."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P closes between 7,300 and 7,361.",
-   "confirm": "Pinning near the 7,320 volume magnet.",
-   "risk": "Fed minutes surprise.",
-   "inval": "A close outside 7,300 to 7,361."
+   "cond": "The S&P holds between 7,284 and 7,369 on Thursday.",
+   "confirm": "Pinning near 7,300 to 7,330.",
+   "risk": "Claims surprise.",
+   "inval": "A close outside 7,284 to 7,369."
   },
   {
    "n": "Bearish",
-   "cond": "Selling extends and the S&P closes under 7,300.",
-   "confirm": "Hawkish minutes and yields higher.",
-   "risk": "Year end seasonal support.",
-   "inval": "A move over 7,361."
+   "cond": "Selling extends and the S&P closes Thursday under 7,284.",
+   "confirm": "A break of the 7,284 gamma flip.",
+   "risk": "Year end buying.",
+   "inval": "A move over 7,369."
   }
  ],
  "events7": [
@@ -1785,7 +1746,7 @@
    "FED",
    "",
    "",
-   ""
+   "Almost all officials see more hikes (Reuters)"
   ],
   [
    "2026-12-31",
@@ -1819,8 +1780,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Wed about 3:13pm (Unusual Whales)",
-  "asofTs": "2026-12-30T15:13:00-05:00",
+  "asof": "Options: Wed about 4:16pm (Unusual Whales); Fed odds: CME FedWatch via Yahoo Finance, Dec 23",
+  "asofTs": "2026-12-30T16:16:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -2002,27 +1963,27 @@
   "other": [
    [
     "Next moves",
-    "SPY ±0.17% for the rest of today, ±0.64% for Thursday, ±0.89% to Jan 4; SPX Jan 15 ±1.88% (Unusual Whales).",
+    "SPY ±0.58% for Thursday, about 7,284 to 7,369 on the S&P; ±0.83% to Jan 4; SPX Jan 15 ±1.90% (Unusual Whales, 4:16pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.44% for today, 7,361 to 7,426. The S&P is near 7,310 at 3:13pm, below the range.",
+    "Options priced ±0.44% for Wednesday, 7,361 to 7,426. The S&P fell about 0.90% to near 7,327, below the range.",
     "conf"
    ],
    [
     "Gamma",
-    "OI: put wall 7,280, flip 7,282, magnet 7,300, call wall 7,500. Vol: put wall and magnet 7,300, call wall 7,320, flip 7,252 (Unusual Whales, 3:13pm).",
+    "OI: put wall 7,280, flip 7,284, magnet 7,300, call wall 7,500. Vol: flip 7,312, put wall 7,320, call wall and magnet 7,330 (Unusual Whales, 4:16pm).",
     "conf"
    ],
    [
     "Skew",
-    "Dec 31 weekly 25 delta puts 18.4% vs calls 15.4%, ATM 16.6%. Jan 15 ATM 13.0% from 11.7% Tuesday (Unusual Whales chains, 1:14pm).",
+    "Dec 31 weekly 25 delta puts 17.2% vs calls 14.9%, ATM 15.7%. Jan 15 ATM 13.1% from 11.7% Tuesday (Unusual Whales chains, 4:16pm).",
     "conf"
    ],
    [
     "VIX",
-    "15.55, +0.8%, on a Yahoo Finance quote after the close.",
+    "Wednesday's close not found.",
     "conf"
    ],
    [
@@ -2064,54 +2025,54 @@
  },
  "qa": [
   [
-   "How are stocks doing?",
-   "Sharply lower with very weak breadth: SPY −1.1%, QQQ −1.1%, RSP −1.1%; 49 S&P members up, 453 down.",
+   "How did stocks end?",
+   "Lower for a third day. SPY fell 0.90% to 729.61, implying the S&P near 7,327. Official closes were not out by 4:25pm.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "Was our call right?",
+   "No. The call was up vs 7,393.40 and SPY fell 0.90%.",
    "https://unusualwhales.com/"
   ],
   [
    "What did the Fed minutes say?",
-   "Almost all officials judged further hikes likely appropriate; a couple were open to moves larger than 25bp if inflation stalls; most said inflation progress had stalled. The December vote was 12 to 0 (Reuters via KELO; Quartz).",
+   "Almost all officials judged further hikes likely appropriate; a couple were open to larger moves; most said inflation progress had stalled (Reuters via KELO).",
    "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/"
   ],
   [
-   "What is falling most?",
-   "Chips and megacaps: Nvidia −3.0%, Lam −3.3%, Applied −3.0%, Meta −2.9%; Skyworks −7.0%.",
+   "How did chips do?",
+   "Down: Nvidia −2.5%, Lam −3.0%, Applied −2.6%, Micron −2.0%; SMH −1.6%.",
    "https://unusualwhales.com/"
   ],
   [
-   "What is rising?",
-   "Cybersecurity, Okta +4.6%, CrowdStrike +3.1%; airlines, Delta +2.1%, United +2.3%, Southwest +2.8%; Abbott +3.7%.",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html"
+   "What rose?",
+   "Cybersecurity: Okta +5.3%, CrowdStrike +3.7%; airlines; Abbott +4.2%.",
+   "https://unusualwhales.com/"
   ],
   [
-   "What did the Chicago PMI show?",
-   "53.9 in December, down 3.5 points and under the 56.2 forecast; still expansion (Advisor Perspectives).",
+   "How broad was the move?",
+   "68 S&P members rose and 434 fell; no sector ETF rose. RSP −0.92%.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "What did Chicago PMI show?",
+   "53.9 in December, a fourth month of expansion, under forecast (Advisor Perspectives).",
    "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago%2Dpmi%2Ddecember%2D2026"
   ],
   [
-   "Where are yields?",
-   "The 10 year rose to 5.08%, the highest in nearly four weeks (Yahoo Finance).",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html"
-  ],
-  [
-   "Why are stocks falling?",
-   "No midday source states a cause. Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html"
-  ],
-  [
-   "How did rate expectations react?",
-   "Reuters says the minutes reinforced expectations of another hike in January and again in March or April; no updated odds were found.",
-   "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/"
-  ],
-  [
-   "How did stocks close Tuesday?",
-   "S&P 500 7,393.40, −0.34%; Dow 50,455.94; Nasdaq 24,936.33 (AP).",
-   "https://finance.yahoo.com/markets/world%2Dindices/articles/major%2Dus%2Dstock%2Dindexes%2Dfared%2D213323473.html"
-  ],
-  [
-   "What do options price?",
-   "About ±0.17% left today on SPY; volume put wall and magnet at 7,300.",
+   "What do options price for Thursday?",
+   "About ±0.58% on SPY, roughly 7,284 to 7,369.",
    "https://unusualwhales.com/"
+  ],
+  [
+   "When does the chip law take effect?",
+   "Friday, Jan 1 (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
+  ],
+  [
+   "What is due Thursday?",
+   "Jobless claims at 8:30am, 189K expected vs 181K prior; the last session of 2026 (FXEmpire).",
+   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
   ],
   [
    "Any bank failures?",
@@ -2121,20 +2082,20 @@
  ],
  "stories": [
   {
-   "t": "3:13pm",
-   "h": "Stocks slide a third day; 457 S&P members fall",
-   "what": "SPY −1.1%, QQQ −1.1%; the S&P is near 7,310. Only 45 S&P members are up. Nvidia −3.0%, Lam −3.3%; CrowdStrike +3.1% (Unusual Whales).",
-   "why": "Broad selling into the Fed minutes takes the S&P below its priced range. That is our reading.",
-   "assets": "SPX, NVDA, SMH, CRWD",
+   "t": "4:00pm",
+   "h": "The S&P falls about 0.90% for a third straight loss",
+   "what": "SPY closed at 729.61, −0.90%, implying the S&P near 7,327. 68 S&P members rose and 434 fell; Nvidia −2.5%, Lam −3.0%; Okta +5.3%, CrowdStrike +3.7% (Unusual Whales).",
+   "why": "Selling ran through the session and SPY pared losses off its 2:40pm low. That is our reading.",
+   "assets": "SPX, SMH, NVDA, CRWD",
    "impl": "bear",
-   "read": "No midday source states a cause; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
-   "reacted": "The S&P perp is −1.1% since 9:30am (Hyperliquid).",
+   "read": "No source states a cause for the session's moves; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
+   "reacted": "The S&P perp is 7,327, +0.0% since 4:00pm (Hyperliquid).",
    "known": "new",
-   "confirm": "A close under 7,418.97.",
-   "invalid": "A close over 7,418.97.",
+   "confirm": "A Thursday close under 7,284.",
+   "invalid": "A Thursday close over 7,369.",
    "src": "https://unusualwhales.com/",
    "material": true,
-   "changes": "The up call is losing."
+   "changes": "The up call for Wednesday was wrong."
   },
   {
    "t": "2:00pm",
@@ -2151,22 +2112,6 @@
    "src": "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/",
    "material": true,
    "changes": "Adds to pressure on the up call."
-  },
-  {
-   "t": "3:13pm",
-   "h": "Stocks slide a third day; 457 S&P members fall",
-   "what": "SPY −0.9%, QQQ −1.0%; the S&P is near 7,326. Only 45 S&P members are up. Nvidia −2.7%, Lam −3.2%; CrowdStrike +4.7% (Unusual Whales).",
-   "why": "Broad selling into the Fed minutes takes the S&P below its priced range. That is our reading.",
-   "assets": "SPX, NVDA, SMH, CRWD",
-   "impl": "bear",
-   "read": "No midday source states a cause; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
-   "reacted": "The S&P perp is −0.9% since 9:30am (Hyperliquid).",
-   "known": "new",
-   "confirm": "A close under 7,418.97.",
-   "invalid": "A close over 7,418.97.",
-   "src": "https://unusualwhales.com/",
-   "material": true,
-   "changes": "The up call is losing."
   },
   {
    "t": "Asia close",
@@ -2202,8 +2147,8 @@
   }
  ],
  "semis": {
-  "asof": "Prices at about 3:13pm (Unusual Whales); Asia Wednesday (AP); spot memory prices Dec 16",
-  "asofTs": "2026-12-30T15:13:00-05:00",
+  "asof": "Wednesday closes (Unusual Whales); Asia Wednesday (AP); spot memory prices Dec 16",
+  "asofTs": "2026-12-30T16:16:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2224,12 +2169,12 @@
   "notes": [
    [
     "DEMAND",
-    "At 1:14pm: NVDA −3.0%, MU −2.2%, AMD −1.2%, AVGO −1.4%, TSM −0.6%, INTC −1.8%, SNDK −1.3%, SMH −1.9% (Unusual Whales).",
+    "Closes: NVDA −2.5%, MU −2.0%, SNDK −1.1%, WDC +0.3%, AMD −0.8%, AVGO −1.2%, TSM −0.3%, INTC −1.8%, SMH −1.6% (Unusual Whales).",
     "https://unusualwhales.com/"
    ],
    [
     "EXPORT",
-    "The chip law takes effect Friday. Equipment makers fall: Lam −3.3%, Applied −3.0%, KLA −2.3%, ASML −0.8%.",
+    "The chip law takes effect Friday. Equipment makers fell: Lam −3.0%, Applied −2.6%, KLA −2.1%, ASML −0.6%.",
     "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
    ],
    [
@@ -2250,22 +2195,22 @@
   ]
  },
  "forecast": {
-  "dir": "up",
-  "date": "2026-12-30",
-  "ref": 7393.4,
+  "dir": "down",
+  "date": "2026-12-31",
+  "ref": 7326.52,
   "regime": "",
-  "basis": "The up call was made Tuesday. At midday the S&P is near 7,310, −1.13%, with 457 members down. A close under 7,393.40 makes it wrong."
+  "basis": "Three straight losses, hawkish minutes and a close in the lower third of the day's range lean down. Against that, the 7,284 to 7,300 gamma zone sits just under the close and can slow selling. The edge is thin. A Thursday close over Wednesday's close makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-30T15:14:36-05:00",
-  "happened": "Stocks slid for a third day: SPY −1.1%, S&P near 7,310, with 457 members down. Chips and megacaps led; cybersecurity rallied.",
-  "cause": "No midday source states a cause; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
+  "asofTs": "2026-12-30T16:25:02-05:00",
+  "happened": "Stocks fell for a third day and closed about 0.90% down near 7,327; 434 S&P members fell, chips and megacaps led, cybersecurity and airlines rose.",
+  "cause": "No source states a cause for the session; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
   "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html",
-  "since": "New since 1:16pm: hawkish Fed minutes and a deeper slide, 45 up and 457 down. The up call is losing.",
+  "since": "New since 3:14pm: closing prices; SPY pared losses to −0.9% from −1.1%; breadth 68 up and 434 down. The up call for Wednesday was wrong.",
   "expected": [
    [
-    "Chicago PMI (Dec)",
-    "56.2",
+    "Chicago PMI, December",
+    "56.1",
     "53.9",
     "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago%2Dpmi%2Ddecember%2D2026"
    ]
@@ -2274,109 +2219,115 @@
    [
     "Nvidia",
     "down",
-    "−3.0%."
+    "−2.5%."
    ],
    [
     "Lam",
     "down",
-    "−3.3%."
-   ],
-   [
-    "Meta",
-    "down",
-    "−2.9%."
-   ],
-   [
-    "CrowdStrike",
-    "up",
-    "+3.1%."
+    "−3.0%."
    ],
    [
     "Okta",
     "up",
-    "+7.4%."
+    "+5.3%."
+   ],
+   [
+    "CrowdStrike",
+    "up",
+    "+3.7%."
+   ],
+   [
+    "Airlines",
+    "up",
+    "Delta +1.6%, United +1.9%."
    ]
   ],
-  "priced": "SPY ±0.21% left today; volume put wall and magnet 7,320 (Unusual Whales, 3:13pm).",
+  "priced": "±0.58% for Thursday on SPY, about 7,284 to 7,369 (Unusual Whales, 4:16pm).",
   "catalysts": [
-   [
-    "4:00pm",
-    "Close",
-    "7,393.40 decides the call."
-   ],
    [
     "Thu 8:30am",
     "Jobless claims",
+    "Labor market."
+   ],
+   [
+    "Thu 4:00pm",
+    "Year end",
     "Last session of 2026."
    ],
    [
     "Fri",
-    "Chip law",
-    "Takes effect."
+    "Closed",
+    "Chip law takes effect."
    ]
   ],
-  "invalid": "A close under 7,393.40 makes the up call wrong."
+  "invalid": "A Thursday close over Wednesday's close makes the down call wrong."
  },
  "internals": [
   [
-   "S&P 500 members up vs down, 3:13pm",
-   "45 up, 457 down",
+   "S&P 500, implied from SPY",
+   "About 7,326.52 (−0.90%); official index closes not found by 4:25pm",
+   "Our calculation from Unusual Whales SPY closes",
+   "2026-12-30T16:00:00-05:00"
+  ],
+  [
+   "S&P 500 members up vs down, close",
+   "68 up, 434 down, 0 flat",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "Sector ETFs",
-   "0 of 11 up: XLV −0.7%, XLE −0.9%, XLY −0.9%, XLF −1.0%, XLI −1.0%, XLK −1.1%, XLP −1.1%, XLRE −1.1%, XLU −1.4%, XLC −1.6%, XLB −1.6%",
+   "0 of 11 up: XLV −0.6%, XLK −0.6%, XLY −0.6%, XLE −0.6%, XLI −0.7%, XLF −0.9%, XLP −1.2%, XLC −1.3%, XLRE −1.4%, XLU −1.4%, XLB −1.7%",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP −1.1% (214.99), IWM −1.8% (261.69), QQQ −1.1% (667.18) vs SPY −1.1% (727.93)",
+   "RSP −0.92% (215.38), IWM −1.55% (262.45), QQQ −0.75% (669.63) vs SPY −0.90% (729.61)",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:00:00-05:00"
   ],
   [
    "SPY range",
-   "High 736.98, low 726.93, last 727.93",
+   "Open 736.42, high 736.98 at 9:45am, low 726.93 at 2:40pm, close 729.61",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:00:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 53% of members over the 200 day and 41% over the 50 day",
+   "About 53% of members over the 200 day and 42% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "New highs vs lows",
-   "12 S&P members at a 52 week high, 2 at a low",
+   "8 S&P members at a 52 week high, 3 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Up: Okta +4.6%, Abbott +3.7%, Gen Digital +3.3%, CrowdStrike +3.1%, Southwest +2.8%. Down: Skyworks −5.8%, Fidelity National −3.9%, Constellation Energy −3.8%, eBay −3.8%, Rocket −3.7%",
+   "Up: Okta +5.3%, Gen Digital +4.9%, Datadog +4.2%, Abbott +4.2%, CrowdStrike +3.7%. Down: SKYD (entertainment) −6.5%, Otis −4.6%, Rocket −4.5%, Fiserv −4.0%, Lennar −3.8%",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "Havens",
-   "GLD −0.7%, TLT −0.3%, HYG −0.3%, USO −2.8%",
+   "GLD −0.6%, TLT −0.3%, HYG −0.3%, USO −1.9%",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 60.24 (−1.5%)",
+   "KRE 60.07 (−1.8%)",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ],
   [
    "SPY options volume",
-   "5.09M calls vs 7.55M puts, put call ratio 1.48",
+   "6.10M calls vs 8.33M puts, put call ratio 1.36",
    "Unusual Whales",
-   "2026-12-30T15:13:00-05:00"
+   "2026-12-30T16:16:00-05:00"
   ]
  ],
  "gaps": []

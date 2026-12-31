@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-30T16:25:02-05:00",
- "updatedLabel": "Wed 4:25pm ET",
- "next": "8:12pm",
- "kicker": "CLOSE · WED DEC 30 · S&P 500 ABOUT 7,327 (−0.90%) · THIRD STRAIGHT LOSS · HAWKISH FED MINUTES · NVDA −2.5% · SMH −1.6% · 68 UP, 434 DOWN · UP CALL WRONG",
- "headline": "The S&P 500 fell about 0.90% to near 7,327, a third straight loss, on a day the Fed minutes showed almost all officials expect more hikes. Only 68 S&P members rose; Nvidia −2.5%, SMH −1.6%, while cybersecurity and airlines gained.",
- "lede": "SPY closed at 729.61, −0.90%, after a high of 736.98 at 9:45am and a low of 726.93 at 2:40pm, then pared losses into the close. The index level is implied from SPY; the official close was not out by 4:25pm. Our up call vs 7,393.40 was wrong. Thursday is the last session of 2026.",
+ "updated": "2026-12-30T20:14:42-05:00",
+ "updatedLabel": "Wed 8:14pm ET",
+ "next": "7:12am",
+ "kicker": "EVENING · WED DEC 30 · S&P 500 7,331.44 (−0.84%) · DOW 49,962.51 (−1.0%) · NASDAQ 24,729.82 (−0.8%) · VIX 16.82 · LAST SESSION THURSDAY · S&P PERP 7,322 (−0.1%)",
+ "headline": "The S&P 500 fell 61.96 points to 7,331.44, a third straight loss, after Fed minutes showed concern about persistent inflation and almost all officials expect more hikes (IBTimes via Yahoo Finance). Perps since the close: S&P −0.1%, Nvidia −0.2%, Nikkei −0.3%.",
+ "lede": "Closes on Yahoo Finance: Dow 49,962.51, −0.98%; Nasdaq 24,729.82, −0.83%; Russell 2000 2,645.17, −1.53%; VIX 16.82, +8.2%. AP said the pullback intensified around the time the minutes came out and chipmakers fell ahead of Friday's export law. Thursday is the last session of 2026.",
  "pills": [
   [
    "r",
-   "S&P about 7,327 · −0.90%"
+   "S&P 7,331.44 · −0.84%"
   ],
   [
    "r",
-   "68 up, 434 down"
+   "Russell −1.5%"
+  ],
+  [
+   "r",
+   "VIX 16.82"
   ],
   [
    "r",
    "Hawkish minutes"
   ],
   [
-   "r",
-   "NVDA −2.5% · LRCX −3.0%"
-  ],
-  [
-   "g",
-   "CRWD +3.7% · OKTA +5.3%"
+   "a",
+   "S&P perp 7,322 · −0.1%"
   ],
   [
    "r",
@@ -34,8 +34,8 @@
  "drivers": [
   [
    "r",
-   "BROAD SELLING",
-   "68 S&P members rose and 434 fell; none of the 11 sector ETFs rose. RSP −0.92%, IWM −1.55%, QQQ −0.75% (Unusual Whales)."
+   "OFFICIAL CLOSES",
+   "S&P 500 7,331.44, −61.96; Dow 49,962.51, −493.43; Nasdaq 24,729.82, −206.51; Russell 2000 2,645.17, −41.16 (Yahoo Finance quotes). 68 S&P members rose and 434 fell, our count."
   ],
   [
    "r",
@@ -55,22 +55,34 @@
  ],
  "picks": [
   [
-   "4:00pm",
+   "4:30pm",
    "FUT",
    "dn",
-   "SPY closed at 729.61, −0.90%; QQQ −0.75%, RSP −0.92%, IWM −1.55% (Unusual Whales). The S&P is about 7,327, implied from SPY; the official close was not found by 4:25pm. New."
+   "Closes: S&P 500 7,331.44 (−61.96, −0.84%), Dow 49,962.51 (−493.43), Nasdaq 24,729.82 (−206.51, −0.83%), Russell 2000 2,645.17 (−41.16, −1.53%); VIX 16.82, +1.27 (Yahoo Finance quotes with IBTimes). New."
+  ],
+  [
+   "8:14pm",
+   "FUT",
+   "",
+   "Perps since 4:00pm: S&P −0.1%, Nasdaq 100 −0.1%, Nikkei −0.3%, Korea 200 +0.0%, Nvidia −0.2%, MU −0.2%, SK hynix +0.2%, bitcoin +6.5%, gold −0.2%, Brent +1.5% (Hyperliquid). New."
+  ],
+  [
+   "2:42pm",
+   "OIL",
+   "dn",
+   "Brent −3.2% to $84.35 in the afternoon; the 10 year 5.06% from 5.07% (AP). Trump Media −10.1% after a judge's ruling (AP). New."
   ],
   [
    "4:00pm",
    "AI",
    "dn",
-   "Closes: NVDA −2.5%, LRCX −3.0%, AMAT −2.6%, MU −2.0%, KLAC −2.1%, AVGO −1.2%, SNDK −1.1%, AMD −0.8%, ASML −0.6%, TSM −0.3%, SMH −1.6% (Unusual Whales). New."
+   "Closes: NVDA −2.5%, LRCX −3.0%, AMAT −2.6%, MU −2.0%, KLAC −2.1%, AVGO −1.2%, SNDK −1.1%, AMD −0.8%, ASML −0.6%, TSM −0.3%, SMH −1.6% (Unusual Whales). Known."
   ],
   [
    "4:00pm",
    "FUT",
    "up",
-   "Gainers: Okta +5.3%, Gen Digital +4.9%, Datadog +4.2%, Abbott +4.2%, CrowdStrike +3.7%; airlines Delta +1.6%, United +1.9% (Unusual Whales). New."
+   "Gainers: Okta +5.3%, Gen Digital +4.9%, Datadog +4.2%, Abbott +4.2%, CrowdStrike +3.7%; airlines Delta +1.6%, United +1.9% (Unusual Whales). Known."
   ],
   [
    "2:00pm",
@@ -125,25 +137,13 @@
    "ASIA",
    "up",
    "Kospi ended 2026 up 22.9%, Nikkei about 21%, Taiex about 35%; Hang Seng about −11% and Shanghai about −10% year to date (MLQ, citing Yonhap). Known."
-  ],
-  [
-   "Overnight",
-   "OIL",
-   "dn",
-   "Brent −1.4% to $86.00, WTI −1.3% to $77.93; dollar 162.43 yen (AP). Known."
-  ],
-  [
-   "Close",
-   "FED",
-   "dn",
-   "10 year 5.06% from 5.03%, after touching 5.10%; Brent −1% to $87.15 (AP). Known."
   ]
  ],
  "planTitle": "INTO THURSDAY DEC 31",
  "means": [
-  "The S&P closed near <b>7,327</b>. Options price about <b>±0.58%</b> for Thursday, roughly <b>7,284 to 7,369</b>.",
+  "The S&P closed at <b>7,331.44</b>. Options price about <b>±0.58%</b> for Thursday, roughly <b>7,289 to 7,374</b>.",
   "Three straight losses and hawkish minutes go into the last session of 2026. That is our reading.",
-  "The OI gamma flip is <b>7,284</b> and the OI magnet <b>7,300</b>, just under the close; the volume flip is <b>7,312</b> (Unusual Whales).",
+  "The OI gamma flip is <b>7,284</b> and the OI magnet <b>7,300</b>, under the close; the volume flip is <b>7,312</b> (Unusual Whales).",
   "Jobless claims <b>Thursday 8:30am</b>; markets are closed Friday, when the chip law takes effect."
  ],
  "calTitle": "THIS WEEK · ET",
@@ -162,16 +162,16 @@
   ],
   [
    "Done today",
-   "S&P down about 0.9%; Fed minutes; Chicago PMI 53.9"
+   "S&P 7,331.44, −0.84%; Fed minutes; Chicago PMI 53.9"
   ]
  ],
- "impNote": "Base is the S&P 500 at about 7,326.52, implied from SPY's close of 729.61 vs 736.27 and Tuesday's 7,393.40; the official close was not found by 4:25pm and the next update will check it. Moves are Hyperliquid perps at 4:25pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows; other stock moves are Unusual Whales prices just after the close. Gamma levels and skew are from about 4:16pm. SPXW daily implied moves were missing, so Thursday's range uses SPY. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is the S&P 500 close of 7,331.44 (Yahoo Finance quote; IBTimes gives −0.84%); the Close brief's implied 7,326.52 was 4.9 points low. AP's closing table was not found by 8:14pm. Moves are Hyperliquid perps at 8:14pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows. Gamma levels and skew are from about 4:16pm; SPXW daily implied moves were missing, so Thursday's range uses SPY. The VIX of 16.82 is a Yahoo Finance quote. Brent is AP's afternoon price, not a settle. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-30T16:00:00-05:00",
-  "spx": 7326.52,
+  "spx": 7331.44,
   "closes": {
-   "xyz:SP500": 7326.52,
+   "xyz:SP500": 7331.44,
    "xyz:NVDA": 136.67,
    "xyz:AMD": 473.05,
    "xyz:MU": 698.22,
@@ -268,8 +268,8 @@
    "xyz:SMCI": 26.09,
    "xyz:SNOW": 306.92
   },
-  "closesSrc": "S&P 500 about 7,326.52, implied from the SPY close; the official close was not found by 4:25pm. Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
-  "prevChg": -0.9
+  "closesSrc": "S&P 500 7,331.44 (Yahoo Finance quote; IBTimes). Core ETF and stock closes from Unusual Whales daily rows; other stocks are Unusual Whales prices just after the close.",
+  "prevChg": -0.84
  },
  "anchor": {
   "label": "Since 4:00pm",
@@ -353,53 +353,53 @@
   }
  },
  "ladder": {
-  "bull": 7369,
-  "floor": 7284,
+  "bull": 7374,
+  "floor": 7289,
   "marks": [
-   [
-    7284,
-    "Thu implied low 7,284",
-    1
-   ],
    [
     7283.52,
     "OI gamma flip 7,284",
-    0
-   ],
-   [
-    7300,
-    "Wed low about 7,300",
     1
    ],
    [
-    7300,
-    "OI gamma magnet 7,300",
+    7289,
+    "Thu implied low 7,289",
     0
+   ],
+   [
+    7300,
+    "Wed low about 7,300; OI magnet",
+    1
    ],
    [
     7312.06,
     "Vol gamma flip 7,312",
-    1
+    0
    ],
    [
     7320,
     "Vol put wall 7,320",
-    0
-   ],
-   [
-    7330,
-    "Vol call wall 7,330",
     1
    ],
    [
-    7369,
-    "Thu implied high 7,369",
+    7331.44,
+    "Wed close 7,331",
+    0
+   ],
+   [
+    7374,
+    "Thu implied high 7,374",
+    1
+   ],
+   [
+    7393.4,
+    "Tue close 7,393",
     0
    ]
   ],
-  "bullText": "Over 7,369, the top of Thursday's range, the S&P recovers part of the three day slide.",
-  "rangeText": "Options price about ±0.58% for Thursday, about 7,284 to 7,369 from the close (SPY, Unusual Whales, about 4:16pm).",
-  "riskText": "Under 7,300, Wednesday's low, and the 7,284 gamma flip, the slide extends toward 7,284."
+  "bullText": "Over 7,374, the top of Thursday's range, the S&P recovers part of the three day slide.",
+  "rangeText": "Options price about ±0.58% for Thursday, about 7,289 to 7,374 from the 7,331.44 close (SPY, Unusual Whales, about 4:16pm). The perp is 7,322.",
+  "riskText": "Under 7,289 and the 7,284 gamma flip, the slide extends."
  },
  "chart": {
   "title": "PATH · SINCE WED 4PM CLOSE",
@@ -412,7 +412,7 @@
  },
  "opt": {
   "asof": "Wed about 4:16pm, after the close (Unusual Whales)",
-  "base": 7326.52,
+  "base": 7331.44,
   "em": [
    [
     "January monthly",
@@ -627,6 +627,14 @@
  },
  "recapLabel": "Wed recap",
  "sources": [
+  [
+   "Fed minutes show continued hawkishness; stocks fall a third day (IBTimes via Yahoo Finance)",
+   "https://finance.yahoo.com/economy/policy/articles/fed-minutes-showed-continued-hawkishness-210646847.html"
+  ],
+  [
+   "Wall Street's losses mount in the final stretch of 2026 (AP via Yahoo Finance Canada)",
+   "https://ca.finance.yahoo.com/news/asian-shares-mixed-pullback-major-075507000.html"
+  ],
   [
    "Fed December minutes show strong lean to more rate hikes (Reuters via KELO)",
    "https://kelo.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
@@ -1671,7 +1679,7 @@
  "top3": [
   [
    "A third loss",
-   "S&P about 7,327, −0.90%; 68 up, 434 down."
+   "S&P 7,331.44, −0.84%; Russell −1.5%; VIX 16.82."
   ],
   [
    "Hawkish minutes",
@@ -1707,24 +1715,24 @@
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P bounces and closes Thursday over 7,369.",
+   "cond": "The S&P bounces and closes Thursday over 7,374.",
    "confirm": "Chips and megacaps rebound.",
    "risk": "Yields over 5%.",
    "inval": "A move under 7,300."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,284 and 7,369 on Thursday.",
+   "cond": "The S&P holds between 7,289 and 7,374 on Thursday.",
    "confirm": "Pinning near 7,300 to 7,330.",
    "risk": "Claims surprise.",
-   "inval": "A close outside 7,284 to 7,369."
+   "inval": "A close outside 7,289 to 7,374."
   },
   {
    "n": "Bearish",
-   "cond": "Selling extends and the S&P closes Thursday under 7,284.",
+   "cond": "Selling extends and the S&P closes Thursday under 7,289.",
    "confirm": "A break of the 7,284 gamma flip.",
    "risk": "Year end buying.",
-   "inval": "A move over 7,369."
+   "inval": "A move over 7,374."
   }
  ],
  "events7": [
@@ -1805,7 +1813,7 @@
    ],
    [
     "Treasuries",
-    "10 year 5.08% Wednesday morning, the highest in nearly four weeks (Yahoo Finance).",
+    "10 year about 5.06% Wednesday from 5.07% (AP, afternoon).",
     "conf"
    ],
    [
@@ -1963,12 +1971,12 @@
   "other": [
    [
     "Next moves",
-    "SPY ±0.58% for Thursday, about 7,284 to 7,369 on the S&P; ±0.83% to Jan 4; SPX Jan 15 ±1.90% (Unusual Whales, 4:16pm).",
+    "SPY ±0.58% for Thursday, about 7,289 to 7,374 on the S&P; ±0.83% to Jan 4; SPX Jan 15 ±1.90% (Unusual Whales, 4:16pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.44% for Wednesday, 7,361 to 7,426. The S&P fell about 0.90% to near 7,327, below the range.",
+    "Options priced ±0.44% for Wednesday, 7,361 to 7,426. The S&P fell 0.84% to 7,331.44, below the range.",
     "conf"
    ],
    [
@@ -1983,12 +1991,12 @@
    ],
    [
     "VIX",
-    "Wednesday's close not found.",
+    "16.82, +1.27, +8.2%, on a Yahoo Finance quote.",
     "conf"
    ],
    [
     "Oil",
-    "Brent $87.15, −1% Tuesday (AP).",
+    "Brent $84.35, −3.2%, Wednesday afternoon (AP).",
     "conf"
    ],
    [
@@ -2026,8 +2034,13 @@
  "qa": [
   [
    "How did stocks end?",
-   "Lower for a third day. SPY fell 0.90% to 729.61, implying the S&P near 7,327. Official closes were not out by 4:25pm.",
-   "https://unusualwhales.com/"
+   "Lower for a third day. S&P 500 7,331.44, −0.84%; Dow 49,962.51; Nasdaq 24,729.82, −0.83%; Russell 2000 2,645.17, −1.53% (Yahoo Finance quotes).",
+   "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html"
+  ],
+  [
+   "Why did stocks fall?",
+   "IBTimes says stocks closed lower after the minutes showed concern about persistent inflation. AP said the pullback intensified around the minutes' release and chipmakers fell ahead of Friday's export law.",
+   "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html"
   ],
   [
    "Was our call right?",
@@ -2061,7 +2074,7 @@
   ],
   [
    "What do options price for Thursday?",
-   "About ±0.58% on SPY, roughly 7,284 to 7,369.",
+   "About ±0.58% on SPY, roughly 7,289 to 7,374.",
    "https://unusualwhales.com/"
   ],
   [
@@ -2083,17 +2096,17 @@
  "stories": [
   {
    "t": "4:00pm",
-   "h": "The S&P falls about 0.90% for a third straight loss",
-   "what": "SPY closed at 729.61, −0.90%, implying the S&P near 7,327. 68 S&P members rose and 434 fell; Nvidia −2.5%, Lam −3.0%; Okta +5.3%, CrowdStrike +3.7% (Unusual Whales).",
+   "h": "The S&P falls 0.84% to 7,331.44 for a third straight loss",
+   "what": "S&P 500 7,331.44, −61.96; Dow 49,962.51, −493.43; Nasdaq 24,729.82; Russell 2000 2,645.17, −1.53% (Yahoo Finance quotes). 68 S&P members rose and 434 fell, our count.",
    "why": "Selling ran through the session and SPY pared losses off its 2:40pm low. That is our reading.",
    "assets": "SPX, SMH, NVDA, CRWD",
    "impl": "bear",
-   "read": "No source states a cause for the session's moves; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
-   "reacted": "The S&P perp is 7,327, +0.0% since 4:00pm (Hyperliquid).",
-   "known": "new",
-   "confirm": "A Thursday close under 7,284.",
-   "invalid": "A Thursday close over 7,369.",
-   "src": "https://unusualwhales.com/",
+   "read": "IBTimes: stocks closed lower for a third session after the minutes showed concern about persistent inflation. AP: the pullback intensified around the minutes' release.",
+   "reacted": "The S&P perp is 7,322, −0.1% since 4:00pm (Hyperliquid).",
+   "known": "known",
+   "confirm": "A Thursday close under 7,289.",
+   "invalid": "A Thursday close over 7,374.",
+   "src": "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html",
    "material": true,
    "changes": "The up call for Wednesday was wrong."
   },
@@ -2197,16 +2210,16 @@
  "forecast": {
   "dir": "down",
   "date": "2026-12-31",
-  "ref": 7326.52,
+  "ref": 7331.44,
   "regime": "",
-  "basis": "Three straight losses, hawkish minutes and a close in the lower third of the day's range lean down. Against that, the 7,284 to 7,300 gamma zone sits just under the close and can slow selling. The edge is thin. A Thursday close over Wednesday's close makes it wrong."
+  "basis": "Three straight losses, hawkish minutes and a close in the lower third of the day's range lean down. Against that, the 7,284 to 7,300 gamma zone sits just under the close and can slow selling. The edge is thin. A Thursday close over 7,331.44 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-30T16:25:02-05:00",
-  "happened": "Stocks fell for a third day and closed about 0.90% down near 7,327; 434 S&P members fell, chips and megacaps led, cybersecurity and airlines rose.",
-  "cause": "No source states a cause for the session; Yahoo Finance cited AI concerns, geopolitics and the Fed before the open.",
-  "causeSrc": "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dwednesday%2Ddecember%2D30%2Ddow%2Dsp%2D500%2Dnasdaq%2D123530806.html",
-  "since": "New since 3:14pm: closing prices; SPY pared losses to −0.9% from −1.1%; breadth 68 up and 434 down. The up call for Wednesday was wrong.",
+  "asofTs": "2026-12-30T20:14:42-05:00",
+  "happened": "The S&P 500 fell 0.84% to 7,331.44, a third straight loss; 434 members fell and the Russell 2000 lost 1.5%.",
+  "cause": "IBTimes ties the close lower to Fed minutes showing concern about persistent inflation; AP said chipmakers fell ahead of Friday's export law.",
+  "causeSrc": "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html",
+  "since": "New since 4:25pm: official closes (S&P 4.9 points above our implied level), VIX 16.82, and perps: S&P −0.1%.",
   "expected": [
    [
     "Chicago PMI, December",
@@ -2242,7 +2255,7 @@
     "Delta +1.6%, United +1.9%."
    ]
   ],
-  "priced": "±0.58% for Thursday on SPY, about 7,284 to 7,369 (Unusual Whales, 4:16pm).",
+  "priced": "±0.58% for Thursday on SPY, about 7,289 to 7,374 (Unusual Whales, 4:16pm).",
   "catalysts": [
    [
     "Thu 8:30am",
@@ -2260,14 +2273,14 @@
     "Chip law takes effect."
    ]
   ],
-  "invalid": "A Thursday close over Wednesday's close makes the down call wrong."
+  "invalid": "A Thursday close over 7,331.44 makes the down call wrong."
  },
  "internals": [
   [
-   "S&P 500, implied from SPY",
-   "About 7,326.52 (−0.90%); official index closes not found by 4:25pm",
-   "Our calculation from Unusual Whales SPY closes",
-   "2026-12-30T16:00:00-05:00"
+   "S&P 500 close",
+   "7,331.44 (−0.84%); Dow 49,962.51; Nasdaq 24,729.82; Russell 2000 2,645.17",
+   "Yahoo Finance quotes with IBTimes",
+   "2026-12-30T16:06:00-05:00"
   ],
   [
    "S&P 500 members up vs down, close",

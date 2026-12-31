@@ -1,94 +1,106 @@
 {
- "updated": "2026-12-31T07:15:15-05:00",
- "updatedLabel": "Thu 7:15am ET",
- "next": "9:12am",
- "kicker": "MORNING · THU DEC 31 · LAST SESSION OF 2026 · S&P FUTURES −0.4% · BRENT +5% ON IRAN REPORT · COPPER TARIFFS LIFT MINERS · BITCOIN +7% · CLAIMS 8:30AM · S&P PERP 7,298 (−0.46%)",
- "headline": "Futures slipped into the last session of 2026: S&P −0.42%, Nasdaq 100 −0.48% at 5:35am, as Brent jumped 5.3% to $89 on a report that Trump is weighing more strikes on Iran (TipRanks, citing Reuters). The S&P perp is 7,298, −0.46% vs Wednesday's 7,331.44.",
- "lede": "Copper miners rallied premarket after Trump announced tariffs on refined copper imports starting at 15% on Jan 1: Freeport up nearly 13% (Investing.com). Bitcoin rose 7% to about $51,250 (crypto.news). Japan and Korea are closed. The S&P is up 7.1% for 2026 going into the final day (TipRanks). Jobless claims at 8:30am.",
+ "updated": "2026-12-31T09:14:20-05:00",
+ "updatedLabel": "Thu 9:14am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · THU DEC 31 · LAST SESSION OF 2026 · S&P PERP 7,307 (−0.34%) · CLAIMS 188K VS 190K · CONTINUING 1.637M · BRENT +5% · GOLD UP · BITCOIN $51K",
+ "headline": "Stocks are set to open lower on the year's last day: the S&P perp is 7,307, −0.34% vs Wednesday's 7,331.44. Jobless claims rose to 188,000, under the 190,000 expected, and continuing claims fell to 1.637 million, the lowest since February 2023 (ZeroHedge).",
+ "lede": "Brent is up about 5% after a report that Trump is weighing more strikes on Iran (TipRanks, citing Reuters). Copper miners and cybersecurity stocks are up premarket (Investing.com). 2026 initial claims averaged 205,000, the lowest annual average since 1969 (ZeroHedge). Markets close Friday.",
  "pills": [
   [
    "r",
-   "S&P futures −0.4%"
-  ],
-  [
-   "r",
-   "S&P perp 7,298 · −0.46%"
-  ],
-  [
-   "a",
-   "Brent $89 · +5.3%"
+   "S&P perp 7,307 · −0.34%"
   ],
   [
    "g",
-   "Copper miners up"
+   "Claims 188K vs 190K"
   ],
   [
    "g",
-   "Bitcoin +7%"
+   "Continuing 1.637M"
   ],
   [
    "a",
-   "Claims 8:30am"
+   "Brent +4.8%"
+  ],
+  [
+   "g",
+   "Gold +1.8%"
+  ],
+  [
+   "a",
+   "Last session of 2026"
   ]
  ],
  "drivers": [
   [
    "r",
-   "FUTURES LOWER",
-   "At 5:35am: S&P −0.42%, Nasdaq 100 −0.48%, Dow −0.49% (TipRanks). Investing.com cites hawkish Fed minutes, AI return doubts and tariff and geopolitical uncertainty."
+   "LOWER FUTURES",
+   "The S&P perp is −0.3% since Wednesday's close and +0.1% since 7:12am; Nasdaq 100 −0.4%, Nvidia −1.0%, MU −1.6% (Hyperliquid). Investing.com cites hawkish minutes, AI doubts and tariff and geopolitical uncertainty."
+  ],
+  [
+   "g",
+   "CLAIMS LOW",
+   "Initial claims 188,000 for the week ended Dec 26, up 6,000, vs 190,000 expected; continuing claims 1.637 million vs 1.655 million expected, prior revised to 1.638 million; 4 week average 186,250 (ZeroHedge)."
   ],
   [
    "a",
-   "OIL JUMPS",
-   "Brent +5.32% to $89, WTI +5.53% to $80.58, after a New York Times report, cited by Reuters, that Trump is weighing further strikes on Iran; Houthi attacks on Saudi Arabia are also cited (TipRanks)."
+   "OIL AND GOLD",
+   "Brent perp +4.8%, gold +1.8% since Wednesday's close (Hyperliquid). TipRanks ties oil's jump to a report that Trump is weighing further strikes on Iran."
   ],
   [
    "g",
-   "COPPER TARIFFS",
-   "Trump announced tariffs on refined copper imports, 15% from Jan 1, 2027, rising to 30% a year later. Freeport up nearly 13%, Southern Copper +6.7%; LME copper +2.6% (Investing.com)."
-  ],
-  [
-   "g",
-   "CYBER AND BITCOIN",
-   "Premarket CrowdStrike +3.1%, Okta +3.1%, Palo Alto +2.6% after a series of disclosed security incidents (Investing.com). Bitcoin +7% to $51,253 as about $343M of shorts were liquidated (crypto.news)."
+   "COPPER AND CYBER",
+   "Freeport up nearly 13% premarket on Trump's refined copper tariffs; CrowdStrike +3.1%, Okta +3.1% (Investing.com). Bitcoin is near $51,000 (Hyperliquid)."
   ]
  ],
  "picks": [
   [
-   "7:15am",
+   "9:14am",
    "FUT",
+   "dn",
+   "Perps: S&P 7,307, −0.34% vs Wednesday (+0.1% since 7:12am); Nasdaq 100 −0.4%, Nvidia −1.0%, MU −1.6%, AMD −0.7%; bitcoin +5.7%, gold +1.8%, Brent +4.8% (Hyperliquid). New."
+  ],
+  [
+   "8:30am",
+   "MACRO",
+   "up",
+   "Initial claims 188K (week to Dec 26, +6K) vs 190K expected; continuing 1.637M vs 1.655M expected, lowest since February 2023; 4 week average 186.25K (ZeroHedge). New."
+  ],
+  [
+   "2026",
+   "MACRO",
    "",
-   "Perps since Wednesday's close: S&P −0.4%, Nasdaq 100 −0.5%, Nvidia −0.7%, MU −1.6%; bitcoin +5.7%, gold +0.9%, Brent +4.6% (Hyperliquid). New."
+   "Initial claims averaged 205K in 2026, the lowest annual average since 1969 (ZeroHedge). New."
   ],
   [
    "5:35am",
    "FUT",
    "dn",
-   "Futures: S&P −0.42%, Nasdaq 100 −0.48%, Dow −0.49% (TipRanks). New."
+   "Futures: S&P −0.42%, Nasdaq 100 −0.48%, Dow −0.49% (TipRanks). Known."
   ],
   [
    "5:35am",
    "OIL",
    "up",
-   "Brent +5.32% to $89, WTI +5.53% to $80.58 on a report that Trump is weighing further strikes on Iran (TipRanks, citing Reuters and the New York Times). New."
+   "Brent +5.32% to $89, WTI +5.53% to $80.58 on a report that Trump is weighing further strikes on Iran (TipRanks, citing Reuters and the New York Times). Known."
   ],
   [
    "Premarket",
    "FUT",
    "up",
-   "Copper: Freeport nearly +13%, Hudbay +12%, Southern Copper +6.7%, BHP +4.8% after Trump's refined copper tariffs; Caris Life Sciences +5.3% on an S&P 600 addition (Investing.com). New."
+   "Copper: Freeport nearly +13%, Hudbay +12%, Southern Copper +6.7%, BHP +4.8% after Trump's refined copper tariffs; Caris Life Sciences +5.3% on an S&P 600 addition (Investing.com). Known."
   ],
   [
    "Overnight",
    "FUT",
    "up",
-   "Bitcoin +7% to $51,253; about $343M of short liquidations; developers narrowed differences on a security upgrade (crypto.news). New."
+   "Bitcoin +7% to $51,253; about $343M of short liquidations; developers narrowed differences on a security upgrade (crypto.news). Known."
   ],
   [
    "Asia",
    "ASIA",
    "",
-   "Japan and Korea closed. Shanghai +0.76%, Shenzhen +1.68% (TipRanks); ASX 200 −0.9% (Dimsum Daily). Korea CPI 2.9% y/y vs a 2.68% forecast (Dimsum Daily, citing a Reuters poll). New."
+   "Japan and Korea closed. Shanghai +0.76%, Shenzhen +1.68% (TipRanks); ASX 200 −0.9% (Dimsum Daily). Korea CPI 2.9% y/y vs a 2.68% forecast (Dimsum Daily, citing a Reuters poll). Known."
   ],
   [
    "4:00pm",
@@ -125,32 +137,24 @@
    "MACRO",
    "",
    "Chicago PMI 9:45am (forecast 56.1, prior 57.4, FXEmpire); EIA crude 10:30am; Fed minutes 2:00pm (PremarketDaily). Known."
-  ],
-  [
-   "Asia close",
-   "ASIA",
-   "",
-   "Nikkei +0.5% to 61,060.46; Kospi −1.2% to 5,177.80; Hang Seng +1% to 22,725.18; Shanghai +0.6% to 3,583.58; Taiex +0.8%; ASX little changed (AP). Known."
-  ],
-  [
-   "2026",
-   "ASIA",
-   "up",
-   "Kospi ended 2026 up 22.9%, Nikkei about 21%, Taiex about 35%; Hang Seng about −11% and Shanghai about −10% year to date (MLQ, citing Yonhap). Known."
   ]
  ],
- "planTitle": "INTO THE OPEN",
+ "planTitle": "WHAT TO WATCH AT THE OPEN",
  "means": [
-  "The S&P perp at <b>7,298</b> is inside today's priced range of <b>7,289 to 7,374</b> from Wednesday's close.",
-  "Higher oil and a fourth day of selling in futures go into the year's last session. That is our reading.",
-  "The OI gamma flip is <b>7,284</b> and the OI magnet <b>7,300</b>; the volume flip is <b>7,312</b> (Unusual Whales, Wednesday).",
-  "Jobless claims at <b>8:30am</b>; markets close Friday, when the chip law and copper tariffs take effect."
+  "The S&P perp at <b>7,307</b> is inside today's priced range of <b>7,289 to 7,374</b>.",
+  "Claims stayed low, which keeps the labor market tight with the Fed leaning to hikes; oil's jump adds to inflation risk. That is our reading.",
+  "The OI gamma flip <b>7,284</b> and magnet <b>7,300</b> sit just under the perp (Unusual Whales, Wednesday).",
+  "Today is the last session of 2026; Friday is closed, when the chip law and copper tariffs start."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
   [
-   "8:30am",
-   "Jobless claims; 189K expected, 181K prior"
+   "Done 8:30am",
+   "Jobless claims 188K vs 190K"
+  ],
+  [
+   "9:30am",
+   "Open"
   ],
   [
    "4:00pm",
@@ -159,13 +163,9 @@
   [
    "Fri",
    "Closed; chip law and copper tariffs start"
-  ],
-  [
-   "Done Wed",
-   "S&P −0.84% to 7,331.44"
   ]
  ],
- "impNote": "Base is Wednesday's S&P 500 close of 7,331.44 (Yahoo Finance quote; IBTimes). Moves are Hyperliquid perps at 7:15am; the Since column is from 4:00pm Wednesday. Futures are TipRanks' 5:35am figures; other reports at other times show smaller declines. Asian figures differ between sources by time of day; the Hang Seng is left out because two sources disagree on its direction. Options levels are Wednesday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Wednesday's S&P 500 close of 7,331.44 (Yahoo Finance quote; IBTimes). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:12am. Claims are from ZeroHedge, which shows a 190K consensus; the events row's 189K forecast is FXEmpire's. Oil's cause is from TipRanks. Options levels are Wednesday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-30T16:00:00-05:00",
@@ -272,84 +272,84 @@
   "prevChg": -0.84
  },
  "anchor": {
-  "label": "Since 4:00pm Wed",
-  "ts": "2026-12-30T16:00:00-05:00",
+  "label": "Since 7:12am",
+  "ts": "2026-12-31T07:12:00-05:00",
   "prices": {
-   "xyz:SP500": 7325.9,
-   "xyz:XYZ100": 27537.0,
-   "xyz:JP225": 60468.0,
-   "xyz:KR200": 775.26,
-   "xyz:NVDA": 136.63,
-   "xyz:AMD": 472.74,
-   "xyz:MU": 698.1,
-   "xyz:SNDK": 85.523,
-   "xyz:WDC": 352.38,
-   "xyz:AVGO": 393.73,
-   "xyz:TSM": 341.83,
-   "xyz:ASML": 1368.2,
-   "xyz:LRCX": 176.19,
-   "xyz:AMAT": 291.34,
-   "xyz:SMH": 437.59,
-   "xyz:SKHX": 822.6,
-   "xyz:SMSN": 129.65,
-   "xyz:KIOXIA": 54.278,
-   "xyz:ORCL": 113.41,
-   "xyz:AAPL": 339.67,
-   "xyz:MSFT": 461.64,
-   "xyz:GOOGL": 281.96,
-   "xyz:AMZN": 271.78,
-   "xyz:META": 704.65,
-   "xyz:TSLA": 387.33,
-   "xyz:GOLD": 3523.2,
-   "xyz:SILVER": 40.434,
-   "xyz:BRENTOIL": 85.06,
-   "xyz:CL": 77.115,
-   "xyz:COPPER": 5.4842,
-   "xyz:JPY": 162.33,
-   "xyz:EUR": 1.0602,
-   "BTC": 48279.0,
-   "ETH": 1558.2,
-   "SOL": 58.762,
-   "xyz:HOOD": 70.262,
-   "xyz:INTC": 56.563,
-   "xyz:PLTR": 212.81,
-   "xyz:COIN": 93.391,
-   "xyz:MSTR": 62.425,
-   "xyz:CRCL": 43.364,
-   "xyz:NFLX": 62.313,
-   "xyz:COST": 1053.8,
-   "xyz:LLY": 1340.0,
-   "xyz:RIVN": 12.718,
-   "xyz:BABA": 81.637,
-   "xyz:CRWV": 53.815,
-   "xyz:GME": 20.922,
-   "xyz:HIMS": 12.313,
-   "xyz:DKNG": 17.369,
-   "xyz:LITE": 620.3,
-   "xyz:BX": 113.46,
-   "xyz:MRVL": 157.96,
-   "xyz:RKLB": 53.448,
-   "xyz:ZM": 88.049,
-   "xyz:EBAY": 95.437,
-   "xyz:ARM": 175.4,
-   "xyz:DELL": 359.22,
-   "xyz:IBM": 285.82,
-   "xyz:NOW": 81.148,
-   "xyz:NBIS": 88.263,
-   "xyz:NOK": 8.2692,
-   "xyz:BE": 210.39,
-   "xyz:QCOM": 160.65,
-   "xyz:IREN": 13.071,
-   "xyz:NET": 416.55,
-   "xyz:CRWD": 272.0,
-   "xyz:RDDT": 107.55,
-   "xyz:AAOI": 30.069,
-   "xyz:MRNA": 259.73,
-   "xyz:UMC": 12.438,
-   "xyz:TTWO": 205.87,
-   "xyz:PANW": 521.72,
-   "xyz:SMCI": 26.09,
-   "xyz:SNOW": 306.92
+   "xyz:XYZ100": 27407.5,
+   "xyz:TSLA": 386.475,
+   "xyz:NVDA": 135.765,
+   "xyz:GOLD": 3555.35,
+   "xyz:HOOD": 71.412,
+   "xyz:INTC": 56.0705,
+   "xyz:PLTR": 213.535,
+   "xyz:COIN": 96.798,
+   "xyz:META": 700.435,
+   "xyz:AAPL": 338.905,
+   "xyz:MSFT": 460.025,
+   "xyz:ORCL": 112.5,
+   "xyz:GOOGL": 279.325,
+   "xyz:AMZN": 269.815,
+   "xyz:AMD": 468.03,
+   "xyz:MU": 688.04,
+   "xyz:SNDK": 85.137,
+   "xyz:MSTR": 66.698,
+   "xyz:CRCL": 45.049,
+   "xyz:NFLX": 62.186,
+   "xyz:COST": 1052.2,
+   "xyz:LLY": 1337.75,
+   "xyz:SKHX": 822.94,
+   "xyz:TSM": 343.495,
+   "xyz:JPY": 162.49,
+   "xyz:EUR": 1.05875,
+   "xyz:SILVER": 41.857,
+   "xyz:RIVN": 12.7045,
+   "xyz:BABA": 82.38,
+   "xyz:CL": 80.57,
+   "xyz:COPPER": 5.9327,
+   "xyz:SMSN": 129.485,
+   "xyz:CRWV": 53.2355,
+   "xyz:GME": 20.89,
+   "xyz:KR200": 776.58,
+   "xyz:JP225": 60302.5,
+   "xyz:KIOXIA": 53.945,
+   "xyz:BRENTOIL": 88.923,
+   "xyz:HIMS": 12.257,
+   "xyz:SP500": 7299.85,
+   "xyz:DKNG": 17.2425,
+   "xyz:LITE": 612.985,
+   "xyz:BX": 113.15,
+   "xyz:MRVL": 156.02,
+   "xyz:RKLB": 53.322,
+   "xyz:ZM": 87.772,
+   "xyz:EBAY": 95.5905,
+   "xyz:ARM": 173.5,
+   "xyz:ASML": 1367.9,
+   "xyz:DELL": 357.055,
+   "xyz:IBM": 285.535,
+   "xyz:AVGO": 389.705,
+   "xyz:NOW": 81.5895,
+   "xyz:NBIS": 87.302,
+   "xyz:WDC": 349.265,
+   "xyz:NOK": 8.2116,
+   "xyz:SMH": 434.54,
+   "xyz:BE": 207.76,
+   "xyz:QCOM": 158.895,
+   "xyz:AMAT": 288.805,
+   "xyz:IREN": 12.8945,
+   "xyz:NET": 423.665,
+   "xyz:CRWD": 276.335,
+   "xyz:RDDT": 106.63,
+   "xyz:AAOI": 29.509,
+   "xyz:MRNA": 260.335,
+   "xyz:LRCX": 174.44,
+   "xyz:UMC": 12.4585,
+   "xyz:TTWO": 205.325,
+   "xyz:PANW": 526.845,
+   "xyz:SNOW": 310.03,
+   "xyz:SMCI": 25.818,
+   "BTC": 50996.5,
+   "ETH": 1638.45,
+   "SOL": 61.4275
   }
  },
  "ladder": {
@@ -398,7 +398,7 @@
    ]
   ],
   "bullText": "Over 7,374, the top of Thursday's range, the S&P recovers part of the three day slide.",
-  "rangeText": "Options price about ±0.58% for today, about 7,289 to 7,374 from the 7,331.44 close (SPY, Unusual Whales, Wednesday). The perp is 7,298.",
+  "rangeText": "Options price about ±0.58% for today, about 7,289 to 7,374 from the 7,331.44 close (SPY, Unusual Whales, Wednesday). The perp is 7,307.",
   "riskText": "Under 7,289 and the 7,284 gamma flip, the slide extends."
  },
  "chart": {
@@ -406,8 +406,8 @@
   "start": "2026-12-30T16:00:00-05:00",
   "startLabel": "Wed 4pm",
   "marker": [
-   "2026-12-30T19:00:00-05:00",
-   "Asia opens"
+   "2026-12-31T09:30:00-05:00",
+   "9:30am: open"
   ]
  },
  "opt": {
@@ -627,6 +627,10 @@
  },
  "recapLabel": "Wed recap",
  "sources": [
+  [
+   "The year nobody got fired: claims end 2026 at the lowest annual average since 1969 (ZeroHedge)",
+   "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969"
+  ],
   [
    "Wall Street braces for final trading day of 2026 as oil jumps 5% (TipRanks)",
    "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
@@ -1694,16 +1698,16 @@
  ],
  "top3": [
   [
-   "Futures lower",
-   "S&P −0.42% at 5:35am (TipRanks)."
+   "A lower open",
+   "S&P perp 7,307, −0.34%."
   ],
   [
-   "Oil jumps",
-   "Brent +5.3% to $89 on an Iran strike report."
+   "Claims low",
+   "188K vs 190K; continuing 1.637M (ZeroHedge)."
   ],
   [
-   "Copper tariffs",
-   "Miners rally; Freeport up nearly 13%."
+   "Oil up 5%",
+   "Report of more Iran strikes (TipRanks)."
   ]
  ],
  "risks": [
@@ -1760,7 +1764,7 @@
    "MACRO",
    "189K (FXEmpire)",
    "181K",
-   ""
+   "188K vs 190K expected (ZeroHedge)"
   ],
   [
    "2026-12-31",
@@ -2029,34 +2033,29 @@
  },
  "qa": [
   [
-   "Where are US futures?",
-   "At 5:35am: S&P −0.42%, Nasdaq 100 −0.48%, Dow −0.49% (TipRanks).",
-   "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5"
+   "Where are futures?",
+   "Lower: the S&P perp is 7,307, −0.34% vs Wednesday (Hyperliquid).",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "What did jobless claims show?",
+   "188,000 for the week to Dec 26, up 6,000, vs 190,000 expected; continuing claims 1.637 million, lowest since February 2023 (ZeroHedge).",
+   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
+  ],
+  [
+   "How low were claims in 2026?",
+   "Initial claims averaged 205,000, the lowest annual average since 1969 (ZeroHedge).",
+   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
   ],
   [
    "Why is oil up?",
-   "A New York Times report, cited by Reuters, that Trump is weighing further strikes on Iran; Houthi attacks on Saudi Arabia are also cited. Brent +5.3% to $89 (TipRanks).",
+   "A report that Trump is weighing further strikes on Iran; Houthi attacks on Saudi Arabia also cited (TipRanks).",
    "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5"
   ],
   [
    "What is moving premarket?",
-   "Copper miners on new refined copper tariffs (Freeport nearly +13%); cybersecurity (CrowdStrike +3.1%); Caris Life Sciences +5.3% (Investing.com).",
+   "Copper miners on refined copper tariffs (Freeport nearly +13%); cybersecurity (CrowdStrike +3.1%) (Investing.com).",
    "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669"
-  ],
-  [
-   "What are the copper tariffs?",
-   "Tariffs on refined copper imports, 15% from Jan 1, 2027, rising to 30% a year later (Investing.com).",
-   "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669"
-  ],
-  [
-   "Why is bitcoin up?",
-   "Developers narrowed differences on a security upgrade and about $343M of shorts were liquidated; +7% to $51,253 (crypto.news).",
-   "https://crypto.news/bitcoin%2Dprice%2Drally%2Dquantum%2Dupgrade%2Dshort%2Dliquidations/"
-  ],
-  [
-   "How did Asia trade?",
-   "Japan and Korea closed; Shanghai +0.76% (TipRanks); ASX −0.9% (Dimsum Daily).",
-   "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5"
   ],
   [
    "How did stocks close Wednesday?",
@@ -2064,18 +2063,13 @@
    "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html"
   ],
   [
-   "How is 2026 shaping up?",
-   "S&P +7.1%, Nasdaq +6.4%, Dow nearly +4% going into the last day (TipRanks).",
-   "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5"
-  ],
-  [
    "What do options price?",
    "About ±0.58% for today, roughly 7,289 to 7,374 (Unusual Whales, Wednesday).",
    "https://unusualwhales.com/"
   ],
   [
-   "What is due today?",
-   "Jobless claims at 8:30am, 189K expected vs 181K prior (FXEmpire); markets close Friday.",
+   "When do markets reopen?",
+   "Friday is closed for New Year's Day; trading resumes Monday, Jan 4.",
    "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
   ],
   [
@@ -2086,6 +2080,22 @@
  ],
  "stories": [
   {
+   "t": "8:30am",
+   "h": "Jobless claims 188,000, under forecast; continuing claims lowest since 2023",
+   "what": "Initial claims rose 6,000 to 188,000 for the week ended Dec 26 vs 190,000 expected; continuing claims fell to 1.637 million vs 1.655 million expected; 4 week average 186,250 (ZeroHedge).",
+   "why": "A tight labor market supports the Fed's hike bias. That is our reading.",
+   "assets": "Treasuries, SPX",
+   "impl": "mixed",
+   "read": "ZeroHedge: 2026 claims averaged the lowest since 1969.",
+   "reacted": "The S&P perp is +0.1% since 7:12am (Hyperliquid).",
+   "known": "new",
+   "confirm": "Yields rise after the data.",
+   "invalid": "Yields fall.",
+   "src": "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969",
+   "material": true,
+   "changes": "Little change to the down call."
+  },
+  {
    "t": "5:35am",
    "h": "Oil jumps 5% on a report Trump is weighing more Iran strikes",
    "what": "Brent +5.32% to $89, WTI +5.53% to $80.58, after a New York Times report, cited by Reuters, that Trump is weighing further strikes on Iran; Houthi attacks on Saudi Arabia also cited (TipRanks).",
@@ -2094,7 +2104,7 @@
    "impl": "bear",
    "read": "TipRanks ties the jump to the Iran strike report and Houthi attacks.",
    "reacted": "Brent perp +4.6% since Wednesday's close (Hyperliquid).",
-   "known": "new",
+   "known": "known",
    "confirm": "Brent holds near $89 into the open.",
    "invalid": "Brent gives back the jump.",
    "src": "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5",
@@ -2110,7 +2120,7 @@
    "impl": "mixed",
    "read": "Investing.com ties the moves to the tariff announcement.",
    "reacted": "LME copper +2.6% after as much as +9% earlier (Investing.com).",
-   "known": "new",
+   "known": "known",
    "confirm": "Miners hold gains at the open.",
    "invalid": "Gains fade.",
    "src": "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669",
@@ -2148,22 +2158,6 @@
    "src": "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/",
    "material": true,
    "changes": "Adds to pressure on the up call."
-  },
-  {
-   "t": "Asia close",
-   "h": "Asia mixed in its last sessions of 2026; Kospi falls on memory",
-   "what": "Kospi −1.2% to 5,177.80 as SK hynix fell 2.9% and Samsung 2.8%; Nikkei +0.5% to 61,060.46, Hang Seng +1%, Taiex +0.8% (AP). The Kospi ended 2026 up 22.9% (MLQ).",
-   "why": "Memory stocks extend Tuesday's US selloff into Asia.",
-   "assets": "SKHX, MU, SMH",
-   "impl": "mixed",
-   "read": "Yonhap cites AI restriction worries, Cuba and the US chip law (via MLQ).",
-   "reacted": "SK hynix perp +0.7%, Micron +0.8% since Tuesday's close (Hyperliquid).",
-   "known": "known",
-   "confirm": "US memory stocks fall again at the open.",
-   "invalid": "Micron rebounds.",
-   "src": "https://www.ksat.com/business/2026/12/30/asian%2Dshares%2Dare%2Dmixed%2Dafter%2Da%2Dpullback%2Din%2Dmajor%2Dtech%2Dstocks%2Ddrags%2Dwall%2Dst%2Dlower/",
-   "material": true,
-   "changes": "Little change to the call."
   }
  ],
  "semis": {
@@ -2209,53 +2203,66 @@
   "date": "2026-12-31",
   "ref": 7331.44,
   "regime": "",
-  "basis": "Futures lower, oil up 5% and three straight losses lean down. Against that, the 7,284 to 7,300 gamma zone sits just under the close. The edge is thin. A Thursday close over 7,331.44 makes it wrong."
+  "basis": "Lower futures (−0.34%), oil up 5% and three straight losses lean down. Against that, the 7,284 to 7,300 gamma zone sits just under. The edge is thin. A close over 7,331.44 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-31T07:15:15-05:00",
-  "happened": "Futures fell about 0.4% overnight as oil jumped 5% and copper miners rallied on tariffs. The S&P perp is 7,298, −0.46%.",
+  "asofTs": "2026-12-31T09:14:20-05:00",
+  "happened": "Futures are lower before the last open of 2026: S&P perp 7,307, −0.34%. Claims came in at 188,000, under forecast.",
   "cause": "TipRanks ties oil's jump to a report that Trump is weighing more Iran strikes; Investing.com cites hawkish minutes, AI doubts and tariffs for weak futures.",
   "causeSrc": "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669",
-  "since": "New since 8:14pm: oil's jump, copper tariffs, bitcoin's rally and lower futures. Unchanged: the down call vs 7,331.44.",
-  "expected": [],
+  "since": "New since 7:15am: jobless claims and continuing claims. Unchanged: the down call vs 7,331.44.",
+  "expected": [
+   [
+    "Initial jobless claims",
+    "190K",
+    "188K",
+    "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
+   ],
+   [
+    "Continuing claims",
+    "1.655M",
+    "1.637M",
+    "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
+   ]
+  ],
   "affected": [
+   [
+    "S&P perp",
+    "down",
+    "7,307, −0.34%."
+   ],
+   [
+    "Nasdaq 100 perp",
+    "down",
+    "−0.4%."
+   ],
    [
     "Brent",
     "up",
-    "+5.3% to $89 (TipRanks)."
+    "+4.8%."
+   ],
+   [
+    "Gold",
+    "up",
+    "+1.8%."
    ],
    [
     "Freeport",
     "up",
     "Nearly +13% premarket (Investing.com)."
-   ],
-   [
-    "Bitcoin",
-    "up",
-    "+7% (crypto.news)."
-   ],
-   [
-    "S&P perp",
-    "down",
-    "7,298, −0.46%."
-   ],
-   [
-    "Cybersecurity",
-    "up",
-    "About +3% premarket (Investing.com)."
    ]
   ],
   "priced": "±0.58% for today, about 7,289 to 7,374 (SPY, Unusual Whales, Wednesday).",
   "catalysts": [
    [
-    "8:30am",
-    "Jobless claims",
-    "Labor market."
+    "9:30am",
+    "Open",
+    "Last session of 2026."
    ],
    [
     "4:00pm",
-    "Year end",
-    "Last session of 2026."
+    "Close",
+    "Year end."
    ],
    [
     "Fri",

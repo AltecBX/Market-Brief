@@ -1,76 +1,94 @@
 {
- "updated": "2026-12-31T09:14:20-05:00",
- "updatedLabel": "Thu 9:14am ET",
- "next": "1:12pm",
- "kicker": "PRE OPEN · THU DEC 31 · LAST SESSION OF 2026 · S&P PERP 7,307 (−0.34%) · CLAIMS 188K VS 190K · CONTINUING 1.637M · BRENT +5% · GOLD UP · BITCOIN $51K",
- "headline": "Stocks are set to open lower on the year's last day: the S&P perp is 7,307, −0.34% vs Wednesday's 7,331.44. Jobless claims rose to 188,000, under the 190,000 expected, and continuing claims fell to 1.637 million, the lowest since February 2023 (ZeroHedge).",
- "lede": "Brent is up about 5% after a report that Trump is weighing more strikes on Iran (TipRanks, citing Reuters). Copper miners and cybersecurity stocks are up premarket (Investing.com). 2026 initial claims averaged 205,000, the lowest annual average since 1969 (ZeroHedge). Markets close Friday.",
+ "updated": "2026-12-31T13:16:04-05:00",
+ "updatedLabel": "Thu 1:16pm ET",
+ "next": "3:12pm",
+ "kicker": "MIDDAY · THU DEC 31 · S&P ≈7,233 (−1.35%) · 25 UP, 477 DOWN · OIL UP ON IRAN REPORT · AIRLINES AND CRUISES DOWN · FREEPORT +12.5% · 10 YEAR 5.19% · LAST SESSION OF 2026",
+ "headline": "Stocks slide on the year's last day: SPY −1.3% puts the S&P near 7,233, below today's priced range, and only 25 S&P members are up. Oil jumped about 6% on a report the US is weighing new strikes on Iran (Yahoo Finance); airlines and cruise lines fell while Freeport rose 12.5% on copper tariffs.",
+ "lede": "The Motley Fool cites geopolitics and rising oil on top of rate hike expectations and AI worries; the 10 year rose to 5.19%. At 11:31am the S&P was down 1.17% and on track for a 5.75% gain in 2026, its weakest year since 2022. Gold is up about 1.4%.",
  "pills": [
   [
    "r",
-   "S&P perp 7,307 · −0.34%"
+   "S&P ≈7,233 · −1.35%"
   ],
   [
-   "g",
-   "Claims 188K vs 190K"
-  ],
-  [
-   "g",
-   "Continuing 1.637M"
+   "r",
+   "25 up, 477 down"
   ],
   [
    "a",
-   "Brent +4.8%"
+   "USO +4.7%"
+  ],
+  [
+   "r",
+   "Airlines, cruises down"
   ],
   [
    "g",
-   "Gold +1.8%"
+   "FCX +12.5%"
   ],
   [
-   "a",
-   "Last session of 2026"
+   "r",
+   "10 year 5.19%"
   ]
  ],
  "drivers": [
   [
    "r",
-   "LOWER FUTURES",
-   "The S&P perp is −0.3% since Wednesday's close and +0.1% since 7:12am; Nasdaq 100 −0.4%, Nvidia −1.0%, MU −1.6% (Hyperliquid). Investing.com cites hawkish minutes, AI doubts and tariff and geopolitical uncertainty."
-  ],
-  [
-   "g",
-   "CLAIMS LOW",
-   "Initial claims 188,000 for the week ended Dec 26, up 6,000, vs 190,000 expected; continuing claims 1.637 million vs 1.655 million expected, prior revised to 1.638 million; 4 week average 186,250 (ZeroHedge)."
+   "BROAD SELLING",
+   "SPY −1.3%, QQQ −1.7%, RSP −1.4%, IWM −1.5% at about 1:13pm; no sector ETF is up (Unusual Whales). The S&P perp is −1.2% since 9:30am (Hyperliquid)."
   ],
   [
    "a",
-   "OIL AND GOLD",
-   "Brent perp +4.8%, gold +1.8% since Wednesday's close (Hyperliquid). TipRanks ties oil's jump to a report that Trump is weighing further strikes on Iran."
+   "OIL ON IRAN",
+   "Crude futures rose about 6% after a New York Times report that the administration is weighing a new round of strikes against Iran (Yahoo Finance). USO +4.7%; United −5.0%, Delta −3.9%, Norwegian Cruise −6.0%, Carnival −5.2% (Unusual Whales)."
   ],
   [
    "g",
-   "COPPER AND CYBER",
-   "Freeport up nearly 13% premarket on Trump's refined copper tariffs; CrowdStrike +3.1%, Okta +3.1% (Investing.com). Bitcoin is near $51,000 (Hyperliquid)."
+   "COPPER TARIFFS",
+   "The White House ordered a 15% tariff on refined copper from Jan 1; Comex copper rose as much as 18% overnight (Yahoo Finance). Freeport +12.5%, Southern Copper +5.1% (Unusual Whales)."
+  ],
+  [
+   "r",
+   "CHIPS AND YIELDS",
+   "Micron −2.8%, Lam −2.8%, AMD −2.5%, Nvidia −1.8%; SMH −2.0%. The 10 year is 5.19% (Motley Fool); TLT −1.5%."
   ]
  ],
  "picks": [
   [
-   "9:14am",
+   "1:16pm",
    "FUT",
    "dn",
-   "Perps: S&P 7,307, −0.34% vs Wednesday (+0.1% since 7:12am); Nasdaq 100 −0.4%, Nvidia −1.0%, MU −1.6%, AMD −0.7%; bitcoin +5.7%, gold +1.8%, Brent +4.8% (Hyperliquid). New."
+   "S&P ≈7,233, −1.35%, implied from SPY −1.3%; perp 7,223, −1.2% since 9:30am. QQQ −1.7%, RSP −1.4%, IWM −1.5%; 25 up, 477 down (Unusual Whales; Hyperliquid). New."
+  ],
+  [
+   "1:13pm",
+   "OIL",
+   "up",
+   "USO +4.7%; airlines United −5.0%, Delta −3.9%; cruises Norwegian −6.0%, Carnival −5.2% (Unusual Whales). Crude rose about 6% on the Iran strike report (Yahoo Finance). New."
+  ],
+  [
+   "1:13pm",
+   "AI",
+   "dn",
+   "Chips: MU −2.8%, LRCX −2.8%, KLAC −3.1%, AMD −2.5%, AMAT −2.5%, AVGO −1.9%, NVDA −1.8%, SMH −2.0% (Unusual Whales). New."
+  ],
+  [
+   "11:31am",
+   "FED",
+   "dn",
+   "10 year 5.19%; gold +1.42% to $3,572.70; S&P −1.17% at 11:31am, on track for +5.75% in 2026 (Motley Fool). New."
   ],
   [
    "8:30am",
    "MACRO",
    "up",
-   "Initial claims 188K (week to Dec 26, +6K) vs 190K expected; continuing 1.637M vs 1.655M expected, lowest since February 2023; 4 week average 186.25K (ZeroHedge). New."
+   "Initial claims 188K (week to Dec 26, +6K) vs 190K expected; continuing 1.637M vs 1.655M expected, lowest since February 2023; 4 week average 186.25K (ZeroHedge). Known."
   ],
   [
    "2026",
    "MACRO",
    "",
-   "Initial claims averaged 205K in 2026, the lowest annual average since 1969 (ZeroHedge). New."
+   "Initial claims averaged 205K in 2026, the lowest annual average since 1969 (ZeroHedge). Known."
   ],
   [
    "5:35am",
@@ -119,32 +137,14 @@
    "MACRO",
    "dn",
    "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). Known."
-  ],
-  [
-   "9:45am",
-   "MACRO",
-   "dn",
-   "Chicago PMI 53.9 vs 56.2 forecast and 57.4 prior; a fourth month of expansion (Advisor Perspectives). Known."
-  ],
-  [
-   "Early",
-   "FED",
-   "dn",
-   "10 year 5.0785% early vs a 5.07% close; 2 year 4.87%; 30 year 5.47% (PremarketDaily). Known."
-  ],
-  [
-   "Today",
-   "MACRO",
-   "",
-   "Chicago PMI 9:45am (forecast 56.1, prior 57.4, FXEmpire); EIA crude 10:30am; Fed minutes 2:00pm (PremarketDaily). Known."
   ]
  ],
- "planTitle": "WHAT TO WATCH AT THE OPEN",
+ "planTitle": "INTO THE CLOSE OF 2026",
  "means": [
-  "The S&P perp at <b>7,307</b> is inside today's priced range of <b>7,289 to 7,374</b>.",
-  "Claims stayed low, which keeps the labor market tight with the Fed leaning to hikes; oil's jump adds to inflation risk. That is our reading.",
-  "The OI gamma flip <b>7,284</b> and magnet <b>7,300</b> sit just under the perp (Unusual Whales, Wednesday).",
-  "Today is the last session of 2026; Friday is closed, when the chip law and copper tariffs start."
+  "The S&P near <b>7,233</b> is below today's priced range of <b>7,289 to 7,374</b>.",
+  "Gamma levels have moved down: OI flip <b>7,237</b>, volume flip <b>7,247</b>, magnet <b>7,250</b>, volume put wall <b>7,200</b> (Unusual Whales, 1:13pm).",
+  "Oil, yields and hike bets weigh at once; airlines and cruises take the oil hit. That is our reading.",
+  "The close at <b>4:00pm</b> ends 2026; Friday is closed."
  ],
  "calTitle": "TODAY AND THIS WEEK · ET",
  "calendar": [
@@ -153,19 +153,19 @@
    "Jobless claims 188K vs 190K"
   ],
   [
-   "9:30am",
-   "Open"
-  ],
-  [
    "4:00pm",
-   "Last session of 2026"
+   "Last close of 2026"
   ],
   [
    "Fri",
    "Closed; chip law and copper tariffs start"
+  ],
+  [
+   "Mon Jan 4",
+   "Markets reopen"
   ]
  ],
- "impNote": "Base is Wednesday's S&P 500 close of 7,331.44 (Yahoo Finance quote; IBTimes). Moves are Hyperliquid perps at 9:14am; the Since column is from 7:12am. Claims are from ZeroHedge, which shows a 190K consensus; the events row's 189K forecast is FXEmpire's. Oil's cause is from TipRanks. Options levels are Wednesday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Wednesday's S&P 500 close of 7,331.44 (Yahoo Finance quote; IBTimes). The S&P level is implied from SPY at about 1:13pm. Moves are Hyperliquid perps at 1:16pm; the Since column is from the 9:30am open. Stock and ETF moves are Unusual Whales prices at about 1:13pm. Up and down counts are ours from the Unusual Whales screener (502 members). Options panel levels are Wednesday's 4:16pm readings; the 1:13pm gamma levels are in the text. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Wed close",
   "ts": "2026-12-30T16:00:00-05:00",
@@ -272,134 +272,124 @@
   "prevChg": -0.84
  },
  "anchor": {
-  "label": "Since 7:12am",
-  "ts": "2026-12-31T07:12:00-05:00",
+  "label": "Since 9:30am",
+  "ts": "2026-12-31T09:30:00-05:00",
   "prices": {
-   "xyz:XYZ100": 27407.5,
-   "xyz:TSLA": 386.475,
-   "xyz:NVDA": 135.765,
-   "xyz:GOLD": 3555.35,
-   "xyz:HOOD": 71.412,
-   "xyz:INTC": 56.0705,
-   "xyz:PLTR": 213.535,
-   "xyz:COIN": 96.798,
-   "xyz:META": 700.435,
-   "xyz:AAPL": 338.905,
-   "xyz:MSFT": 460.025,
-   "xyz:ORCL": 112.5,
-   "xyz:GOOGL": 279.325,
-   "xyz:AMZN": 269.815,
-   "xyz:AMD": 468.03,
-   "xyz:MU": 688.04,
-   "xyz:SNDK": 85.137,
-   "xyz:MSTR": 66.698,
-   "xyz:CRCL": 45.049,
-   "xyz:NFLX": 62.186,
-   "xyz:COST": 1052.2,
-   "xyz:LLY": 1337.75,
-   "xyz:SKHX": 822.94,
-   "xyz:TSM": 343.495,
-   "xyz:JPY": 162.49,
-   "xyz:EUR": 1.05875,
-   "xyz:SILVER": 41.857,
-   "xyz:RIVN": 12.7045,
-   "xyz:BABA": 82.38,
-   "xyz:CL": 80.57,
-   "xyz:COPPER": 5.9327,
-   "xyz:SMSN": 129.485,
-   "xyz:CRWV": 53.2355,
+   "xyz:SP500": 7307.7,
+   "xyz:XYZ100": 27462.0,
+   "xyz:JP225": 60515.0,
+   "xyz:KR200": 778.26,
+   "xyz:NVDA": 135.5,
+   "xyz:AMD": 469.65,
+   "xyz:MU": 686.08,
+   "xyz:SNDK": 85.059,
+   "xyz:WDC": 349.88,
+   "xyz:AVGO": 390.99,
+   "xyz:TSM": 342.25,
+   "xyz:ASML": 1366.2,
+   "xyz:LRCX": 175.2,
+   "xyz:AMAT": 290.12,
+   "xyz:SMH": 435.27,
+   "xyz:SKHX": 823.74,
+   "xyz:SMSN": 129.99,
+   "xyz:KIOXIA": 54.072,
+   "xyz:ORCL": 112.86,
+   "xyz:AAPL": 339.75,
+   "xyz:MSFT": 461.35,
+   "xyz:GOOGL": 280.57,
+   "xyz:AMZN": 271.57,
+   "xyz:META": 703.17,
+   "xyz:TSLA": 386.83,
+   "xyz:GOLD": 3584.3,
+   "xyz:SILVER": 42.989,
+   "xyz:BRENTOIL": 89.212,
+   "xyz:CL": 80.571,
+   "xyz:COPPER": 6.0318,
+   "xyz:JPY": 162.67,
+   "xyz:EUR": 1.0577,
+   "BTC": 50770.0,
+   "ETH": 1641.5,
+   "SOL": 62.477,
+   "xyz:HOOD": 71.361,
+   "xyz:INTC": 56.328,
+   "xyz:PLTR": 214.19,
+   "xyz:COIN": 96.723,
+   "xyz:MSTR": 66.184,
+   "xyz:CRCL": 45.101,
+   "xyz:NFLX": 62.028,
+   "xyz:COST": 1054.8,
+   "xyz:LLY": 1338.8,
+   "xyz:RIVN": 12.673,
+   "xyz:BABA": 82.59,
+   "xyz:CRWV": 53.186,
    "xyz:GME": 20.89,
-   "xyz:KR200": 776.58,
-   "xyz:JP225": 60302.5,
-   "xyz:KIOXIA": 53.945,
-   "xyz:BRENTOIL": 88.923,
-   "xyz:HIMS": 12.257,
-   "xyz:SP500": 7299.85,
-   "xyz:DKNG": 17.2425,
-   "xyz:LITE": 612.985,
-   "xyz:BX": 113.15,
-   "xyz:MRVL": 156.02,
-   "xyz:RKLB": 53.322,
-   "xyz:ZM": 87.772,
-   "xyz:EBAY": 95.5905,
-   "xyz:ARM": 173.5,
-   "xyz:ASML": 1367.9,
-   "xyz:DELL": 357.055,
-   "xyz:IBM": 285.535,
-   "xyz:AVGO": 389.705,
-   "xyz:NOW": 81.5895,
-   "xyz:NBIS": 87.302,
-   "xyz:WDC": 349.265,
-   "xyz:NOK": 8.2116,
-   "xyz:SMH": 434.54,
-   "xyz:BE": 207.76,
-   "xyz:QCOM": 158.895,
-   "xyz:AMAT": 288.805,
-   "xyz:IREN": 12.8945,
-   "xyz:NET": 423.665,
-   "xyz:CRWD": 276.335,
-   "xyz:RDDT": 106.63,
-   "xyz:AAOI": 29.509,
-   "xyz:MRNA": 260.335,
-   "xyz:LRCX": 174.44,
-   "xyz:UMC": 12.4585,
-   "xyz:TTWO": 205.325,
-   "xyz:PANW": 526.845,
-   "xyz:SNOW": 310.03,
-   "xyz:SMCI": 25.818,
-   "BTC": 50996.5,
-   "ETH": 1638.45,
-   "SOL": 61.4275
+   "xyz:HIMS": 12.192,
+   "xyz:DKNG": 17.215,
+   "xyz:LITE": 615.28,
+   "xyz:BX": 112.77,
+   "xyz:MRVL": 157.0,
+   "xyz:RKLB": 53.197,
+   "xyz:ZM": 87.931,
+   "xyz:EBAY": 95.338,
+   "xyz:ARM": 173.61,
+   "xyz:DELL": 358.18,
+   "xyz:IBM": 284.83,
+   "xyz:NOW": 80.805,
+   "xyz:NBIS": 87.79,
+   "xyz:NOK": 8.212,
+   "xyz:BE": 208.09,
+   "xyz:QCOM": 159.84,
+   "xyz:IREN": 12.973,
+   "xyz:NET": 418.17,
+   "xyz:CRWD": 274.27,
+   "xyz:RDDT": 106.64,
+   "xyz:AAOI": 29.733,
+   "xyz:MRNA": 260.77,
+   "xyz:UMC": 12.513,
+   "xyz:TTWO": 205.07,
+   "xyz:PANW": 527.2,
+   "xyz:SMCI": 25.845,
+   "xyz:SNOW": 309.59
   }
  },
  "ladder": {
-  "bull": 7374,
-  "floor": 7289,
+  "bull": 7331.44,
+  "floor": 7200,
   "marks": [
    [
-    7283.52,
-    "OI gamma flip 7,284",
+    7200,
+    "Vol put wall 7,200",
     1
+   ],
+   [
+    7236.66,
+    "OI gamma flip 7,237",
+    0
+   ],
+   [
+    7246.61,
+    "Vol gamma flip 7,247",
+    1
+   ],
+   [
+    7250,
+    "Gamma magnet 7,250",
+    0
    ],
    [
     7289,
     "Thu implied low 7,289",
-    0
-   ],
-   [
-    7300,
-    "Wed low about 7,300; OI magnet",
-    1
-   ],
-   [
-    7312.06,
-    "Vol gamma flip 7,312",
-    0
-   ],
-   [
-    7320,
-    "Vol put wall 7,320",
     1
    ],
    [
     7331.44,
     "Wed close 7,331",
     0
-   ],
-   [
-    7374,
-    "Thu implied high 7,374",
-    1
-   ],
-   [
-    7393.4,
-    "Tue close 7,393",
-    0
    ]
   ],
-  "bullText": "Over 7,374, the top of Thursday's range, the S&P recovers part of the three day slide.",
-  "rangeText": "Options price about ±0.58% for today, about 7,289 to 7,374 from the 7,331.44 close (SPY, Unusual Whales, Wednesday). The perp is 7,307.",
-  "riskText": "Under 7,289 and the 7,284 gamma flip, the slide extends."
+  "bullText": "Over 7,331.44, Wednesday's close, the down call is wrong.",
+  "rangeText": "Options priced ±0.58% for today, about 7,289 to 7,374; SPY prices about ±0.28% for the rest of today (Unusual Whales). The S&P is near 7,233; the perp is 7,223.",
+  "riskText": "Under 7,237, the OI gamma flip, the 7,200 volume put wall is next."
  },
  "chart": {
   "title": "PATH · SINCE WED 4PM CLOSE",
@@ -627,6 +617,14 @@
  },
  "recapLabel": "Wed recap",
  "sources": [
+  [
+   "Stock market midday, Dec 31: markets slide, copper stocks gain (Motley Fool)",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+  ],
+  [
+   "Stock market today, Dec 31, final trading day (Yahoo Finance live)",
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  ],
   [
    "The year nobody got fired: claims end 2026 at the lowest annual average since 1969 (ZeroHedge)",
    "https://www.zerohedge.com/markets/year-nobody-got-fired-jobless-claims-end-2026-lowest-annual-average-1969"
@@ -1698,61 +1696,61 @@
  ],
  "top3": [
   [
-   "A lower open",
-   "S&P perp 7,307, −0.34%."
+   "Broad slide",
+   "SPY −1.3%; 25 up, 477 down."
   ],
   [
-   "Claims low",
-   "188K vs 190K; continuing 1.637M (ZeroHedge)."
+   "Oil on Iran",
+   "Crude about +6%; airlines and cruises fall."
   ],
   [
-   "Oil up 5%",
-   "Report of more Iran strikes (TipRanks)."
+   "Copper tariffs",
+   "Freeport +12.5%."
   ]
  ],
  "risks": [
   [
-   "Any time",
-   "More US strikes on Iran lift oil further."
-  ],
-  [
-   "8:30am",
-   "Jobless claims surprise."
+   "This afternoon",
+   "A break under 7,237 toward 7,200."
   ],
   [
    "Any time",
-   "China countermeasures before the chip law starts Friday."
-  ],
-  [
-   "Today",
-   "Year end thin trading."
+   "A US decision to strike Iran."
   ],
   [
    "Any time",
-   "Yields push higher after the minutes."
+   "Yields push higher after 5.19%."
+  ],
+  [
+   "Year end",
+   "Thin trading into the close."
+  ],
+  [
+   "Fri",
+   "China countermeasures as the chip law starts."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P bounces and closes Thursday over 7,374.",
-   "confirm": "Chips and megacaps rebound.",
-   "risk": "Yields over 5%.",
-   "inval": "A move under 7,300."
+   "cond": "Buyers return and the S&P closes over 7,331.44.",
+   "confirm": "Oil gives back the jump.",
+   "risk": "Iran headlines.",
+   "inval": "A move under 7,237."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,289 and 7,374 on Thursday.",
-   "confirm": "Pinning near 7,300 to 7,330.",
-   "risk": "Claims surprise.",
-   "inval": "A close outside 7,289 to 7,374."
+   "cond": "The S&P closes between 7,237 and 7,289, near the 7,250 magnet.",
+   "confirm": "Pinning at 7,250.",
+   "risk": "Thin trading.",
+   "inval": "A close outside 7,237 to 7,289."
   },
   {
    "n": "Bearish",
-   "cond": "Selling extends and the S&P closes Thursday under 7,289.",
-   "confirm": "A break of the 7,284 gamma flip.",
+   "cond": "Selling extends and the S&P closes under 7,237.",
+   "confirm": "Oil keeps rising.",
    "risk": "Year end buying.",
-   "inval": "A move over 7,374."
+   "inval": "A move over 7,289."
   }
  ],
  "events7": [
@@ -1788,8 +1786,8 @@
   ]
  ],
  "priced": {
-  "asof": "Options: Wed about 4:16pm (Unusual Whales); Fed odds: CME FedWatch via Yahoo Finance, Dec 23",
-  "asofTs": "2026-12-30T16:16:00-05:00",
+  "asof": "Options: Thu about 1:13pm (Unusual Whales)",
+  "asofTs": "2026-12-31T13:13:00-05:00",
   "fed": [
    [
     "Dec 9 FOMC",
@@ -1971,17 +1969,17 @@
   "other": [
    [
     "Next moves",
-    "SPY ±0.58% for Thursday, about 7,289 to 7,374 on the S&P; ±0.83% to Jan 4; SPX Jan 15 ±1.90% (Unusual Whales, 4:16pm).",
+    "SPY ±0.28% for the rest of today, ±0.84% to Jan 4; SPY Jan 15 ±2.22% (Unusual Whales, 1:13pm).",
     "exp"
    ],
    [
     "Today vs priced",
-    "Options priced ±0.44% for Wednesday, 7,361 to 7,426. The S&P fell 0.84% to 7,331.44, below the range.",
+    "Options priced ±0.58% for today, 7,289 to 7,374. The S&P is near 7,233 at 1:13pm, below the range.",
     "conf"
    ],
    [
     "Gamma",
-    "OI: put wall 7,280, flip 7,284, magnet 7,300, call wall 7,500. Vol: flip 7,312, put wall 7,320, call wall and magnet 7,330 (Unusual Whales, 4:16pm).",
+    "OI: flip 7,237, magnet 7,250, call wall 7,600. Vol: put wall 7,200, flip 7,247, call wall and magnet 7,250 (Unusual Whales, 1:13pm).",
     "conf"
    ],
    [
@@ -2033,44 +2031,49 @@
  },
  "qa": [
   [
-   "Where are futures?",
-   "Lower: the S&P perp is 7,307, −0.34% vs Wednesday (Hyperliquid).",
-   "https://app.hyperliquid.xyz/"
-  ],
-  [
-   "What did jobless claims show?",
-   "188,000 for the week to Dec 26, up 6,000, vs 190,000 expected; continuing claims 1.637 million, lowest since February 2023 (ZeroHedge).",
-   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
-  ],
-  [
-   "How low were claims in 2026?",
-   "Initial claims averaged 205,000, the lowest annual average since 1969 (ZeroHedge).",
-   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
-  ],
-  [
-   "Why is oil up?",
-   "A report that Trump is weighing further strikes on Iran; Houthi attacks on Saudi Arabia also cited (TipRanks).",
-   "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5"
-  ],
-  [
-   "What is moving premarket?",
-   "Copper miners on refined copper tariffs (Freeport nearly +13%); cybersecurity (CrowdStrike +3.1%) (Investing.com).",
-   "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669"
-  ],
-  [
-   "How did stocks close Wednesday?",
-   "S&P 500 7,331.44, −0.84%; Dow 49,962.51; Nasdaq 24,729.82 (Yahoo Finance quotes).",
-   "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html"
-  ],
-  [
-   "What do options price?",
-   "About ±0.58% for today, roughly 7,289 to 7,374 (Unusual Whales, Wednesday).",
+   "How are stocks doing?",
+   "Lower with very weak breadth: SPY −1.3%, QQQ −1.7%, RSP −1.4%; 25 S&P members up, 477 down.",
    "https://unusualwhales.com/"
   ],
   [
-   "When do markets reopen?",
-   "Friday is closed for New Year's Day; trading resumes Monday, Jan 4.",
-   "https://www.fxempire.com/forecasts/article/the%2Dweek%2Dahead%2Dfed%2Dminutes%2Dtest%2Dstock%2Dmarket%2Drecovery%2Din%2Dholiday%2Dshortened%2Dweek%2D1655502"
+   "Why are stocks down?",
+   "The Motley Fool cites geopolitics and rising oil on top of rate hike expectations and AI worries.",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/31/stock%2Dmarket%2Dmidday%2Ddec%2D31%2Dmarkets%2Dslide%2Das%2Dheadwinds%2Dmount%2Dcopper%2Dstocks%2Dgain/"
+  ],
+  [
+   "Why is oil up?",
+   "A New York Times report that the administration is weighing a new round of strikes against Iran; crude rose about 6% (Yahoo Finance).",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D31%2Ddow%2Dsp%2D500%2Dnasdaq%2Dfinal%2Dtrading%2Dday%2D123612599.html"
+  ],
+  [
+   "Who is hurt by oil?",
+   "Airlines and cruises: United −5.0%, Delta −3.9%, Norwegian −6.0%, Carnival −5.2%.",
+   "https://unusualwhales.com/"
+  ],
+  [
+   "What is rising?",
+   "Copper miners on a 15% refined copper tariff: Freeport +12.5%, Southern Copper +5.1%; gold, GLD +1.8%.",
+   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D31%2Ddow%2Dsp%2D500%2Dnasdaq%2Dfinal%2Dtrading%2Dday%2D123612599.html"
+  ],
+  [
+   "Where are yields?",
+   "The 10 year is 5.19% (Motley Fool).",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/31/stock%2Dmarket%2Dmidday%2Ddec%2D31%2Dmarkets%2Dslide%2Das%2Dheadwinds%2Dmount%2Dcopper%2Dstocks%2Dgain/"
+  ],
+  [
+   "What did jobless claims show?",
+   "188,000 vs 190,000 expected; continuing claims 1.637 million (ZeroHedge).",
+   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
+  ],
+  [
+   "How is 2026 ending?",
+   "At 11:31am the S&P was on track for a 5.75% gain, its weakest year since 2022 (Motley Fool).",
+   "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/31/stock%2Dmarket%2Dmidday%2Ddec%2D31%2Dmarkets%2Dslide%2Das%2Dheadwinds%2Dmount%2Dcopper%2Dstocks%2Dgain/"
+  ],
+  [
+   "What do options price?",
+   "About ±0.28% left today on SPY; the gamma magnet is 7,250 (Unusual Whales).",
+   "https://unusualwhales.com/"
   ],
   [
    "Any bank failures?",
@@ -2080,6 +2083,22 @@
  ],
  "stories": [
   {
+   "t": "1:13pm",
+   "h": "Stocks slide on the last day of 2026; 477 S&P members fall",
+   "what": "SPY −1.3%, QQQ −1.7%; the S&P is near 7,233. Only 25 S&P members are up. United −5.0%, Carnival −5.2%; Freeport +12.5% (Unusual Whales).",
+   "why": "Oil's jump on Iran adds to rate hike worries, hitting fuel users and growth stocks. That is our reading.",
+   "assets": "SPX, USO, UAL, FCX",
+   "impl": "bear",
+   "read": "Motley Fool: geopolitics and rising oil compounded rate hike expectations and AI worries.",
+   "reacted": "The S&P perp is −1.2% since 9:30am (Hyperliquid).",
+   "known": "new",
+   "confirm": "A close under 7,331.44.",
+   "invalid": "A close over 7,331.44.",
+   "src": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/31/stock%2Dmarket%2Dmidday%2Ddec%2D31%2Dmarkets%2Dslide%2Das%2Dheadwinds%2Dmount%2Dcopper%2Dstocks%2Dgain/",
+   "material": true,
+   "changes": "The down call is winning."
+  },
+  {
    "t": "8:30am",
    "h": "Jobless claims 188,000, under forecast; continuing claims lowest since 2023",
    "what": "Initial claims rose 6,000 to 188,000 for the week ended Dec 26 vs 190,000 expected; continuing claims fell to 1.637 million vs 1.655 million expected; 4 week average 186,250 (ZeroHedge).",
@@ -2088,7 +2107,7 @@
    "impl": "mixed",
    "read": "ZeroHedge: 2026 claims averaged the lowest since 1969.",
    "reacted": "The S&P perp is +0.1% since 7:12am (Hyperliquid).",
-   "known": "new",
+   "known": "known",
    "confirm": "Yields rise after the data.",
    "invalid": "Yields fall.",
    "src": "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969",
@@ -2142,27 +2161,11 @@
    "src": "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html",
    "material": true,
    "changes": "The up call for Wednesday was wrong."
-  },
-  {
-   "t": "2:00pm",
-   "h": "Fed minutes: almost all officials see more hikes ahead",
-   "what": "\"Almost all participants\" judged further increases likely appropriate; \"a couple\" were open to moves larger than 25bp if inflation fails to make progress. Most said progress toward 2% had stalled. The December hike to 4.00% to 4.25% was unanimous (Reuters via KELO; Quartz).",
-   "why": "It confirms a hawkish Fed into 2027 with yields already over 5%.",
-   "assets": "Treasuries, SPX, QQQ",
-   "impl": "bear",
-   "read": "Reuters: the minutes reinforced expectations of hikes in January and March or April.",
-   "reacted": "SPY −1.1% at 3:13pm vs −0.9% at 1:14pm (Unusual Whales).",
-   "known": "known",
-   "confirm": "Yields rise further.",
-   "invalid": "Yields fall back under 5%.",
-   "src": "https://kelo.com/2026/12/30/fed%2Dminutes%2Dto%2Ddetail%2Ddebate%2Dover%2Dinflation%2Dlonger%2Dterm%2Deconomic%2Dchanges/",
-   "material": true,
-   "changes": "Adds to pressure on the up call."
   }
  ],
  "semis": {
-  "asof": "Perps at 7:15am; Wednesday closes (Unusual Whales); spot memory prices Dec 16",
-  "asofTs": "2026-12-31T07:15:15-05:00",
+  "asof": "Prices at about 1:13pm (Unusual Whales); spot memory prices Dec 16",
+  "asofTs": "2026-12-31T13:13:00-05:00",
   "memory": [
    [
     "DRAM",
@@ -2183,12 +2186,12 @@
   "notes": [
    [
     "DEMAND",
-    "Perps since Wednesday's close: Nvidia −0.7%, AMD −1.1%, MU −1.6%, AVGO −1.1%, TSM +0.4%, SK hynix +0.0% (Hyperliquid).",
-    "https://app.hyperliquid.xyz/"
+    "At 1:13pm: MU −2.8%, SNDK −2.7%, WDC −1.8%, NVDA −1.8%, AMD −2.5%, TSM −1.2%, AVGO −1.9%, INTC −2.6%, SMH −2.0% (Unusual Whales).",
+    "https://unusualwhales.com/"
    ],
    [
     "EXPORT",
-    "The chip law takes effect Friday.",
+    "The chip law takes effect Friday. Equipment: Lam −2.8%, Applied −2.5%, KLA −3.1%, ASML −1.6%.",
     "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
    ],
    [
@@ -2203,14 +2206,14 @@
   "date": "2026-12-31",
   "ref": 7331.44,
   "regime": "",
-  "basis": "Lower futures (−0.34%), oil up 5% and three straight losses lean down. Against that, the 7,284 to 7,300 gamma zone sits just under. The edge is thin. A close over 7,331.44 makes it wrong."
+  "basis": "The down call was made Wednesday. At midday the S&P is near 7,233, −1.35%, with oil up on Iran and 477 members down. A close over 7,331.44 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-31T09:14:20-05:00",
-  "happened": "Futures are lower before the last open of 2026: S&P perp 7,307, −0.34%. Claims came in at 188,000, under forecast.",
-  "cause": "TipRanks ties oil's jump to a report that Trump is weighing more Iran strikes; Investing.com cites hawkish minutes, AI doubts and tariffs for weak futures.",
-  "causeSrc": "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669",
-  "since": "New since 7:15am: jobless claims and continuing claims. Unchanged: the down call vs 7,331.44.",
+  "asofTs": "2026-12-31T13:16:04-05:00",
+  "happened": "Stocks slid: SPY −1.3%, S&P near 7,233, with 477 members down. Oil jumped on an Iran strike report; airlines and cruises fell, copper miners rose.",
+  "cause": "The Motley Fool cites geopolitics and rising oil on top of rate hike expectations and AI worries.",
+  "causeSrc": "https://www.fool.com/coverage/stock%2Dmarket%2Dtoday/2026/12/31/stock%2Dmarket%2Dmidday%2Ddec%2D31%2Dmarkets%2Dslide%2Das%2Dheadwinds%2Dmount%2Dcopper%2Dstocks%2Dgain/",
+  "since": "New since 9:14am: the open and slide, 25 up and 477 down, oil about +6%, the 10 year at 5.19%. The down call is winning.",
   "expected": [
    [
     "Initial jobless claims",
@@ -2227,117 +2230,111 @@
   ],
   "affected": [
    [
-    "S&P perp",
+    "United",
     "down",
-    "7,307, −0.34%."
+    "−5.0%."
    ],
    [
-    "Nasdaq 100 perp",
+    "Carnival",
     "down",
-    "−0.4%."
-   ],
-   [
-    "Brent",
-    "up",
-    "+4.8%."
-   ],
-   [
-    "Gold",
-    "up",
-    "+1.8%."
+    "−5.2%."
    ],
    [
     "Freeport",
     "up",
-    "Nearly +13% premarket (Investing.com)."
+    "+12.5%."
+   ],
+   [
+    "Micron",
+    "down",
+    "−2.8%."
+   ],
+   [
+    "Gold",
+    "up",
+    "GLD +1.8%."
    ]
   ],
-  "priced": "±0.58% for today, about 7,289 to 7,374 (SPY, Unusual Whales, Wednesday).",
+  "priced": "SPY ±0.28% left today; gamma magnet 7,250 (Unusual Whales, 1:13pm).",
   "catalysts": [
-   [
-    "9:30am",
-    "Open",
-    "Last session of 2026."
-   ],
    [
     "4:00pm",
     "Close",
-    "Year end."
+    "Last of 2026."
    ],
    [
     "Fri",
     "Closed",
-    "Chip law and copper tariffs start."
+    "Chip law and copper tariffs."
+   ],
+   [
+    "Mon",
+    "Reopen",
+    "First session of 2027."
    ]
   ],
-  "invalid": "A Thursday close over 7,331.44 makes the down call wrong."
+  "invalid": "A close over 7,331.44 makes the down call wrong."
  },
  "internals": [
   [
-   "S&P 500 close",
-   "7,331.44 (−0.84%); Dow 49,962.51; Nasdaq 24,729.82; Russell 2000 2,645.17",
-   "Yahoo Finance quotes with IBTimes",
-   "2026-12-30T16:06:00-05:00"
-  ],
-  [
-   "S&P 500 members up vs down, close",
-   "68 up, 434 down, 0 flat",
+   "S&P 500 members up vs down, 1:13pm",
+   "25 up, 477 down, 0 flat",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "Sector ETFs",
-   "0 of 11 up: XLV −0.6%, XLK −0.6%, XLY −0.6%, XLE −0.6%, XLI −0.7%, XLF −0.9%, XLP −1.2%, XLC −1.3%, XLRE −1.4%, XLU −1.4%, XLB −1.7%",
+   "0 of 11 up: XLE −0.2%, XLB −0.6%, XLP −0.6%, XLV −0.9%, XLU −1.1%, XLF −1.2%, XLRE −1.2%, XLC −1.2%, XLY −1.4%, XLI −1.9%, XLK −1.9%",
    "Unusual Whales",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "Equal weight, small caps, Nasdaq 100",
-   "RSP −0.92% (215.38), IWM −1.55% (262.45), QQQ −0.75% (669.63) vs SPY −0.90% (729.61)",
+   "RSP −1.4% (212.44), IWM −1.5% (258.41), QQQ −1.7% (658.06) vs SPY −1.3% (719.78)",
    "Unusual Whales",
-   "2026-12-30T16:00:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "SPY range",
-   "Open 736.42, high 736.98 at 9:45am, low 726.93 at 2:40pm, close 729.61",
+   "High 729.18, low 718.71, last 719.78",
    "Unusual Whales",
-   "2026-12-30T16:00:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "S&P 500 above averages",
-   "About 53% of members over the 200 day and 42% over the 50 day",
+   "About 48% of members over the 200 day and 33% over the 50 day",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "New highs vs lows",
-   "8 S&P members at a 52 week high, 3 at a low",
+   "0 S&P members at a 52 week high, 5 at a low",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "Biggest S&P movers",
-   "Up: Okta +5.3%, Gen Digital +4.9%, Datadog +4.2%, Abbott +4.2%, CrowdStrike +3.7%. Down: SKYD (entertainment) −6.5%, Otis −4.6%, Rocket −4.5%, Fiserv −4.0%, Lennar −3.8%",
+   "Up: Freeport +12.5%, Bunge +3.7%, C.H. Robinson +3.0%, Newmont +1.4%, Albemarle +1.3%. Down: Norwegian Cruise −6.0%, Carnival −5.2%, United −5.0%, Carrier −4.5%, Lennox −4.5%",
    "Our count from the Unusual Whales screener",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "Havens",
-   "GLD −0.6%, TLT −0.3%, HYG −0.3%, USO −1.9%",
+   "GLD +1.8%, TLT −1.5%, HYG −0.5%, USO +4.7%",
    "Unusual Whales",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "Bank ETF",
-   "KRE 60.07 (−1.8%)",
+   "KRE 59.49 (−1.0%)",
    "Unusual Whales",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ],
   [
    "SPY options volume",
-   "6.10M calls vs 8.33M puts, put call ratio 1.36",
+   "3.03M calls vs 5.75M puts, put call ratio 1.90",
    "Unusual Whales",
-   "2026-12-30T16:16:00-05:00"
+   "2026-12-31T13:13:00-05:00"
   ]
  ],
  "gaps": []

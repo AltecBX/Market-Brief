@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T07:14:15-05:00",
- "updatedLabel": "Fri 7:14am ET",
- "next": "9:12am",
- "kicker": "MORNING · FRI JAN 1 · US MARKETS CLOSED · CHIP LAW AND COPPER TARIFFS TAKE EFFECT · S&P PERP 7,255 (−0.14%) · BRENT PERP +0.0% · BITCOIN +0.4% · REOPEN MONDAY",
- "headline": "US markets are closed for New Year's Day as the chip export law and the 15% refined copper tariff take effect. Perps are quiet since Thursday's close: S&P 7,255, −0.14% vs 7,265.61; Brent +0.0%; Nvidia +0.4%.",
- "lede": "The law bars Blackwell chip sales to China while less advanced chips such as the H200 stay eligible, and Chinese advisers are reported to expect a calibrated first response (TYMtrades, citing petersworld.org). Beijing has pledged resolute countermeasures (Whalesbook). Officials said no final decision has been made on new Iran strikes (TYMtrades, citing Dow Jones).",
+ "updated": "2027-01-01T09:13:16-05:00",
+ "updatedLabel": "Fri 9:13am ET",
+ "next": "1:12pm",
+ "kicker": "PRE OPEN · FRI JAN 1 · US MARKETS CLOSED · NO DATA TODAY · S&P PERP 7,254 (−0.16%) · BRENT PERP −0.6% · NO NEW CHINA STEP REPORTED · REOPEN MONDAY",
+ "headline": "No open today: US markets are closed for New Year's Day. Perps are flat since 7:14am: S&P 7,254, −0.16% vs Thursday's 7,265.61 (+0.0% since 7:14am); Brent −0.6% since Thursday's close.",
+ "lede": "No US data is due today. News searches found no Chinese countermeasure announced since the chip law took effect at midnight, and no US decision on Iran strikes. Trading resumes Monday, Jan 4; the S&P Global manufacturing PMI comes at 9:45am.",
  "pills": [
   [
    "a",
@@ -12,19 +12,19 @@
   ],
   [
    "a",
-   "Chip law in effect"
+   "S&P perp 7,254 · −0.16%"
   ],
   [
    "a",
-   "Copper tariff in effect"
+   "Brent −0.6%"
   ],
   [
    "a",
-   "S&P perp 7,255 · −0.14%"
+   "Nvidia +0.3%"
   ],
   [
    "a",
-   "Brent +0.0%"
+   "No China step yet"
   ],
   [
    "a",
@@ -44,8 +44,8 @@
   ],
   [
    "a",
-   "QUIET PERPS",
-   "Since Thursday's close: S&P −0.1%, Nasdaq 100 −0.1%, Nvidia +0.4%, MU +0.3%, SK hynix +0.9%, gold +0.2%, bitcoin +0.4% (Hyperliquid)."
+   "FLAT PERPS",
+   "Since 7:14am: S&P +0.0%, Nasdaq 100 −0.1%, Nvidia −0.1%, MU −0.3%, Brent −0.6%; since Thursday's close S&P −0.1% (Hyperliquid)."
   ],
   [
    "r",
@@ -55,28 +55,28 @@
  ],
  "picks": [
   [
-   "7:14am",
+   "9:13am",
    "FUT",
    "",
-   "Perps since Thursday's close: S&P −0.1%, Nasdaq 100 −0.1%, Nikkei +0.2%, Korea 200 +0.6%, Nvidia +0.4%, MU +0.3%, SK hynix +0.9%; bitcoin +0.4%, gold +0.2%, Brent +0.0% (Hyperliquid). New."
+   "Perps: S&P 7,254, −0.16% vs Thursday (+0.0% since 7:14am); Nasdaq 100 −0.1%, Nvidia +0.3%, MU +0.0%; bitcoin +0.3%, gold +0.2%, Brent −0.6% (Hyperliquid). New."
   ],
   [
    "Jan 1",
    "AI",
    "",
-   "The chip law takes effect: Blackwell sales to China barred, H200 class chips still eligible; Chinese advisers expect a calibrated first response (TYMtrades, citing petersworld.org). New."
+   "The chip law takes effect: Blackwell sales to China barred, H200 class chips still eligible; Chinese advisers expect a calibrated first response (TYMtrades, citing petersworld.org). Known."
   ],
   [
    "Jan 1",
    "MACRO",
    "",
-   "The 15% tariff on refined copper imports starts today, rising to 30% later (Investing.com; Yahoo Finance). New."
+   "The 15% tariff on refined copper imports starts today, rising to 30% later (Investing.com; Yahoo Finance). Known."
   ],
   [
    "Thu",
    "FUT",
    "dn",
-   "Thursday: VIX about 18; no S&P 52 week highs and six lows (TYMtrades, citing Reuters). New."
+   "Thursday: VIX about 18; no S&P 52 week highs and six lows (TYMtrades, citing Reuters). Known."
   ],
   [
    "Settle",
@@ -163,7 +163,7 @@
    "December jobs report"
   ]
  ],
- "impNote": "Base is Thursday's S&P 500 close of 7,265.61 (StockTitan, citing CNBC data). US markets are closed Jan 1. Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Thursday. Chip law details are TYMtrades' summary of another site and were not checked against the law's text. Options levels are Thursday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,265.61 (StockTitan, citing CNBC data). US markets are closed Jan 1. Moves are Hyperliquid perps at 9:13am; the Since column is from 7:14am. Chip law details are TYMtrades' summary of another site. Options levels are Thursday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-31T16:00:00-05:00",
@@ -270,84 +270,84 @@
   "prevChg": -0.9
  },
  "anchor": {
-  "label": "Since 4:00pm",
-  "ts": "2026-12-31T16:00:00-05:00",
+  "label": "Since 7:14am",
+  "ts": "2027-01-01T07:14:00-05:00",
   "prices": {
-   "xyz:SP500": 7263.3,
-   "xyz:XYZ100": 27259.0,
-   "xyz:JP225": 60040.0,
-   "xyz:KR200": 770.32,
-   "xyz:NVDA": 134.95,
-   "xyz:AMD": 466.35,
-   "xyz:MU": 680.55,
-   "xyz:SNDK": 83.777,
-   "xyz:WDC": 346.27,
-   "xyz:AVGO": 386.66,
-   "xyz:TSM": 339.24,
-   "xyz:ASML": 1355.3,
-   "xyz:LRCX": 172.46,
-   "xyz:AMAT": 286.36,
-   "xyz:SMH": 431.5,
-   "xyz:SKHX": 817.55,
-   "xyz:SMSN": 129.04,
-   "xyz:KIOXIA": 54.229,
-   "xyz:ORCL": 111.03,
-   "xyz:AAPL": 336.86,
-   "xyz:MSFT": 457.08,
-   "xyz:GOOGL": 281.16,
-   "xyz:AMZN": 269.9,
-   "xyz:META": 703.45,
-   "xyz:TSLA": 389.52,
-   "xyz:GOLD": 3573.5,
-   "xyz:SILVER": 42.22,
-   "xyz:BRENTOIL": 90.099,
-   "xyz:CL": 80.625,
-   "xyz:COPPER": 6.0277,
-   "xyz:JPY": 162.92,
-   "xyz:EUR": 1.0544,
-   "BTC": 49285.0,
-   "ETH": 1587.0,
-   "SOL": 59.509,
-   "xyz:HOOD": 69.97,
-   "xyz:INTC": 55.539,
-   "xyz:PLTR": 210.53,
-   "xyz:COIN": 94.506,
-   "xyz:MSTR": 64.008,
-   "xyz:CRCL": 43.942,
-   "xyz:NFLX": 62.301,
-   "xyz:COST": 1051.9,
-   "xyz:LLY": 1326.9,
-   "xyz:RIVN": 12.708,
-   "xyz:BABA": 82.202,
-   "xyz:CRWV": 51.573,
-   "xyz:GME": 20.895,
-   "xyz:HIMS": 11.995,
-   "xyz:DKNG": 17.411,
-   "xyz:LITE": 605.92,
-   "xyz:BX": 111.56,
-   "xyz:MRVL": 155.47,
-   "xyz:RKLB": 51.944,
-   "xyz:ZM": 88.251,
-   "xyz:ARM": 171.67,
-   "xyz:DELL": 357.54,
-   "xyz:IBM": 279.32,
-   "xyz:NOW": 81.531,
-   "xyz:NBIS": 85.973,
-   "xyz:NOK": 8.1538,
-   "xyz:BE": 205.62,
-   "xyz:QCOM": 158.22,
-   "xyz:GEV": 791.98,
-   "xyz:IREN": 12.651,
-   "xyz:NET": 409.88,
-   "xyz:CRWD": 269.56,
-   "xyz:RDDT": 104.73,
-   "xyz:AAOI": 29.157,
-   "xyz:MRNA": 255.05,
-   "xyz:GLW": 102.19,
-   "xyz:TTWO": 204.94,
-   "xyz:PANW": 514.47,
-   "xyz:SMCI": 25.641,
-   "xyz:SNOW": 311.93
+   "xyz:XYZ100": 27236.5,
+   "xyz:TSLA": 394.245,
+   "xyz:NVDA": 135.535,
+   "xyz:GOLD": 3580.75,
+   "xyz:HOOD": 70.196,
+   "xyz:INTC": 55.4375,
+   "xyz:PLTR": 209.025,
+   "xyz:COIN": 94.885,
+   "xyz:META": 703.605,
+   "xyz:AAPL": 337.525,
+   "xyz:MSFT": 456.63,
+   "xyz:ORCL": 110.61,
+   "xyz:GOOGL": 281.455,
+   "xyz:AMZN": 269.685,
+   "xyz:AMD": 467.22,
+   "xyz:MU": 682.535,
+   "xyz:SNDK": 84.39,
+   "xyz:MSTR": 64.781,
+   "xyz:CRCL": 44.374,
+   "xyz:NFLX": 62.228,
+   "xyz:COST": 1052.95,
+   "xyz:LLY": 1325.85,
+   "xyz:SKHX": 825.23,
+   "xyz:TSM": 338.195,
+   "xyz:JPY": 163.185,
+   "xyz:EUR": 1.05415,
+   "xyz:SILVER": 42.3055,
+   "xyz:RIVN": 12.7145,
+   "xyz:BABA": 81.841,
+   "xyz:CL": 80.687,
+   "xyz:COPPER": 6.027,
+   "xyz:SMSN": 130.175,
+   "xyz:CRWV": 51.311,
+   "xyz:GME": 20.9185,
+   "xyz:KR200": 775.14,
+   "xyz:JP225": 60173.0,
+   "xyz:KIOXIA": 54.902,
+   "xyz:BRENTOIL": 90.0785,
+   "xyz:HIMS": 11.966,
+   "xyz:SP500": 7255.45,
+   "xyz:DKNG": 17.3245,
+   "xyz:LITE": 604.67,
+   "xyz:BX": 111.13,
+   "xyz:MRVL": 155.775,
+   "xyz:RKLB": 52.083,
+   "xyz:ZM": 87.989,
+   "xyz:ARM": 171.155,
+   "xyz:ASML": 1353.5,
+   "xyz:DELL": 357.07,
+   "xyz:IBM": 279.005,
+   "xyz:AVGO": 387.62,
+   "xyz:NOW": 81.576,
+   "xyz:NBIS": 86.0695,
+   "xyz:WDC": 348.78,
+   "xyz:NOK": 8.1436,
+   "xyz:SMH": 431.065,
+   "xyz:BE": 205.61,
+   "xyz:QCOM": 158.31,
+   "xyz:AMAT": 286.76,
+   "xyz:GEV": 795.605,
+   "xyz:IREN": 12.655,
+   "xyz:NET": 408.02,
+   "xyz:CRWD": 267.335,
+   "xyz:RDDT": 104.26,
+   "xyz:AAOI": 29.2215,
+   "xyz:MRNA": 256.555,
+   "xyz:LRCX": 172.145,
+   "xyz:GLW": 102.055,
+   "xyz:TTWO": 205.58,
+   "xyz:PANW": 509.615,
+   "xyz:SNOW": 313.14,
+   "xyz:SMCI": 25.571,
+   "BTC": 49466.5,
+   "ETH": 1615.45,
+   "SOL": 60.7885
   }
  },
  "ladder": {
@@ -1736,8 +1736,8 @@
    "Blackwell sales to China barred."
   ],
   [
-   "Quiet perps",
-   "S&P −0.14% vs Thursday."
+   "Flat perps",
+   "S&P −0.16% vs Thursday."
   ]
  ],
  "risks": [
@@ -2134,7 +2134,7 @@
   ],
   [
    "Where are perps?",
-   "S&P 7,255, −0.14% vs Thursday; Brent +0.0%; bitcoin +0.4% (Hyperliquid).",
+   "S&P 7,254, −0.16% vs Thursday; Brent −0.6%; bitcoin +0.3% (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
   ],
   [
@@ -2167,7 +2167,7 @@
    "assets": "NVDA, SMH, LRCX, AMAT",
    "impl": "bear",
    "read": "No specific countermeasure has been announced in the sources read.",
-   "reacted": "Nvidia perp +0.4% since Thursday's close (Hyperliquid).",
+   "reacted": "Nvidia perp +0.3% since Thursday's close (Hyperliquid).",
    "known": "known",
    "confirm": "China announces export curbs.",
    "invalid": "China stays silent through Monday.",
@@ -2286,32 +2286,32 @@
   "basis": "Four straight losses into the 7,235 to 7,265 gamma zone, a late recovery from 7,222 and weak breadth readings lean slightly up for Monday. Against that, oil and Iran risk over the long weekend and yields at 5.21%. The edge is thin. A Monday close under 7,265.61 makes it wrong."
  },
  "daily": {
-  "asofTs": "2027-01-01T07:14:15-05:00",
-  "happened": "US markets are closed for New Year's Day. The chip law and copper tariff took effect; perps are quiet, S&P 7,255, −0.14%.",
+  "asofTs": "2027-01-01T09:13:16-05:00",
+  "happened": "No session today. Perps are flat: S&P 7,254, −0.16% vs Thursday.",
   "cause": "No trading today; the chip law and tariff start dates were set in advance.",
   "causeSrc": "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027",
-  "since": "New since 8:15pm: the chip law and copper tariff are in effect; no Iran decision reported. Unchanged: the up call for Monday vs 7,265.61.",
+  "since": "New since 7:14am: nothing material; no China countermeasure or Iran decision found in news searches. Unchanged: the up call for Monday vs 7,265.61.",
   "expected": [],
   "affected": [
    [
     "S&P perp",
     "down",
-    "7,255, −0.14%."
+    "7,254, −0.16%."
    ],
    [
     "Nvidia perp",
     "up",
-    "+0.4%."
+    "+0.3%."
    ],
    [
     "Brent perp",
     "down",
-    "+0.0%."
+    "−0.6%."
    ],
    [
     "Bitcoin",
     "up",
-    "+0.4%."
+    "+0.3%."
    ],
    [
     "Gold",

@@ -1,82 +1,94 @@
 {
- "updated": "2026-12-31T20:15:43-05:00",
- "updatedLabel": "Thu 8:15pm ET",
- "next": "7:12am",
- "kicker": "EVENING · THU DEC 31 · S&P 500 7,265.61 (−0.90%) · 2026 +6.1% · DOW 49,520.78 · NASDAQ 24,493.17 · 10 YEAR 5.21% · BRENT $90.33 (+7.1%) · CLOSED FRIDAY · S&P PERP 7,246 (−0.2%)",
- "headline": "The S&P 500 ended 2026 at 7,265.61, down 0.90% on the day for a fourth straight loss and up 6.14% for the year (StockTitan). Oil jumped on fears of new US attacks on Iran, with Brent settling up 7.1% at $90.33, and the 10 year rose to 5.21%. Perps since the close: S&P −0.2%, Brent +0.1%.",
- "lede": "Dow 49,520.78, −0.88%, +3.0% for 2026; Nasdaq 24,493.17, −0.96%, +5.4% (StockTitan). December was the S&P's fourth straight monthly loss, the longest such run since 2011 (AP via StockTitan), and the index ends about 7% below its October record (The Private Banker). Markets are closed Friday and reopen Monday.",
+ "updated": "2027-01-01T07:14:15-05:00",
+ "updatedLabel": "Fri 7:14am ET",
+ "next": "9:12am",
+ "kicker": "MORNING · FRI JAN 1 · US MARKETS CLOSED · CHIP LAW AND COPPER TARIFFS TAKE EFFECT · S&P PERP 7,255 (−0.14%) · BRENT PERP +0.0% · BITCOIN +0.4% · REOPEN MONDAY",
+ "headline": "US markets are closed for New Year's Day as the chip export law and the 15% refined copper tariff take effect. Perps are quiet since Thursday's close: S&P 7,255, −0.14% vs 7,265.61; Brent +0.0%; Nvidia +0.4%.",
+ "lede": "The law bars Blackwell chip sales to China while less advanced chips such as the H200 stay eligible, and Chinese advisers are reported to expect a calibrated first response (TYMtrades, citing petersworld.org). Beijing has pledged resolute countermeasures (Whalesbook). Officials said no final decision has been made on new Iran strikes (TYMtrades, citing Dow Jones).",
  "pills": [
   [
-   "r",
-   "S&P 7,265.61 · −0.90%"
-  ],
-  [
-   "g",
-   "2026 +6.1%"
-  ],
-  [
-   "r",
-   "10 year 5.21%"
+   "a",
+   "US closed today"
   ],
   [
    "a",
-   "Brent $90.33 · +7.1%"
+   "Chip law in effect"
   ],
   [
    "a",
-   "S&P perp 7,246 · −0.2%"
+   "Copper tariff in effect"
   ],
   [
-   "g",
-   "Down call right"
+   "a",
+   "S&P perp 7,255 · −0.14%"
+  ],
+  [
+   "a",
+   "Brent +0.0%"
+  ],
+  [
+   "a",
+   "Reopen Monday"
   ]
  ],
  "drivers": [
   [
-   "r",
-   "OFFICIAL CLOSES",
-   "S&P 500 7,265.61, −0.90%; Dow 49,520.78, −0.88%; Nasdaq 24,493.17, −0.96% (StockTitan, citing CNBC data). For 2026: S&P +6.14%, Nasdaq +5.38%, Dow +3.03%. 53 S&P members rose and 447 fell, our count."
+   "a",
+   "CHIP LAW IN EFFECT",
+   "The law bars Blackwell sales to China; H200 class chips stay eligible (TYMtrades, citing petersworld.org). Beijing has pledged resolute countermeasures; no specific step has been announced in the sources read."
   ],
   [
    "a",
-   "OIL SETTLES HIGHER",
-   "Brent settled at $90.33, +7.13%, and WTI at $80.87, +5.91%, on fears of new US attacks on Iran (StockTitan, citing ICE, Nymex and AFP). Airlines and cruises fell: JetBlue −13.1%, United −4.2%, Norwegian −5.1%."
+   "IRAN",
+   "Reports that the administration is weighing new strikes lifted oil Thursday; officials said no final decision had been made (TYMtrades, citing Dow Jones). Brent settled $90.33 (StockTitan)."
   ],
   [
-   "g",
-   "COPPER TARIFFS",
-   "A 15% tariff on refined copper starts Jan 1 (Yahoo Finance). Freeport +12.8%, Southern Copper +4.5% (Unusual Whales)."
+   "a",
+   "QUIET PERPS",
+   "Since Thursday's close: S&P −0.1%, Nasdaq 100 −0.1%, Nvidia +0.4%, MU +0.3%, SK hynix +0.9%, gold +0.2%, bitcoin +0.4% (Hyperliquid)."
   ],
   [
    "r",
-   "RATES AND CHIPS",
-   "The 10 year closed at 5.21% from 5.06% (StockTitan, Treasury data). NBC cited rising rates and commodity prices; AP said chipmakers and AI names pulled the market lower (via StockTitan)."
+   "2026 IN REVIEW",
+   "The S&P ended 2026 at 7,265.61, +6.14%, after four straight monthly losses; the 10 year closed at 5.21% (StockTitan)."
   ]
  ],
  "picks": [
   [
-   "6:14pm",
-   "FUT",
-   "dn",
-   "Closes: S&P 500 7,265.61 (−0.90%), Dow 49,520.78 (−0.88%), Nasdaq 24,493.17 (−0.96%). 2026: S&P +6.14%, Nasdaq +5.38%, Dow +3.03% (StockTitan). New."
-  ],
-  [
-   "8:15pm",
+   "7:14am",
    "FUT",
    "",
-   "Perps since 4:00pm: S&P −0.2%, Nasdaq 100 −0.1%, Nvidia −0.2%, MU −0.4%, bitcoin −0.1%, gold +0.2%, Brent +0.1% (Hyperliquid). New."
+   "Perps since Thursday's close: S&P −0.1%, Nasdaq 100 −0.1%, Nikkei +0.2%, Korea 200 +0.6%, Nvidia +0.4%, MU +0.3%, SK hynix +0.9%; bitcoin +0.4%, gold +0.2%, Brent +0.0% (Hyperliquid). New."
+  ],
+  [
+   "Jan 1",
+   "AI",
+   "",
+   "The chip law takes effect: Blackwell sales to China barred, H200 class chips still eligible; Chinese advisers expect a calibrated first response (TYMtrades, citing petersworld.org). New."
+  ],
+  [
+   "Jan 1",
+   "MACRO",
+   "",
+   "The 15% tariff on refined copper imports starts today, rising to 30% later (Investing.com; Yahoo Finance). New."
+  ],
+  [
+   "Thu",
+   "FUT",
+   "dn",
+   "Thursday: VIX about 18; no S&P 52 week highs and six lows (TYMtrades, citing Reuters). New."
   ],
   [
    "Settle",
    "OIL",
    "up",
-   "Brent $90.33, +7.13%; WTI $80.87, +5.91%; Comex copper $6.031/lb, +10.1% after the refined copper tariff (StockTitan). New."
+   "Brent $90.33, +7.13%; WTI $80.87, +5.91%; Comex copper $6.031/lb, +10.1% after the refined copper tariff (StockTitan). Known."
   ],
   [
    "Close",
    "FED",
    "dn",
-   "10 year 5.21% from 5.06% (StockTitan, Treasury data). New."
+   "10 year 5.21% from 5.06% (StockTitan, Treasury data). Known."
   ],
   [
    "4:00pm",
@@ -116,41 +128,23 @@
   ],
   [
    "5:35am",
-   "FUT",
-   "dn",
-   "Futures: S&P −0.42%, Nasdaq 100 −0.48%, Dow −0.49% (TipRanks). Known."
-  ],
-  [
-   "5:35am",
    "OIL",
    "up",
    "Brent +5.32% to $89, WTI +5.53% to $80.58 on a report that Trump is weighing further strikes on Iran (TipRanks, citing Reuters and the New York Times). Known."
-  ],
-  [
-   "Premarket",
-   "FUT",
-   "up",
-   "Copper: Freeport nearly +13%, Hudbay +12%, Southern Copper +6.7%, BHP +4.8% after Trump's refined copper tariffs; Caris Life Sciences +5.3% on an S&P 600 addition (Investing.com). Known."
-  ],
-  [
-   "Overnight",
-   "FUT",
-   "up",
-   "Bitcoin +7% to $51,253; about $343M of short liquidations; developers narrowed differences on a security upgrade (crypto.news). Known."
   ]
  ],
- "planTitle": "INTO MONDAY JAN 4",
+ "planTitle": "INTO MONDAY",
  "means": [
-  "The S&P closed 2026 at <b>7,265.61</b>. Options price about <b>±0.72%</b> for Monday, roughly <b>7,213 to 7,318</b>.",
-  "Four straight losses end 2026, with oil and yields up and the Fed leaning to hikes; the long weekend leaves Iran headline risk. That is our reading.",
-  "The close sits just above the gamma zone: OI magnet <b>7,250</b>, flips <b>7,261</b> to <b>7,262</b>, volume magnet <b>7,265</b> (Unusual Whales).",
-  "Closed Friday; ISM manufacturing <b>Tue 10:00am</b>; the December jobs report <b>Fri Jan 8 8:30am</b>."
+  "US markets are closed. The S&P perp at <b>7,255</b> is inside Monday's priced range of <b>7,213 to 7,318</b>.",
+  "China's response to the chip law and any Iran decision are the weekend risks. That is our reading.",
+  "The OI gamma flip is <b>7,261</b> and the magnet <b>7,250</b> (Unusual Whales, Thursday).",
+  "ISM manufacturing <b>Tue 10:00am</b>; December jobs report <b>Fri Jan 8 8:30am</b>."
  ],
  "calTitle": "NEXT WEEK · ET",
  "calendar": [
   [
-   "Fri Jan 1",
-   "Closed; chip law and copper tariffs start"
+   "Today",
+   "Closed for New Year's Day"
   ],
   [
    "Mon 9:45am",
@@ -167,13 +161,9 @@
   [
    "Fri 8:30am",
    "December jobs report"
-  ],
-  [
-   "Done today",
-   "S&P down about 0.9%; claims 188K"
   ]
  ],
- "impNote": "Base is the S&P 500 close of 7,265.61 (StockTitan, citing CNBC data; The Private Banker agrees); the Close brief's implied 7,266.13 was 0.5 point high. AP's closing table was not read. Moves are Hyperliquid perps at 8:15pm; the Since column is from 4:00pm. Core ETF and stock closes are Unusual Whales daily rows. Gamma levels and skew are from about 4:16pm; SPXW daily implied moves were missing, so Monday's range uses SPY. StockTitan is AI generated from cited data. The VIX close was not found. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,265.61 (StockTitan, citing CNBC data). US markets are closed Jan 1. Moves are Hyperliquid perps at 7:14am; the Since column is from 4:00pm Thursday. Chip law details are TYMtrades' summary of another site and were not checked against the law's text. Options levels are Thursday's 4:16pm readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-31T16:00:00-05:00",
@@ -415,7 +405,7 @@
   "startLabel": "Thu 4pm",
   "marker": [
    "2026-12-31T16:00:00-05:00",
-   "4:00pm: close"
+   "4:00pm Thu: close"
   ]
  },
  "opt": {
@@ -635,6 +625,14 @@
  },
  "recapLabel": "Thu recap",
  "sources": [
+  [
+   "Daily market summary, Fri Jan 1, 2027 (TYMtrades)",
+   "https://tymtrades.substack.com/p/daily-market-summary-fri-1-jan-2027"
+  ],
+  [
+   "US export controls act starts Jan 1; China vows retaliation (Whalesbook, Dec 30)",
+   "https://www.whalesbook.com/news/English/economy/US-Export-Controls-Act-Starts-Jan-1-China-Vows-Rare-Earth-Retaliation/6b347ba374eeff4856e2613f"
+  ],
   [
    "Stock market today live, Dec 31: closes, oil settles, 10 year (StockTitan, AI generated, CNBC data)",
    "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
@@ -1730,26 +1728,30 @@
  ],
  "top3": [
   [
-   "A fourth loss ends 2026",
-   "S&P 7,265.61, −0.90%; +6.1% for the year."
+   "Closed today",
+   "New Year's Day; reopen Monday."
   ],
   [
-   "Oil on Iran",
-   "Brent settles $90.33, +7.1%."
+   "Chip law in effect",
+   "Blackwell sales to China barred."
   ],
   [
-   "Down call right",
-   "The close was under Wednesday's 7,331.44."
+   "Quiet perps",
+   "S&P −0.14% vs Thursday."
   ]
  ],
  "risks": [
   [
    "Weekend",
-   "US strikes on Iran lift oil further."
+   "China announces countermeasures to the chip law."
   ],
   [
-   "Fri",
-   "China countermeasures as the chip law starts."
+   "Weekend",
+   "A US decision to strike Iran."
+  ],
+  [
+   "Mon",
+   "Oil extends Thursday's jump."
   ],
   [
    "Tue 10:00am",
@@ -1757,11 +1759,7 @@
   ],
   [
    "Fri Jan 8",
-   "A hot jobs report adds to hike bets."
-  ],
-  [
-   "Any time",
-   "The 10 year pushes past 5.19%."
+   "Jobs report with the Fed leaning to hikes."
   ]
  ],
  "scenarios": [
@@ -1788,36 +1786,6 @@
   }
  ],
  "events7": [
-  [
-   "2026-12-31",
-   "8:30am",
-   "Jobless claims",
-   2,
-   "MACRO",
-   "189K (FXEmpire)",
-   "181K",
-   "188K vs 190K expected (ZeroHedge)"
-  ],
-  [
-   "2026-12-31",
-   "4:00pm",
-   "Last trading day of 2026",
-   1,
-   "MACRO",
-   "",
-   "",
-   ""
-  ],
-  [
-   "2027-01-01",
-   "All day",
-   "US markets closed for New Year's Day",
-   1,
-   "MACRO",
-   "",
-   "",
-   ""
-  ],
   [
    "2027-01-04",
    "9:45am",
@@ -2145,59 +2113,44 @@
  },
  "qa": [
   [
-   "How did stocks end 2026?",
-   "S&P 500 7,265.61, −0.90% on the day and +6.14% for 2026; Dow 49,520.78, +3.0%; Nasdaq 24,493.17, +5.4% (StockTitan).",
+   "Are markets open today?",
+   "No. US stock markets are closed for New Year's Day and reopen Monday, Jan 4.",
+   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
+  ],
+  [
+   "What does the chip law do?",
+   "It bars Blackwell chip sales to China while less advanced chips such as the H200 stay eligible (TYMtrades, citing petersworld.org).",
+   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
+  ],
+  [
+   "How has China responded?",
+   "Beijing pledged resolute countermeasures (Whalesbook); Chinese advisers are reported to expect a calibrated first response (TYMtrades).",
+   "https://www.whalesbook.com/news/English/economy/US%2DExport%2DControls%2DAct%2DStarts%2DJan%2D1%2DChina%2DVows%2DRare%2DEarth%2DRetaliation/6b347ba374eeff4856e2613f"
+  ],
+  [
+   "Any Iran decision?",
+   "Officials said no final decision had been made on new strikes (TYMtrades, citing Dow Jones).",
+   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
+  ],
+  [
+   "Where are perps?",
+   "S&P 7,255, −0.14% vs Thursday; Brent +0.0%; bitcoin +0.4% (Hyperliquid).",
+   "https://app.hyperliquid.xyz/"
+  ],
+  [
+   "How did 2026 end?",
+   "S&P 500 7,265.61, +6.14% for the year; Nasdaq +5.38%; Dow +3.03% (StockTitan).",
    "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D31%2D2026"
-  ],
-  [
-   "How does 2026 compare?",
-   "December was a fourth straight monthly loss, the longest since 2011 (AP via StockTitan); the S&P ends about 7% below its October record (The Private Banker).",
-   "https://leprivatebanker.com/2026/12/31/wall%2Dstreet%2Dends%2D2026%2Dwith%2Da%2Dfourth%2Dstraight%2Dloss%2Das%2Dthe%2Dsp%2D500%2Dfinishes%2D7%2Dbelow%2Dits%2Doctober%2Drecord/"
-  ],
-  [
-   "Was our call right?",
-   "Yes. The call was down vs 7,331.44 and SPY fell 0.89%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "Why did stocks fall?",
-   "CNBC said oil's jump pressured stocks; NBC cited rising rates and commodity prices; AP said chipmakers and AI names pulled the market lower (all via StockTitan).",
-   "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D31%2D2026"
-  ],
-  [
-   "Why did oil jump?",
-   "A New York Times report that the administration is weighing new strikes on Iran; crude rose about 6% in the morning (Yahoo Finance).",
-   "https://finance.yahoo.com/markets/live/stock%2Dmarket%2Dtoday%2Dthursday%2Ddecember%2D31%2Ddow%2Dsp%2D500%2Dnasdaq%2Dfinal%2Dtrading%2Dday%2D123612599.html"
-  ],
-  [
-   "What rose?",
-   "Copper miners on refined copper tariffs: Freeport +12.8%, Southern Copper +4.5%; energy; gold, GLD +1.6%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "How broad was the move?",
-   "53 S&P members rose and 447 fell; only energy rose among sector ETFs. RSP −0.95%.",
-   "https://unusualwhales.com/"
-  ],
-  [
-   "What did jobless claims show?",
-   "188,000 vs 190,000 expected; continuing claims 1.637 million (ZeroHedge).",
-   "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
   ],
   [
    "What do options price for Monday?",
-   "About ±0.72% on SPY, roughly 7,213 to 7,318.",
+   "About ±0.72% on SPY, roughly 7,213 to 7,318 (Unusual Whales, Thursday).",
    "https://unusualwhales.com/"
   ],
   [
    "What is due next week?",
-   "ISM manufacturing and JOLTS Tuesday, ISM services Thursday, the December jobs report Friday (TD Economics).",
+   "ISM manufacturing and JOLTS Tuesday, ISM services Thursday, the jobs report Friday (TD Economics).",
    "https://economics.td.com/domains/economics.td.com/documents/reports/bottom%2Dline/tables/2026%2D12%2D24/upcoming.htm"
-  ],
-  [
-   "When do markets reopen?",
-   "Monday, Jan 4; Friday is closed for New Year's Day.",
-   "https://www.earningswhispers.com/economic%2Dcalendar/20270104"
   ],
   [
    "Any bank failures?",
@@ -2206,6 +2159,22 @@
   ]
  ],
  "stories": [
+  {
+   "t": "Jan 1",
+   "h": "The chip export law takes effect; China's response is awaited",
+   "what": "The law bars Blackwell chip sales to China while less advanced chips such as the H200 stay eligible; Chinese advisers are reported to expect a calibrated first response (TYMtrades, citing petersworld.org). Beijing has pledged resolute countermeasures (Whalesbook).",
+   "why": "A Chinese response could hit US chip and equipment makers when markets reopen. That is our reading.",
+   "assets": "NVDA, SMH, LRCX, AMAT",
+   "impl": "bear",
+   "read": "No specific countermeasure has been announced in the sources read.",
+   "reacted": "Nvidia perp +0.4% since Thursday's close (Hyperliquid).",
+   "known": "known",
+   "confirm": "China announces export curbs.",
+   "invalid": "China stays silent through Monday.",
+   "src": "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027",
+   "material": true,
+   "changes": "Little change to the Monday call."
+  },
   {
    "t": "4:00pm",
    "h": "The S&P ends 2026 at 7,265.61, up 6.1% for the year after a fourth straight loss",
@@ -2269,27 +2238,11 @@
    "src": "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669",
    "material": true,
    "changes": "Little change to the call."
-  },
-  {
-   "t": "4:00pm",
-   "h": "The S&P falls 0.84% to 7,331.44 for a third straight loss",
-   "what": "S&P 500 7,331.44, −61.96; Dow 49,962.51, −493.43; Nasdaq 24,729.82; Russell 2000 2,645.17, −1.53% (Yahoo Finance quotes). 68 S&P members rose and 434 fell, our count.",
-   "why": "Selling ran through the session and SPY pared losses off its 2:40pm low. That is our reading.",
-   "assets": "SPX, SMH, NVDA, CRWD",
-   "impl": "bear",
-   "read": "IBTimes: stocks closed lower for a third session after the minutes showed concern about persistent inflation. AP: the pullback intensified around the minutes' release.",
-   "reacted": "The S&P perp is 7,322, −0.1% since 4:00pm (Hyperliquid).",
-   "known": "known",
-   "confirm": "A Thursday close under 7,289.",
-   "invalid": "A Thursday close over 7,374.",
-   "src": "https://finance.yahoo.com/economy/policy/articles/fed%2Dminutes%2Dshowed%2Dcontinued%2Dhawkishness%2D210646847.html",
-   "material": true,
-   "changes": "The up call for Wednesday was wrong."
   }
  ],
  "semis": {
-  "asof": "Thursday closes (Unusual Whales); spot memory prices Dec 16",
-  "asofTs": "2026-12-31T16:16:00-05:00",
+  "asof": "Perps at 7:14am; Thursday closes (Unusual Whales); spot memory prices Dec 16",
+  "asofTs": "2027-01-01T07:14:15-05:00",
   "memory": [
    [
     "DRAM",
@@ -2310,13 +2263,13 @@
   "notes": [
    [
     "DEMAND",
-    "Closes: MU −2.6%, SNDK −2.1%, WDC −1.9%, NVDA −1.4%, AMD −1.4%, AVGO −1.5%, TSM −0.8%, INTC −1.9%, SMH −1.4% (Unusual Whales).",
-    "https://unusualwhales.com/"
+    "Perps since Thursday's close: Nvidia +0.4%, AMD +0.2%, MU +0.3%, AVGO +0.2%, TSM −0.3%, SK hynix +0.9% (Hyperliquid).",
+    "https://app.hyperliquid.xyz/"
    ],
    [
     "EXPORT",
-    "The chip law takes effect Friday. Equipment: KLA −3.1%, Lam −2.1%, Applied −1.8%, ASML −0.8%.",
-    "https://finance.yahoo.com/markets/article/trump%2Dwont%2Dsign%2Dchip%2Dexport%2Dcontrol%2Dbill%2Dsaying%2Dit%2Ddoes%2Dserious%2Ddamage%2Dto%2Dus%2Dchina%2Drelations%2D221512574.html"
+    "The chip law is in effect from today: Blackwell sales to China barred, H200 class chips still eligible (TYMtrades).",
+    "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
    ],
    [
     "KOREA",
@@ -2333,62 +2286,55 @@
   "basis": "Four straight losses into the 7,235 to 7,265 gamma zone, a late recovery from 7,222 and weak breadth readings lean slightly up for Monday. Against that, oil and Iran risk over the long weekend and yields at 5.21%. The edge is thin. A Monday close under 7,265.61 makes it wrong."
  },
  "daily": {
-  "asofTs": "2026-12-31T20:15:43-05:00",
-  "happened": "The S&P 500 fell 0.90% to 7,265.61 to end 2026 up 6.14%; oil jumped on fears of new US attacks on Iran and the 10 year rose to 5.21%.",
-  "cause": "CNBC said oil's jump pressured stocks; NBC cited rising rates and commodity prices; AP said chipmakers and AI names pulled the market lower (via StockTitan).",
-  "causeSrc": "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D31%2D2026",
-  "since": "New since 4:17pm: official closes (S&P 0.5 point under our implied level), full year gains, oil settles and the 10 year close; perps: S&P −0.2%.",
-  "expected": [
-   [
-    "Initial jobless claims",
-    "190K",
-    "188K",
-    "https://www.zerohedge.com/markets/year%2Dnobody%2Dgot%2Dfired%2Djobless%2Dclaims%2Dend%2D2026%2Dlowest%2Dannual%2Daverage%2D1969"
-   ]
-  ],
+  "asofTs": "2027-01-01T07:14:15-05:00",
+  "happened": "US markets are closed for New Year's Day. The chip law and copper tariff took effect; perps are quiet, S&P 7,255, −0.14%.",
+  "cause": "No trading today; the chip law and tariff start dates were set in advance.",
+  "causeSrc": "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027",
+  "since": "New since 8:15pm: the chip law and copper tariff are in effect; no Iran decision reported. Unchanged: the up call for Monday vs 7,265.61.",
+  "expected": [],
   "affected": [
    [
-    "United",
+    "S&P perp",
     "down",
-    "−4.2%."
+    "7,255, −0.14%."
    ],
    [
-    "Carnival",
-    "down",
-    "−4.1%."
-   ],
-   [
-    "Freeport",
+    "Nvidia perp",
     "up",
-    "+12.8%."
+    "+0.4%."
    ],
    [
-    "Micron",
+    "Brent perp",
     "down",
-    "−2.6%."
+    "+0.0%."
+   ],
+   [
+    "Bitcoin",
+    "up",
+    "+0.4%."
    ],
    [
     "Gold",
     "up",
-    "GLD +1.6%."
+    "+0.2%."
    ]
   ],
-  "priced": "±0.72% for Monday on SPY, about 7,213 to 7,318 (Unusual Whales, 4:16pm).",
+  "priced": "±0.72% for Monday on SPY, about 7,213 to 7,318 (Unusual Whales, Thursday).",
   "catalysts": [
    [
-    "Fri",
-    "Closed",
-    "Chip law and copper tariffs start."
+    "Weekend",
+    "China response",
+    "Chip law countermeasures."
+   ],
+   [
+    "Mon",
+    "Reopen",
+    "First session of 2027."
    ],
    [
     "Tue 10:00am",
     "ISM manufacturing",
     "Factory activity."
-   ],
-   [
-    "Fri Jan 8",
-    "Jobs report",
-    "Payrolls +95K expected (TD)."
    ]
   ],
   "invalid": "A Monday close under 7,265.61 makes the up call wrong."

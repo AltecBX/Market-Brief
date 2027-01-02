@@ -1,30 +1,30 @@
 {
- "updated": "2027-01-01T16:13:01-05:00",
- "updatedLabel": "Fri 4:13pm ET",
- "next": "8:12pm",
- "kicker": "EVENING · FRI JAN 1 · US MARKETS CLOSED · NO SESSION TODAY · S&P PERP 7,238 (−0.37%) · BRENT PERP +2.6% · NO NEW CHINA STEP REPORTED · REOPEN MONDAY",
- "headline": "No session today: US markets are closed for New Year's Day. Perps remain flat: S&P 7,238, −0.37% vs Thursday's 7,265.61 (−0.2% since 7:14am); Brent +2.6% since Thursday's close.",
- "lede": "No US data is due today. News searches through 4pm found no dated report of a Chinese countermeasure or a US decision on Iran strikes. Market internals on the page are Thursday's closing readings. Trading resumes Monday, Jan 4; the S&P Global manufacturing PMI comes at 9:45am.",
+ "updated": "2027-01-01T20:14:49-05:00",
+ "updatedLabel": "Fri 8:14pm ET",
+ "next": "9:12am",
+ "kicker": "EVENING · FRI JAN 1 · US AND ISRAEL LAUNCH NEW STRIKES ON IRAN · S&P PERP 7,186 (−1.09%) · BRENT PERP $94.72 (+5.1%) · BITCOIN −4.7% · US CLOSED, REOPEN MONDAY",
+ "headline": "The US and Israel launched a major new round of airstrikes inside Iran early Saturday Iran time, Friday evening in New York, Trump said (Yahoo Finance). Perps fell: S&P 7,186, −1.09% vs Thursday's 7,265.61, below Monday's priced range; Nasdaq 100 −1.2%; Brent +5.1% to $94.72; bitcoin −4.7%.",
+ "lede": "Trump called it a \"missile, aerial, and drone attack\" and said Iranian infrastructure would be \"simultaneously obliterated\" if Iran hits regional energy assets; CNN reported sirens in Tel Aviv as Israel detected possible Iranian retaliation (via Yahoo Finance). No Iranian statement on the strikes was found. Earlier Friday the White House had said no strikes had been carried out (CEO Economy). Oil futures reopen Sunday evening; stocks Monday.",
  "pills": [
   [
-   "a",
-   "US closed today"
+   "r",
+   "US, Israel strike Iran"
+  ],
+  [
+   "r",
+   "S&P perp 7,186 · −1.09%"
+  ],
+  [
+   "r",
+   "Nasdaq perp −1.2%"
   ],
   [
    "a",
-   "S&P perp 7,238 · −0.37%"
+   "Brent perp $94.72 · +5.1%"
   ],
   [
-   "a",
-   "Brent +2.6%"
-  ],
-  [
-   "a",
-   "Nvidia −0.2%"
-  ],
-  [
-   "a",
-   "No China step yet"
+   "r",
+   "Bitcoin −4.7%"
   ],
   [
    "a",
@@ -33,32 +33,50 @@
  ],
  "drivers": [
   [
-   "a",
-   "CHIP LAW IN EFFECT",
-   "The law bars Blackwell sales to China; H200 class chips stay eligible (TYMtrades, citing petersworld.org). Beijing has pledged resolute countermeasures; no specific step has been announced in the sources read."
-  ],
-  [
-   "a",
-   "IRAN",
-   "Reports that the administration is weighing new strikes lifted oil Thursday; officials said no final decision had been made (TYMtrades, citing Dow Jones). Brent settled $90.33 (StockTitan)."
-  ],
-  [
-   "a",
-   "FLAT PERPS",
-   "Since 7:14am: S&P −0.2%, Nasdaq 100 −0.3%, Nvidia −0.6%, MU −0.8%, Brent +2.6%; since Thursday's close S&P −0.3% (Hyperliquid)."
+   "r",
+   "STRIKES ON IRAN",
+   "The US and Israel launched a major new round of airstrikes inside Iran in the early hours of Saturday Iran time, Trump said; targets were not named (Yahoo Finance, citing Trump's Truth Social post)."
   ],
   [
    "r",
-   "2026 IN REVIEW",
-   "The S&P ended 2026 at 7,265.61, +6.14%, after four straight monthly losses; the 10 year closed at 5.21% (StockTitan)."
+   "PERPS REACT",
+   "Since Thursday's close: S&P −1.1%, Nasdaq 100 −1.2%, Nvidia −1.8%, MU −2.0%, SK hynix −1.8%, Korea 200 −1.0%, Nikkei −0.4% (Hyperliquid)."
+  ],
+  [
+   "a",
+   "OIL",
+   "Brent perp $94.72, +5.1%; WTI perp +7.1% since Thursday's close, after Brent settled +7.1% at $90.33 Thursday (Hyperliquid; StockTitan). Gold −0.3%."
+  ],
+  [
+   "r",
+   "RETALIATION RISK",
+   "Trump warned Iran against hitting regional energy assets; CNN reported sirens in Tel Aviv as Israel detected possible Iranian strikes (via Yahoo Finance). No Iranian statement found."
   ]
  ],
  "picks": [
   [
-   "4:13pm",
+   "8:14pm",
    "FUT",
+   "dn",
+   "Perps since Thursday's close: S&P −1.1%, Nasdaq 100 −1.2%, Nvidia −1.8%, MU −2.0%, AMD −1.8%, TSM −1.4%; bitcoin −4.7%, gold −0.3%, Brent +5.1%, WTI +7.1% (Hyperliquid). New."
+  ],
+  [
+   "6:40pm",
+   "OIL",
+   "up",
+   "US and Israel launch a major new round of strikes inside Iran; Trump: \"missile, aerial, and drone attack\" (Yahoo Finance). New."
+  ],
+  [
+   "6:40pm",
+   "OIL",
    "",
-   "Perps: S&P 7,238, −0.37% vs Thursday (−0.2% since 7:14am); Nasdaq 100 −0.3%, Nvidia −0.2%, MU −0.5%; bitcoin −1.9%, gold +0.1%, Brent +2.6% (Hyperliquid). New."
+   "Trump warns Iranian infrastructure will be \"simultaneously obliterated\" if Iran retaliates against regional energy assets; sirens reported in Tel Aviv (Yahoo Finance, citing CNN). New."
+  ],
+  [
+   "10:50am",
+   "OIL",
+   "",
+   "Earlier Friday: the White House said no strikes had been carried out after unverified reports of explosions; Trump had called a strike not imminent (CEO Economy). Known."
   ],
   [
    "Jan 1",
@@ -71,12 +89,6 @@
    "MACRO",
    "",
    "The 15% tariff on refined copper imports starts today, rising to 30% later (Investing.com; Yahoo Finance). Known."
-  ],
-  [
-   "Thu",
-   "FUT",
-   "dn",
-   "Thursday: VIX about 18; no S&P 52 week highs and six lows (TYMtrades, citing Reuters). Known."
   ],
   [
    "Settle",
@@ -119,36 +131,24 @@
    "MACRO",
    "up",
    "Initial claims 188K (week to Dec 26, +6K) vs 190K expected; continuing 1.637M vs 1.655M expected, lowest since February 2023; 4 week average 186.25K (ZeroHedge). Known."
-  ],
-  [
-   "2026",
-   "MACRO",
-   "",
-   "Initial claims averaged 205K in 2026, the lowest annual average since 1969 (ZeroHedge). Known."
-  ],
-  [
-   "5:35am",
-   "OIL",
-   "up",
-   "Brent +5.32% to $89, WTI +5.53% to $80.58 on a report that Trump is weighing further strikes on Iran (TipRanks, citing Reuters and the New York Times). Known."
   ]
  ],
- "planTitle": "INTO MONDAY",
+ "planTitle": "INTO SUNDAY AND MONDAY",
  "means": [
-  "US markets are closed. The S&P perp at <b>7,255</b> is inside Monday's priced range of <b>7,213 to 7,318</b>.",
-  "China's response to the chip law and any Iran decision are the weekend risks. That is our reading.",
-  "The OI gamma flip is <b>7,261</b> and the magnet <b>7,250</b> (Unusual Whales, Thursday).",
+  "The S&P perp at <b>7,186</b> is below Monday's priced range of <b>7,213 to 7,318</b>, set before the strikes.",
+  "Renewed war with Iran puts oil, inflation and the Fed's hike path back in focus; Iran's response decides the next leg. That is our reading.",
+  "Oil futures reopen <b>Sunday 6:00pm</b>; stocks reopen <b>Monday 9:30am</b>. Thursday's OI put wall is <b>7,235</b> (Unusual Whales).",
   "ISM manufacturing <b>Tue 10:00am</b>; December jobs report <b>Fri Jan 8 8:30am</b>."
  ],
- "calTitle": "NEXT WEEK · ET",
+ "calTitle": "WHAT'S NEXT · ET",
  "calendar": [
   [
-   "Today",
-   "Closed for New Year's Day"
+   "Sun 6:00pm",
+   "Oil and stock futures reopen"
   ],
   [
-   "Mon 9:45am",
-   "S&P Global manufacturing PMI"
+   "Mon 9:30am",
+   "US stocks reopen"
   ],
   [
    "Tue 10:00am",
@@ -163,7 +163,7 @@
    "December jobs report"
   ]
  ],
- "impNote": "Base is Thursday's S&P 500 close of 7,265.61 (StockTitan, citing CNBC data). US markets are closed Jan 1. Moves are Hyperliquid perps at 4:13pm; the Since column is from 7:14am. Chip law details are TYMtrades' summary of another site. Options levels are Thursday's 4:16pm readings. Internals are Thursday's closing readings. The FDIC failed bank list was not read; news searches found no failure since Nov 27.",
+ "impNote": "Base is Thursday's S&P 500 close of 7,265.61 (StockTitan, citing CNBC data). US markets are closed; perps trade around the clock. Moves are Hyperliquid perps at 8:14pm; the Since column is from 4:00pm Thursday. The strike report rests on Trump's post as relayed by Yahoo Finance; targets, damage and Iran's response were not confirmed by 8:14pm. Options levels are Thursday's 4:16pm readings and predate the strikes. The FDIC failed bank list was not read.",
  "base": {
   "label": "Thu close",
   "ts": "2026-12-31T16:00:00-05:00",
@@ -270,84 +270,84 @@
   "prevChg": -0.9
  },
  "anchor": {
-  "label": "Since 7:14am",
-  "ts": "2027-01-01T07:14:00-05:00",
+  "label": "Since 4:00pm Thu",
+  "ts": "2026-12-31T16:00:00-05:00",
   "prices": {
-   "xyz:XYZ100": 27236.5,
-   "xyz:TSLA": 394.245,
-   "xyz:NVDA": 135.535,
-   "xyz:GOLD": 3580.75,
-   "xyz:HOOD": 70.196,
-   "xyz:INTC": 55.4375,
-   "xyz:PLTR": 209.025,
-   "xyz:COIN": 94.885,
-   "xyz:META": 703.605,
-   "xyz:AAPL": 337.525,
-   "xyz:MSFT": 456.63,
-   "xyz:ORCL": 110.61,
-   "xyz:GOOGL": 281.455,
-   "xyz:AMZN": 269.685,
-   "xyz:AMD": 467.22,
-   "xyz:MU": 682.535,
-   "xyz:SNDK": 84.39,
-   "xyz:MSTR": 64.781,
-   "xyz:CRCL": 44.374,
-   "xyz:NFLX": 62.228,
-   "xyz:COST": 1052.95,
-   "xyz:LLY": 1325.85,
-   "xyz:SKHX": 825.23,
-   "xyz:TSM": 338.195,
-   "xyz:JPY": 163.185,
-   "xyz:EUR": 1.05415,
-   "xyz:SILVER": 42.3055,
-   "xyz:RIVN": 12.7145,
-   "xyz:BABA": 81.841,
-   "xyz:CL": 80.687,
-   "xyz:COPPER": 6.027,
-   "xyz:SMSN": 130.175,
-   "xyz:CRWV": 51.311,
-   "xyz:GME": 20.9185,
-   "xyz:KR200": 775.14,
-   "xyz:JP225": 60173.0,
-   "xyz:KIOXIA": 54.902,
-   "xyz:BRENTOIL": 90.0785,
-   "xyz:HIMS": 11.966,
-   "xyz:SP500": 7255.45,
-   "xyz:DKNG": 17.3245,
-   "xyz:LITE": 604.67,
-   "xyz:BX": 111.13,
-   "xyz:MRVL": 155.775,
-   "xyz:RKLB": 52.083,
-   "xyz:ZM": 87.989,
-   "xyz:ARM": 171.155,
-   "xyz:ASML": 1353.5,
-   "xyz:DELL": 357.07,
-   "xyz:IBM": 279.005,
-   "xyz:AVGO": 387.62,
-   "xyz:NOW": 81.576,
-   "xyz:NBIS": 86.0695,
-   "xyz:WDC": 348.78,
-   "xyz:NOK": 8.1436,
-   "xyz:SMH": 431.065,
-   "xyz:BE": 205.61,
-   "xyz:QCOM": 158.31,
-   "xyz:AMAT": 286.76,
-   "xyz:GEV": 795.605,
-   "xyz:IREN": 12.655,
-   "xyz:NET": 408.02,
-   "xyz:CRWD": 267.335,
-   "xyz:RDDT": 104.26,
-   "xyz:AAOI": 29.2215,
-   "xyz:MRNA": 256.555,
-   "xyz:LRCX": 172.145,
-   "xyz:GLW": 102.055,
-   "xyz:TTWO": 205.58,
-   "xyz:PANW": 509.615,
-   "xyz:SNOW": 313.14,
-   "xyz:SMCI": 25.571,
-   "BTC": 49466.5,
-   "ETH": 1615.45,
-   "SOL": 60.7885
+   "xyz:SP500": 7263.3,
+   "xyz:XYZ100": 27259.0,
+   "xyz:JP225": 60040.0,
+   "xyz:KR200": 770.32,
+   "xyz:NVDA": 134.95,
+   "xyz:AMD": 466.35,
+   "xyz:MU": 680.55,
+   "xyz:SNDK": 83.777,
+   "xyz:WDC": 346.27,
+   "xyz:AVGO": 386.66,
+   "xyz:TSM": 339.24,
+   "xyz:ASML": 1355.3,
+   "xyz:LRCX": 172.46,
+   "xyz:AMAT": 286.36,
+   "xyz:SMH": 431.5,
+   "xyz:SKHX": 817.55,
+   "xyz:SMSN": 129.04,
+   "xyz:KIOXIA": 54.229,
+   "xyz:ORCL": 111.03,
+   "xyz:AAPL": 336.86,
+   "xyz:MSFT": 457.08,
+   "xyz:GOOGL": 281.16,
+   "xyz:AMZN": 269.9,
+   "xyz:META": 703.45,
+   "xyz:TSLA": 389.52,
+   "xyz:GOLD": 3573.5,
+   "xyz:SILVER": 42.22,
+   "xyz:BRENTOIL": 90.099,
+   "xyz:CL": 80.625,
+   "xyz:COPPER": 6.0277,
+   "xyz:JPY": 162.92,
+   "xyz:EUR": 1.0544,
+   "BTC": 49285.0,
+   "ETH": 1587.0,
+   "SOL": 59.509,
+   "xyz:HOOD": 69.97,
+   "xyz:INTC": 55.539,
+   "xyz:PLTR": 210.53,
+   "xyz:COIN": 94.506,
+   "xyz:MSTR": 64.008,
+   "xyz:CRCL": 43.942,
+   "xyz:NFLX": 62.301,
+   "xyz:COST": 1051.9,
+   "xyz:LLY": 1326.9,
+   "xyz:RIVN": 12.708,
+   "xyz:BABA": 82.202,
+   "xyz:CRWV": 51.573,
+   "xyz:GME": 20.895,
+   "xyz:HIMS": 11.995,
+   "xyz:DKNG": 17.411,
+   "xyz:LITE": 605.92,
+   "xyz:BX": 111.56,
+   "xyz:MRVL": 155.47,
+   "xyz:RKLB": 51.944,
+   "xyz:ZM": 88.251,
+   "xyz:ARM": 171.67,
+   "xyz:DELL": 357.54,
+   "xyz:IBM": 279.32,
+   "xyz:NOW": 81.531,
+   "xyz:NBIS": 85.973,
+   "xyz:NOK": 8.1538,
+   "xyz:BE": 205.62,
+   "xyz:QCOM": 158.22,
+   "xyz:GEV": 791.98,
+   "xyz:IREN": 12.651,
+   "xyz:NET": 409.88,
+   "xyz:CRWD": 269.56,
+   "xyz:RDDT": 104.73,
+   "xyz:AAOI": 29.157,
+   "xyz:MRNA": 255.05,
+   "xyz:GLW": 102.19,
+   "xyz:TTWO": 204.94,
+   "xyz:PANW": 514.47,
+   "xyz:SMCI": 25.641,
+   "xyz:SNOW": 311.93
   }
  },
  "ladder": {
@@ -396,7 +396,7 @@
    ]
   ],
   "bullText": "Over 7,318, the top of Monday's range, the S&P starts 2027 by recovering most of the four day slide.",
-  "rangeText": "Options price about ±0.72% for Monday, about 7,213 to 7,318 from the 7,265.61 close (SPY, Unusual Whales, about 4:16pm). The perp is 7,246.",
+  "rangeText": "Options priced about ±0.72% for Monday, about 7,213 to 7,318 from the 7,265.61 close, before the strikes (SPY, Unusual Whales, Thursday). The perp is 7,186, below that range.",
   "riskText": "Under 7,222, Thursday's low, the slide extends toward 7,213."
  },
  "chart": {
@@ -625,6 +625,14 @@
  },
  "recapLabel": "Thu recap",
  "sources": [
+  [
+   "US and Israel launch major new round of strikes on Iran (Yahoo Finance, Jan 1, 6:40pm)",
+   "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
+  ],
+  [
+   "Trump says Iran strike not imminent; markets shut for holiday (CEO Economy, Jan 1, 10:50am)",
+   "https://ceoeconomy.com/article/trump-says-iran-strike-not-imminent-as-oil-holds-near-2027-highs-marke"
+  ],
   [
    "Daily market summary, Fri Jan 1, 2027 (TYMtrades)",
    "https://tymtrades.substack.com/p/daily-market-summary-fri-1-jan-2027"
@@ -1728,61 +1736,61 @@
  ],
  "top3": [
   [
-   "Closed today",
-   "New Year's Day; reopen Monday."
+   "Strikes on Iran",
+   "US and Israel launch a major new round (Trump, via Yahoo Finance)."
   ],
   [
-   "Chip law in effect",
-   "Blackwell sales to China barred."
+   "Perps fall",
+   "S&P −1.09%; Brent +5.1%; bitcoin −4.7%."
   ],
   [
-   "Flat perps",
-   "S&P −0.37% vs Thursday."
+   "Reopen",
+   "Futures Sunday 6:00pm; stocks Monday."
   ]
  ],
  "risks": [
   [
    "Weekend",
-   "China announces countermeasures to the chip law."
+   "Iran retaliates against Gulf energy assets or shipping."
   ],
   [
-   "Weekend",
-   "A US decision to strike Iran."
+   "Sun 6:00pm",
+   "Oil futures gap higher at the reopen."
   ],
   [
    "Mon",
-   "Oil extends Thursday's jump."
+   "Stocks open below the priced range."
   ],
   [
-   "Tue 10:00am",
-   "ISM manufacturing surprise."
+   "Any time",
+   "China responds to the chip law."
   ],
   [
    "Fri Jan 8",
-   "Jobs report with the Fed leaning to hikes."
+   "A hot jobs report with oil higher adds to hike bets."
   ]
  ],
  "scenarios": [
   {
    "n": "Bullish",
-   "cond": "The S&P rebounds and closes Monday over 7,318.",
-   "confirm": "Oil gives back the jump.",
-   "risk": "Iran headlines.",
-   "inval": "A move under 7,222."
+   "cond": "Iran's response is limited and the S&P closes Monday over 7,265.61.",
+   "confirm": "Brent gives back the weekend jump.",
+   "risk": "Retaliation on energy assets.",
+   "inval": "A move under 7,213."
   },
   {
    "n": "Neutral",
-   "cond": "The S&P holds between 7,213 and 7,318 on Monday.",
-   "confirm": "Pinning near 7,250 to 7,265.",
-   "risk": "Weekend news.",
-   "inval": "A close outside 7,213 to 7,318."
+   "cond": "The S&P opens lower but holds over 7,213.",
+   "confirm": "Oil steadies near $90 to $95.",
+   "risk": "New strikes or retaliation.",
+   "inval": "A close under 7,213."
   },
   {
    "n": "Bearish",
-   "cond": "Selling extends and the S&P closes Monday under 7,213.",
-   "confirm": "A break of the 7,235 put wall.",
-   "risk": "New year buying.",
-   "inval": "A move over 7,318."
+   "cond": "Escalation deepens and the S&P closes Monday under 7,213.",
+   "confirm": "Brent moves further above $95.",
+   "risk": "A quick ceasefire.",
+   "inval": "A close over 7,265.61."
   }
  ],
  "events7": [
@@ -2113,38 +2121,43 @@
  },
  "qa": [
   [
-   "Are markets open today?",
-   "No. US stock markets are closed for New Year's Day and reopen Monday, Jan 4.",
-   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
+   "What happened?",
+   "The US and Israel launched a major new round of airstrikes inside Iran in the early hours of Saturday Iran time, Trump said (Yahoo Finance).",
+   "https://finance.yahoo.com/economy/article/us%2Dand%2Disrael%2Dlaunch%2Dmajor%2Dnew%2Dround%2Dof%2Dstrikes%2Don%2Diran%2Draising%2Dprospect%2Dof%2Drenewed%2Dmarket%2Ddisruption%2D234021853.html"
   ],
   [
-   "What does the chip law do?",
-   "It bars Blackwell chip sales to China while less advanced chips such as the H200 stay eligible (TYMtrades, citing petersworld.org).",
-   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
+   "What did Trump say?",
+   "He called it a \"missile, aerial, and drone attack\" and warned Iranian infrastructure would be \"simultaneously obliterated\" if Iran hits regional energy assets (Yahoo Finance).",
+   "https://finance.yahoo.com/economy/article/us%2Dand%2Disrael%2Dlaunch%2Dmajor%2Dnew%2Dround%2Dof%2Dstrikes%2Don%2Diran%2Draising%2Dprospect%2Dof%2Drenewed%2Dmarket%2Ddisruption%2D234021853.html"
   ],
   [
-   "How has China responded?",
-   "Beijing pledged resolute countermeasures (Whalesbook); Chinese advisers are reported to expect a calibrated first response (TYMtrades).",
-   "https://www.whalesbook.com/news/English/economy/US%2DExport%2DControls%2DAct%2DStarts%2DJan%2D1%2DChina%2DVows%2DRare%2DEarth%2DRetaliation/6b347ba374eeff4856e2613f"
+   "Has Iran responded?",
+   "No Iranian statement was found; CNN reported sirens in Tel Aviv as Israel detected possible Iranian strikes (via Yahoo Finance).",
+   "https://finance.yahoo.com/economy/article/us%2Dand%2Disrael%2Dlaunch%2Dmajor%2Dnew%2Dround%2Dof%2Dstrikes%2Don%2Diran%2Draising%2Dprospect%2Dof%2Drenewed%2Dmarket%2Ddisruption%2D234021853.html"
   ],
   [
-   "Any Iran decision?",
-   "Officials said no final decision had been made on new strikes (TYMtrades, citing Dow Jones).",
-   "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027"
-  ],
-  [
-   "Where are perps?",
-   "S&P 7,238, −0.37% vs Thursday; Brent +2.6%; bitcoin −1.9% (Hyperliquid).",
+   "How are markets reacting?",
+   "Perps since Thursday's close: S&P −1.09%, Nasdaq 100 −1.2%, Brent +5.1%, bitcoin −4.7% (Hyperliquid).",
    "https://app.hyperliquid.xyz/"
   ],
   [
+   "Wasn't a strike called not imminent?",
+   "Yes, earlier Friday the White House said no strikes had been carried out and Trump had called one not imminent (CEO Economy).",
+   "https://ceoeconomy.com/article/trump%2Dsays%2Diran%2Dstrike%2Dnot%2Dimminent%2Das%2Doil%2Dholds%2Dnear%2D2027%2Dhighs%2Dmarke"
+  ],
+  [
+   "When do markets reopen?",
+   "Oil and stock futures Sunday 6:00pm; US stocks Monday 9:30am.",
+   "https://ceoeconomy.com/article/trump%2Dsays%2Diran%2Dstrike%2Dnot%2Dimminent%2Das%2Doil%2Dholds%2Dnear%2D2027%2Dhighs%2Dmarke"
+  ],
+  [
    "How did 2026 end?",
-   "S&P 500 7,265.61, +6.14% for the year; Nasdaq +5.38%; Dow +3.03% (StockTitan).",
+   "S&P 500 7,265.61, +6.14% for the year (StockTitan).",
    "https://www.stocktitan.net/articles/stock%2Dmarket%2Dtoday%2Dlive%2Ddecember%2D31%2D2026"
   ],
   [
-   "What do options price for Monday?",
-   "About ±0.72% on SPY, roughly 7,213 to 7,318 (Unusual Whales, Thursday).",
+   "What did options price for Monday?",
+   "About ±0.72% on SPY, roughly 7,213 to 7,318, before the strikes (Unusual Whales, Thursday).",
    "https://unusualwhales.com/"
   ],
   [
@@ -2159,6 +2172,22 @@
   ]
  ],
  "stories": [
+  {
+   "t": "6:40pm",
+   "h": "US and Israel launch a major new round of strikes on Iran",
+   "what": "Trump said the US and Israel launched a \"missile, aerial, and drone attack\" inside Iran in the early hours of Saturday Iran time and warned against retaliation on regional energy assets; CNN reported sirens in Tel Aviv (Yahoo Finance).",
+   "why": "Renewed war threatens Gulf oil supply, lifting inflation and rate risk. That is our reading.",
+   "assets": "Brent, SPX, QQQ, XLE, airlines",
+   "impl": "bear",
+   "read": "Yahoo Finance says it raises the prospect of renewed market disruption.",
+   "reacted": "S&P perp −1.09%, Brent +5.1%, bitcoin −4.7% since Thursday's close (Hyperliquid).",
+   "known": "new",
+   "confirm": "Iran retaliates against energy assets.",
+   "invalid": "A quick halt or ceasefire.",
+   "src": "https://finance.yahoo.com/economy/article/us%2Dand%2Disrael%2Dlaunch%2Dmajor%2Dnew%2Dround%2Dof%2Dstrikes%2Don%2Diran%2Draising%2Dprospect%2Dof%2Drenewed%2Dmarket%2Ddisruption%2D234021853.html",
+   "material": true,
+   "changes": "Flips the Monday call to down."
+  },
   {
    "t": "Jan 1",
    "h": "The chip export law takes effect; China's response is awaited",
@@ -2222,27 +2251,11 @@
    "src": "https://www.tipranks.com/news/wall%2Dstreet%2Dbraces%2Dfor%2Dfinal%2Dtrading%2Dday%2Dof%2D2026%2Das%2Doil%2Dprices%2Djump%2D5",
    "material": true,
    "changes": "Supports the down call."
-  },
-  {
-   "t": "Premarket",
-   "h": "Copper miners rally on new refined copper tariffs",
-   "what": "Trump announced tariffs on refined copper imports, 15% from Jan 1, 2027 rising to 30%. Freeport up nearly 13%, Hudbay +12%, Southern Copper +6.7%; LME copper +2.6% (Investing.com).",
-   "why": "Tariffs raise US copper prices, helping domestic producers. That is our reading.",
-   "assets": "FCX, SCCO, copper",
-   "impl": "mixed",
-   "read": "Investing.com ties the moves to the tariff announcement.",
-   "reacted": "LME copper +2.6% after as much as +9% earlier (Investing.com).",
-   "known": "known",
-   "confirm": "Miners hold gains at the open.",
-   "invalid": "Gains fade.",
-   "src": "https://www.investing.com/news/stock%2Dmarket%2Dnews/premarket%2Dmovers%2Dcopper%2Dminers%2Dcybersecurity%2Dstocks%2Drally%2Din%2D2026%2Dfinal%2Dsession%2D5108669",
-   "material": true,
-   "changes": "Little change to the call."
   }
  ],
  "semis": {
-  "asof": "Perps at 7:14am; Thursday closes (Unusual Whales); spot memory prices Dec 16",
-  "asofTs": "2027-01-01T07:14:15-05:00",
+  "asof": "Perps at 8:14pm; Thursday closes (Unusual Whales); spot memory prices Dec 16",
+  "asofTs": "2027-01-01T20:14:49-05:00",
   "memory": [
    [
     "DRAM",
@@ -2263,7 +2276,7 @@
   "notes": [
    [
     "DEMAND",
-    "Perps since Thursday's close: Nvidia +0.4%, AMD +0.2%, MU +0.3%, AVGO +0.2%, TSM −0.3%, SK hynix +0.9% (Hyperliquid).",
+    "Perps since Thursday's close: Nvidia −1.8%, AMD −1.8%, MU −2.0%, AVGO −1.2%, TSM −1.4%, SK hynix −1.8% (Hyperliquid).",
     "https://app.hyperliquid.xyz/"
    ],
    [
@@ -2279,65 +2292,65 @@
   ]
  },
  "forecast": {
-  "dir": "up",
+  "dir": "down",
   "date": "2027-01-04",
   "ref": 7265.61,
   "regime": "",
-  "basis": "Four straight losses into the 7,235 to 7,265 gamma zone, a late recovery from 7,222 and weak breadth readings lean slightly up for Monday. Against that, oil and Iran risk over the long weekend and yields at 5.21%. The edge is thin. A Monday close under 7,265.61 makes it wrong."
+  "basis": "New US and Israeli strikes on Iran, oil up about 5% and the S&P perp at 7,186, −1.09%, below Monday's priced range, point to a lower Monday close. Against that, a limited Iranian response could bring a rebound. A Monday close over 7,265.61 makes it wrong."
  },
  "daily": {
-  "asofTs": "2027-01-01T16:13:01-05:00",
-  "happened": "No session today. Perps are flat: S&P 7,238, −0.37% vs Thursday.",
-  "cause": "No trading today; the chip law and tariff start dates were set in advance.",
-  "causeSrc": "https://tymtrades.substack.com/p/daily%2Dmarket%2Dsummary%2Dfri%2D1%2Djan%2D2027",
-  "since": "New since 3:12pm: nothing material; no dated China countermeasure or Iran decision found in news searches. Unchanged: the up call for Monday vs 7,265.61.",
+  "asofTs": "2027-01-01T20:14:49-05:00",
+  "happened": "The US and Israel launched new strikes on Iran Friday evening New York time. Perps fell: S&P 7,186, −1.09%; Brent +5.1%.",
+  "cause": "Trump announced the strikes on Truth Social (Yahoo Finance).",
+  "causeSrc": "https://finance.yahoo.com/economy/article/us%2Dand%2Disrael%2Dlaunch%2Dmajor%2Dnew%2Dround%2Dof%2Dstrikes%2Don%2Diran%2Draising%2Dprospect%2Dof%2Drenewed%2Dmarket%2Ddisruption%2D234021853.html",
+  "since": "New since 4:13pm: US and Israeli strikes on Iran and a drop in perps. Changed: the Monday call flips to down vs 7,265.61.",
   "expected": [],
   "affected": [
    [
     "S&P perp",
     "down",
-    "7,238, −0.37%."
+    "7,186, −1.09%."
    ],
    [
-    "Nvidia perp",
+    "Nasdaq 100 perp",
     "down",
-    "−0.2%."
+    "−1.2%."
    ],
    [
     "Brent perp",
     "up",
-    "+2.6%."
+    "$94.72, +5.1%."
    ],
    [
     "Bitcoin",
     "down",
-    "−1.9%."
+    "−4.7%."
    ],
    [
-    "Gold",
-    "up",
-    "+0.1%."
+    "Nvidia perp",
+    "down",
+    "−1.8%."
    ]
   ],
-  "priced": "±0.72% for Monday on SPY, about 7,213 to 7,318 (Unusual Whales, Thursday).",
+  "priced": "Before the strikes: ±0.72% for Monday on SPY, about 7,213 to 7,318 (Unusual Whales, Thursday).",
   "catalysts": [
    [
     "Weekend",
-    "China response",
-    "Chip law countermeasures."
+    "Iran's response",
+    "Energy assets at risk."
    ],
    [
-    "Mon",
-    "Reopen",
+    "Sun 6:00pm",
+    "Futures reopen",
+    "Oil and stocks."
+   ],
+   [
+    "Mon 9:30am",
+    "Stocks reopen",
     "First session of 2027."
-   ],
-   [
-    "Tue 10:00am",
-    "ISM manufacturing",
-    "Factory activity."
    ]
   ],
-  "invalid": "A Monday close under 7,265.61 makes the up call wrong."
+  "invalid": "A Monday close over 7,265.61 makes the down call wrong."
  },
  "internals": [
   [
